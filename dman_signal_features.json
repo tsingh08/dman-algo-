@@ -53110,7 +53110,13 @@
 "seen": 52,
 "last_ts": "2026-11-25T12:54:24.835145-05:00",
 "entry_min": 5.2,
-"entry_max": 5.2
+"entry_max": 5.2,
+"label_fill": 5.07,
+"label_exit_reason": "horizon",
+"label_pnl_pct": 2.17,
+"label_outcome": "WIN",
+"label_mfe_pct": 6.71,
+"label_mae_pct": -8.13
 },
 {
 "ts": "2026-11-25T09:26:04.750659-05:00",
@@ -53172,7 +53178,13 @@
 "seen": 50,
 "last_ts": "2026-11-25T16:03:49.616166-05:00",
 "entry_min": 51.9,
-"entry_max": 54.28
+"entry_max": 54.28,
+"label_fill": 53.05,
+"label_exit_reason": "horizon",
+"label_pnl_pct": 0.55,
+"label_outcome": "WIN",
+"label_mfe_pct": 1.13,
+"label_mae_pct": -0.02
 },
 {
 "ts": "2026-11-27T10:04:03.952572-05:00",

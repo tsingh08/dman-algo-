@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-11-27T12:26:19.344961-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Black Friday Spending Is Booming, But These Retail ETFs Could Tell a Different Story",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-11-27T12:26:20.926819-05:00",
     "symbols": [
       "VRTX"
@@ -4995,6 +4985,16 @@
       "ARM"
     ],
     "headline": "What&#39;s Going On With Arm Stock on Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:53:58.684910-05:00",
+    "symbols": [
+      "TARA"
+    ],
+    "headline": "Protara Therapeutics Unveils Strong Clinical Results in Bladder Cancer and Pediatric Lymphatic Trials",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

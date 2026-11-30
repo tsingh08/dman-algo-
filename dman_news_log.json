@@ -1,405 +1,5 @@
 [
   {
-    "ts": "2026-11-27T10:56:30.487899-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Apple&#39;s 57% US Smartphone Share Defies Industry Slump, But Analysts Warn of Holiday Weakness",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T10:56:30.694660-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla Stock Rises After Filing Reveals EMAG Acquisition Pursuit: What&#39;s Happening?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T10:56:37.639327-05:00",
-    "symbols": [
-      "STUB"
-    ],
-    "headline": "Alpha Buying: The $958 Billion Firm Most Investors Have Never Heard Of",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T10:56:38.183970-05:00",
-    "symbols": [
-      "XNDU"
-    ],
-    "headline": "Alpha Buying: The $958 Billion Firm Most Investors Have Never Heard Of",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T11:02:13.388441-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Discloses Change in Voting Rights in Ashtead Technology",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:02:25.292479-05:00",
-    "symbols": [
-      "PBR"
-    ],
-    "headline": "Why Are Petrobras Shares Trading Higher On Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:02:25.404826-05:00",
-    "symbols": [
-      "TIMB"
-    ],
-    "headline": "XP, Inter &amp; Co, Sandisk And Other Big Stocks Moving Higher On Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T11:02:25.513466-05:00",
-    "symbols": [
-      "AYA"
-    ],
-    "headline": "XP, Inter &amp; Co, Sandisk And Other Big Stocks Moving Higher On Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T11:02:25.635262-05:00",
-    "symbols": [
-      "DOGZ"
-    ],
-    "headline": "11 Consumer Discretionary Stocks Moving In Friday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T11:03:13.385576-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Palo Alto Networks Collaborates with Google Cloud and Fujitsu on AI-Driven Security",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:12:42.495951-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Stock Rises: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:12:42.686621-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Why Is Amazon Stock Surging on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:12:42.692363-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:12:42.906516-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Why Is Amazon Stock Surging on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:12:42.913734-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nvidia Stock Set for Rollercoaster Ride as Jensen Huang Faces Congress: Dan Ives Says \u2018All the World Watching\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:12:43.239259-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:12:43.436521-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Why Is Amazon Stock Surging on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:12:43.441630-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:12:43.446791-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Jeff Bezos Is Open to Debating How America Taxes and Redistributes Wealth but Draws a Line at \u2018Let\u2019s Kill the Goose That Lays the Golden Eggs\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:12:43.543917-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:12:43.656178-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:12:44.112665-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:12:45.144704-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:12:45.251165-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:12:46.111336-05:00",
-    "symbols": [
-      "ANET"
-    ],
-    "headline": "Cisco Short Interest Rises After Q1 2027 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:12:49.092304-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:12:49.200880-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:12:49.297986-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:12:49.392612-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:12:49.487792-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:12:52.300734-05:00",
-    "symbols": [
-      "XP"
-    ],
-    "headline": "What&#39;s Going on with XP Shares on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T11:14:51.928509-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Stock Rises: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:14:52.494791-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Why Is Amazon Stock Surging on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:14:52.499397-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:14:53.137177-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Why Is Amazon Stock Surging on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:14:53.144355-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nvidia Stock Set for Rollercoaster Ride as Jensen Huang Faces Congress: Dan Ives Says \u2018All the World Watching\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:14:53.729147-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:14:54.330976-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Why Is Amazon Stock Surging on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:14:54.335535-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:14:54.339953-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Jeff Bezos Is Open to Debating How America Taxes and Redistributes Wealth but Draws a Line at \u2018Let\u2019s Kill the Goose That Lays the Golden Eggs\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-11-27T11:14:54.610972-05:00",
     "symbols": [
       "TSLA"
@@ -4998,5 +4598,405 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:16:37.643842-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Growth Leads Sectors In Monday Trading As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:16:37.768089-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia Is Considering Making Drastic Changes To Its Board, Semafor Reporter Says In Social Media Post",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:16:37.772637-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "More Bad News for Nvidia: Broadcom Steals Morgan Stanley&#39;s Top Pick Crown",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:16:37.951010-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Growth Leads Sectors In Monday Trading As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:16:38.078978-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Growth Leads Sectors In Monday Trading As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:16:38.534412-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "More Bad News for Nvidia: Broadcom Steals Morgan Stanley&#39;s Top Pick Crown",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:16:38.538929-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Growth Leads Sectors In Monday Trading As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:16:39.156476-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "Growth Leads Sectors In Monday Trading As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:16:39.161120-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "Revolution Medicines Short Interest Climbs As Bears Add To Bets",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:16:39.285020-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Growth Leads Sectors In Monday Trading As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:16:39.387920-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Revolution Medicines Short Interest Climbs As Bears Add To Bets",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:39.438900-05:00",
+    "symbols": [
+      "VRTX"
+    ],
+    "headline": "Revolution Medicines Short Interest Climbs As Bears Add To Bets",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-11-30T11:16:39.711629-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "Growth Leads Sectors In Monday Trading As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:16:39.945847-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Tom Lee Lauds &#39;Unmatched&#39; Streak as Bitmine Buys Another 7,640 ETH",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:40.885112-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Growth Leads Sectors In Monday Trading As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:16:40.997758-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Growth Leads Sectors In Monday Trading As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:16:41.147764-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Nvidia Is Considering Making Drastic Changes To Its Board, Semafor Reporter Says In Social Media Post",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.152178-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Growth Leads Sectors In Monday Trading As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.206567-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Nvidia Is Considering Making Drastic Changes To Its Board, Semafor Reporter Says In Social Media Post",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:16:41.211014-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Growth Leads Sectors In Monday Trading As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:16:41.261305-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "Growth Leads Sectors In Monday Trading As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.328942-05:00",
+    "symbols": [
+      "CADL"
+    ],
+    "headline": "FDA Flags Missing Biopsy Data in Candel Therapeutics Prostate Cancer Study, Stock Sinks",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.333378-05:00",
+    "symbols": [
+      "CADL"
+    ],
+    "headline": "Nasdaq Surges Over 200 Points; US Chicago PMI Rises In November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.337809-05:00",
+    "symbols": [
+      "CADL"
+    ],
+    "headline": "Candel Therapeutics Says FDA Views Planned Prostate Cancer BLA As Insufficient For Filing; Company Maintains 2027 BLA Timeline",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.342188-05:00",
+    "symbols": [
+      "CADL"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.622771-05:00",
+    "symbols": [
+      "LFST"
+    ],
+    "headline": "LifeStance Health Prices Secondary Public Offering Of 50,543,956 Shares At $13.98/Share",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.627195-05:00",
+    "symbols": [
+      "LFST"
+    ],
+    "headline": "LifeStance Health Stockholders To Sell 50.5M Shares In Secondary Offering; Company To Receive No Proceeds",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.675074-05:00",
+    "symbols": [
+      "KNTK"
+    ],
+    "headline": "JP Morgan Maintains Overweight on Kinetik Holdings, Raises Price Target to $64",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:16:41.679416-05:00",
+    "symbols": [
+      "KNTK"
+    ],
+    "headline": "Targa Resources to Buy Kinetik for $13.3 Billion to Expand Permian Reach",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:16:41.683769-05:00",
+    "symbols": [
+      "KNTK"
+    ],
+    "headline": "Kinetik Disclosed Termination Fee Of $250M Payable To Targa In Event Of Failed Merger; Targa Fee To Kinetik Would Be $450M",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:16:41.732187-05:00",
+    "symbols": [
+      "DBVT"
+    ],
+    "headline": "DBV Technologies Faces Longer Wait For Viaskin Peanut Patch Approval Decision Under Standard Review Timeline (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.736607-05:00",
+    "symbols": [
+      "DBVT"
+    ],
+    "headline": "DBV Technologies Faces Longer Wait For Viaskin Peanut Patch Approval Decision Under Standard Review Timeline",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.740940-05:00",
+    "symbols": [
+      "DBVT"
+    ],
+    "headline": "Novartis, Kinetik And Other Big Stocks Moving Lower In Monday\u2019s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.745405-05:00",
+    "symbols": [
+      "DBVT"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.749737-05:00",
+    "symbols": [
+      "DBVT"
+    ],
+    "headline": "Reported Earlier, DBV Technologies Announces FDA Acceptance Of Its Biologics License Application For The VIASKIN Peanut Patch In Children Aged 4 Through 7 Years With An Assigned PDUFA Target Action Date Of September 29, 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.840205-05:00",
+    "symbols": [
+      "ASH"
+    ],
+    "headline": "Seaport Global Downgrades Ashland to Neutral",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.844676-05:00",
+    "symbols": [
+      "ASH"
+    ],
+    "headline": "Ashland Discloses Termination Fee Of $135M In Event Acquisition By Clariant Fails To Be Consummated",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.848992-05:00",
+    "symbols": [
+      "ASH"
+    ],
+    "headline": "Swiss Chemicals Giant Clariant Acquires Ashland In $4.7 Billion Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.853313-05:00",
+    "symbols": [
+      "ASH"
+    ],
+    "headline": "Rubrik, Ashland And 3 Stocks To Watch Heading Into Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:16:41.857686-05:00",
+    "symbols": [
+      "ASH"
+    ],
+    "headline": "Clariant To Acquire Ashland, Combining Pharmaceuticals, Personal Care And Coatings Portfolios, For $74 Per Share In Cash, 29% Premium, $4.7B Enterprise Value",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

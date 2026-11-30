@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-11-30T09:25:30.009190-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Marvell Technology Earnings Preview: Lumentum Bid Puts Options Market on Alert for a Big Swing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-30T09:25:30.071906-05:00",
-    "symbols": [
-      "ON"
-    ],
-    "headline": "Onsemi Teams With Toyota Industries On Electric Compressors, Pairing Intelligent Power Modules With Compressor Expertise For Electrified Vehicle Thermal Management",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-11-30T09:25:30.137767-05:00",
     "symbols": [
       "AFRM"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T15:43:19.585148-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Quectel Partners with Canonical to Certify Ubuntu on Qualcomm-Powered Platforms",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T15:43:19.723248-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "The Wall Street Journal Reported Robinhood Plans January Launch For Weekend Trading Of Stocks, ETFs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

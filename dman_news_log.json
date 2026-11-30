@@ -1,275 +1,5 @@
 [
   {
-    "ts": "2026-11-27T11:33:44.112947-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Here&#39;s How Much $1000 Invested In Broadcom 5 Years Ago Would Be Worth Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:44:16.318664-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Deal Dispatch: Starbucks Puts Japan Business On the Block, CrowdStrike Buys Zscaler, John Deere Acquires Orchard Robotics",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:44:17.861784-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Deal Dispatch: Starbucks Puts Japan Business On the Block, CrowdStrike Buys Zscaler, John Deere Acquires Orchard Robotics",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:44:18.785048-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Deal Dispatch: Starbucks Puts Japan Business On the Block, CrowdStrike Buys Zscaler, John Deere Acquires Orchard Robotics",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:44:19.414200-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "Uber Moves Closer To Delivery Hero Acquisition With 87% Stake",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-11-27T11:44:19.507247-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "B. Riley Securities Downgrades Zscaler to Neutral, Lowers Price Target to $245",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:44:19.512686-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "Deal Dispatch: Starbucks Puts Japan Business On the Block, CrowdStrike Buys Zscaler, John Deere Acquires Orchard Robotics",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:54:43.029313-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Congressman Discloses First Public Stock Trades, and It\u2019s All Sales",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:54:43.154733-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Anthropic Stock Surges as Tech Rebounds from Selling Pressure",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:54:43.160379-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "AMD Stock Rises Over 2% as Chipmakers Rebound Despite AI Export, Security Scrutiny",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:54:43.263349-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "AMD Stock Rises Over 2% as Chipmakers Rebound Despite AI Export, Security Scrutiny",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:54:44.147351-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "AMD Stock Rises Over 2% as Chipmakers Rebound Despite AI Export, Security Scrutiny",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:54:44.757677-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "AMD Stock Rises Over 2% as Chipmakers Rebound Despite AI Export, Security Scrutiny",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:54:55.237489-05:00",
-    "symbols": [
-      "HCM"
-    ],
-    "headline": "Hutchmed Rallies as China Clears Review for Lung-Cancer Expansion",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T12:02:13.388275-05:00",
-    "symbols": [
-      "BSBR"
-    ],
-    "headline": "Santander Brasil Partners with B3 to Launch Open BRL Stablecoin",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T12:02:13.431635-05:00",
-    "symbols": [
-      "BBD"
-    ],
-    "headline": "Bradesco Joins B3 and Other Financial Institutions to Launch 'Open BRL' Stablecoin",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T12:05:18.464752-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Gold Rises 3%; US Wholesale Inventories Increase In October",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T12:05:19.488297-05:00",
-    "symbols": [
-      "VRTX"
-    ],
-    "headline": "Gold Rises 3%; US Wholesale Inventories Increase In October",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T12:05:22.095135-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Mastercard Short Interest Rises Near August Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T12:05:22.188568-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Mastercard Short Interest Rises Near August Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T12:05:25.294891-05:00",
-    "symbols": [
-      "UFG"
-    ],
-    "headline": "Gold Rises 3%; US Wholesale Inventories Increase In October",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T12:05:26.188424-05:00",
-    "symbols": [
-      "XP"
-    ],
-    "headline": "Gold Rises 3%; US Wholesale Inventories Increase In October",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T12:05:26.632372-05:00",
-    "symbols": [
-      "ELPC"
-    ],
-    "headline": "Procon of Toledo Opens Investigation into Copel Following Power Outage Complaints",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T12:05:26.638025-05:00",
-    "symbols": [
-      "ELPC"
-    ],
-    "headline": "Opposition Lawmaker in Paran\u00e1 Requests Explanations from Copel Regarding Recent Blackouts",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T12:05:28.085620-05:00",
-    "symbols": [
-      "PAGS"
-    ],
-    "headline": "XP, Inter &amp; Co, Sandisk And Other Big Stocks Moving Higher On Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T12:15:52.549455-05:00",
-    "symbols": [
-      "GOVX"
-    ],
-    "headline": "12 Health Care Stocks Moving In Friday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T12:15:54.470416-05:00",
-    "symbols": [
-      "XLAB"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Friday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-11-27T12:15:54.730063-05:00",
     "symbols": [
       "POM"
@@ -4998,5 +4728,275 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T12:12:28.901784-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Tesla Buyout Could Offer 21% Upside: Dan Ives Says Deal Would Be Positive for \u2018AI Arms Race\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T12:12:29.252479-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia Announces 200,000+ NVIDIA GPU Deployments in Israel AI Factories Coming Online Through 2030; New Infrastructure To Expand Local AI Compute Capacity For Israel-Based Startups, Enterprises &amp; Researchers",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T12:12:29.689321-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "AWS Announces That Big C, One Of Thailand\u2019s Largest Retail Chains, Is Extending Its Agentic AI Capabilities Built On AWS To Its Physical Stores",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T12:12:29.783046-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Buyout Could Offer 21% Upside: Dan Ives Says Deal Would Be Positive for \u2018AI Arms Race\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T12:12:31.780354-05:00",
+    "symbols": [
+      "DDOG"
+    ],
+    "headline": "Datadog Unveils New Bits AI Capabilities That Enable The AI Agent To Autonomously Detect, Investigate And Remediate An Issue, From First Alert To Recovery",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:32.327596-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Zscaler Withdraws Financial Guidance and Cancels Earnings Call Following Acquisition Announcement",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T12:12:33.328481-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "BTIG Maintains Buy on Costco Wholesale, Raises Price Target to $1275",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T12:12:33.649199-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Black Friday Smashed Its Online Record: Now Wall Street Is Shopping the Same Way",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T12:12:34.207207-05:00",
+    "symbols": [
+      "GP"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:34.320103-05:00",
+    "symbols": [
+      "LICN"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:34.385705-05:00",
+    "symbols": [
+      "MEDS"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:34.532688-05:00",
+    "symbols": [
+      "MNDR"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:34.837736-05:00",
+    "symbols": [
+      "SVRE"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:35.162523-05:00",
+    "symbols": [
+      "HCAI"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:35.220682-05:00",
+    "symbols": [
+      "SMMT"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:35.223394-05:00",
+    "symbols": [
+      "SMMT"
+    ],
+    "headline": "Crude Oil Moves Higher; US Dallas Fed Manufacturing Activity Declines In November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:35.457125-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:35.517013-05:00",
+    "symbols": [
+      "CBIO"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:35.636398-05:00",
+    "symbols": [
+      "LIND"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:35.639190-05:00",
+    "symbols": [
+      "LIND"
+    ],
+    "headline": "Crude Oil Moves Higher; US Dallas Fed Manufacturing Activity Declines In November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:35.896109-05:00",
+    "symbols": [
+      "APUS"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T12:12:36.097628-05:00",
+    "symbols": [
+      "DAVA"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-11-30T12:12:36.165048-05:00",
+    "symbols": [
+      "ARQQ"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:36.231477-05:00",
+    "symbols": [
+      "BRAI"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:36.348552-05:00",
+    "symbols": [
+      "SHAZ"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:36.485573-05:00",
+    "symbols": [
+      "CIRC"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:12:36.625580-05:00",
+    "symbols": [
+      "STEM"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

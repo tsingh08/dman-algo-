@@ -321,7 +321,11 @@ jobs:
           # time Python runs it's 4:03-4:08 PM (t=1603-1608) and the strict
           # t<=1600 guard would silently exit, which is why P&L never arrived.
           # Window: 3:55 PM – 4:20 PM ET to absorb all realistic queue delays.
-          if now.weekday() < 5 and 1555 <= t <= 1620:
+          # Close-relative: 12:55 – 1:20 PM on an early-close day. On 11-27 a
+          # 13:0x run fell through to "market closed" here, and the daemon's
+          # backstop waited for it until close+50 -- summary at 13:55.
+          _eod_lo, _eod_hi = (1255, 1320) if close_t == 1300 else (1555, 1620)
+          if now.weekday() < 5 and _eod_lo <= t <= _eod_hi:
               result = subprocess.run(
                   [sys.executable, "dman_algo.py", "--mode", "pnl"],
                   capture_output=False

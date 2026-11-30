@@ -35539,10 +35539,13 @@ def main():
         # window, which every scan landing in it re-runs: as "On-Demand"
         # (never deduped) that was 2 extra summaries on 2026-11-13 on top of
         # the real EOD one. Inside that window it IS the EOD summary.
+        # Close-relative (12:55-13:20 on an early-close day) to match the
+        # workflow's window.
         _pt = datetime.now(ET)
         _ptt = _pt.hour * 100 + _pt.minute
+        _plo, _phi = (1255, 1320) if _session_close_hm(_pt.date()) == (13, 0) else (1555, 1620)
         send_account_pnl_telegram(
-            label="EOD" if _pt.weekday() < 5 and 1555 <= _ptt <= 1620 else "On-Demand")
+            label="EOD" if _pt.weekday() < 5 and _plo <= _ptt <= _phi else "On-Demand")
 
     elif args.mode == "premarket":
         run_premarket_briefing()

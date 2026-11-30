@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-11-27T11:15:06.904076-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:15:07.226484-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:15:08.341614-05:00",
-    "symbols": [
-      "ALVO"
-    ],
-    "headline": "Vertex Pharmaceuticals, Blue Gold And Other Big Stocks Moving Lower In Friday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:15:08.346180-05:00",
-    "symbols": [
-      "ALVO"
-    ],
-    "headline": "Janssen Injunction Delays Alvotech\u2019s US Biosimilar Rollout",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:15:08.562292-05:00",
-    "symbols": [
-      "BOW"
-    ],
-    "headline": "Bowhead Specialty CFO and Treasurer Brad Mulcahey to Depart in April 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T11:15:09.006344-05:00",
-    "symbols": [
-      "XP"
-    ],
-    "headline": "What&#39;s Going on with XP Shares on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T11:23:16.021687-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Palantir\u2019s Polish AI Deal Comes as Peter Thiel Buys Shares and Cathie Wood Sells",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:23:19.947947-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Mastercard Executive to Present at UBS Global Technology and AI Conference",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:23:23.087153-05:00",
-    "symbols": [
-      "UFG"
-    ],
-    "headline": "Uni-Fuels Skyrockets After 62% Revenue Growth and a Better-Than-Expected Sales Outlook",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T11:32:13.614186-05:00",
-    "symbols": [
-      "LYG"
-    ],
-    "headline": "Lloyds Banking Group Resumes Online Services Following Outage",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-11-27T11:33:44.112947-05:00",
     "symbols": [
       "AVGO"
@@ -4998,5 +4898,105 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:01:15.085138-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Verified U.S. Public Sector Cyber Defenders Can Now Find And Fix Hidden Vulnerabilities With Claude Mythos In AWS GovCloud",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T12:01:18.268643-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "GE Aerospace Short Interest Falls Further From August Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T12:01:18.328424-05:00",
+    "symbols": [
+      "RTX"
+    ],
+    "headline": "GE Aerospace Short Interest Falls Further From August Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T12:01:18.397549-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "GE Aerospace Short Interest Falls Further From August Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:01:19.209685-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "&#39;Japan to extend autonomous vehicle recalls to AI developers&#39;- Nikkei Asia",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:01:20.901443-05:00",
+    "symbols": [
+      "TARA"
+    ],
+    "headline": "HC Wainwright &amp; Co. Reiterates Buy on Protara Therapeutics, Maintains $27 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:02:13.469916-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "Stellantis Plans Additional European Factory Production Halts",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T12:02:13.476194-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Nebius Group Announces Participation in Upcoming Investor Conferences",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T12:02:13.542801-05:00",
+    "symbols": [
+      "ASM"
+    ],
+    "headline": "ASM International N.V. Reports Share Buyback Transactions",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:02:13.618230-05:00",
+    "symbols": [
+      "BBD"
+    ],
+    "headline": "Bradesco Vida e Previd\u00eancia Launches 'Num piscar de olhos' Campaign",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

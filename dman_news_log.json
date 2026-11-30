@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-11-27T12:15:56.120195-05:00",
-    "symbols": [
-      "ECX"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T12:15:56.382758-05:00",
-    "symbols": [
-      "TGHL"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Friday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-11-27T12:15:56.911240-05:00",
     "symbols": [
       "LAES"
@@ -4995,6 +4975,26 @@
       "MSTR"
     ],
     "headline": "December Bargain Bin: 10 Big Tech Stocks Investors Dumped Too Fast?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T12:33:09.450559-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Politco Reporter Owen Dahlkamp Posts On X &#34;SCOOP: The House Intelligence Committee will no longer be questioning Jensen Huang when he appears on Capitol Hill tomorrow, per five people..&#34;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T12:33:12.483971-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Strategy Stock Spotlight: What&#39;s Going On Monday?",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-11-27T10:03:58.871941-05:00",
-    "symbols": [
-      "EONR"
-    ],
-    "headline": "EON Resources Inc. Reports Theft to New Mexico Oilfield Theft Task Force",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T10:03:58.966083-05:00",
-    "symbols": [
-      "KYNB"
-    ],
-    "headline": "Maxim Group Downgrades Kyntra Bio to Hold; Oppenheimer Adjusts Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-11-27T10:14:25.655683-05:00",
     "symbols": [
       "CLSK"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T10:54:44.841017-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "&#39;Venezuela\u2019s Machado Plans New Oil Law to Unleash Investment Boom&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T10:54:44.905965-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "&#39;Venezuela\u2019s Machado Plans New Oil Law to Unleash Investment Boom&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

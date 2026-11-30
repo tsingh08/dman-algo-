@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-11-27T20:02:13.525908-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Anthropic's Expansion in Enterprise AI Challenges Microsoft's Market Position",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T20:02:13.572332-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Carahsoft Technology Corp. Awarded $413.8 Million Contract for Salesforce Products and Services",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T20:02:13.613976-05:00",
-    "symbols": [
-      "PONY"
-    ],
-    "headline": "Pony AI Inc. Issues Shares to Settle Restricted Share Units",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T20:02:13.657934-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Netflix Announces New Spanish Comedy Series 'O Aristocrata Decadente'",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T20:02:13.706529-05:00",
-    "symbols": [
-      "BTDR"
-    ],
-    "headline": "Tether Increases Stake in Bitdeer Technologies Group with $10 Million Share Purchase",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-30T09:25:28.362010-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX, Tesla Near Record All-Stock Merger as CLSA Upgrades Tesla With $520 Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-30T09:25:28.364712-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Germany&#39;s Cybersecurity Agency BSI Says Regarding Elon Musk\u2019s Claim That RSA-2048 Encryption Can Be Cracked That We Are Aware Of Statement And Closely Monitoring The Discussion; Our Cryptography Experts Are Conducting Thorough Review",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-11-30T09:25:28.367599-05:00",
     "symbols": [
       "SPCX"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T14:02:13.380238-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "NVIDIA Announces Massive AI Infrastructure Buildout in Israel",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T14:02:13.389627-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Morgan Stanley Names Broadcom as Top Semiconductor Pick",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T14:02:13.408556-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Netflix Co-CEO Ted Sarandos to Participate in the UBS Global TMT Conference",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-11-30T14:02:13.518562-05:00",
+    "symbols": [
+      "DDOG"
+    ],
+    "headline": "Datadog Unveils Autonomous Bits AI Capabilities and New AI Control Plane",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T14:03:13.388557-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "BTIG Adjusts Price Target on Costco Wholesale to $1,275 From $1,125",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T14:03:13.408791-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Deploys $10 Billion Into UK Defense Firms",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T14:03:13.523508-05:00",
+    "symbols": [
+      "MDB"
+    ],
+    "headline": "Cantor Fitzgerald Maintains Buy Rating for MongoDB, Lowers Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

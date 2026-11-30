@@ -2788,5 +2788,65 @@
 "extension_pct": 10.7,
 "fresh_base": false,
 "weak_band": true
+},
+{
+"ticker": "SLGL",
+"date": "2026-11-30",
+"close": 193.84,
+"base_days": 187,
+"above_low_pct": 401.3,
+"extension_pct": 229.1,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "REPL",
+"date": "2026-11-30",
+"close": 24.32,
+"base_days": 12,
+"above_low_pct": 1330.6,
+"extension_pct": 16.4,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "ANF",
+"date": "2026-11-30",
+"close": 186.12,
+"base_days": 0,
+"above_low_pct": 163.7,
+"extension_pct": 19.9,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "TLS",
+"date": "2026-11-30",
+"close": 8.76,
+"base_days": 0,
+"above_low_pct": 125.8,
+"extension_pct": 28.3,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "LIND",
+"date": "2026-11-30",
+"close": 40.56,
+"base_days": 20,
+"above_low_pct": 243.7,
+"extension_pct": 20.9,
+"fresh_base": false,
+"weak_band": true
+},
+{
+"ticker": "ROIV",
+"date": "2026-11-30",
+"close": 44.57,
+"base_days": 0,
+"above_low_pct": 121.7,
+"extension_pct": 13.3,
+"fresh_base": false,
+"weak_band": true
 }
 ]

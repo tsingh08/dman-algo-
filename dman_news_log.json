@@ -1,115 +1,5 @@
 [
   {
-    "ts": "2026-11-27T10:14:25.655683-05:00",
-    "symbols": [
-      "CLSK"
-    ],
-    "headline": "Why Is CleanSpark Stock Falling on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T10:24:52.922602-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "FCC Chair Carr Says &#39;Still Reviewing&#39; Disney/ABC Case; Says Case Is &#39;Small Portion&#39; Of Their Work At FCC; Cites SpaceX Datacenter Approvals",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T10:24:52.927988-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "FCC Chair Carr Says FCC Has A Space Division For Licensing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T10:24:53.447466-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "What&#39;s Moving ARM Stock on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T10:24:53.910365-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "FCC Chair Carr Says FCC Has A Space Division For Licensing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T10:24:55.772176-05:00",
-    "symbols": [
-      "VRTX"
-    ],
-    "headline": "Vertex Faces FDA Delay for Povetacicept, Analyst Sees Likely Approval",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T10:24:56.150406-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "FCC Chair Carr Says FCC Has A Space Division For Licensing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T10:24:56.247704-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "What&#39;s Moving ARM Stock on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T10:25:03.326322-05:00",
-    "symbols": [
-      "ITUB"
-    ],
-    "headline": "XP, Inter &amp; Co, Sandisk And Other Big Stocks Moving Higher On Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T10:25:04.739427-05:00",
-    "symbols": [
-      "NU"
-    ],
-    "headline": "XP, Inter &amp; Co, Sandisk And Other Big Stocks Moving Higher On Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T10:35:26.556532-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "FCC Chair Carr Says &#39;Direct To Device&#39; Is Big Player In Connectivity, Could Compete With Traditional Providers; Says &#39;Very Competitive Time&#39; For These Businesses",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-11-27T10:35:27.088977-05:00",
     "symbols": [
       "NVDA"
@@ -4998,5 +4888,115 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:02:13.384612-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Serve Robotics Expands Collaboration with NVIDIA",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:02:13.387860-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "eGain integrates AI Knowledge Hub with Amazon Bedrock and Amazon Quick",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:02:13.390958-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Sonatus Collaborates with Qualcomm on In-Vehicle AI Use Cases",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:02:13.403474-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Files Notification of Major Holdings in Bodycote Plc",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:02:13.429771-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Update on SpaceX Share Distribution Program for American Children",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:02:13.455902-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Launches New (RED) Collection for World AIDS Day",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:02:13.459851-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Partners with Global News Publishers for Siri AI",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:02:21.261004-05:00",
+    "symbols": [
+      "OPHI"
+    ],
+    "headline": "CollPlant Biotechnologies Renames Itself OptiPhi Computing, Expands Into All-Optical Processors",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:03:13.392230-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Chevron Commences Drilling Exploration Well Offshore Namibia",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:03:13.398157-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Eli Lilly Successfully Challenges SkinnyRx Advertising Claims",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:03:13.401053-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "UBS Adjusts Eli Lilly Price Target to $1,720",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

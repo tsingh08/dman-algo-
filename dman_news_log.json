@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-11-27T15:03:13.588879-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple Officer Discloses Sale of 55,000 Shares",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T16:02:13.570631-05:00",
-    "symbols": [
-      "ABEV"
-    ],
-    "headline": "Ambev Partners with ABRAPE for the 2026 Sustainability Award (PRESE)",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T16:32:13.600867-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "OpenAI Files Counterclaims Against Apple in Trade Secret Dispute",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T16:32:13.763760-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Federal Court Rules Robinhood Must Face Class-Action Lawsuit Over Event Contracts",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T20:02:13.427965-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon Blocks AI Shopping Agents from Its Platform",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T20:02:13.478950-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Reports Suggest Apple Exploring Ceramic Components for 2027 iPhone",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-11-27T20:02:13.525908-05:00",
     "symbols": [
       "MSFT"
@@ -4995,6 +4935,66 @@
       "BRAI"
     ],
     "headline": "Braiin Eyes $6.5 Billion Market Opportunity with AI-Powered Rental Verification Platform Deal, Shares Surge 44%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T13:58:34.554793-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "OpenAI Says People Must Remain In Control Of The Future; Proposes Two Principles For Shaping Such Standards; There Should Be Evolving Limits On How Smart Superintelligence Becomes Relative To People;  Progress Beyond Successive Capability Thresholds Should Require Demonstrating That Sufficient Safeguards Are In Place",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T13:58:34.610645-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Serve Robotics Targets 2027 Deployments With Expanded Nvidia Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T13:58:36.330588-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Why Is Palo Alto Networks Stock Surging on Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T13:58:39.256479-05:00",
+    "symbols": [
+      "SERV"
+    ],
+    "headline": "Serve Robotics Targets 2027 Deployments With Expanded Nvidia Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T13:58:40.288662-05:00",
+    "symbols": [
+      "CNTY"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T13:58:40.292332-05:00",
+    "symbols": [
+      "CNTY"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Monday&#39;s Pre-Market Session",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

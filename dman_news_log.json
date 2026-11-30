@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-11-27T11:14:54.839301-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:14:55.590809-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:14:57.814507-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:14:58.038275-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:14:59.783837-05:00",
-    "symbols": [
-      "ANET"
-    ],
-    "headline": "Cisco Short Interest Rises After Q1 2027 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:15:06.221905-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T11:15:06.453168-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T11:15:06.678216-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-11-27T11:15:06.904076-05:00",
     "symbols": [
       "QQQ"
@@ -4996,6 +4916,86 @@
     ],
     "headline": "Arm Holdings plc to Invest in Nuvacore and Establish CPU Technology Partnership",
     "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:42:32.281614-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "NVDA Could Soar 50% Before 2027 Market Crash, Ex-UBS Strategist Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:42:32.715104-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "PwC and AWS to Accelerate Enterprise-Scale Agentic AI in Largest Collaboration to Date",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:42:33.255441-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "NVDA Could Soar 50% Before 2027 Market Crash, Ex-UBS Strategist Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T11:42:34.589302-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "Oil\u2019s $100 War Premium Is Fading. What are Investors Doing With USO and XLE?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:42:35.060648-05:00",
+    "symbols": [
+      "MARA"
+    ],
+    "headline": "MARA Holdings Stock Rises Monday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:42:35.844159-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Oil\u2019s $100 War Premium Is Fading. What are Investors Doing With USO and XLE?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T11:42:39.339791-05:00",
+    "symbols": [
+      "EYPT"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-11-30T11:42:39.485052-05:00",
+    "symbols": [
+      "ASX"
+    ],
+    "headline": "ASE Technology Acquires Machinery and Equipment for NT$1.37 Billion",
+    "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
   }

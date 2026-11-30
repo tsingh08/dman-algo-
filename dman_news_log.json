@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-11-27T11:14:54.610972-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-11-27T11:14:54.839301-05:00",
     "symbols": [
       "NFLX"
@@ -4996,6 +4986,16 @@
     ],
     "headline": "Clariant To Acquire Ashland, Combining Pharmaceuticals, Personal Care And Coatings Portfolios, For $74 Per Share In Cash, 29% Premium, $4.7B Enterprise Value",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T11:32:13.518355-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "Arm Holdings plc to Invest in Nuvacore and Establish CPU Technology Partnership",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
   }

@@ -1,125 +1,5 @@
 [
   {
-    "ts": "2026-11-27T09:25:37.228593-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "USA Goods Trade Balance For Oct -$149.5B Vs -$135.90B Est.; -$135.08B Prior",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T09:25:37.233040-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Shortened Week \u2014 SPCX, PANW, HPQ In Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T09:25:37.237426-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Adobe Data Indicate Consumers Have Already Spent $7.1B Online On Thanksgiving Day Vs $6.9B Adobe Estimate, Up 10.4% YoY; Expects Consumers To Spend Record $12.9B Online On Black Friday, Up 9.2% YoY",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T09:25:37.324749-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Investors Buy the November Dip: VOO, QQQ Head for Record Monthly Inflows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T09:25:37.329275-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Shortened Week \u2014 SPCX, PANW, HPQ In Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T09:25:37.333724-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "&#39;Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang&#39; - Bloomberg Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T09:25:37.338179-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Shortened Week \u2014 SPCX, PANW, HPQ In Focus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T09:25:37.342595-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Trump Says Wall Street\u2019s \u2018Pretty Big Dips\u2019 on Wednesday Before Recovery Left Him \u2018A Little Concerned,\u2019 Credits Jensen Huang\u2019s Return to Nvidia for Boosting Market Confidence",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T09:25:37.427047-05:00",
-    "symbols": [
-      "ACRS"
-    ],
-    "headline": "Vertex Pharmaceuticals, Blue Gold And Other Big Stocks Moving Lower In Friday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T09:25:37.510751-05:00",
-    "symbols": [
-      "ADTN"
-    ],
-    "headline": "ADTRAN Holdings, Inc. Voting Rights Announcement",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T09:25:37.602099-05:00",
-    "symbols": [
-      "BBD"
-    ],
-    "headline": "Luiz Carlos Trabuco Cappi Appointed Minister of Finance",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T09:25:37.698215-05:00",
-    "symbols": [
-      "CDNL"
-    ],
-    "headline": "Bleichmar Fonti & Auld LLP Investigates Cardinal Infrastructure Group, Inc. for Potential Securities Violations",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-11-27T09:25:37.781891-05:00",
     "symbols": [
       "DJT"
@@ -4996,6 +4876,126 @@
     ],
     "headline": "Rubrik, Ashland And 3 Stocks To Watch Heading Into Monday",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T09:32:13.470129-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Caputo Flour Launches Signature \"00\" Baking Flour at Costco Locations in Texas",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T09:32:13.473480-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "CLSA Raises Tesla Price Target to $520",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T09:32:13.477294-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "NVIDIA Expands National Security and Export Control Compliance Programs",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T09:32:13.480086-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "WhiteBridge Launches 'WhiteBridge for Salesforce' Integration",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T09:32:13.482742-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Densitas Launches radVox\u00ae Assist for Dragon Copilot on Microsoft Marketplace",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T09:32:13.486691-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "TierPoint Earns Microsoft Azure Expert Managed Services Provider Designation",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T09:32:13.585974-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Fortinet Announces New AI and Cloud Security Capabilities at AWS re:Invent 2026",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T09:32:13.589114-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR and Launches AI Security Innovations",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T09:32:13.592753-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Hilbert Group Reports Impact of Deribit Outage on Investment Strategy",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-11-30T09:32:13.694463-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Adobe Analytics Reports Record Black Friday Spending and Cyber Monday Forecast",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T09:33:13.468507-05:00",
+    "symbols": [
+      "MARA"
+    ],
+    "headline": "MARA Holdings, Inc. Completes Acquisition of Long Ridge Energy & Power LLC",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T09:34:13.395987-05:00",
+    "symbols": [
+      "ACHR"
+    ],
+    "headline": "Archer Aviation Begins Midnight Air Taxi Test Flights in Los Angeles",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
   }

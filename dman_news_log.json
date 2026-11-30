@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-11-27T12:56:29.426950-05:00",
-    "symbols": [
-      "LAES"
-    ],
-    "headline": "Qualcomm Stock Climbs as Tech Stocks Rebound from Weakness",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T14:02:13.574357-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Discloses 6.34% Stake in Sibanye-Stillwater",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T14:02:13.790823-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Unconfirmed Firmware Discovery Suggests Potential European Robotaxi Geofencing",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-11-27T14:02:13.958877-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Visa and Rally Announce Strategic Collaboration to Launch Visa Fleet 2.0 in Europe and the UK",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T14:02:14.089141-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "Rocket Lab COO Frank Klein Executes Stock Sale",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T14:02:14.214458-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Salesforce Holiday Sales Forecast",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T14:03:13.561392-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Platforms in Talks with JERA for Tokyo-Area Data Centers",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-11-27T14:03:13.709524-05:00",
-    "symbols": [
-      "LUMN"
-    ],
-    "headline": "Lumen Technologies Reports Operational Efficiency Gains Through Adobe Partnership",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T14:03:13.900221-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Adobe Digital Insights Reports US Online Spending Exceeded $7 Billion on Thanksgiving Day",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-11-27T14:03:14.037648-05:00",
     "symbols": [
       "HIMS"
@@ -4965,6 +4875,96 @@
       "ARQQ"
     ],
     "headline": "Anthropic\u2019s AI Research Is Raising Fears About the Internet\u2019s Security. What Investors Should Know",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T13:15:41.386310-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "NVIDIA Board Not Planning Sweeping Changes At This Time",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T13:15:42.245080-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Alphabet Stock Rallies 6%: What&#39;s Driving the Gains?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T13:15:42.665766-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Alphabet Stock Rallies 6%: What&#39;s Driving the Gains?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T13:15:55.338347-05:00",
+    "symbols": [
+      "CADL"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T13:15:55.342672-05:00",
+    "symbols": [
+      "CADL"
+    ],
+    "headline": "Crude Oil Moves Higher; US Dallas Fed Manufacturing Activity Declines In November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T13:15:56.419994-05:00",
+    "symbols": [
+      "DAKT"
+    ],
+    "headline": "Daktronics Appoints Vandana Sriram As CFO, Effective December 10",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T13:15:57.729191-05:00",
+    "symbols": [
+      "DBVT"
+    ],
+    "headline": "Crude Oil Moves Higher; US Dallas Fed Manufacturing Activity Declines In November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T13:15:58.163708-05:00",
+    "symbols": [
+      "ABX"
+    ],
+    "headline": "Crude Oil Moves Higher; US Dallas Fed Manufacturing Activity Declines In November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T13:15:59.290405-05:00",
+    "symbols": [
+      "SR"
+    ],
+    "headline": "Spire Announces $450M Private Offering Of Convertible Senior Notes Due 2029, With $50M Additional Option",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

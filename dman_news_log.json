@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-11-27T12:56:17.248655-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "Qualcomm Stock Climbs as Tech Stocks Rebound from Weakness",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-11-27T12:56:24.436980-05:00",
-    "symbols": [
-      "TE"
-    ],
-    "headline": "Qualcomm Stock Climbs as Tech Stocks Rebound from Weakness",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-27T12:56:29.135155-05:00",
-    "symbols": [
-      "GLXY"
-    ],
-    "headline": "Recent Insider Trading Activity at Galaxy Digital Inc.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-11-27T12:56:29.426950-05:00",
     "symbols": [
       "LAES"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-11-30T13:17:25.321990-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "NVIDIA Board Not Planning Sweeping Changes At This Time",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T13:17:25.492176-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Alphabet Stock Rallies 6%: What&#39;s Driving the Gains?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-11-30T13:17:25.550273-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Alphabet Stock Rallies 6%: What&#39;s Driving the Gains?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

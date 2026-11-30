@@ -76,6 +76,15 @@ for _k in ("TELEGRAM_TOKEN", "TELEGRAM_CHAT_ID", "APCA_API_KEY_ID",
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import dman_algo as a  # noqa: E402
 
+
+def _last_session_dt() -> datetime:
+    """Noon of the most recent completed regular session before today (ET).
+    "now - 1 day" is a Saturday on Sundays, which _session_daily_bars drops."""
+    d = a._et_today() - timedelta(days=1)
+    while d.weekday() >= 5 or d in a._MARKET_HOLIDAYS:
+        d -= timedelta(days=1)
+    return datetime(d.year, d.month, d.day, 12)
+
 _SRC_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dman_algo.py")
 with open(_SRC_PATH, encoding="utf-8") as _f:
     _SOURCE = _f.read()
@@ -3317,7 +3326,7 @@ class TestBarSetContainsBugFix(unittest.TestCase):
                 return False   # reproduces the real BarSet's actual behavior
 
         fake_bar = MagicMock(open=10.0, high=11.0, low=9.5, close=10.5, volume=1000,
-                             timestamp=datetime.now() - timedelta(days=1))
+                             timestamp=_last_session_dt())
         fake_resp = FakeBarSet({"TESTX": [fake_bar] * 25})
         mock_dc = MagicMock()
         mock_dc.get_stock_bars.return_value = fake_resp
@@ -3340,7 +3349,7 @@ class TestBarSetContainsBugFix(unittest.TestCase):
             def __init__(self, data):
                 self.data = data
         fake_bar = MagicMock(open=10.0, high=11.0, low=9.5, close=10.5, volume=1000,
-                             timestamp=datetime.now() - timedelta(days=1))
+                             timestamp=_last_session_dt())
         mock_dc = MagicMock()
         mock_dc.get_stock_bars.side_effect = [RuntimeError("429"),
                                               FakeBarSet({"TESTX": [fake_bar] * 25})]
@@ -10069,7 +10078,7 @@ class TestPrewarmAlpacaBarsChunking(unittest.TestCase):
 
     def _fake_bar(self):
         return MagicMock(open=10.0, high=11.0, low=9.5, close=10.5, volume=1000,
-                         timestamp=datetime.now() - timedelta(days=1))
+                         timestamp=_last_session_dt())
 
     def test_default_chunk_size_is_100(self):
         import inspect
@@ -32744,6 +32753,99 @@ class TestWeeklyBarsAreNotStaleOnFriday(unittest.TestCase):
         daily = pd.DataFrame({"Open": 1.0, "High": 1.0, "Low": 1.0, "Close": 1.0,
                               "Volume": 1.0}, index=idx)
         self.assertIsNone(self._fetch(daily, date(2026, 11, 20), interval="1d"))
+
+
+class TestOvernightSessionBarsAreDropped(unittest.TestCase):
+    """23/5 trading starts Sun 2026-12-06 21:00 ET. Overnight prints can build
+    a daily bar for a day with no regular session (Sunday, a holiday) or for
+    TOMORROW (21:00-24:00 trades carry the next trade date). Day 2
+    Continuation reads iloc[-2] as Day 1, so a Sunday bar would be Day 1."""
+
+    class _Bar:
+        def __init__(self, ts, close=10.0, symbol="TESTO"):
+            self.open = self.high = self.low = self.close = close
+            self.volume = 1000
+            self.timestamp = ts
+            self.symbol = symbol
+
+    def _bars(self, last_session, extra=()):
+        import pandas as pd
+        from datetime import timezone as _tz
+        days = pd.bdate_range(end=last_session, periods=30)
+        out = [self._Bar(datetime(d.year, d.month, d.day, 5, tzinfo=_tz.utc))
+               for d in days if d.date() not in a._MARKET_HOLIDAYS]
+        for d, px in extra:
+            out.append(self._Bar(datetime(d.year, d.month, d.day, 5, tzinfo=_tz.utc), px))
+        return out
+
+    def _df(self, bars, today):
+        with patch.object(a, "_et_today", return_value=today), \
+             contextlib.redirect_stderr(io.StringIO()):
+            return a._bars_to_df(bars)
+
+    def test_a_sunday_night_bar_never_becomes_the_prior_session(self):
+        bars = self._bars("2026-12-04", extra=[(date(2026, 12, 6), 99.0)])
+        df = self._df(bars, date(2026, 12, 7))
+        self.assertEqual(df.index[-1].date(), date(2026, 12, 4))
+        self.assertNotIn(99.0, list(df["Close"]))
+
+    def test_a_bar_dated_tomorrow_is_dropped(self):
+        bars = self._bars("2026-12-08", extra=[(date(2026, 12, 9), 99.0)])
+        df = self._df(bars, date(2026, 12, 8))
+        self.assertEqual(df.index[-1].date(), date(2026, 12, 8))
+
+    def test_a_holiday_bar_is_dropped(self):
+        bars = self._bars("2026-12-24", extra=[(date(2026, 12, 25), 99.0)])
+        df = self._df(bars, date(2026, 12, 28))
+        self.assertEqual(df.index[-1].date(), date(2026, 12, 24))
+
+    def test_a_normal_frame_is_returned_unchanged(self):
+        import pandas as pd
+        idx = pd.bdate_range(end="2026-11-27", periods=30)
+        idx = idx[[d.date() not in a._MARKET_HOLIDAYS for d in idx]]
+        df = pd.DataFrame({"Close": range(len(idx))}, index=idx)
+        with patch.object(a, "_et_today", return_value=date(2026, 11, 30)):
+            self.assertIs(a._session_daily_bars(df, "X"), df)
+
+    def test_indices_keep_their_holiday_rows(self):
+        import pandas as pd
+        idx = pd.to_datetime(["2026-11-25", "2026-11-26", "2026-11-27"])
+        df = pd.DataFrame({"Close": [28.3, 26.8, 23.8]}, index=idx)
+        with patch.object(a, "_et_today", return_value=date(2026, 11, 30)):
+            self.assertEqual(len(a._session_daily_bars(df, "^VIX yf")), 3)
+
+    def _stale(self, last, today):
+        with patch.object(a, "_et_today", return_value=today):
+            return a._daily_bars_stale(last)
+
+    def test_a_holiday_gap_is_not_stale(self):
+        # Mon 12-28 pre-open: newest bar Thu 12-24, Fri 12-25 Christmas.
+        self.assertFalse(self._stale(date(2026, 12, 24), date(2026, 12, 28)))
+        # Tue 2027-01-19 pre-open: newest bar Fri 01-15, Mon MLK.
+        self.assertFalse(self._stale(date(2027, 1, 15), date(2027, 1, 19)))
+
+    def test_a_gap_holding_a_real_session_is_still_stale(self):
+        self.assertTrue(self._stale(date(2026, 12, 4), date(2026, 12, 9)))
+        self.assertTrue(self._stale(date(2026, 12, 18), date(2026, 12, 28)))
+
+    def test_a_normal_weekend_is_not_stale(self):
+        self.assertFalse(self._stale(date(2026, 12, 4), date(2026, 12, 7)))
+
+    def test_the_yfinance_daily_path_drops_a_sunday_row(self):
+        import pandas as pd
+        idx = list(pd.bdate_range(end="2026-12-04", periods=30)) + [pd.Timestamp("2026-12-06")]
+        raw = pd.DataFrame({"Open": 1.0, "High": 1.0, "Low": 1.0, "Close": 1.0,
+                            "Volume": 1.0}, index=pd.DatetimeIndex(idx))
+        a._cache.clear()
+        try:
+            with patch.object(a.yf, "download", return_value=raw), \
+                 patch.object(a, "_fetch_alpaca_daily", return_value=None), \
+                 patch.object(a, "_et_today", return_value=date(2026, 12, 7)), \
+                 contextlib.redirect_stderr(io.StringIO()):
+                df = a.fetch_df("TESTY")
+        finally:
+            a._cache.clear()
+        self.assertEqual(df.index[-1].date(), date(2026, 12, 4))
 
 
 class TestFridayCloseoutNamesRealPositions(unittest.TestCase):

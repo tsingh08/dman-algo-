@@ -2241,6 +2241,70 @@ def fetch_earnings_mover_tickers(max_tickers: int = 15) -> list[str]:
 _cache: dict[str, pd.DataFrame] = {}
 _indicator_cache: dict[str, pd.DataFrame] = {}   # see _compute_indicators_cached()
 
+_NON_SESSION_BAR_LOGGED: set[str] = set()
+
+
+def _daily_bars_stale(last_bar: date, max_days: int = 3) -> bool:
+    """True when a daily frame ending on `last_bar` is a stale copy: more
+    than `max_days` calendar days old AND at least one regular session
+    strictly between it and today is missing. The calendar rule alone flags
+    the Monday after a Friday holiday (Thu bar, 4 days) and the Tuesday after
+    a Monday holiday -- next on 2026-12-28 and 2027-01-04 -- although no
+    session is missing; a gap that contains a real session is still stale."""
+    today = _et_today()
+    if (today - last_bar).days <= max_days:
+        return False
+    d = last_bar + timedelta(days=1)
+    while d < today:
+        if d.weekday() < 5 and d not in _MARKET_HOLIDAYS:
+            return True
+        d += timedelta(days=1)
+    return False
+
+
+def _session_daily_bars(df: pd.DataFrame, label: str = "") -> pd.DataFrame:
+    """Drop daily bars that are not a regular NYSE session: weekend dates,
+    _MARKET_HOLIDAYS, and anything dated after today's ET date.
+
+    Nasdaq and NYSE Arca start 23/5 trading on Sunday 2026-12-06 at 21:00 ET
+    (overnight session 21:00-04:00, pause 20:00-21:00), and the SIP carries
+    those prints. Measured 2026-11-29 on Alpaca SIP: the daily bar's OHLC is
+    the official regular session (NVDA 11-24 open = 09:30 print, high = the
+    RTH high 159.92 although the extended-hours high was 164.40), while its
+    VOLUME is every print from 04:00 to 20:00 (386,991,625 = the sum of the
+    minute bars). Overnight prints carry the same extended-hours "T"
+    condition, so they can create a bar that never had a regular session: a
+    Sunday bar from Sunday 21:00-24:00, a holiday-evening bar, or a bar for
+    TOMORROW on a feed that buckets by trade date (21:00-24:00 trades carry
+    the next day's trade date). Every consumer here reads iloc[-1] as today
+    and iloc[-2] as the prior session, so one such bar would turn Monday's
+    "prior close" into a Sunday-night print, add a fake day to ATR/RSI/MA,
+    and give the Day 2 gap test the wrong day. No real session can be dated
+    on any of these days, so dropping them is a no-op on today's data.
+    Never raises; prints once per label when it actually drops something,
+    which is the evidence for how the feeds behave after 12-06."""
+    try:
+        # Indices are exempt: yfinance ^VIX carries a 2026-11-26 Thanksgiving
+        # row (Cboe global trading hours), which the VIX logic has always read.
+        if df is None or df.empty or str(label).startswith("^"):
+            return df
+        _today = _et_today()
+        _dates = [ts.date() if hasattr(ts, "date") else ts for ts in df.index]
+        _keep = [(d.weekday() < 5 and d not in _MARKET_HOLIDAYS and d <= _today)
+                 for d in _dates]
+        if all(_keep):
+            return df
+        _dropped = sorted({str(d) for d, k in zip(_dates, _keep) if not k})
+        if label not in _NON_SESSION_BAR_LOGGED:
+            _NON_SESSION_BAR_LOGGED.add(label)
+            print(f"  [bars] {label or '?'}: dropped {len(_dropped)} non-session "
+                  f"daily bar(s) {', '.join(_dropped[-3:])} (weekend/holiday/"
+                  f"future -- overnight-session prints)", file=sys.stderr)
+        return df[_keep]
+    except Exception:
+        return df
+
+
 def _bars_to_df(bars: list, min_bars: int = 20) -> Optional[pd.DataFrame]:
     """Convert a list of alpaca-py Bar objects to the OHLCV DataFrame shape
     used everywhere else in this file. Applies the same staleness check
@@ -2257,8 +2321,11 @@ def _bars_to_df(bars: list, min_bars: int = 20) -> Optional[pd.DataFrame]:
         ]
         df = pd.DataFrame(_records).set_index("Date")
         df.index = pd.to_datetime(df.index, utc=True).tz_convert(None)
+        df = _session_daily_bars(df, str(getattr(bars[0], "symbol", "") or "alpaca"))
+        if len(df) < min_bars:
+            return None
         _last_bar_date = df.index[-1].date()
-        if (_et_today() - _last_bar_date).days > 3:
+        if _daily_bars_stale(_last_bar_date):
             return None
         return df
     except Exception:
@@ -2583,6 +2650,10 @@ def fetch_df(ticker: str, period_days: int = 430,
                 return None
             if isinstance(raw.columns, pd.MultiIndex):
                 raw.columns = raw.columns.droplevel(1)
+            if interval == "1d":
+                raw = _session_daily_bars(raw, f"{ticker} yf")
+                if len(raw) < 20:
+                    return None
             # Staleness check — last bar must be within 3 calendar days (handles weekends/holidays)
             # Protects against yfinance returning cached prior-session data as "today"
             _last_bar_date = raw.index[-1].date() if hasattr(raw.index[-1], "date") else raw.index[-1]
@@ -2593,7 +2664,8 @@ def fetch_df(ticker: str, period_days: int = 430,
             # (and weekend scan). A weekly frame is stale only when the newest
             # bar is from before LAST week.
             _stale_days = _STALE_BAR_DAYS.get(interval, 3)
-            if (_et_today() - _last_bar_date).days > _stale_days:
+            if ((_daily_bars_stale(_last_bar_date, _stale_days)) if interval == "1d"
+                    else (_et_today() - _last_bar_date).days > _stale_days):
                 print(f"  [fetch_df] {ticker} data stale (last bar {_last_bar_date}) — skipping", file=sys.stderr)
                 return None
             _cache[key] = raw
@@ -3456,6 +3528,7 @@ def _alpaca_raw_daily_since(ticker: str, start: date) -> Optional[pd.DataFrame]:
         if isinstance(bars.index, pd.MultiIndex):
             bars = cast(pd.DataFrame, bars.xs(ticker, level=0))
         bars.index = pd.to_datetime([t.astimezone(ET).date() for t in bars.index])
+        bars = _session_daily_bars(bars, f"{ticker} raw")
         return bars.rename(columns={"open": "Open", "high": "High", "low": "Low",
                                     "close": "Close", "volume": "Volume"})
     except Exception as exc:
@@ -8885,6 +8958,11 @@ def _calc_premarket_levels(ticker: str, float_shares_m: float) -> dict:
                 continue
             # Pre-market: before 9:30 AM ET
             if ts_et.hour > 9 or (ts_et.hour == 9 and ts_et.minute >= 30):
+                continue
+            # ...and from 4:00 AM. From 2026-12-07 the 23/5 overnight session
+            # prints 00:00-04:00 on this same calendar date; PM VWAP, high/low
+            # and float rotation were only ever calibrated on 04:00-09:30.
+            if ts_et.hour < 4:
                 continue
             rows.append((ts_et, df.loc[idx]))
 

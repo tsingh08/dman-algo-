@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-11-30T09:25:30.137767-05:00",
-    "symbols": [
-      "AFRM"
-    ],
-    "headline": "UBS Upgrades Affirm Holdings to Buy, Maintains Price Target to $90",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-11-30T09:25:30.196775-05:00",
     "symbols": [
       "NIO"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-11-30T15:53:40.871416-05:00",
+    "symbols": [
+      "ARQQ"
+    ],
+    "headline": "QUICK SPARK: Wall Street Is Buying Quantum Stocks Again. Bitcoin Just Fell Back to Its September 2024 Level.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

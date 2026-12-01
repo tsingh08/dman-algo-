@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:37:56.751582-05:00",
-    "symbols": [
-      "MTN"
-    ],
-    "headline": "Oasis Management to Present Case for Change at Vail Resorts in Webinar",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:56.853396-05:00",
-    "symbols": [
-      "KLAR"
-    ],
-    "headline": "Klarna Says U.S. Gross Merchandise Value Rose 32% In November 1-27 vs. Comparable Period Last Year",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T09:37:56.954036-05:00",
-    "symbols": [
-      "DXCM"
-    ],
-    "headline": "TD Cowen Maintains Buy on DexCom, Raises Price Target to $110",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:57.053765-05:00",
-    "symbols": [
-      "CBRL"
-    ],
-    "headline": "How to Earn $500 A Month From Cracker Barrel Stock Ahead Of Q1 Earnings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-01T09:37:57.155483-05:00",
     "symbols": [
       "LIN"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T12:02:35.734534-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "HSBC Lowers Price Target on Stellantis",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T12:02:36.016309-05:00",
+    "symbols": [
+      "BBD"
+    ],
+    "headline": "Bradesco Addresses Customer Security Concerns Amid Fraud Reports",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T12:02:36.023507-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Nebius Participates in NVIDIA-Led AI Infrastructure Buildout in Israel",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T12:02:36.256247-05:00",
+    "symbols": [
+      "GGB"
+    ],
+    "headline": "Gerdau S.A. Files Form 6-K Report",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

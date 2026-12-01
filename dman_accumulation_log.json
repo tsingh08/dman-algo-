@@ -1,59 +1,5 @@
 [
  {
-  "ts": "2026-09-29T12:58:31.356672-04:00",
-  "ticker": "XHLF",
-  "price": 50.2121,
-  "rvol": 1.61,
-  "drift_pct": 0.04,
-  "range_ratio": 0.19,
-  "near_high": 0.998
- },
- {
-  "ts": "2026-09-29T15:02:10.649115-04:00",
-  "ticker": "TDTT",
-  "price": 23.212,
-  "rvol": 3.71,
-  "drift_pct": 0.12,
-  "range_ratio": 0.37,
-  "near_high": 0.978
- },
- {
-  "ts": "2026-09-29T15:02:10.649128-04:00",
-  "ticker": "XHLF",
-  "price": 50.225,
-  "rvol": 1.64,
-  "drift_pct": 0.07,
-  "range_ratio": 0.24,
-  "near_high": 0.998
- },
- {
-  "ts": "2026-09-29T15:02:10.649133-04:00",
-  "ticker": "BSCV",
-  "price": 15.77,
-  "rvol": 1.88,
-  "drift_pct": 0.47,
-  "range_ratio": 0.63,
-  "near_high": 0.964
- },
- {
-  "ts": "2026-09-29T15:02:10.649136-04:00",
-  "ticker": "VGT",
-  "price": 125.065,
-  "rvol": 1.53,
-  "drift_pct": 0.43,
-  "range_ratio": 0.27,
-  "near_high": 0.989
- },
- {
-  "ts": "2026-09-29T15:02:10.649140-04:00",
-  "ticker": "UTWO",
-  "price": 47.325,
-  "rvol": 3.84,
-  "drift_pct": 0.25,
-  "range_ratio": 0.61,
-  "near_high": 0.985
- },
- {
   "ts": "2026-09-29T15:45:20.059615-04:00",
   "ticker": "TDTT",
   "price": 23.215,
@@ -4498,5 +4444,59 @@
   "drift_pct": 1.17,
   "range_ratio": 0.69,
   "near_high": 0.997
+ },
+ {
+  "ts": "2026-12-01T09:40:17.714424-05:00",
+  "ticker": "FNF",
+  "price": 44.9,
+  "rvol": 1.63,
+  "drift_pct": 1.33,
+  "range_ratio": 0.29,
+  "near_high": 0.985
+ },
+ {
+  "ts": "2026-12-01T09:40:17.714434-05:00",
+  "ticker": "REG",
+  "price": 73.915,
+  "rvol": 2.96,
+  "drift_pct": 1.37,
+  "range_ratio": 0.58,
+  "near_high": 0.962
+ },
+ {
+  "ts": "2026-12-01T09:40:17.714439-05:00",
+  "ticker": "SUI",
+  "price": 118.99,
+  "rvol": 2.14,
+  "drift_pct": 1.16,
+  "range_ratio": 0.52,
+  "near_high": 0.975
+ },
+ {
+  "ts": "2026-12-01T09:40:17.714442-05:00",
+  "ticker": "GEN",
+  "price": 30.135,
+  "rvol": 2.03,
+  "drift_pct": 0.62,
+  "range_ratio": 0.23,
+  "near_high": 0.959
+ },
+ {
+  "ts": "2026-12-01T09:40:17.714446-05:00",
+  "ticker": "DSGR",
+  "price": 35.15,
+  "rvol": 2.82,
+  "drift_pct": 0.37,
+  "range_ratio": 0.64,
+  "near_high": 1.0
+ },
+ {
+  "ts": "2026-12-01T09:40:17.714449-05:00",
+  "ticker": "L",
+  "price": 109.76,
+  "rvol": 1.5,
+  "drift_pct": 0.88,
+  "range_ratio": 0.34,
+  "near_high": 0.966
  }
 ]

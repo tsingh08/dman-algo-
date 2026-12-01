@@ -59,6 +59,30 @@
       "score": 100,
       "date": "2026-11-30",
       "timestamp": "2026-11-30T12:56:58.852561-05:00"
+    },
+    {
+      "ticker": "PARA",
+      "setup": "Low Float Catalyst",
+      "bias": "LONG",
+      "entry": 2.8657,
+      "stop": 2.2926,
+      "target1": 4.3,
+      "target2": 7.16,
+      "score": 100,
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T09:40:17.709647-05:00"
+    },
+    {
+      "ticker": "UFG",
+      "setup": "Low Float Catalyst",
+      "bias": "LONG",
+      "entry": 1.934,
+      "stop": 1.5472,
+      "target1": 2.9,
+      "target2": 4.83,
+      "score": 97,
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T09:40:17.712144-05:00"
     }
   ]
 }

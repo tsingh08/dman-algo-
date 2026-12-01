@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:50:37.262546-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Redbook Retail Sales Index For November 2026 Vs November 2025: 11% YoY",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T09:50:38.308112-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Nvidia CEO Huang Says Company Has Complied With All Export Controls; Has Not Sold Restricted Chips To Any Customer It Believed Was Diverting Or Would Divert Chips To China; Megaspeed Did Not Divert Chips To China, To The Best Of My Knowledge",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:38.311064-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Nvidia CEO Huang Says Restricting U.S. Suppliers To China Can Give Companies Such As Huawei A Protected Home Market To Build Out Scale; There Are Earnest Policy Debates On How America Can Win The AI Race, Including Its Approach To China And Open Models",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:38.313636-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "What&#39;s Going On With Sandisk Stock Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:38.316642-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Nasdaq\u2019s Worst November Since 2008 Couldn\u2019t Stop a Record $20B ETF Inflow",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:38.509830-05:00",
-    "symbols": [
-      "ACB"
-    ],
-    "headline": "Aurora Cannabis Reports $46,000 in Veteran Donations for Fiscal 2027 First Half",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:50:38.709214-05:00",
-    "symbols": [
-      "ADTN"
-    ],
-    "headline": "Adtran Holdings, Inc. Announces Change in Total Voting Rights",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-01T09:50:38.904912-05:00",
     "symbols": [
       "ANNX"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T15:02:35.689007-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "NVIDIA and SpaceX Partner to Launch Kyber Galaxy Orbital Computing Platform",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T15:02:35.694025-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "OptiSigns Collaborates with Amazon for New Signage Display",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T15:02:35.698867-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "J.P. Morgan Asset Management Launches AI-Powered 'Insights IQ' Tool",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T15:02:35.705157-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Micron CEO Provides Market Outlook and Updates on Long-Term Supply Agreements",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T15:02:35.711772-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Marvell Technology Scheduled to Report Quarterly Earnings",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T15:02:35.715824-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Pakistan Telecommunication Authority Requests Netflix to Block Indian Content",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T15:02:43.051115-05:00",
+    "symbols": [
+      "ACB"
+    ],
+    "headline": "Aurora Cannabis Reports $46,000 in Veteran Donations for Fiscal 2027 First Half",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

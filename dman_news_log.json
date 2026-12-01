@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-11-30T11:16:41.853313-05:00",
-    "symbols": [
-      "ASH"
-    ],
-    "headline": "Rubrik, Ashland And 3 Stocks To Watch Heading Into Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-30T11:16:41.857686-05:00",
-    "symbols": [
-      "ASH"
-    ],
-    "headline": "Clariant To Acquire Ashland, Combining Pharmaceuticals, Personal Care And Coatings Portfolios, For $74 Per Share In Cash, 29% Premium, $4.7B Enterprise Value",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-11-30T11:32:13.518355-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "Arm Holdings plc to Invest in Nuvacore and Establish CPU Technology Partnership",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-11-30T11:42:32.281614-05:00",
     "symbols": [
       "NVDA"
@@ -4998,5 +4968,35 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-01T09:36:48.675843-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Supermicro Rises on Tech Rally, Unveils 2.95PB Storage Server and Ramps DCBBS Production",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T09:36:48.883036-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Supermicro Rises on Tech Rally, Unveils 2.95PB Storage Server and Ramps DCBBS Production",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T09:36:50.825213-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "Supermicro Rises on Tech Rally, Unveils 2.95PB Storage Server and Ramps DCBBS Production",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

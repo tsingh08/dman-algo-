@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:50:23.416691-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla Spain November New Registrations 3,193 Vehicles, Up 109.7% YoY - ANFAC Data",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:23.419355-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "GLJ Research Reiterates Sell on Tesla, Maintains $24.86 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:23.421854-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla Registrations Surge 479% in France, but Norway Sales Drop 30% as EU FSD Vote Nears",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:23.624253-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Former Hedge Fund Manager Shares Thoughts on 7 \u2018Blue Chip\u2019 Stocks at 52-Week Lows, Including Three He Loves",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T09:50:23.831841-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Truist Securities Adjusts Price Target on Salesforce to $275 From $300",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:24.044920-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Nebius Taps CDW, TD Synnex to Expand Distribution of Its Nvidia-Powered AI Cloud Infrastructure to More Businesses",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-01T09:50:24.047941-05:00",
     "symbols": [
       "PLTR"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T13:48:55.255772-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "&#39;Xbox finds a way forward for its Blade game and Arkane&#39;- The Verge",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:48:55.259038-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "&#39;OpenAI Expects Cash Burn to Surge to $45B This Year, Above Forecasts&#39;- The Information",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:48:55.396020-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Cathie Wood Is Betting Against the AI Memory Boom. Nvidia Just Gave Her Cerebras Bet a Twist",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:48:55.811322-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings \u2014 NVDA, MRVL, RBRK in Spotlight (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:48:56.383258-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Cathie Wood Is Betting Against the AI Memory Boom. Nvidia Just Gave Her Cerebras Bet a Twist",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:49:03.615795-05:00",
+    "symbols": [
+      "CBRS"
+    ],
+    "headline": "Cathie Wood Is Betting Against the AI Memory Boom. Nvidia Just Gave Her Cerebras Bet a Twist",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

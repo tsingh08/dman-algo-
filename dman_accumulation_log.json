@@ -1,23 +1,5 @@
 [
  {
-  "ts": "2026-09-29T15:45:20.059659-04:00",
-  "ticker": "MINT",
-  "price": 100.575,
-  "rvol": 2.04,
-  "drift_pct": 0.07,
-  "range_ratio": 0.43,
-  "near_high": 0.998
- },
- {
-  "ts": "2026-09-30T12:53:29.356915-04:00",
-  "ticker": "TIPX",
-  "price": 18.2001,
-  "rvol": 2.84,
-  "drift_pct": 0.0,
-  "range_ratio": 0.24,
-  "near_high": 0.969
- },
- {
   "ts": "2026-09-30T13:09:13.067043-04:00",
   "ticker": "FLGV",
   "price": 19.4259,
@@ -4498,5 +4480,23 @@
   "drift_pct": 0.37,
   "range_ratio": 0.64,
   "near_high": 1.0
+ },
+ {
+  "ts": "2026-12-01T15:17:55.322142-05:00",
+  "ticker": "DSGR",
+  "price": 35.15,
+  "rvol": 2.82,
+  "drift_pct": 0.37,
+  "range_ratio": 0.64,
+  "near_high": 1.0
+ },
+ {
+  "ts": "2026-12-01T15:17:55.322148-05:00",
+  "ticker": "GSHR",
+  "price": 10.65,
+  "rvol": 5.38,
+  "drift_pct": 0.19,
+  "range_ratio": 0.4,
+  "near_high": 0.997
  }
 ]

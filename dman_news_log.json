@@ -1,125 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:26:02.661462-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Nasdaq\u2019s Worst November Since 2008 Couldn\u2019t Stop a Record $20B ETF Inflow",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:26:02.867987-05:00",
-    "symbols": [
-      "ACB"
-    ],
-    "headline": "Aurora Cannabis Reports $46,000 in Veteran Donations for Fiscal 2027 First Half",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:26:03.260592-05:00",
-    "symbols": [
-      "ANNX"
-    ],
-    "headline": "Annexin Pharmaceuticals Confirms Positive Clinical Proof-of-Concept Data in NEXUS Study",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:26:03.664129-05:00",
-    "symbols": [
-      "BULL"
-    ],
-    "headline": "Webull To Introduce 24/7 Equities Trading",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T09:26:03.666918-05:00",
-    "symbols": [
-      "BULL"
-    ],
-    "headline": "Webull Announces Plans To Introduce Weekend Equities Trading For U.S. Customers, Expanding To 24/7; Launch Subject To Regulatory Approval",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T09:26:03.860367-05:00",
-    "symbols": [
-      "CAPR"
-    ],
-    "headline": "Capricor Therapeutics Announces Conference Call to Provide Deramiocel Program Update",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:26:04.095841-05:00",
-    "symbols": [
-      "CCOI"
-    ],
-    "headline": "Cogent Communications CEO to Present at Three Upcoming Conferences",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:26:04.299866-05:00",
-    "symbols": [
-      "COUR"
-    ],
-    "headline": "Jefferies Identifies Coursera as AI-Impacted Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:26:04.498523-05:00",
-    "symbols": [
-      "CYPH"
-    ],
-    "headline": "Cypherpunk Technologies Acquires 15 MW Tennessee Data Center For $7.95M To Expand Zcash Mining Operations",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:26:04.706980-05:00",
-    "symbols": [
-      "DJT"
-    ],
-    "headline": "Trump-Linked WLFI Sells Ethereum to Cut Debt: \u2018Not a Single WLFI Token Was Sold\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:26:04.709590-05:00",
-    "symbols": [
-      "DJT"
-    ],
-    "headline": "Trump Media Retires $883 Million Debt With Bitcoin-Backed Financing, Eyes Cash From Crypto Holdings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:26:04.910343-05:00",
-    "symbols": [
-      "HIHO"
-    ],
-    "headline": "12 Industrials Stocks Moving In Tuesday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-01T09:26:04.912960-05:00",
     "symbols": [
       "HIHO"
@@ -4991,6 +4871,126 @@
   },
   {
     "ts": "2026-12-01T09:38:02.263485-05:00",
+    "symbols": [
+      "UGA"
+    ],
+    "headline": "&#39;US Gasoline Drops Below $3.50 Gallon as Pump-Price Relief Builds&#39; - Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T09:44:58.000496-05:00",
+    "symbols": [
+      "TPST"
+    ],
+    "headline": "US Stocks Mixed; Copart Shares Fall After Q1 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T09:44:58.208427-05:00",
+    "symbols": [
+      "AMBR"
+    ],
+    "headline": "Amber International Authorizes New $20M Share Repurchase Program Over 12 Months Beginning Dec. 1, 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T09:44:58.211496-05:00",
+    "symbols": [
+      "AMBR"
+    ],
+    "headline": "Amber International Q3 Adj. EPS $0.03, Inline, Sales $13.823M Miss $18.800M Estimate",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T09:44:58.415111-05:00",
+    "symbols": [
+      "SBFM"
+    ],
+    "headline": "Sunshine Biopharma Receives Canadian Approval Of Its Generic Cancer Drug Imatinib",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T09:44:58.652673-05:00",
+    "symbols": [
+      "OESX"
+    ],
+    "headline": "Orion Energy Systems Announces New Orders To Deploy MPHL2 LED Lighting At Third Campus Of Unnamed Data Center Operator; Reiterates FY2027 Revenue Outlook Of $100M-$102M",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T09:44:58.867820-05:00",
+    "symbols": [
+      "CDT"
+    ],
+    "headline": "Why Pyxis Tankers Shares Are Trading Higher By 9%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T09:44:59.089989-05:00",
+    "symbols": [
+      "BTLN"
+    ],
+    "headline": "Brightline Interactive Secures SpatialCore Deal with Metron",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T09:44:59.304129-05:00",
+    "symbols": [
+      "XCUR"
+    ],
+    "headline": "Exicure Closes $1.1M Private Placement, Believes It Has Regained Compliance With Nasdaq&#39;s $2.5M Minimum Stockholders&#39; Equity Requirement",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T09:44:59.509507-05:00",
+    "symbols": [
+      "MRKR"
+    ],
+    "headline": "Marker Therapeutics Receives $4.2M U.S. Department Of War Grant To Advance MT-601 Phase 2 Study In Large B-Cell Lymphoma",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T09:44:59.711170-05:00",
+    "symbols": [
+      "BOLD"
+    ],
+    "headline": "Boundless Bio Declares Pre-Closing Special Cash Dividend Estimated To Be In $50M-$53.5M Range, Or $2.10-$2.25/Share",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T09:44:59.918281-05:00",
+    "symbols": [
+      "BAOS"
+    ],
+    "headline": "Baosheng Media Group Holdings Entered Into $13.2M Supplemental PIPE Subscription Agreement On Nov 27, 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T09:45:00.138540-05:00",
     "symbols": [
       "UGA"
     ],

@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:50:23.163867-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Meta, Amazon, Valero Energy And More On CNBC\u2019s \u2018Final Trades\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:23.166472-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "U.S. Cyber Monday Online Purchases Total $15.6B, Up 9.5% YoY - Adobe Analytics",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:23.169056-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon Announces $13B Offering Of Convertible Senior Notes Due 2030, With $2B Upsize Option",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:23.410878-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings \u2014 NVDA, MRVL, RBRK in Spotlight (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:23.413859-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla Shareholders Don&#39;t Deserve a Takeover Premium From SpaceX, Merger Expert Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-01T09:50:23.416691-05:00",
     "symbols": [
       "TSLA"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:38:30.217434-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Why Is Coinbase Stock Surging Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:38:30.897095-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "NVIDIA And AWS Bring Vera Rubin To General Availability On Amazon EC2, Advancing Agentic And Physical AI",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:38:31.403172-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "NVIDIA And AWS Bring Vera Rubin To General Availability On Amazon EC2, Advancing Agentic And Physical AI",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:38:34.247365-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Why Is Coinbase Stock Surging Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-01T13:38:41.563112-05:00",
+    "symbols": [
+      "ASST"
+    ],
+    "headline": "Why Pyxis Tankers Shares Are Trading Higher By 9%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

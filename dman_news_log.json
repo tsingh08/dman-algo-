@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:50:37.251773-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "USA S&amp;P Global Manufacturing PMI For November 53.8 Vs 54.5 Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T09:50:37.254739-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Nvidia CEO Huang Says Company Has Complied With All Export Controls; Has Not Sold Restricted Chips To Any Customer It Believed Was Diverting Or Would Divert Chips To China; Megaspeed Did Not Divert Chips To China, To The Best Of My Knowledge",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T09:50:37.257319-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Nvidia CEO Huang Says Restricting U.S. Suppliers To China Can Give Companies Such As Huawei A Protected Home Market To Build Out Scale; There Are Earnest Policy Debates On How America Can Win The AI Race, Including Its Approach To China And Open Models",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T09:50:37.259942-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Redbook Retail Sales Index Up 13% YoY For Week Ended 11/28/26",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-01T09:50:37.262546-05:00",
     "symbols": [
       "SPY"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T14:54:34.143344-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Scotiabank Upgrades Meta Platforms to Sector Outperform, Raises Price Target to $750",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T14:54:34.146766-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Amazon\u2019s Legal Fight With Perplexity Takes Another Turn as Judge Tosses Key Claims",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T14:54:34.241248-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Amazon\u2019s Legal Fight With Perplexity Takes Another Turn as Judge Tosses Key Claims",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T14:54:34.343283-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Amazon\u2019s Legal Fight With Perplexity Takes Another Turn as Judge Tosses Key Claims",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

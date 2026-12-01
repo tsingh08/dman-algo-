@@ -1,285 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:37:42.714499-05:00",
-    "symbols": [
-      "SYK"
-    ],
-    "headline": "Wolfe Research Downgrades Stryker to Underperform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:42.806918-05:00",
-    "symbols": [
-      "TTE"
-    ],
-    "headline": "TotalEnergies Expands German Offshore Wind Portfolio",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:42.812037-05:00",
-    "symbols": [
-      "TTE"
-    ],
-    "headline": "RWE And TotalEnergies Create 5 GW Windbostel Offshore Wind Hub In German North Sea; First COD Expected 2032",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:42.913429-05:00",
-    "symbols": [
-      "LBTYA"
-    ],
-    "headline": "Liberty Global Completes Sale of VodafoneZiggo Tower Assets",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:37:43.001437-05:00",
-    "symbols": [
-      "BAH"
-    ],
-    "headline": "Elon Musk\u2019s SPCX Cut From Trump\u2019s $185 Billion \u2018Golden Dome\u2019 Missile Shield Software Race After Failing Pentagon Milestone: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:43.005918-05:00",
-    "symbols": [
-      "BAH"
-    ],
-    "headline": "&#39;SpaceX, Other Firms Cut From Golden Dome Space Missile Defense&#39;- Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:43.096487-05:00",
-    "symbols": [
-      "VZ"
-    ],
-    "headline": "Verizon CEO Dan Schulman to Speak at UBS Telecom and Media Conference",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:43.100938-05:00",
-    "symbols": [
-      "VZ"
-    ],
-    "headline": "Verizon Divests Stockholm Data Center to nLighten",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:43.189086-05:00",
-    "symbols": [
-      "BUR"
-    ],
-    "headline": "Deutsche Bank Adjusts Burford Capital Price Target to $3.75",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:43.282772-05:00",
-    "symbols": [
-      "NTRS"
-    ],
-    "headline": "Northern Trust Wealth Management Appoints Amber Ortiz as Santa Barbara Market President",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:43.287274-05:00",
-    "symbols": [
-      "NTRS"
-    ],
-    "headline": "Northern Trust Releases 2027 Wealth Planning Outlook",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:43.484909-05:00",
-    "symbols": [
-      "CNC"
-    ],
-    "headline": "CMS Proposal for Medicare Advantage Auto-Enrollment",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:43.574941-05:00",
-    "symbols": [
-      "PAYX"
-    ],
-    "headline": "Paychex Releases November Small Business Employment Watch Data",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:43.579387-05:00",
-    "symbols": [
-      "PAYX"
-    ],
-    "headline": "Stifel Adjusts Price Target on Paychex to $117 From $112",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:43.779768-05:00",
-    "symbols": [
-      "MAIR"
-    ],
-    "headline": "Madison Air Solutions Files Prospectus Related To The Offer And Sale From Time To Time By The Selling Stockholders Of Up To 65,278,335 Shares Of Class A Common Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:43.875743-05:00",
-    "symbols": [
-      "NMRK"
-    ],
-    "headline": "Newmark Arranges Investment Sale and Financing for Deer Run Apartments",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:43.964349-05:00",
-    "symbols": [
-      "AHR"
-    ],
-    "headline": "Barclays Maintains Overweight on American Healthcare REIT, Raises Price Target to $69",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:44.058414-05:00",
-    "symbols": [
-      "PNC"
-    ],
-    "headline": "PNC Releases 2026 Christmas Price Index",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:44.062941-05:00",
-    "symbols": [
-      "PNC"
-    ],
-    "headline": "Jefferies Raises Price Target on The PNC Financial Services Group, Inc.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:44.151120-05:00",
-    "symbols": [
-      "PDYN"
-    ],
-    "headline": "Palladyne AI Sets Internal Record with 300-Drone Autonomous Swarm Simulation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:44.256444-05:00",
-    "symbols": [
-      "IRM"
-    ],
-    "headline": "Iron Mountain Partners With Impulse To Support Kuwait&#39;s National Government Digital Transformation Initiative",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:37:44.354972-05:00",
-    "symbols": [
-      "PSN"
-    ],
-    "headline": "Parsons Corporation CEO to Participate in Goldman Sachs Industrials and Materials Conference",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:44.454485-05:00",
-    "symbols": [
-      "KMB"
-    ],
-    "headline": "Kimberly-Clark Releases Survey Findings on Medicare Advantage OTC Benefits",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:37:44.546648-05:00",
-    "symbols": [
-      "GTLB"
-    ],
-    "headline": "GitLab Gears Up For Q3 Print; Here Are The Recent Forecast Changes From Wall Street&#39;s Most Accurate Analysts",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:44.551079-05:00",
-    "symbols": [
-      "GTLB"
-    ],
-    "headline": "Marvell Technology, Okta On Deck Tuesday As AI Demand, Security Growth Face Test",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:44.655219-05:00",
-    "symbols": [
-      "NOC"
-    ],
-    "headline": "&#39;Turkey Says It\u2019s Ready to Give Up Russian Missiles for F-35 Jets&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:37:44.780461-05:00",
-    "symbols": [
-      "RPRX"
-    ],
-    "headline": "Zenas BioPharma Reports Phase 2 SunStone Trial Results for Obexelimab",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:44.875897-05:00",
-    "symbols": [
-      "FTV"
-    ],
-    "headline": "Fluke Corporation Launches CalStudio in EMEA Market",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-01T09:37:44.963073-05:00",
     "symbols": [
       "PJT"
@@ -4998,5 +4718,285 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T10:23:13.063770-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Cerebras Systems, Bloom Energy, Hut 8 And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:13.832279-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Cerebras Systems, Bloom Energy, Hut 8 And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T10:23:13.835566-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Why Is ARM Stock Rising on Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T10:23:14.799303-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Amazon Stock Dips: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T10:23:15.256855-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Netflix-Produced Series 'Blind Sherlock' Wins Rose d'Or Award",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-01T10:23:15.259821-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Italian Court Orders Removal of Scene from Netflix Film",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-01T10:23:15.262768-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Netflix Announces Strategic Restructuring and New Film Leadership",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-01T10:23:20.287185-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "Why Is ARM Stock Rising on Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T10:23:20.488008-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "Susquehanna Initiates Coverage On AppLovin with Positive Rating, Announces Price Target of $550",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:21.130651-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Here\u2019s How Much You Would Have Made Owning Cloudflare Stock In The Last 5 Years",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:21.557024-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Cerebras Systems, Bloom Energy, Hut 8 And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-01T10:23:21.975386-05:00",
+    "symbols": [
+      "MARA"
+    ],
+    "headline": "Cerebras Systems, Bloom Energy, Hut 8 And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:37.224743-05:00",
+    "symbols": [
+      "VHUB"
+    ],
+    "headline": "VenHub Global Opens Smart Store In Las Vegas; Fully Operational Within 7 Days, Going Live On November 18",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:37.443656-05:00",
+    "symbols": [
+      "CBRS"
+    ],
+    "headline": "Cerebras Systems, Bloom Energy, Hut 8 And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T10:23:37.642364-05:00",
+    "symbols": [
+      "VICR"
+    ],
+    "headline": "Cerebras Systems, Bloom Energy, Hut 8 And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:37.645428-05:00",
+    "symbols": [
+      "VICR"
+    ],
+    "headline": "Snap To Rally Over 30%? Here Are 10 Top Analyst Forecasts For Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:37.648276-05:00",
+    "symbols": [
+      "VICR"
+    ],
+    "headline": "12 Industrials Stocks Moving In Tuesday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:37.651093-05:00",
+    "symbols": [
+      "VICR"
+    ],
+    "headline": "Needham Maintains Buy on Vicor, Lowers Price Target to $250",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:37.653915-05:00",
+    "symbols": [
+      "VICR"
+    ],
+    "headline": "Vicor Announces The Grant Of A New, Non-Exclusive License Including Vicor Patents Covering Vertical Power Delivery",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:37.857609-05:00",
+    "symbols": [
+      "INFQ"
+    ],
+    "headline": "Infleqtion and Nvidia Join Forces to Advance Fault-Tolerant Quantum Computing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:37.860549-05:00",
+    "symbols": [
+      "INFQ"
+    ],
+    "headline": "What Is Going on With NVIDIA, AMD, Broadcom Stocks Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:37.863209-05:00",
+    "symbols": [
+      "INFQ"
+    ],
+    "headline": "What&#39;s Going On With NVIDIA, AMD, Broadcom Stocks Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:37.865758-05:00",
+    "symbols": [
+      "INFQ"
+    ],
+    "headline": "Micron Stock Surges Again Tuesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:37.873561-05:00",
+    "symbols": [
+      "INFQ"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Tuesday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:38.076053-05:00",
+    "symbols": [
+      "EMAT"
+    ],
+    "headline": "Cerebras Systems, Bloom Energy, Hut 8 And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:23:38.420335-05:00",
+    "symbols": [
+      "AEHR"
+    ],
+    "headline": "Aehr Test Systems Announces First Order From OpenLight Photonics For Complete FOX-XP Wafer-Level Test And Burn-In Cell",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T10:23:38.624869-05:00",
+    "symbols": [
+      "BE"
+    ],
+    "headline": "Cerebras Systems, Bloom Energy, Hut 8 And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T10:23:39.822127-05:00",
+    "symbols": [
+      "AIIO"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Monday&#39;s After-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

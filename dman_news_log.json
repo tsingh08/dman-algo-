@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:38:00.135379-05:00",
-    "symbols": [
-      "ANT"
-    ],
-    "headline": "HSBC Initiates Coverage On Anthropic with Hold Rating, Announces Price Target of $90",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:38:00.139616-05:00",
-    "symbols": [
-      "ANT"
-    ],
-    "headline": "Nvidia Expects To Release Nemotron 4 Super From Its New Open Model Family In Early 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:38:00.143783-05:00",
-    "symbols": [
-      "ANT"
-    ],
-    "headline": "&#39;Biggest Loser From Anthropic&#39;s IPO&#39;: Sam Altman&#39;s OpenAI Reportedly Struggles to Secure $20 Billion Funding as Investor Concerns Mount",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:38:00.238118-05:00",
-    "symbols": [
-      "TGT"
-    ],
-    "headline": "U.S. Cyber Monday Online Purchases Total $15.6B, Up 9.5% YoY - Adobe Analytics",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:38:00.337938-05:00",
-    "symbols": [
-      "EL"
-    ],
-    "headline": "Raymond James Maintains Buy Rating on Est\u00e9e Lauder",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-01T09:38:00.342437-05:00",
     "symbols": [
       "EL"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T12:46:45.340750-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "&#39;Russian Diesel Cargo Is Speeding Away From US After Aborting New York Journey&#39;- Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-01T12:46:45.550683-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "IonQ Jumps 7% as Tech Rally Lifts Quantum Computing Stocks",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T12:46:50.368108-05:00",
+    "symbols": [
+      "QUBT"
+    ],
+    "headline": "IonQ Jumps 7% as Tech Rally Lifts Quantum Computing Stocks",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T12:46:55.014667-05:00",
+    "symbols": [
+      "AMTX"
+    ],
+    "headline": "Aemetis Receives Three Electrical Transformers To Power New Mechanical Vapor Recompression System At Keyes Ethanol Plant",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T12:46:56.834962-05:00",
+    "symbols": [
+      "ADEA"
+    ],
+    "headline": "Adeia Increases Share Repurchase Authorization By $150M, Bringing Total Available Buyback Capacity To $285M",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

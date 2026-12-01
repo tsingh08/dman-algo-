@@ -1,135 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:37:55.034369-05:00",
-    "symbols": [
-      "UNP"
-    ],
-    "headline": "Union Pacific Recognizes 16 Customers and Suppliers with 2026 Sustainability Partner Awards",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:37:55.125298-05:00",
-    "symbols": [
-      "DGX"
-    ],
-    "headline": "Cleveland Diagnostics Partners With Quest Diagnostics To Expand Access To IsoPSA Assay, Availability Expected By Year-End",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:55.223441-05:00",
-    "symbols": [
-      "BOOM"
-    ],
-    "headline": "Audioboom Acquires Sonoro Global Media Corp.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:55.313115-05:00",
-    "symbols": [
-      "HBAN"
-    ],
-    "headline": "Jefferies Lowers Price Target on Huntington Bancshares to $16 From $17",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:55.412962-05:00",
-    "symbols": [
-      "NOW"
-    ],
-    "headline": "TTEC Digital Achieves ServiceNow Elite Partner Status",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:37:55.417347-05:00",
-    "symbols": [
-      "NOW"
-    ],
-    "headline": "Kiteworks Announces Integration with ServiceNow AI Platform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:37:55.506684-05:00",
-    "symbols": [
-      "EFX"
-    ],
-    "headline": "Equifax Canada Releases New Business Credit Trends Data",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:55.603623-05:00",
-    "symbols": [
-      "PRGS"
-    ],
-    "headline": "Progress Software Appoints Loren Jarrett As President &amp; CEO, Effective Dec. 1, 2026; Succeeds Yogesh Gupta",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:55.697596-05:00",
-    "symbols": [
-      "CTAS"
-    ],
-    "headline": "Here&#39;s Why Michael Burry Bet Against Apple, Costco and 8 Other Stocks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:55.702038-05:00",
-    "symbols": [
-      "CTAS"
-    ],
-    "headline": "Michael Burry Shorts Apple, Costco, JPMorgan and 7 Other &#39;Safe&#39; Stocks He Calls the &#39;Generals&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:55.805702-05:00",
-    "symbols": [
-      "SO"
-    ],
-    "headline": "Barclays Maintains Equal-Weight on Southern, Raises Price Target to $93",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:55.915673-05:00",
-    "symbols": [
-      "PFE"
-    ],
-    "headline": "Michael Burry Shorts Apple, Costco, JPMorgan and 7 Other &#39;Safe&#39; Stocks He Calls the &#39;Generals&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:37:56.200993-05:00",
-    "symbols": [
-      "WT"
-    ],
-    "headline": "WisdomTree Launches Global Defined Return Autocallable Active UCITS ETF",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-01T09:37:56.205689-05:00",
     "symbols": [
       "WT"
@@ -4995,6 +4865,136 @@
       "LAES"
     ],
     "headline": "SEALSQ Issues Assessment of Anthropic Research on Lattice-Based Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T11:46:36.535582-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "OpenAI Says Co. Expanding Its Work With AWS To Help Enterprises Strengthen Their Cyber Defenses And Put AI Into Production With Cyber Models On Amazon Bedrock",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T11:46:36.804864-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "President Trump Says Think It\u2019s Big Statement That NVIDIA\u2019s Huang Didn\u2019t Think Alice Huang Was A Spy",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T11:46:37.028655-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Waymo Selects AMD to Help Power Autonomous Driving Compute at Scale",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T11:46:38.229887-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Waymo Selects AMD to Help Power Autonomous Driving Compute at Scale",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T11:46:38.473672-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "OpenAI Says Co. Expanding Its Work With AWS To Help Enterprises Strengthen Their Cyber Defenses And Put AI Into Production With Cyber Models On Amazon Bedrock",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T11:46:39.384944-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Surf Air Mobility Surges After Sixth Palantir-Powered Aviation Software Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T11:46:53.335243-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "President Trump Says Israel Opposition Leader Called, Had Good Conversation;  He Has Similar Attitude On Iran As Netanyahu; We\u2019re All On Same Wavelength",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-01T11:47:01.746325-05:00",
+    "symbols": [
+      "SRFM"
+    ],
+    "headline": "Surf Air Mobility Surges After Sixth Palantir-Powered Aviation Software Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T11:47:03.831807-05:00",
+    "symbols": [
+      "IPSC"
+    ],
+    "headline": "Cerebras Systems, Bloom Energy, Hut 8 And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T11:47:03.834709-05:00",
+    "symbols": [
+      "IPSC"
+    ],
+    "headline": "This Mastercard Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T11:47:03.837349-05:00",
+    "symbols": [
+      "IPSC"
+    ],
+    "headline": "Century Therapeutics&#39; CNTY-308 Enters Phase 1 Trial For B-Cell-Mediated Autoimmune Diseases",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T11:47:03.840058-05:00",
+    "symbols": [
+      "IPSC"
+    ],
+    "headline": "Cantor Fitzgerald Initiates Coverage On Century Therapeutics with Overweight Rating",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T11:47:05.717525-05:00",
+    "symbols": [
+      "YOUL"
+    ],
+    "headline": "Youlife Launches Embodied AI Data Business With Initial Pilots Launched In Ji&#39;an, Jiangxi Province, And Jiangmen, Guangdong Province",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

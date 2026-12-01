@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:50:38.904912-05:00",
-    "symbols": [
-      "ANNX"
-    ],
-    "headline": "Annexin Pharmaceuticals Confirms Positive Clinical Proof-of-Concept Data in NEXUS Study",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:50:39.107909-05:00",
-    "symbols": [
-      "BTDR"
-    ],
-    "headline": "Cipher Stock Pops as Risk Appetite Returns to Tech and AI Plays",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:50:39.307080-05:00",
-    "symbols": [
-      "BULL"
-    ],
-    "headline": "Webull To Introduce 24/7 Equities Trading",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T09:50:39.310056-05:00",
-    "symbols": [
-      "BULL"
-    ],
-    "headline": "Webull Announces Plans To Introduce Weekend Equities Trading For U.S. Customers, Expanding To 24/7; Launch Subject To Regulatory Approval",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T09:50:39.518774-05:00",
-    "symbols": [
-      "CAPR"
-    ],
-    "headline": "Capricor Therapeutics Announces Conference Call to Provide Deramiocel Program Update",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:50:39.718750-05:00",
-    "symbols": [
-      "CCOI"
-    ],
-    "headline": "Cogent Communications CEO to Present at Three Upcoming Conferences",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:50:39.930497-05:00",
-    "symbols": [
-      "COUR"
-    ],
-    "headline": "Jefferies Identifies Coursera as AI-Impacted Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:50:39.933444-05:00",
-    "symbols": [
-      "COUR"
-    ],
-    "headline": "Malaysia Expands Access to Coursera Global Learning Pass",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-01T09:50:40.163355-05:00",
     "symbols": [
       "CYPH"
@@ -4995,6 +4915,86 @@
       "ACB"
     ],
     "headline": "Aurora Cannabis Reports $46,000 in Veteran Donations for Fiscal 2027 First Half",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T15:13:00.859352-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "GE Aerospace to Deliver Additional F404-IN20 Engines to India",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T15:13:00.862811-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "Intermonte Raises Target Price for Gefran",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T15:13:02.686183-05:00",
+    "symbols": [
+      "ANNX"
+    ],
+    "headline": "Annexin Pharmaceuticals Confirms Positive Clinical Proof-of-Concept Data in NEXUS Study",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T15:13:02.902483-05:00",
+    "symbols": [
+      "BULL"
+    ],
+    "headline": "Webull To Introduce 24/7 Equities Trading",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-01T15:13:02.906476-05:00",
+    "symbols": [
+      "BULL"
+    ],
+    "headline": "Webull Announces Plans To Introduce Weekend Equities Trading For U.S. Customers, Expanding To 24/7; Launch Subject To Regulatory Approval",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-01T15:13:03.000347-05:00",
+    "symbols": [
+      "CAPR"
+    ],
+    "headline": "Capricor Therapeutics Announces Conference Call to Provide Deramiocel Program Update",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T15:13:03.076822-05:00",
+    "symbols": [
+      "CCOI"
+    ],
+    "headline": "Cogent Communications CEO to Present at Three Upcoming Conferences",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T15:13:03.207827-05:00",
+    "symbols": [
+      "COUR"
+    ],
+    "headline": "Jefferies Identifies Coursera as AI-Impacted Stock",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

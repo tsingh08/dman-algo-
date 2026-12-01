@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-01T10:12:21.444403-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "MSTR Surges 8% Despite MSCI Removal: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T10:12:21.657635-05:00",
-    "symbols": [
-      "CLSK"
-    ],
-    "headline": "Why Is CleanSpark Stock Rising on Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T10:12:27.777388-05:00",
-    "symbols": [
-      "FDX"
-    ],
-    "headline": "&#39;FedEx to Buy 16 Boeing Cargo Jets to Replace Aging MD-11 Fleet&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T10:12:27.986874-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Nvidia CFO Says Company Absorbed Some Supply Cost Increases And Passed Some On To Customers Through Pricing; U.S. Data Center Power Availability Is Largely On Track For 2027, With Some Capacity Also In Place For Early 2028, But Further Work Is Needed; Higher Cost Of Capital Is Forcing Neocloud Customers To Reassess Long-Term Expansion Plans",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T10:12:28.204156-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Nvidia CFO Says Company Absorbed Some Supply Cost Increases And Passed Some On To Customers Through Pricing; U.S. Data Center Power Availability Is Largely On Track For 2027, With Some Capacity Also In Place For Early 2028, But Further Work Is Needed; Higher Cost Of Capital Is Forcing Neocloud Customers To Reassess Long-Term Expansion Plans",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T10:23:13.063770-05:00",
-    "symbols": [
-      "APLD"
-    ],
-    "headline": "Cerebras Systems, Bloom Energy, Hut 8 And Other Big Stocks Moving Higher On Tuesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-01T10:23:13.832279-05:00",
     "symbols": [
       "NVDA"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T15:42:39.545568-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Anthropic Is &#39;Creating the Disease and Selling the Cure&#39; in a $50 Billion AI Cybersecurity Boom",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T15:42:39.550581-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Anthropic Is &#39;Creating the Disease and Selling the Cure&#39; in a $50 Billion AI Cybersecurity Boom",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T15:42:39.557164-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "MSTR Surges 8% Despite MSCI Removal: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T15:42:39.562444-05:00",
+    "symbols": [
+      "CLSK"
+    ],
+    "headline": "Why Is CleanSpark Stock Rising on Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T15:42:39.595365-05:00",
+    "symbols": [
+      "FDX"
+    ],
+    "headline": "&#39;FedEx to Buy 16 Boeing Cargo Jets to Replace Aging MD-11 Fleet&#39; - Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T15:42:39.829791-05:00",
+    "symbols": [
+      "NAT"
+    ],
+    "headline": "NAT Vice-Chairman Alexander Hansson Increases Stake in Nordic American Tankers",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

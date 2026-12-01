@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:37:46.824174-05:00",
-    "symbols": [
-      "OHI"
-    ],
-    "headline": "Barclays Maintains Underweight on Omega Healthcare Invts, Raises Price Target to $51",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:46.947194-05:00",
-    "symbols": [
-      "GOOG"
-    ],
-    "headline": "Canada Warns Some Government Websites Could Be Temporarily Shut Down After Weeks-Long &#39;AI-Enabled&#39; Cyberattacks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:37:46.951624-05:00",
-    "symbols": [
-      "GOOG"
-    ],
-    "headline": "Amazon, Google See AI Cloud Demand Broaden Beyond AI Labs, Deutsche Bank Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-01T09:37:46.955886-05:00",
     "symbols": [
       "GOOG"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T10:56:55.099992-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "$1000 Invested In Rocket Lab 5 Years Ago Would Be Worth This Much Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T10:57:01.557598-05:00",
+    "symbols": [
+      "ETN"
+    ],
+    "headline": "Rep. Kevin Hern Trims Eaton Holdings Again, Selling Up To $50,000 Of ETN",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T10:57:05.397199-05:00",
+    "symbols": [
+      "BULL"
+    ],
+    "headline": "Webull Stock Rises Tuesday: What&#39;s Happening?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

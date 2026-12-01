@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:37:59.196295-05:00",
-    "symbols": [
-      "PCTY"
-    ],
-    "headline": "Paylocity Holding Insider Executes Stock Sale",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:59.284759-05:00",
-    "symbols": [
-      "CMG"
-    ],
-    "headline": "Chipotle Recognized as a Top In-Kind Donor in ShareWay's 2026 Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:59.381657-05:00",
-    "symbols": [
-      "RDY"
-    ],
-    "headline": "Dr. Reddy&#39;s Says Semaglutide Batch Quality Issue Resolved; Resumes Commercial Supplies",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:59.386226-05:00",
-    "symbols": [
-      "RDY"
-    ],
-    "headline": "Dr. Reddy&#39;s Resumed Commercial Supplies Of Semaglutide Today, Expects Availability Across Markets In Due Course",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:59.493645-05:00",
-    "symbols": [
-      "UCB"
-    ],
-    "headline": "Analysts Assess Competitive Landscape for UCB's Bimzelx Following Competitor Trial Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:59.593918-05:00",
-    "symbols": [
-      "ACM"
-    ],
-    "headline": "AECOM Appointed as Consulting Engineer for Athens International Airport Runway Upgrade",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:59.727464-05:00",
-    "symbols": [
-      "BIRK"
-    ],
-    "headline": "UBS Maintains Buy on Birkenstock Holding, Lowers Price Target to $73",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-01T09:37:59.818615-05:00",
     "symbols": [
       "OGS"
@@ -4995,6 +4925,76 @@
       "HUT"
     ],
     "headline": "American Bitcoin Stock Rallies as Hut 8 Deal Could Unlock $460 Million",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T12:32:35.967326-05:00",
+    "symbols": [
+      "BORR"
+    ],
+    "headline": "Insider Stock Purchase by Tor Olav Troim",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T12:35:25.164376-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Tesla Stock Moves Higher: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T12:35:25.842737-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "How Apple Stacks Up Against Dell Technologies And Seagate Technology, And The Rest Of The Technology Hardware, Storage &amp; Peripherals Sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T12:35:26.310906-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Jensen Huang Denies Sharing Secrets With Suspected Spy, Warns Chip Curbs Could Help Huawei",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T12:35:27.617111-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Stock Moves Higher: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T12:35:28.443235-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Why Is Palantir Technologies Stock Surging Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T12:35:48.852776-05:00",
+    "symbols": [
+      "GLAS"
+    ],
+    "headline": "Why Is Glass House Brands Stock Surging Tuesday?",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

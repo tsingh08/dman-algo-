@@ -33249,3 +33249,75 @@ class TestDaemonMarketHoursEndAtTheRealClose(unittest.TestCase):
     def test_a_holiday_is_closed(self):
         with self._at(2026, 11, 26, 11, 0):
             self.assertFalse(self.d.market_hours())
+
+
+class TestGlobalContextIsBoundedAndLazy(unittest.TestCase):
+    """2026-11-30: the sequential yfinance loop in _fetch_global_context()
+    took ~10 minutes per call on the GitHub runners (11-24/25/27/30), and the
+    daemon paid it on EVERY submit pass -- 9 times on 11-30 for a kill-switched
+    LIND signal that could never be sized. Two fixes: the quotes share one
+    wall-clock budget, and the submit path only fetches the context once a
+    signal survives the refusals that never size anything."""
+
+    def test_a_hung_quote_cannot_stretch_the_budget(self):
+        class _FI:
+            def __init__(self, last, prev):
+                self.last_price, self.previous_close = last, prev
+
+        def _ticker(sym):
+            t = MagicMock()
+            if sym == "SLOW":
+                type(t).fast_info = property(lambda _self: (time.sleep(5), _FI(1, 1))[1])
+            else:
+                t.fast_info = _FI(101.0, 100.0)
+            return t
+
+        t0 = time.monotonic()
+        with patch.object(a.yf, "Ticker", side_effect=_ticker):
+            got = a._yf_fast_quotes(["FAST", "SLOW"], 0.5)
+        self.assertLess(time.monotonic() - t0, 3.0, "must not wait on the hung symbol")
+        self.assertIn("FAST", got)
+        self.assertNotIn("SLOW", got)
+        self.assertAlmostEqual(got["FAST"]["chg"], 1.0)
+
+    def test_budget_is_small(self):
+        self.assertLessEqual(a._GLOBAL_CTX_FETCH_BUDGET_S, 60)
+
+    def _run(self, sigs, disabled_setups, bench=""):
+        def _sid(setup):
+            return (True, "killed") if setup in disabled_setups else (False, "")
+        ctx = MagicMock(return_value=1.0)
+        with patch.object(a, "ALPACA_API_KEY", "test-key"), \
+             patch.object(a, "is_market_open", return_value=True), \
+             patch.object(a, "is_halted", return_value=False), \
+             patch.object(a, "_entry_circuit_breakers_ok", return_value=(True, "")), \
+             patch.object(a, "_live_mode_preflight", side_effect=lambda s: (s, False, False)), \
+             patch.object(a, "get_alpaca_client", return_value=None), \
+             patch.object(a, "PositionTracker") as MockPT, \
+             patch.object(a, "_setup_is_disabled", side_effect=_sid), \
+             patch.object(a, "_setup_kill_announced", return_value=True), \
+             patch.object(a, "_auto_trade_allowed", return_value=(True, "")), \
+             patch.object(a, "_ticker_bench_reason", return_value=bench), \
+             patch.object(a, "_is_duplicate_alert", return_value=True), \
+             patch.object(a, "_mark_signal_not_taken"), \
+             patch.object(a, "_reconcile_offered_signals"), \
+             patch.object(a, "send_telegram", return_value=True), \
+             patch.object(a, "_submission_risk_multiplier", ctx):
+            MockPT.return_value.positions = []
+            a._submit_signals_to_alpaca(sigs)
+        return ctx
+
+    def _sig(self, t, setup):
+        return a.ProSignal(ticker=t, bias="LONG", setup=setup, entry=10.0, stop=9.0,
+                           target1=12.5, target2=14.0, rr=2.5, rsi=50.0, rvol=2.0,
+                           reason="t", confluence_score=100, shares=10, cost=100.0)
+
+    def test_only_refused_signals_never_fetch_the_context(self):
+        ctx = self._run([self._sig("LIND", "Gap & Hold")], {"Gap & Hold"})
+        ctx.assert_not_called()
+
+    def test_a_sizable_signal_fetches_it_exactly_once(self):
+        ctx = self._run([self._sig("LIND", "Gap & Hold"), self._sig("MU", "Day 2 Continuation"),
+                         self._sig("NEM", "Day 2 Continuation")],
+                        {"Gap & Hold"}, bench="benched for the test")
+        ctx.assert_called_once()

@@ -8694,6 +8694,50 @@ def _days_to_next_macro_print(today: Optional[date] = None) -> Optional[int]:
 _GLOBAL_CTX_TOTAL_COMPONENTS = 10
 _GLOBAL_CTX_MIN_COMPONENTS   = 5
 
+# Wall-clock budget for ALL eleven global-context quotes together. On the
+# GitHub runners Yahoo answers these slowly or not at all: the sequential loop
+# took 10 minutes per call on 11-24/25/27/30 (~55 s a symbol, silent), and the
+# daemon called it on every submit pass -- 9 times on 11-30 for a retired LIND
+# signal, ~90 minutes of a frozen scan thread (no fast-scan trigger, dip
+# basket, pending exits or option stops, and any real entry 10 minutes stale).
+# Past the budget the missing symbols simply do not score, which is the
+# already-handled partial/total-outage path (0.85x, never above 1.00x).
+_GLOBAL_CTX_FETCH_BUDGET_S = 30.0
+
+
+def _yf_fast_quotes(symbols: list[str], budget_s: float) -> dict[str, dict]:
+    """{symbol: {price, prev, chg}} for whichever symbols yfinance resolves
+    within budget_s seconds IN TOTAL. Fetched in parallel daemon threads so a
+    hung request can neither stretch the wait nor block interpreter exit; a
+    late answer is discarded. Never raises."""
+    out: dict[str, dict] = {}
+    lock = threading.Lock()
+
+    def _one(sym: str) -> None:
+        try:
+            _fi = yf.Ticker(sym).fast_info
+            _px = float(_fi.last_price or 0)
+            _pc = float(_fi.previous_close or 0)
+            if _px > 0 and _pc > 0:
+                with lock:
+                    out[sym] = {"price": _px, "prev": _pc, "chg": (_px - _pc) / _pc * 100}
+        except Exception:
+            pass
+
+    threads = [threading.Thread(target=_one, args=(s,), daemon=True, name=f"gctx-{s}")
+               for s in symbols]
+    for t in threads:
+        t.start()
+    deadline = time.monotonic() + budget_s
+    for t in threads:
+        t.join(max(0.0, deadline - time.monotonic()))
+    with lock:
+        got = dict(out)
+    if any(t.is_alive() for t in threads):
+        print(f"  🌍 Global context: {len(got)}/{len(symbols)} quotes within the "
+              f"{budget_s:.0f}s budget — the rest are skipped, not waited on", flush=True)
+    return got
+
 
 def _fetch_global_context() -> dict:
     """
@@ -8723,16 +8767,7 @@ def _fetch_global_context() -> dict:
     try:
         _SYMS = ["ES=F", "NQ=F", "RTY=F", "^VIX", "DX-Y.NYB",
                  "BTC-USD", "^N225", "^HSI", "SPY", "IWM", "GC=F"]
-        data: dict[str, dict] = {}
-        for _s in _SYMS:
-            try:
-                _fi = yf.Ticker(_s).fast_info
-                _px = float(_fi.last_price or 0)
-                _pc = float(_fi.previous_close or 0)
-                if _px > 0 and _pc > 0:
-                    data[_s] = {"price": _px, "prev": _pc, "chg": (_px - _pc) / _pc * 100}
-            except Exception:
-                pass
+        data = _yf_fast_quotes(_SYMS, _GLOBAL_CTX_FETCH_BUDGET_S)
 
         # ES futures
         if "ES=F" in data:
@@ -16571,7 +16606,7 @@ def run_premarket_briefing() -> None:
     # ── Format & send ─────────────────────────────────────────────────
     msg = (
         f"🌅 <b>DMan PRO Pre-Market Briefing</b>\n"
-        f"{date_str} — 7:10 AM MT\n"
+        f"{date_str} — {datetime.now(MT).strftime('%I:%M %p').lstrip('0')} MT\n"
         + (f"{scanner_health_line}\n\n" if scanner_health_line else "\n")
         + f"📊 <b>MARKET REGIME</b>\n{regime_line}\n{regime_line2}"
         f"{warnings_section}"
@@ -34488,7 +34523,11 @@ def _submit_signals_to_alpaca(signals: list[ProSignal], size_mult: float = 1.0) 
     # Adaptive risk multiplier — full global context (replaces SPY-only check).
     # Reads futures, VIX, DXY, BTC, Asia overnight, IWM/SPY ratio.
     # Score -4 → 0.35x sizing  |  Score +4 → 1.30x sizing.
-    _risk_off_mult = _submission_risk_multiplier(size_mult)
+    # LAZY: computed in the loop below, once, for the first signal that gets
+    # past the duplicate / disabled-setup / off-watchlist refusals. Those three
+    # never size anything, and on 11-30 a kill-switched LIND signal paid the
+    # (then 10-minute) global-context fetch on all 9 afternoon passes.
+    _risk_off_mult = None
 
     # At most ONE unprotected share position at a time, shared by both places
     # that can open one: the pre-attempt branch (options structurally
@@ -34574,6 +34613,11 @@ def _submit_signals_to_alpaca(signals: list[ProSignal], size_mult: float = 1.0) 
                 _mark_alerted(_wk)
             _mark_signal_not_taken(sig.ticker, "alert only: off-watchlist")
             continue
+
+        # First signal that can still be sized: fetch the context now (see the
+        # _risk_off_mult = None note above). Every use is below this line.
+        if _risk_off_mult is None:
+            _risk_off_mult = _submission_risk_multiplier(size_mult)
 
         # Per-ticker bench: stop returning to names whose own live record
         # says they do not work. See _ticker_bench_reason() -- 44% of all

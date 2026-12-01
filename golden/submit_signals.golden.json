@@ -58,9 +58,9 @@
   ],
   "stdout": [
    "  ⚠️  LIVE: ACCOUNT_SIZE not set — defaulting to $25,000",
-   "  🌍 Fetching global context for adaptive sizing...",
    "  ────────────────────────────────────────────────────────────────────",
    "  [LIVE] Validating 1 signal(s) for Alpaca submission…",
+   "  🌍 Fetching global context for adaptive sizing...",
    "  🔒 NVDA: options locked for Gap & Hold (live n=0, mean +0.0%; needs 8+ and > 0) -- shares, or a call spread",
    "  📤 1/1 signal(s) submitted [LIVE]"
   ]
@@ -94,9 +94,9 @@
   ],
   "stdout": [
    "  ⚠️  LIVE: ACCOUNT_SIZE not set — defaulting to $25,000",
-   "  🌍 Fetching global context for adaptive sizing...",
    "  ────────────────────────────────────────────────────────────────────",
    "  [LIVE] Validating 1 signal(s) for Alpaca submission…",
+   "  🌍 Fetching global context for adaptive sizing...",
    "  🔒 NVDA: options locked for Gap & Hold (live n=0, mean +0.0%; needs 8+ and > 0) -- shares, or a call spread",
    "  📤 1/1 signal(s) submitted [LIVE]"
   ]
@@ -114,9 +114,9 @@
   "stdout": [
    "  ⚠️  LIVE: ACCOUNT_SIZE not set — defaulting to $25,000",
    "  🎯 PDT ZERO — options-only: 1 eligible, 0 equity signal(s) skipped",
-   "  🌍 Fetching global context for adaptive sizing...",
    "  ────────────────────────────────────────────────────────────────────",
    "  [LIVE] Validating 1 signal(s) for Alpaca submission…",
+   "  🌍 Fetching global context for adaptive sizing...",
    "  🔒 NVDA: options locked for Gap & Hold (live n=0, mean +0.0%; needs 8+ and > 0) -- shares, or a call spread",
    "  🚫 NVDA: options unavailable and PDT budget is 0 — no shares (has an options chain — use the option, not naked shares)",
    "  📤 0/1 signal(s) submitted [LIVE]"
@@ -154,9 +154,9 @@
   "stdout": [
    "  ⚠️  LIVE: ACCOUNT_SIZE not set — defaulting to $25,000",
    "  🎯 PDT ZERO — options-only: 1 eligible, 0 equity signal(s) skipped",
-   "  🌍 Fetching global context for adaptive sizing...",
    "  ────────────────────────────────────────────────────────────────────",
    "  [LIVE] Validating 1 signal(s) for Alpaca submission…",
+   "  🌍 Fetching global context for adaptive sizing...",
    "  🔒 NVDA: options locked for Gap & Hold (live n=0, mean +0.0%; needs 8+ and > 0) -- shares, or a call spread",
    "  🩹 NVDA: no option exists, but genuine case (Tier-A catalyst, no chain, +2.0% (not extended), liquid) — 79sh, NO stop today",
    "  📤 1/1 signal(s) submitted [LIVE]"
@@ -175,9 +175,9 @@
   "stdout": [
    "  ⚠️  LIVE: ACCOUNT_SIZE not set — defaulting to $25,000",
    "  🎯 PDT ZERO — options-only: 1 eligible, 0 equity signal(s) skipped",
-   "  🌍 Fetching global context for adaptive sizing...",
    "  ────────────────────────────────────────────────────────────────────",
    "  [LIVE] Validating 1 signal(s) for Alpaca submission…",
+   "  🌍 Fetching global context for adaptive sizing...",
    "  🔒 NVDA: options locked for Gap & Hold (live n=0, mean +0.0%; needs 8+ and > 0) -- shares, or a call spread",
    "  🚫 NVDA: options unavailable and PDT budget is 0 — no shares (no Tier-A catalyst — not a genuine case)",
    "  📤 0/1 signal(s) submitted [LIVE]"
@@ -196,9 +196,9 @@
   "stdout": [
    "  ⚠️  LIVE: ACCOUNT_SIZE not set — defaulting to $25,000",
    "  🔄 SWING MODE: 1 options entries, 0 equity skipped",
-   "  🌍 Fetching global context for adaptive sizing...",
    "  ────────────────────────────────────────────────────────────────────",
    "  [LIVE] Validating 1 signal(s) for Alpaca submission…",
+   "  🌍 Fetching global context for adaptive sizing...",
    "  🔒 NVDA: options locked for Gap & Hold (live n=0, mean +0.0%; needs 8+ and > 0) -- shares, or a call spread",
    "  🚫 NVDA: options unavailable and PDT budget is 0 — no shares (has an options chain — use the option, not naked shares)",
    "  📤 0/1 signal(s) submitted [LIVE]"
@@ -215,7 +215,6 @@
   "opens": [],
   "stdout": [
    "  ⚠️  LIVE: ACCOUNT_SIZE not set — defaulting to $25,000",
-   "  🌍 Fetching global context for adaptive sizing...",
    "  ────────────────────────────────────────────────────────────────────",
    "  [LIVE] Validating 1 signal(s) for Alpaca submission…",
    "  🛑 NVDA     Gap & Hold DISABLED — 0W/10L over 10 live trades",
@@ -233,7 +232,6 @@
   "opens": [],
   "stdout": [
    "  ⚠️  LIVE: ACCOUNT_SIZE not set — defaulting to $25,000",
-   "  🌍 Fetching global context for adaptive sizing...",
    "  ────────────────────────────────────────────────────────────────────",
    "  [LIVE] Validating 1 signal(s) for Alpaca submission…",
    "  📋 NVDA     Gap & Hold — outside the backtest-validated WATCHLIST — alert only",
@@ -270,11 +268,11 @@
   ],
   "stdout": [
    "  ⚠️  LIVE: ACCOUNT_SIZE not set — defaulting to $25,000",
+   "  ────────────────────────────────────────────────────────────────────",
+   "  [LIVE] Validating 1 signal(s) for Alpaca submission…",
    "  🌍 Fetching global context for adaptive sizing...",
    "  🌍 RISK-OFF  score=-4  → sizing 0.35x",
    "  🟡 Probation sizing: ×0.50 → net ×0.17",
-   "  ────────────────────────────────────────────────────────────────────",
-   "  [LIVE] Validating 1 signal(s) for Alpaca submission…",
    "  🔒 NVDA: options locked for Gap & Hold (live n=0, mean +0.0%; needs 8+ and > 0) -- shares, or a call spread",
    "  📤 1/1 signal(s) submitted [LIVE]"
   ]
@@ -318,9 +316,9 @@
   ],
   "stdout": [
    "  ⚠️  LIVE: ACCOUNT_SIZE not set — defaulting to $25,000",
-   "  🌍 Fetching global context for adaptive sizing...",
    "  ────────────────────────────────────────────────────────────────────",
    "  [LIVE] Validating 1 signal(s) for Alpaca submission…",
+   "  🌍 Fetching global context for adaptive sizing...",
    "  🔒 NVDA: options locked for Gap & Hold (live n=0, mean +0.0%; needs 8+ and > 0) -- shares, or a call spread",
    "  📤 1/1 signal(s) submitted [LIVE]"
   ]
@@ -336,9 +334,9 @@
   "opens": [],
   "stdout": [
    "  ⚠️  LIVE: ACCOUNT_SIZE not set — defaulting to $25,000",
-   "  🌍 Fetching global context for adaptive sizing...",
    "  ────────────────────────────────────────────────────────────────────",
    "  [LIVE] Validating 1 signal(s) for Alpaca submission…",
+   "  🌍 Fetching global context for adaptive sizing...",
    "  🪑 NVDA     BENCHED — 3 losses in a row on this ticker",
    "  📤 0/1 signal(s) submitted [LIVE]"
   ]

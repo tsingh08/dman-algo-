@@ -1,125 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:50:27.999889-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Japanese Singer Ado to Host Virtual Concert on Roblox",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:50:28.239472-05:00",
-    "symbols": [
-      "SPOT"
-    ],
-    "headline": "Guggenheim Adjusts Price Target on Spotify Technology to $700",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:50:28.453629-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "Exxon Mobil and QatarEnergy's Golden Pass LNG Train 2 Delayed to Q1 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:28.676670-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "Rocket Lab Expands Partnership with Varda Space Industries for Space Manufacturing Missions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:28.898197-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "Bitcoin Bears, AppLovin Bulls: These ETFs Delivered 100%+ Gains in November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:50:29.421387-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike, AWS Expand Strategic Partnership With Multi-Billion-Dollar Commitment To Accelerate AI-Powered Cybersecurity",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:29.424543-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike Surpasses $5B In Cumulative AWS Marketplace Sales As Enterprises Adopt Falcon Platform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:29.427386-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike Expands Collaboration With NVIDIA To Bring High-Performance AI Inference To Falcon Guardian Using NVIDIA Groq 3 LPX",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:29.430200-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Michael Burry Shorts Apple, Costco, JPMorgan and 7 Other &#39;Safe&#39; Stocks He Calls the &#39;Generals&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:29.432934-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Cipher Stock Pops as Risk Appetite Returns to Tech and AI Plays",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:29.640689-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Anthropic, Bloom Energy, Alphabet, Summit Therapeutics and Palo Alto Networks: Why These 5 Stocks Are on Investors&#39; Radars Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:50:29.643576-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Michael Burry Shorts Apple, Costco, JPMorgan and 7 Other &#39;Safe&#39; Stocks He Calls the &#39;Generals&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-01T09:50:29.646094-05:00",
     "symbols": [
       "PANW"
@@ -4998,5 +4878,125 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T14:03:35.687459-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "ExxonMobil Seeking Expansion Deal With Iraq",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T14:03:35.891549-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Adobe Data Shows Strong Cyber Monday Spending Exceeding Expectations",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T14:03:35.895411-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Resemble AI Launches Real-Time Audio Deepfake Detection on Snowflake AI Data Cloud",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T14:03:35.898847-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Concurrence Launches Data and AI Platform on Snowflake Marketplace",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T14:03:35.902432-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Announces Collaboration to Enable AI-Led Commerce in Thailand",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T14:03:35.906261-05:00",
+    "symbols": [
+      "LUMN"
+    ],
+    "headline": "Lumen Technologies and Pac-12 Conference Expand Partnership",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T14:03:35.909293-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard and Visa Face New UK Financial Reporting Requirements",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T14:03:35.913180-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta and Mercedes-Benz Announce Strategic Partnership for AI Glasses Integration",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T14:03:35.917253-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Announces Upcoming Launch of Social Event App 'IRL'",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T14:03:36.071667-05:00",
+    "symbols": [
+      "LUNR"
+    ],
+    "headline": "Intuitive Machines Announces Executive Leadership Change",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T14:03:36.159349-05:00",
+    "symbols": [
+      "PARA"
+    ],
+    "headline": "Parabolic Technologies Announces CAS AI Dashboard",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T14:03:36.162809-05:00",
+    "symbols": [
+      "OKLO"
+    ],
+    "headline": "BofA Securities Adjusts Oklo Price Target to $40 From $80",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

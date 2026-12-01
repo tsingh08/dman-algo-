@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:50:21.084617-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Bloom Energy Bulls Vs. Bears: How Much Of The SpaceX Deal Is In The Stock?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:21.087534-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings \u2014 NVDA, MRVL, RBRK in Spotlight (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:21.090414-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "What Is Going on With NVIDIA, AMD, Broadcom Stocks Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-01T09:50:21.093082-05:00",
     "symbols": [
       "SPCX"
@@ -4995,6 +4965,36 @@
       "BTLN"
     ],
     "headline": "Brightline Interactive Secures SpatialCore Deal with Metron",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T13:17:41.251829-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "AbbVie Reports Rapid Symptom Relief For Depression Candidate Bretisilocin And Positive Migraine Data",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:17:45.146355-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "&#39;More Protein, Less Sugar: American School Lunches Are Getting an Overhaul&#39;- WSJ Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:17:50.041223-05:00",
+    "symbols": [
+      "ANVS"
+    ],
+    "headline": "Annovis Bio Announces Peer-Reviewed Publication Demonstrating Benefits Of Buntanetap And Dulaglutide In Alzheimer&#39;s Disease Model",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

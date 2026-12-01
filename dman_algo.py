@@ -17439,6 +17439,47 @@ def _regime_news_breadth():
     return _nb, locals().get("news_breadth_note", _REFX_UNBOUND)
 
 
+# Hysteresis band for the SPY-vs-SMA200 regime component (+3 of the score).
+# 2026-11-30: SPY closed 732.92 against an SMA200 of 733.6 (-0.09%), and the
+# raw comparison flipped the regime BEAR (4) <-> CHOP (7) six times in one
+# session -- each 10-minute scan re-gating the same signals on noise. Inside
+# +/- this band the component keeps the side of the last bar that closed
+# OUTSIDE it, so only a decisive cross changes the regime.
+SPY_SMA200_BAND_PCT = 0.25
+
+
+def _spy_above_sma200_banded(spy: "pd.DataFrame", band_pct: float = SPY_SMA200_BAND_PCT,
+                             lookback: int = 60) -> bool:
+    """SPY above its SMA200, with a +/-band_pct dead zone (see
+    SPY_SMA200_BAND_PCT). Stateless: inside the band it walks back to the
+    most recent bar that closed decisively above or below and keeps that
+    side; with none in `lookback` bars, the raw comparison. Any missing
+    value reads as NOT above, as the raw float comparison always did."""
+    def _side(row):
+        try:
+            c, s = float(row["Close"]), float(row["SMA200"])
+        except Exception:
+            return False
+        if not (c > 0 and s > 0):                 # NaN/0 -> not above
+            return False
+        if c > s * (1 + band_pct / 100):
+            return True
+        if c < s * (1 - band_pct / 100):
+            return False
+        return None                               # inside the band
+
+    try:
+        n = len(spy)
+        for i in range(n - 1, max(-1, n - 1 - lookback), -1):
+            side = _side(spy.iloc[i])
+            if side is not None:
+                return side
+        sr = spy.iloc[-1]
+        return float(sr["Close"]) > float(sr["SMA200"])
+    except Exception:
+        return False
+
+
 def get_market_regime() -> dict:
     """
     Classify the overall market as BULL, BEAR, or CHOP using:
@@ -17471,7 +17512,7 @@ def get_market_regime() -> dict:
 
         spy_above_20  = float(sr["Close"]) > float(sr["EMA20"])
         spy_above_50  = float(sr["Close"]) > float(sr["EMA50"])
-        spy_above_200 = float(sr["Close"]) > float(sr["SMA200"])
+        spy_above_200 = _spy_above_sma200_banded(spy)
         adx_val       = float(sr["ADX"]) if not pd.isna(sr["ADX"]) else 0
         adx_strong    = adx_val >= ADX_TREND_MIN
         bull_di       = float(sr["PLUS_DI"]) > float(sr["MINUS_DI"])

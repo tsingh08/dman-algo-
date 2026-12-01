@@ -33321,3 +33321,40 @@ class TestGlobalContextIsBoundedAndLazy(unittest.TestCase):
                          self._sig("NEM", "Day 2 Continuation")],
                         {"Gap & Hold"}, bench="benched for the test")
         ctx.assert_called_once()
+
+
+class TestSpySma200Hysteresis(unittest.TestCase):
+    """2026-11-30: SPY 732.92 vs SMA200 733.6 flipped the regime BEAR<->CHOP
+    six times in one session. Inside the band the last decisive side holds."""
+
+    def _df(self, pairs):
+        import pandas as pd
+        return pd.DataFrame({"Close": [c for c, _ in pairs], "SMA200": [s for _, s in pairs]})
+
+    def test_hovering_just_above_after_a_decisive_close_below_stays_below(self):
+        # Fri decisively under (-0.7%), Mon -0.09%, now +0.1% intraday
+        df = self._df([(728.5, 733.6), (732.92, 733.6), (734.3, 733.6)])
+        self.assertFalse(a._spy_above_sma200_banded(df))
+
+    def test_a_decisive_cross_flips_it(self):
+        df = self._df([(728.5, 733.6), (732.92, 733.6), (736.0, 733.6)])
+        self.assertTrue(a._spy_above_sma200_banded(df))
+
+    def test_hovering_just_below_after_a_decisive_close_above_stays_above(self):
+        df = self._df([(740.0, 733.6), (733.0, 733.6)])
+        self.assertTrue(a._spy_above_sma200_banded(df))
+
+    def test_outside_the_band_is_the_raw_answer(self):
+        self.assertTrue(a._spy_above_sma200_banded(self._df([(700.0, 733.6), (750.0, 733.6)])))
+        self.assertFalse(a._spy_above_sma200_banded(self._df([(750.0, 733.6), (720.0, 733.6)])))
+
+    def test_no_decisive_bar_falls_back_to_raw(self):
+        self.assertTrue(a._spy_above_sma200_banded(self._df([(733.7, 733.6)])))
+        self.assertFalse(a._spy_above_sma200_banded(self._df([(733.5, 733.6)])))
+
+    def test_missing_sma_is_not_above(self):
+        self.assertFalse(a._spy_above_sma200_banded(self._df([(750.0, float("nan"))])))
+
+    def test_regime_uses_the_banded_reading(self):
+        src = inspect.getsource(a.get_market_regime)
+        self.assertIn("spy_above_200 = _spy_above_sma200_banded(spy)", src)

@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:37:47.961142-05:00",
-    "symbols": [
-      "WEN"
-    ],
-    "headline": "Top 3 Consumer Stocks That May Keep You Up At Night In December",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:37:48.079893-05:00",
-    "symbols": [
-      "PKG"
-    ],
-    "headline": "Packaging Corporation of America Reports Fourth Quarter Earnings Miss",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:48.183669-05:00",
-    "symbols": [
-      "ATOM"
-    ],
-    "headline": "Atomic Minerals Announces Increase to Equity Financing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-01T09:37:48.279759-05:00",
     "symbols": [
       "PRU"
@@ -4996,6 +4966,36 @@
     ],
     "headline": "Cerebras Systems, Bloom Energy, Hut 8 And Other Big Stocks Moving Higher On Tuesday",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T11:03:35.723206-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla November 2026 Vehicle Registrations Show Mixed Results in Europe",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T11:03:35.726672-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Expensify Launches Direct Integration with Microsoft Dynamics 365 Business Central",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T11:03:35.743081-05:00",
+    "symbols": [
+      "FDX"
+    ],
+    "headline": "FedEx Agrees to Acquire 16 Boeing 777 Freighters",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
   }

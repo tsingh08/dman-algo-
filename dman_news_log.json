@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:50:22.613144-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta, Amazon, Valero Energy And More On CNBC\u2019s \u2018Final Trades\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.615911-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Nebius Taps CDW, TD Synnex to Expand Distribution of Its Nvidia-Powered AI Cloud Infrastructure to More Businesses",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.618593-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Nvidia Expects To Release Nemotron 4 Super From Its New Open Model Family In Early 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.867999-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Canada Warns Some Government Websites Could Be Temporarily Shut Down After Weeks-Long &#39;AI-Enabled&#39; Cyberattacks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.871068-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Amazon, Google See AI Cloud Demand Broaden Beyond AI Labs, Deutsche Bank Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.873762-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Nasdaq Gains Over 1% But Records Monthly Loss: Greed Index In \u2018Fear\u2019 Zone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.876602-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Tesla Investors May Not Get the SpaceX Merger Windfall They Expect, Warns Gary Black: \u2018Massive Dilution\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.879341-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Anthropic, Bloom Energy, Alphabet, Summit Therapeutics and Palo Alto Networks: Why These 5 Stocks Are on Investors&#39; Radars Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:23.158055-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Canada Warns Some Government Websites Could Be Temporarily Shut Down After Weeks-Long &#39;AI-Enabled&#39; Cyberattacks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:23.161115-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon, Google See AI Cloud Demand Broaden Beyond AI Labs, Deutsche Bank Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-01T09:50:23.163867-05:00",
     "symbols": [
       "AMZN"
@@ -4998,5 +4898,105 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T13:28:02.839088-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Bloom Energy Bulls Vs. Bears: How Much Of The SpaceX Deal Is In The Stock?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:28:02.842643-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings \u2014 NVDA, MRVL, RBRK in Spotlight (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:28:02.926562-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Nebius Taps CDW, TD Synnex to Expand Distribution of Its Nvidia-Powered AI Cloud Infrastructure to More Businesses",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:28:03.302811-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Canada Warns Some Government Websites Could Be Temporarily Shut Down After Weeks-Long &#39;AI-Enabled&#39; Cyberattacks",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:28:03.510112-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Nvidia CEO Huang Says Company Has Complied With All Export Controls; Has Not Sold Restricted Chips To Any Customer It Believed Was Diverting Or Would Divert Chips To China; Megaspeed Did Not Divert Chips To China, To The Best Of My Knowledge",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:28:03.514021-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Nvidia CEO Huang Says Restricting U.S. Suppliers To China Can Give Companies Such As Huawei A Protected Home Market To Build Out Scale; There Are Earnest Policy Debates On How America Can Win The AI Race, Including Its Approach To China And Open Models",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:28:03.656328-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "&#39;Meta-backed Scale AI hires former Spotify CFO Paul Vogel&#39; - Fortune",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:28:03.661127-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta, Amazon, Valero Energy And More On CNBC\u2019s \u2018Final Trades\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:28:03.664219-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Nebius Taps CDW, TD Synnex to Expand Distribution of Its Nvidia-Powered AI Cloud Infrastructure to More Businesses",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:28:03.845208-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Canada Warns Some Government Websites Could Be Temporarily Shut Down After Weeks-Long &#39;AI-Enabled&#39; Cyberattacks",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

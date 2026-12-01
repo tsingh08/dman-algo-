@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-09-29T15:45:20.059615-04:00",
-  "ticker": "TDTT",
-  "price": 23.215,
-  "rvol": 3.72,
-  "drift_pct": 0.11,
-  "range_ratio": 0.37,
-  "near_high": 0.978
- },
- {
   "ts": "2026-09-29T15:45:20.059639-04:00",
   "ticker": "XHLF",
   "price": 50.225,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.88,
   "range_ratio": 0.34,
   "near_high": 0.966
+ },
+ {
+  "ts": "2026-12-01T10:01:52.583445-05:00",
+  "ticker": "PDD",
+  "price": 88.16,
+  "rvol": 1.53,
+  "drift_pct": 1.17,
+  "range_ratio": 0.69,
+  "near_high": 0.997
  }
 ]

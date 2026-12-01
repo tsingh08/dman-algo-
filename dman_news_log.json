@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-01T11:03:35.723206-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla November 2026 Vehicle Registrations Show Mixed Results in Europe",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T11:03:35.726672-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Expensify Launches Direct Integration with Microsoft Dynamics 365 Business Central",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T11:03:35.743081-05:00",
-    "symbols": [
-      "FDX"
-    ],
-    "headline": "FedEx Agrees to Acquire 16 Boeing 777 Freighters",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T11:13:27.258665-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Nvidia Stock Enters Its Coldest Month With Jensen Huang in the Spotlight",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T11:13:28.202059-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Cerebras Stock Soars on Nvidia Deal As Barclays Pushes Back Against \u2018Flash in the Pan\u2019 Fears",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T11:13:28.205008-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "What&#39;s Going On With CoreWeave Stock Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-01T11:13:28.207558-05:00",
     "symbols": [
       "NVDA"
@@ -4996,6 +4936,66 @@
     ],
     "headline": "Cerebras Systems, Bloom Energy, Hut 8 And Other Big Stocks Moving Higher On Tuesday",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T16:32:35.785736-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Launches Muse Charm AI Pendant",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T16:32:35.869926-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Arvest Bank Selects Visa DPS Credit for Processing",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T16:32:36.004533-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Snowflake Data Clean Rooms Power The Trade Desk's Open Measurement Initiative",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T16:32:36.100384-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "NVIDIA Expands Industry-Specific AI Platforms for Energy, Robotics, and Quantum Research",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T16:32:36.189756-05:00",
+    "symbols": [
+      "DDOG"
+    ],
+    "headline": "Datadog Named a Leader in 2026 Gartner Magic Quadrant for Cloud and AI Financial Management Tools",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T16:33:35.776356-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Marvell Technology Reports Fiscal Q3 2026 Financial Results",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
   }

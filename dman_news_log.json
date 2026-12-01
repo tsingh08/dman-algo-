@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:37:58.802398-05:00",
-    "symbols": [
-      "FIG"
-    ],
-    "headline": "Candera GmbH Releases Figma Plugin for CGI Studio Integration",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:58.896175-05:00",
-    "symbols": [
-      "CUBE"
-    ],
-    "headline": "Scotiabank Maintains Sector Perform on CubeSmart, Raises Price Target to $45",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:58.993641-05:00",
-    "symbols": [
-      "AZN"
-    ],
-    "headline": "Bank of America Names AstraZeneca a Top Pick in 2027 Pharma Outlook",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:37:59.095455-05:00",
-    "symbols": [
-      "NSC"
-    ],
-    "headline": "Rothschild & Co Redburn Adjusts Price Target on Norfolk Southern to $323",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:59.099952-05:00",
-    "symbols": [
-      "NSC"
-    ],
-    "headline": "Norfolk Southern Collaborates with PwC and AWS on AI Transformation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-01T09:37:59.196295-05:00",
     "symbols": [
       "PCTY"
@@ -4995,6 +4945,56 @@
       "LAES"
     ],
     "headline": "12 Information Technology Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T12:24:31.433027-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "&#39;Google\u2019s Vahdat: People Are Looking For Data Centers To Be An Uplift For Communities&#39; - Reuters",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T12:24:45.848299-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Trump Says US \u2018Testing A Lot Of Things In Space Also\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-01T12:24:45.851250-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Trump, Asked About China\u2019s Recent Space Weapons Test On Tuesday Morning, Says US \u2018Leading In Space\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-01T12:24:53.889089-05:00",
+    "symbols": [
+      "ABTC"
+    ],
+    "headline": "American Bitcoin Stock Rallies as Hut 8 Deal Could Unlock $460 Million",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T12:24:57.830439-05:00",
+    "symbols": [
+      "HUT"
+    ],
+    "headline": "American Bitcoin Stock Rallies as Hut 8 Deal Could Unlock $460 Million",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

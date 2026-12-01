@@ -1,195 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:50:21.093082-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "What&#39;s Going On With NVIDIA, AMD, Broadcom Stocks Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:21.095723-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Micron Stock Surges Again Tuesday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:21.299624-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Nebius Taps CDW, TD Synnex to Expand Distribution of Its Nvidia-Powered AI Cloud Infrastructure to More Businesses",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:21.302604-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Nebius Expands Global Partner Ecosystem To Enable Enterprise Access To NVIDIA-Powered AI Cloud Through Preferred Providers",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:21.556498-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Reported Earlier, &#39;Apple Alleges OpenAI Stole 481 Secrets, Calls Out Hardware Chief&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:21.559333-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Here&#39;s Why Michael Burry Bet Against Apple, Costco and 8 Other Stocks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:21.822621-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Canada Warns Some Government Websites Could Be Temporarily Shut Down After Weeks-Long &#39;AI-Enabled&#39; Cyberattacks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:21.825865-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Nebius Taps CDW, TD Synnex to Expand Distribution of Its Nvidia-Powered AI Cloud Infrastructure to More Businesses",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:21.828668-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Nvidia Expects To Release Nemotron 4 Super From Its New Open Model Family In Early 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:21.831162-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "&#39;OpenAI Investor Doubts Grow Over Valuation and Cash Needs&#39; - FT",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.084211-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nvidia CFO Says \u2018Everything Is Completely Still Intact\u2019 Regarding The Company&#39;s Plans After CEO Turmoil; There Are No Data Showing That Hyperscaler AI Capex Will Peak In 2027 Or 2028",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.087645-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Megaspeed Recorded Billions in Restricted Nvidia AI Chip Contracts, Including Alibaba-Linked Deal: Report (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.090257-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nvidia CEO Huang Says Company Has Complied With All Export Controls; Has Not Sold Restricted Chips To Any Customer It Believed Was Diverting Or Would Divert Chips To China; Megaspeed Did Not Divert Chips To China, To The Best Of My Knowledge",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.092871-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Jim Cramer Flags &#39;Very Tough Call&#39; for Nvidia Outlook Amid Possible Government Stake as Jensen Huang Braces for Congressional Scrutiny",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.311112-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Nvidia CEO Huang Says Company Has Complied With All Export Controls; Has Not Sold Restricted Chips To Any Customer It Believed Was Diverting Or Would Divert Chips To China; Megaspeed Did Not Divert Chips To China, To The Best Of My Knowledge",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.313933-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Nvidia CEO Huang Says Restricting U.S. Suppliers To China Can Give Companies Such As Huawei A Protected Home Market To Build Out Scale; There Are Earnest Policy Debates On How America Can Win The AI Race, Including Its Approach To China And Open Models",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.316727-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "What Is Going on With NVIDIA, AMD, Broadcom Stocks Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.319420-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "What&#39;s Going On With NVIDIA, AMD, Broadcom Stocks Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:50:22.610209-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "&#39;Meta-backed Scale AI hires former Spotify CFO Paul Vogel&#39; - Fortune",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-01T09:50:22.613144-05:00",
     "symbols": [
       "META"
@@ -4990,11 +4800,201 @@
     "sentiment": "positive"
   },
   {
+    "ts": "2026-12-01T13:17:46.956207-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "AbbVie Reports Rapid Symptom Relief For Depression Candidate Bretisilocin And Positive Migraine Data",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
     "ts": "2026-12-01T13:17:50.041223-05:00",
     "symbols": [
       "ANVS"
     ],
     "headline": "Annovis Bio Announces Peer-Reviewed Publication Demonstrating Benefits Of Buntanetap And Dulaglutide In Alzheimer&#39;s Disease Model",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T13:17:52.213570-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "&#39;More Protein, Less Sugar: American School Lunches Are Getting an Overhaul&#39;- WSJ Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:17:52.539123-05:00",
+    "symbols": [
+      "JEM"
+    ],
+    "headline": "707 Cayman Stock Explodes More Than 400% as It Explores $50 Million AI Infrastructure Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:17:52.543498-05:00",
+    "symbols": [
+      "JEM"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:17:52.547551-05:00",
+    "symbols": [
+      "JEM"
+    ],
+    "headline": "Crude Oil Rises Sharply; ISM Manufacturing PMI Tops Estimates",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:17:52.830592-05:00",
+    "symbols": [
+      "PCVX"
+    ],
+    "headline": "12 Health Care Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T13:17:52.834883-05:00",
+    "symbols": [
+      "PCVX"
+    ],
+    "headline": "Crude Oil Rises Sharply; ISM Manufacturing PMI Tops Estimates",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T13:17:53.251540-05:00",
+    "symbols": [
+      "PRGS"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T13:17:53.503035-05:00",
+    "symbols": [
+      "CNR"
+    ],
+    "headline": "Core Natural Resources Says It Idled Leer South Mine To Address Combustion-Related Activity",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T13:17:53.611699-05:00",
+    "symbols": [
+      "RBRK"
+    ],
+    "headline": "Mizuho Maintains Outperform on Rubrik, Lowers Price Target to $120",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:17:53.616134-05:00",
+    "symbols": [
+      "RBRK"
+    ],
+    "headline": "Nasdaq 100 Rises as Bloom Energy Soars 17%: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:17:53.620171-05:00",
+    "symbols": [
+      "RBRK"
+    ],
+    "headline": "Rubrik Stock Slides Despite Strong Quarter, Analysts See Cyber Resilience Driving Growth",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:17:53.624114-05:00",
+    "symbols": [
+      "RBRK"
+    ],
+    "headline": "Crude Oil Rises Sharply; ISM Manufacturing PMI Tops Estimates",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:17:53.735127-05:00",
+    "symbols": [
+      "DBI"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T13:17:53.739447-05:00",
+    "symbols": [
+      "DBI"
+    ],
+    "headline": "UBS Maintains Neutral on Designer Brands, Lowers Price Target to $6",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T13:17:54.142851-05:00",
+    "symbols": [
+      "CCC"
+    ],
+    "headline": "JPMorgan Lowers Computacenter Price Target, Maintains Overweight Rating",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T13:17:54.147243-05:00",
+    "symbols": [
+      "CCC"
+    ],
+    "headline": "Cavotec's Head of Strategy and M&A Increases Shareholding",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T13:17:54.252023-05:00",
+    "symbols": [
+      "OSCR"
+    ],
+    "headline": "Piper Sandler Reiterates Overweight on Oscar Health, Maintains $45 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T13:17:54.256368-05:00",
+    "symbols": [
+      "OSCR"
+    ],
+    "headline": "Reported November 30, &#39;CMS warns Medicare Advantage plans on star ratings suits&#39; - Modern Healthcare",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

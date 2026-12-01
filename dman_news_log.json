@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:50:24.047941-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Surf Air Mobility Signs Definitive Agreement With QuikCharter For OperatorOS, Surf Air Mobility&#39;s SurfOS Flight Operations Software For Part 135 Operators Powered By Palantir Technologies",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:24.050721-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "$1000 Invested In Palantir Technologies 5 Years Ago Would Be Worth This Much Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:24.261864-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Supermicro Announces All-Flash Storage Server Co-Designed With VAST Data, With 2.95PB Raw Capacity For AI Workloads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:50:24.264978-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Super Micro Computer Announces High-Volume Production And Delivery Of Expanded Data Center Building Block Solutions Portfolio",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:50:24.516769-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Nasdaq\u2019s Worst November Since 2008 Couldn\u2019t Stop a Record $20B ETF Inflow",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:24.519818-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "What Is Going on With NVIDIA, AMD, Broadcom Stocks Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T09:50:24.522347-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "What&#39;s Going On With NVIDIA, AMD, Broadcom Stocks Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-01T09:50:24.524920-05:00",
     "symbols": [
       "AVGO"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:59:20.163715-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "&#39;Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang; Corporate Filings Show That Nearly 400 Servers Equipped With Some Of NVIDIA\u2019s Most Powerful A.I. Chips Ended Up At Companies Tied To Alice Huang And Her Family&#39;- NY Times",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:59:20.167124-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "&#39;NVIDIA Ignored Warning Signs As Chinese Chip Smuggling Fears Rose; The Silicon Valley A.I. Chip Maker Favored Business As Usual Over U.S. Policies Designed To Limit China, According To An Examination By The New York Times&#39;- NY Times",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:59:20.727471-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Salesforce Q3 Preview: Can AI Growth, Anthropic Partnership Offset Investor Concerns?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:59:20.936285-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "Supermicro Announces All-Flash Storage Server Co-Designed With VAST Data, With 2.95PB Raw Capacity For AI Workloads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T13:59:22.341441-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Khosla Ventures Sets Sights on $6.2B as AI Investing Heats Up",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T13:59:28.268104-05:00",
+    "symbols": [
+      "ABTC"
+    ],
+    "headline": "Hut 8 Stock Soars After $7.2 Billion AI Lease Announcement",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T13:59:30.108546-05:00",
+    "symbols": [
+      "HUT"
+    ],
+    "headline": "Hut 8 Stock Soars After $7.2 Billion AI Lease Announcement",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-01T09:37:56.205689-05:00",
-    "symbols": [
-      "WT"
-    ],
-    "headline": "WisdomTree Announces Fee Amendments for Certain ETP Securities",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:56.333367-05:00",
-    "symbols": [
-      "SPGI"
-    ],
-    "headline": "S&P Global Launches Platts US GPU Compute Price Assessments",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:37:56.337922-05:00",
-    "symbols": [
-      "SPGI"
-    ],
-    "headline": "Truist Initiates Coverage of S&P Global with Buy Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:37:56.342201-05:00",
-    "symbols": [
-      "SPGI"
-    ],
-    "headline": "S&P Dow Jones Indices and MSCI Announce Revisions to GICS Structure for 2028",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:37:56.346489-05:00",
-    "symbols": [
-      "SPGI"
-    ],
-    "headline": "S&P Global Ratings Revises Hungary's Sovereign Credit Outlook to Stable",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T09:37:56.463362-05:00",
-    "symbols": [
-      "F"
-    ],
-    "headline": "Ford Says Component &amp; Parts Manufacturing At Cologne Niehl To Continue Beyond June 2028; Plans 5 New Passenger Models In Europe By 2029",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:56.467778-05:00",
-    "symbols": [
-      "F"
-    ],
-    "headline": "Ford To End Vehicle Production At Cologne Niehl Plant In June 2028; About 2,300 Positions Affected",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:56.558403-05:00",
-    "symbols": [
-      "WSM"
-    ],
-    "headline": "Stifel Adjusts Price Target on Williams-Sonoma to $255 From $260",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T09:37:56.653610-05:00",
-    "symbols": [
-      "OPFI"
-    ],
-    "headline": "OppFi to Participate in the 2026 Jefferies Specialty Finance Crossover Conference",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-01T09:37:56.751582-05:00",
     "symbols": [
       "MTN"
@@ -4998,5 +4908,95 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T11:57:33.553472-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Why Nebius Group Stock Is Surging Today After a Steep November Selloff",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T11:57:34.290840-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Why Nebius Group Stock Is Surging Today After a Steep November Selloff",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T11:57:34.546793-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Why Nebius Group Stock Is Surging Today After a Steep November Selloff",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T11:57:34.550082-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "President Trump Says We Have To Let Jensen Huang Get Back To Business After Interviews With Lawmakers",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T11:57:35.261648-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Why Nebius Group Stock Is Surging Today After a Steep November Selloff",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T11:57:41.425908-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Anthropic Stock Is Trending Today: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-01T11:57:41.633997-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Anthropic Stock Is Trending Today: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-01T11:57:44.090633-05:00",
+    "symbols": [
+      "ABNB"
+    ],
+    "headline": "Truist Securities Maintains Hold on Airbnb, Raises Price Target to $164",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-01T11:57:49.946671-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Why Nebius Group Stock Is Surging Today After a Steep November Selloff",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

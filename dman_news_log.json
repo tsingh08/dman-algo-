@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-02T09:32:38.066586-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Baylor College of Medicine Adopts Oracle Health Data Intelligence",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T09:32:38.270891-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "Applied Materials Recognized in IFI 2026 S&P 100 Patent Ranking",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:32:38.278061-05:00",
-    "symbols": [
-      "VRTX"
-    ],
-    "headline": "BofA Securities Adjusts Price Target on Vertex Pharmaceuticals to $679 From $667",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T09:32:38.282840-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Tradr Launches New Leveraged ETF Tracking SanDisk",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T09:32:54.283260-05:00",
-    "symbols": [
-      "LUNR"
-    ],
-    "headline": "Intuitive Machines Announces Executive Leadership Change",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-02T09:32:54.288101-05:00",
     "symbols": [
       "OKLO"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:50:59.316642-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "The Information Reported ByteDance, Other Chinese AI Companies Discover They Can Train AI Models By Connecting Large Numbers Of Nvidia RTX PRO 5500 Desktop Chips Together",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:51:00.907917-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Netflix Stock Remains Near 52-Week Low as Shares Struggle to Recover",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:51:13.845585-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "The Information Reported ByteDance, Other Chinese AI Companies Discover They Can Train AI Models By Connecting Large Numbers Of Nvidia RTX PRO 5500 Desktop Chips Together",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T11:51:20.452324-05:00",
+    "symbols": [
+      "BSIN"
+    ],
+    "headline": "What&#39;s Going On With Big Sky Industrial Stock Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T11:51:20.679756-05:00",
+    "symbols": [
+      "GTLB"
+    ],
+    "headline": "Truist Securities Reiterates Hold on GitLab, Raises Price Target to $60",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

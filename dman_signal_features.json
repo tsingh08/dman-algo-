@@ -54094,8 +54094,8 @@
 "Gap Size": 0,
 "News Catalyst": -10
 },
-"seen": 14,
-"last_ts": "2026-12-02T11:39:49.286408-05:00",
+"seen": 15,
+"last_ts": "2026-12-02T11:51:35.198480-05:00",
 "entry_min": 25.35,
 "entry_max": 26.75
 },
@@ -54110,12 +54110,12 @@
 "score": 100,
 "final_score": 100.0,
 "ai_scored": false,
-"entry": 48.83,
-"stop": 46.38,
-"target1": 54.95,
-"rr": 2.5,
-"rsi": 71.1,
-"rvol": 3.7,
+"entry": 49.67,
+"stop": 47.02,
+"target1": 57.89,
+"rr": 3.1,
+"rsi": 72.9,
+"rvol": 2.99,
 "atr": 1.769364285714285,
 "beta": 0.637,
 "catalyst_tier": "C",
@@ -54152,14 +54152,14 @@
 "ATR Pctile": 0,
 "RegimeSetup": 3,
 "Float/Short": 0,
-"RVOL Tier": 6,
+"RVOL Tier": 3,
 "Gap Size": 5,
 "News Catalyst": 5
 },
-"seen": 8,
-"last_ts": "2026-12-02T11:25:09.524398-05:00",
+"seen": 10,
+"last_ts": "2026-12-02T11:51:34.640752-05:00",
 "entry_min": 48.83,
-"entry_max": 48.83
+"entry_max": 49.67
 },
 {
 "ts": "2026-12-02T11:39:47.469464-05:00",
@@ -54218,8 +54218,8 @@
 "Gap Size": 0,
 "News Catalyst": 5
 },
-"seen": 2,
-"last_ts": "2026-12-02T11:39:47.525367-05:00",
+"seen": 4,
+"last_ts": "2026-12-02T11:51:33.165627-05:00",
 "entry_min": 15.66,
 "entry_max": 15.66
 }

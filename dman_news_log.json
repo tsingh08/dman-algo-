@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-02T09:38:14.405987-05:00",
-    "symbols": [
-      "SEI"
-    ],
-    "headline": "Sintana Energy Notes Commencement of Drilling at Nabba-1X Exploration Well in Namibia",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:38:14.603069-05:00",
-    "symbols": [
-      "UHS"
-    ],
-    "headline": "Oscar Health Stock Slips After CMS Warns Insurers on 2027 Ratings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-02T09:38:14.834707-05:00",
-    "symbols": [
-      "ARQT"
-    ],
-    "headline": "Arcutis Biotherapeutics Insider Sells Shares",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:38:15.250048-05:00",
-    "symbols": [
-      "BOX"
-    ],
-    "headline": "B of A Securities Maintains Buy on Box, Raises Price Target to $60",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:38:15.253170-05:00",
-    "symbols": [
-      "BOX"
-    ],
-    "headline": "Box Raises FY2027 GAAP EPS Guidance from $0.38 to $0.42 vs $0.43 Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-02T09:38:15.255944-05:00",
     "symbols": [
       "BOX"
@@ -4995,6 +4945,56 @@
       "BOX"
     ],
     "headline": "Raymond James Maintains Outperform on Box, Raises Price Target to $55",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T13:51:02.317891-05:00",
+    "symbols": [
+      "VSTS"
+    ],
+    "headline": "Vestis Analysts Boost Their Forecasts Following Q4 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T13:51:02.323855-05:00",
+    "symbols": [
+      "VSTS"
+    ],
+    "headline": "Goldman Sachs Maintains Sell on Vestis, Raises Price Target to $10.4",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T13:51:02.328625-05:00",
+    "symbols": [
+      "VSTS"
+    ],
+    "headline": "Stifel Maintains Hold on Vestis, Raises Price Target to $16",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T13:51:02.333339-05:00",
+    "symbols": [
+      "VSTS"
+    ],
+    "headline": "JP Morgan Maintains Underweight on Vestis, Raises Price Target to $15",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T13:51:02.337960-05:00",
+    "symbols": [
+      "VSTS"
+    ],
+    "headline": "This MSA Safety Analyst Turns Bullish; Here Are Top 5 Upgrades For Wednesday",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

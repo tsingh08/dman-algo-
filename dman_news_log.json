@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-02T11:13:41.212686-05:00",
-    "symbols": [
-      "GME"
-    ],
-    "headline": "GameSquare Reports Q4 Liquidations Of ~97% Of Its ETH Holdings As Of September 30 For $19.3M In Proceeds At An Average Price Of $2,050/ETH",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-02T11:13:41.427350-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "ExxonMobil 2027 Ambitions Hinge on the &#39;Open&#39; Strait of Hormuz",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T11:13:41.433405-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "ExxonMobil Provides 2027 Guidance And Reaffirms 2030 Plans; Says On Track To Deliver 2030 Plans, Including An Industry-leading $25B In Earnings Growth And $35 Billion In Cash Flow Growth Versus 2024; Cash CAPEX In 2027 Projected At $28B-$30B;  Plans Share Repurchases Of $20B In 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T11:13:42.925628-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Bitcoin, Ethereum, XRP Tick Up, Dogecoin Slides: Analyst Says BTC&#39;s Bearish Retesting &#39;Cannot Go on Forever&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T11:13:43.358757-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "Motional Robotaxis Now Fully Driverless On Uber In Las Vegas",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T11:13:43.366422-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "Hyundai Motor Group\u2019s Motional And Uber Technologies Announce Launch Of Fully Driverless Commercial Robotaxi Service On Uber Network",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T11:13:43.701266-05:00",
-    "symbols": [
-      "VST"
-    ],
-    "headline": "Vistra, Diamondback Energy And Helix Digital Infrastructure Form JV To To Support A Data Center Campus In Texas",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T11:13:44.097987-05:00",
-    "symbols": [
-      "MDB"
-    ],
-    "headline": "RBC Capital Maintains Outperform on MongoDB, Lowers Price Target to $390",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-02T11:13:44.102734-05:00",
     "symbols": [
       "MDB"
@@ -4995,6 +4915,86 @@
       "SMMT"
     ],
     "headline": "Wolfe Research Upgrades Summit Therapeutics to Outperform, Announces $37 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T16:01:18.616395-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Eli Lilly To Present New Hematology Portfolio Data At 68th ASH Annual Meeting Dec. 12-15 In New Orleans",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T16:01:18.622140-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Wells Fargo Downgrades Gilead Sciences to Equal-Weight, Maintains Price Target to $190",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T16:01:18.628040-05:00",
+    "symbols": [
+      "VRTX"
+    ],
+    "headline": "B of A Securities Maintains Buy on Vertex Pharmaceuticals, Raises Price Target to $679",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T16:01:18.633899-05:00",
+    "symbols": [
+      "CELH"
+    ],
+    "headline": "Celsius Holdings Increases Share Repurchase Authorization By $300M To $358.8M",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T16:01:18.638381-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "GameSquare Reports Q4 Liquidations Of ~97% Of Its ETH Holdings As Of September 30 For $19.3M In Proceeds At An Average Price Of $2,050/ETH",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-02T16:01:18.648577-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Motional Robotaxis Now Fully Driverless On Uber In Las Vegas",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T16:01:18.653298-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Hyundai Motor Group\u2019s Motional And Uber Technologies Announce Launch Of Fully Driverless Commercial Robotaxi Service On Uber Network",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T16:01:18.657725-05:00",
+    "symbols": [
+      "VST"
+    ],
+    "headline": "Vistra, Diamondback Energy And Helix Digital Infrastructure Form JV To To Support A Data Center Campus In Texas",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

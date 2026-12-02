@@ -2848,5 +2848,85 @@
 "extension_pct": 13.3,
 "fresh_base": false,
 "weak_band": true
+},
+{
+"ticker": "PRAX",
+"date": "2026-12-02",
+"close": 401.71,
+"base_days": 77,
+"above_low_pct": 124.3,
+"extension_pct": 25.1,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "IRWD",
+"date": "2026-12-02",
+"close": 6.15,
+"base_days": 298,
+"above_low_pct": 102.3,
+"extension_pct": 29.5,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "REPL",
+"date": "2026-12-02",
+"close": 25.59,
+"base_days": 0,
+"above_low_pct": 1405.0,
+"extension_pct": 18.9,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "AMPL",
+"date": "2026-12-02",
+"close": 19.59,
+"base_days": 0,
+"above_low_pct": 249.2,
+"extension_pct": 14.2,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "SG",
+"date": "2026-12-02",
+"close": 14.39,
+"base_days": 15,
+"above_low_pct": 206.2,
+"extension_pct": 17.1,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "SN",
+"date": "2026-12-02",
+"close": 256.05,
+"base_days": 0,
+"above_low_pct": 162.3,
+"extension_pct": 13.7,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "ROIV",
+"date": "2026-12-02",
+"close": 46.67,
+"base_days": 0,
+"above_low_pct": 132.2,
+"extension_pct": 16.1,
+"fresh_base": false,
+"weak_band": true
+},
+{
+"ticker": "BOX",
+"date": "2026-12-02",
+"close": 49.54,
+"base_days": 2,
+"above_low_pct": 131.8,
+"extension_pct": 12.7,
+"fresh_base": false,
+"weak_band": true
 }
 ]

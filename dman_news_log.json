@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-02T11:13:44.322677-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "Warren Buffett&#39;s Advice to Airbnb CEO During a 1-Hour Lunch That Turned Into a 4-Hour Lesson: &#39;It Is the Brand&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T11:13:44.328047-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "Illumina, Airbnb, Toast and an Energy Stock on CNBC\u2019s \u2018Final Trades\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T11:13:44.541818-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "Nvidia Faces Potential China Chip Spending Pullback as Tencent, Alibaba and ByteDance Reconsider Billions in Orders: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-02T11:13:44.547432-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "&#39;Tencent, Alibaba, And ByteDance Shift Nvidia Budgets To Domestic Chips After US Curbs, Sources Say&#39; - Reuters Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-02T11:13:45.348769-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "Ross Gerber Hails SpaceX&#39;s Bloom Energy Deal For the $24 Billion Starbase Data Center, Power Plant: &#39;Critical to the AI Buildout&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T11:13:45.353430-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "Ross Gerber Calls Bloom Energy \u2018Critical\u2019 as Elon Musk Targets 10 GW for SpaceX\u2019s AI Ambitions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T11:13:46.049089-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "GE Aerospace Renews, Expands TrueChoice Agreement With ITP Aero, Adding T700 Engines To CT7 Engines For MRO Services",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T11:13:46.056639-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "If You Invested $1000 In GE Aerospace Stock 5 Years Ago, You Would Have This Much Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-02T11:13:46.664009-05:00",
     "symbols": [
       "GS"
@@ -4998,5 +4918,85 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T16:32:37.810904-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Executive Appointed to ONUG Board",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T16:32:37.816063-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Jensen Huang Makes Surprise Appearance at NVIDIA GTC Conference",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T16:32:38.092802-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Oppenheimer Projects Upside for Broadcom Ahead of Earnings",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T16:32:38.097987-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Mizuho Lowers Broadcom Price Target to $475",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T16:32:38.321100-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Costco Wholesale Corporation Reports November 2026 Sales Results",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T16:32:38.557369-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Salesforce Reports Fiscal Q3 2027 Financial Results",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T16:32:38.844971-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "UK Regulator Orders Visa and Mastercard to Submit Audited Financial Statements",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T16:33:37.824766-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Snowflake Reports Q3 Fiscal 2027 Financial Results and Appoints New CFO",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

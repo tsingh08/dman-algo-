@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-01T16:05:04.440506-05:00",
-    "symbols": [
-      "BULL"
-    ],
-    "headline": "Webull Stock Rises Tuesday: What&#39;s Happening?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T16:05:04.446858-05:00",
-    "symbols": [
-      "CLOV"
-    ],
-    "headline": "Reported November 30, &#39;CMS warns Medicare Advantage plans on star ratings suits&#39; - Modern Healthcare",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T16:05:04.464335-05:00",
-    "symbols": [
-      "TPST"
-    ],
-    "headline": "Promising Early Response Rates Boost Outlook For Tempest Therapeutics Myeloma Therapy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T16:05:04.487600-05:00",
-    "symbols": [
-      "BE"
-    ],
-    "headline": "Elon Musk Just Helped Nancy Pelosi Make 2.87x Her Congressional Salary With One SpaceX Announcement",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T16:05:04.496998-05:00",
-    "symbols": [
-      "PURR"
-    ],
-    "headline": "Watching Hyperliquid Strategies; Hearing Zacks Under $10 Newsletter Mentions Stock As A Buy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T16:05:04.499694-05:00",
-    "symbols": [
-      "CTRN"
-    ],
-    "headline": "Citi Trends Trims Sales Outlook, Plans to Resume Stock Buybacks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T16:05:04.504209-05:00",
-    "symbols": [
-      "CTRN"
-    ],
-    "headline": "Citi Trends Says Taking Steps To Eliminate $100M Shelf Registration Statement; Intends to Resume Opportunistic Repurchases Under Existing $40M Share Buyback Authorization",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T16:05:04.508683-05:00",
-    "symbols": [
-      "CTRN"
-    ],
-    "headline": "Citi Trends Q3 Adj. EPS $(0.52) Misses $(0.34) Estimate, Sales $212.647M Miss $215.764M Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-01T16:05:04.514611-05:00",
     "symbols": [
       "CTRN"
@@ -4998,5 +4918,85 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T10:21:18.502046-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Snowflake Earnings on Deck: Stock Has Rallied After 5 of Last 6 Reports, but Gains Were Short-Lived",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T10:21:21.673578-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "AbbVie Analyst Weighs Depression Therapy Data Against Future Vraylar Cliff",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T10:21:25.371024-05:00",
+    "symbols": [
+      "MDB"
+    ],
+    "headline": "Barclays Maintains Overweight on MongoDB, Raises Price Target to $445",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T10:21:27.422488-05:00",
+    "symbols": [
+      "ETN"
+    ],
+    "headline": "Here\u2019s How Much You Would Have Made Owning Eaton Corp Stock In The Last 15 Years",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T10:21:28.068973-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Mastercard Approves 15% Dividend Hike, Authorizes Billions in Buyback",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T10:21:28.288431-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Approves 15% Dividend Hike, Authorizes Billions in Buyback",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T10:21:29.776667-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Barclays Maintains Equal-Weight on Adobe, Lowers Price Target to $255",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T10:21:36.881073-05:00",
+    "symbols": [
+      "GTLB"
+    ],
+    "headline": "Barclays Maintains Underweight on GitLab, Raises Price Target to $58",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

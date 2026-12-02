@@ -1,175 +1,5 @@
 [
   {
-    "ts": "2026-12-01T14:03:36.162809-05:00",
-    "symbols": [
-      "OKLO"
-    ],
-    "headline": "BofA Securities Adjusts Oklo Price Target to $40 From $80",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T14:12:51.900246-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "QUICK SPARK: Bloom Energy Stock Gets SpaceX Lift \u2014 Up 39% in Two Days",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T14:12:52.599091-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Reported Earlier:&#39;NVIDIA Ignored Warning Signs As Chinese Chip Smuggling Fears Rose; The Silicon Valley A.I. Chip Maker Favored Business As Usual Over U.S. Policies Designed To Limit China, According To An Examination By The New York Times&#39;- NY Times",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T14:12:54.697327-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Japanese Singer Ado to Host Virtual Concert on Roblox",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T14:12:55.022496-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "Bitcoin Bears, AppLovin Bulls: These ETFs Delivered 100%+ Gains in November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T14:12:55.101181-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike, AWS Expand Strategic Partnership With Multi-Billion-Dollar Commitment To Accelerate AI-Powered Cybersecurity",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T14:12:55.104936-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike Surpasses $5B In Cumulative AWS Marketplace Sales As Enterprises Adopt Falcon Platform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T14:12:55.255097-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Anthropic, Bloom Energy, Alphabet, Summit Therapeutics and Palo Alto Networks: Why These 5 Stocks Are on Investors&#39; Radars Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T14:12:55.388821-05:00",
-    "symbols": [
-      "DDOG"
-    ],
-    "headline": "Nebius Taps CDW, TD Synnex to Expand Distribution of Its Nvidia-Powered AI Cloud Infrastructure to More Businesses",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T14:12:55.461151-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Bitcoin Bears, AppLovin Bulls: These ETFs Delivered 100%+ Gains in November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T14:12:55.464281-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Coinbase CEO Says Bitcoin Can Hit $400,000 by 2030",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T14:12:55.531455-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Bitcoin Bears, AppLovin Bulls: These ETFs Delivered 100%+ Gains in November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T14:12:55.534833-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Strategy Stock Bounces as Bitcoin Shakes Off Worst Month Since 2022",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T14:12:55.539428-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Why Pyxis Tankers Shares Are Trading Higher By 9%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T14:12:55.542364-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid &#39;Extremely Bearish&#39; Institutional Sentiment: Analyst Flags Clear &#39;Weakness&#39; in BTC",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T14:12:56.841871-05:00",
-    "symbols": [
-      "VST"
-    ],
-    "headline": "Enphase Energy Partners With Vistra To Expand Whole-Home Battery System Accessibility For Texas Homeowners",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T14:12:56.975043-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "CBTS and Fortinet Launch Fully Managed Secure Networking Service",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-01T14:12:56.978780-05:00",
     "symbols": [
       "FTNT"
@@ -4998,5 +4828,175 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T09:32:37.553601-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "IFI CLAIMS Patent Services Reports Decline in Broadcom Patent Holdings",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T09:32:37.776879-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "unlabel LAB Launches R Essence in Costco Stores",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T09:32:37.783472-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "AU10TIX Expands Microsoft Entra Integration",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:32:37.789285-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Uber Launches Fully Driverless Robotaxi Service in Las Vegas with Motional",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T09:32:37.793664-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Cayton Children's Museum Honors Netflix Executive at Playmakers Gala",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:32:37.800948-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Skyvia Approved as Snowflake Ready Technology Validation Partner",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T09:32:37.817820-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Check Point Software Integrates Security Solutions with Amazon Bedrock AgentCore",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T09:32:37.828989-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Genesis Molecular AI Expands Strategic Collaboration with Gilead Sciences",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T09:32:38.051355-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Fortinet Announces Collaboration with Crime Stoppers International",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T09:32:38.057084-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Palo Alto Networks Reports Strong Fiscal Q1 2026 Results",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:32:38.061879-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "OneLine Health Achieves Oracle Validated Expertise for EHR Integration",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:32:38.066586-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Baylor College of Medicine Adopts Oracle Health Data Intelligence",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:32:38.270891-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "Applied Materials Recognized in IFI 2026 S&P 100 Patent Ranking",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T09:32:38.278061-05:00",
+    "symbols": [
+      "VRTX"
+    ],
+    "headline": "BofA Securities Adjusts Price Target on Vertex Pharmaceuticals to $679 From $667",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:32:38.282840-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Tradr Launches New Leveraged ETF Tracking SanDisk",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:32:54.283260-05:00",
+    "symbols": [
+      "LUNR"
+    ],
+    "headline": "Intuitive Machines Announces Executive Leadership Change",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T09:32:54.288101-05:00",
+    "symbols": [
+      "OKLO"
+    ],
+    "headline": "BofA Securities Adjusts Oklo Price Target to $40 From $80",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

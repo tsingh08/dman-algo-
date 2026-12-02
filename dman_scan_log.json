@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-11-30T11:12:44.320485-05:00",
-    "regime": "BEAR",
-    "regime_score": 4,
-    "vix": 23.0,
-    "min_score": 85,
-    "universe": "daemon-curated+smallcap+movers",
-    "tickers_total": 321,
-    "signals": 0,
-    "signal_tickers": [],
-    "signal_scores": [],
-    "rejected_no_signal": 320,
-    "rejected_hard_gate": 1,
-    "rejected_low_score": 0,
-    "budget_hit": false,
-    "news_breadth_pct": 90.5,
-    "news_breadth_total": 208
-  },
-  {
-    "ts": "2026-11-30T11:17:35.738392-05:00",
-    "regime": "BEAR",
-    "regime_score": 4,
-    "vix": 23.4,
-    "min_score": 85,
-    "universe": "all",
-    "tickers_total": 129,
-    "signals": 1,
-    "signal_tickers": [
-      "MNDR"
-    ],
-    "signal_scores": [
-      100
-    ],
-    "rejected_no_signal": 126,
-    "rejected_hard_gate": 3,
-    "rejected_low_score": 0,
-    "budget_hit": false,
-    "news_breadth_pct": 90.5,
-    "news_breadth_total": 208
-  },
-  {
     "ts": "2026-11-30T11:23:07.640009-05:00",
     "regime": "BEAR",
     "regime_score": 4,
@@ -2492,5 +2452,41 @@
     "budget_hit": false,
     "news_breadth_pct": 91.7,
     "news_breadth_total": 279
+  },
+  {
+    "ts": "2026-12-02T14:02:18.054833-05:00",
+    "regime": "CHOP",
+    "regime_score": 13,
+    "vix": 18.6,
+    "min_score": 85,
+    "universe": "daemon-curated+smallcap+movers",
+    "tickers_total": 331,
+    "signals": 0,
+    "signal_tickers": [],
+    "signal_scores": [],
+    "rejected_no_signal": 328,
+    "rejected_hard_gate": 3,
+    "rejected_low_score": 0,
+    "budget_hit": false,
+    "news_breadth_pct": 91.7,
+    "news_breadth_total": 279
+  },
+  {
+    "ts": "2026-12-02T14:03:01.423684-05:00",
+    "regime": "CHOP",
+    "regime_score": 13,
+    "vix": 18.7,
+    "min_score": 85,
+    "universe": "daemon-curated+smallcap+movers",
+    "tickers_total": 331,
+    "signals": 0,
+    "signal_tickers": [],
+    "signal_scores": [],
+    "rejected_no_signal": 328,
+    "rejected_hard_gate": 3,
+    "rejected_low_score": 0,
+    "budget_hit": false,
+    "news_breadth_pct": 92.2,
+    "news_breadth_total": 296
   }
 ]

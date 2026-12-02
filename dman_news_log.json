@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-02T11:02:23.266583-05:00",
-    "symbols": [
-      "INN"
-    ],
-    "headline": "Summit Hotel Properties Prices 24M-Share Offering At $6.55/Share, Gross Proceeds Of $157.2M; Grants 30-Day 3.6M-Share Greenshoe Option",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T11:02:23.269570-05:00",
-    "symbols": [
-      "INN"
-    ],
-    "headline": "Summit Hotel Properties Enters Non-Binding Letter Of Intent To Buy 126-Room Hotel For $52M; Co. Evaluating Hotel Acquisition Opportunities With Aggregate Purchase Price Over $500M",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T11:02:23.272528-05:00",
-    "symbols": [
-      "INN"
-    ],
-    "headline": "Summit Hotel Properties Announces 24M-Share Public Offering; Underwriters Granted 3.6M-Share Option",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-02T11:02:23.702490-05:00",
     "symbols": [
       "NP"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:51:00.079588-05:00",
+    "symbols": [
+      "ASAN"
+    ],
+    "headline": "Citigroup Maintains Buy on Asana, Raises Price Target to $13",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:51:02.377403-05:00",
+    "symbols": [
+      "BOX"
+    ],
+    "headline": "Citigroup Maintains Buy on Box, Raises Price Target to $57",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:51:03.713060-05:00",
+    "symbols": [
+      "FATN"
+    ],
+    "headline": "Why Is FatPipe Stock Surging Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

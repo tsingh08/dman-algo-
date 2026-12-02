@@ -1,285 +1,5 @@
 [
   {
-    "ts": "2026-12-02T10:43:41.778672-05:00",
-    "symbols": [
-      "OOMA"
-    ],
-    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T10:43:42.400135-05:00",
-    "symbols": [
-      "FAC"
-    ],
-    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T10:43:43.461055-05:00",
-    "symbols": [
-      "LFTO"
-    ],
-    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T10:43:44.328255-05:00",
-    "symbols": [
-      "DCI"
-    ],
-    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T10:54:25.882227-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "What&#39;s Going On With Meta Platforms Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T10:54:26.382883-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Leopold Aschenbrenner Predicts AI Could Destroy Nvidia and ASML. Joseph Carlson Says He&#39;s Overlooking One Crucial Thing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T10:54:26.616452-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Leopold Aschenbrenner Predicts AI Could Destroy Nvidia and ASML. Joseph Carlson Says He&#39;s Overlooking One Crucial Thing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T10:54:26.861700-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "What&#39;s Going On With Meta Platforms Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T10:54:27.130788-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "What&#39;s Going On With Meta Platforms Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T10:54:30.466804-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Marvell Stock Dips After Mixed Q3 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T10:54:33.412739-05:00",
-    "symbols": [
-      "DDOG"
-    ],
-    "headline": "Datadog Named a Leader in 2026 Gartner Magic Quadrant for Cloud and AI Financial Management Tools",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T10:54:33.626710-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Coinbase Addresses Anthropic Quantum Research and Announces Advisory Board",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T10:54:35.894869-05:00",
-    "symbols": [
-      "BBAI"
-    ],
-    "headline": "BigBear.ai Included in Legal Challenge Against SEC Regarding Regulation SHO Locate Requirement",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T10:54:40.050554-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "What&#39;s Going On With Meta Platforms Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T10:54:42.038218-05:00",
-    "symbols": [
-      "GTM"
-    ],
-    "headline": "ZoomInfo Unveils GTM One AI Workspace",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T10:54:43.234976-05:00",
-    "symbols": [
-      "LXEO"
-    ],
-    "headline": "Ashley Kaplowitz Departs Lexeo Therapeutics",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T10:54:44.062544-05:00",
-    "symbols": [
-      "PLUG"
-    ],
-    "headline": "Andy Marsh Named Board Chair of Fuel Cell & Hydrogen Energy Association for 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T10:54:45.504048-05:00",
-    "symbols": [
-      "XNDU"
-    ],
-    "headline": "Xanadu Concludes QHack 2026 Quantum Coding Championship",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T10:54:48.038127-05:00",
-    "symbols": [
-      "KSCP"
-    ],
-    "headline": "Knightscope Cuts Quarterly Operating Cash Costs By $6M, Targets Cash Burn Below $5M; Expects Fourth Consecutive Quarter of Triple-Digit Revenue Growth",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T11:02:07.148509-05:00",
-    "symbols": [
-      "APLD"
-    ],
-    "headline": "Applied Digital Director Douglas S. Miller Purchases $275,800 in Company Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T11:02:07.933551-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T11:02:08.453256-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T11:02:10.712497-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T11:02:12.762422-05:00",
-    "symbols": [
-      "AFRM"
-    ],
-    "headline": "Affirm Implements Amazon Connect Customer for Predictive Insights",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T11:02:13.405842-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T11:02:16.001529-05:00",
-    "symbols": [
-      "MARA"
-    ],
-    "headline": "MARA Holdings, Inc. Completes Acquisition of Long Ridge Energy and Financing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T11:02:18.344711-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Boeing Short Interest Falls From October Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T11:02:18.561970-05:00",
-    "symbols": [
-      "RTX"
-    ],
-    "headline": "Boeing Short Interest Falls From October Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-02T11:02:18.773151-05:00",
     "symbols": [
       "GE"
@@ -4995,6 +4715,286 @@
       "LFTO"
     ],
     "headline": "Reported Earlier, Liftoff Prices Secondary Offering Of 7M Common Shares At $23.50 Per Share By Blackstone-Affiliated Selling Stockholder, Concurrent $20M Share Repurchase",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.768953-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Rand Paul Releases Biden-Era Emails, Says Officials Targeted Elon Musk Over \u2018Free-Speech\u2019 Stance During Twitter Takeover",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.779955-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "If You Invested $100 In Apple Stock 10 Years Ago, You Would Have This Much Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.787263-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Microsoft Short Interest Rises As Bears Remain Below August Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.793094-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "OpenAI Announces Dots Persoanl Assistants Are Now Available Globally On Plus, Pro, Business Standard, And Business Premium Plans",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.815937-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Rand Paul Releases Biden-Era Emails, Says Officials Targeted Elon Musk Over \u2018Free-Speech\u2019 Stance During Twitter Takeover",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.827606-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Snowflake Earnings on Deck: Stock Has Rallied After 5 of Last 6 Reports, but Gains Were Short-Lived",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.849141-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "AbbVie Analyst Weighs Depression Therapy Data Against Future Vraylar Cliff",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.858004-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "This Gilead Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.868024-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Microsoft Short Interest Rises As Bears Remain Below August Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.872500-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Microsoft Short Interest Rises As Bears Remain Below August Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.880502-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Microsoft Short Interest Rises As Bears Remain Below August Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.898868-05:00",
+    "symbols": [
+      "ETN"
+    ],
+    "headline": "Here\u2019s How Much You Would Have Made Owning Eaton Corp Stock In The Last 15 Years",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T14:33:45.903649-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Jamie Dimon Reveals What Most Investors Get Wrong About Warren Buffett",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.908776-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Mastercard Approves 15% Dividend Hike, Authorizes Billions in Buyback",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.913726-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Approves 15% Dividend Hike, Authorizes Billions in Buyback",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.928451-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Microsoft Short Interest Rises As Bears Remain Below August Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.933361-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Barclays Maintains Equal-Weight on Adobe, Lowers Price Target to $255",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:33:45.987731-05:00",
+    "symbols": [
+      "NWL"
+    ],
+    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T14:33:45.994470-05:00",
+    "symbols": [
+      "ZEO"
+    ],
+    "headline": "Zeo Energy Expects Access To Safe-Harbored Solar Equipment That Would Support Solar Energy System Installation Through 2030, With Potential Revenue Of $500M+",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T14:33:46.000429-05:00",
+    "symbols": [
+      "DCI"
+    ],
+    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:33:46.010615-05:00",
+    "symbols": [
+      "ASAN"
+    ],
+    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:33:46.015513-05:00",
+    "symbols": [
+      "ASAN"
+    ],
+    "headline": "UBS Maintains Neutral on Asana, Raises Price Target to $10.5",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:33:46.020844-05:00",
+    "symbols": [
+      "OOMA"
+    ],
+    "headline": "Lake Street Maintains Buy on Ooma, Raises Price Target to $27",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:33:46.026195-05:00",
+    "symbols": [
+      "OOMA"
+    ],
+    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:33:46.043896-05:00",
+    "symbols": [
+      "FAC"
+    ],
+    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T14:33:46.048639-05:00",
+    "symbols": [
+      "FOFO"
+    ],
+    "headline": "Hang Feng Technology Innovation Signs Non-Binding MOU To Acquire 30% Stake In XOX Technology For $6.43M, Valuing Company At $21.4M Post-Money",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T14:33:46.281196-05:00",
+    "symbols": [
+      "TDS"
+    ],
+    "headline": "Raymond James Upgrades Telephone and Data Sys to Strong Buy, Announces $45 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T14:33:46.295777-05:00",
+    "symbols": [
+      "LFTO"
+    ],
+    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"

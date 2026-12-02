@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-02T09:25:46.636554-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill\u2014 MRVL, OKTA, CRDO in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:25:46.641752-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "How to Earn $500 a Month From Salesforce Stock Ahead of Q3 Earnings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:25:46.645783-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill \u2014 MRVL, OKTA, CRDO in Focus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:25:46.649763-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Nasdaq Surges Over 300 Points Amid AI Strength: Investor Sentiment Improves, But Greed Index Remains In \u2018Fear\u2019 Zone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:25:46.653716-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Macy&#39;s, Salesforce And 3 Stocks To Watch Heading Into Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:25:46.871580-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Snowflake Likely To Report Higher Q3 Earnings; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:25:46.876531-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Stock Market: Will S&amp;P 500 Open Up or Down Today?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-02T09:25:47.071444-05:00",
     "symbols": [
       "PLTR"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-02T11:03:37.753972-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "United Health Foundation Announces $500,000 Contribution to Georgia Healthcare Workforce Initiatives",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:03:37.967242-05:00",
+    "symbols": [
+      "ANET"
+    ],
+    "headline": "Arista Networks Named a Newcomer in IFI CLAIMS 2026 S&P 100 Patent Ranking",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T11:03:37.973246-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Palantir Commits \u00a31.34 Million to Apprenticeship Levy Funding in England",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:03:37.978406-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna CEO St\u00e9phane Bancel Discusses Strategic Outlook and mRNA Innovation",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T11:03:37.983385-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "SpaceX-Tesla Joint Venture Delays Chipmaking Equipment Delivery",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:03:37.988012-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Amazon Unveils Trainium3SR AI Inference Chip",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T11:03:37.993302-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "HSBC India Launches Apple Pay for Mastercard Credit Cards",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

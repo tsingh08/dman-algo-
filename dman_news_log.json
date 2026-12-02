@@ -1,115 +1,5 @@
 [
   {
-    "ts": "2026-12-02T09:38:03.598195-05:00",
-    "symbols": [
-      "ACLS"
-    ],
-    "headline": "Axcelis Technologies to Showcase Ion Implant Solutions at SEMICON Japan 2026",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:38:03.794703-05:00",
-    "symbols": [
-      "MSGE"
-    ],
-    "headline": "MSG Entertainment Renews and Expands Marketing Partnership with Oura",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:38:04.009288-05:00",
-    "symbols": [
-      "USFD"
-    ],
-    "headline": "US Foods Warehouse Drivers in Tampa Vote to Join Teamsters",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:38:04.218854-05:00",
-    "symbols": [
-      "SHOO"
-    ],
-    "headline": "Needham Maintains Buy on Steven Madden, Lowers Price Target to $42",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T09:38:04.605993-05:00",
-    "symbols": [
-      "JCI"
-    ],
-    "headline": "$1000 Invested In Johnson Controls Intl 15 Years Ago Would Be Worth This Much Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:38:04.818707-05:00",
-    "symbols": [
-      "OBIO"
-    ],
-    "headline": "Orchestra BioMed Announces AVIM Therapy Presentation at CSI Focus D-HF 2026",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:38:05.053809-05:00",
-    "symbols": [
-      "BE"
-    ],
-    "headline": "Elon Musk Says SpaceX, Nvidia\u2019s New AI Supercomputer Will Outperform Vera Rubin: \u2018Performance Is Significantly Higher\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:38:05.056852-05:00",
-    "symbols": [
-      "BE"
-    ],
-    "headline": "Ross Gerber Hails SpaceX&#39;s Bloom Energy Deal For the $24 Billion Starbase Data Center, Power Plant: &#39;Critical to the AI Buildout&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:38:05.059750-05:00",
-    "symbols": [
-      "BE"
-    ],
-    "headline": "Ross Gerber Calls Bloom Energy \u2018Critical\u2019 as Elon Musk Targets 10 GW for SpaceX\u2019s AI Ambitions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:38:05.062493-05:00",
-    "symbols": [
-      "BE"
-    ],
-    "headline": "QUICK SPARK: Bloom Energy Stock Gets SpaceX Lift \u2014 Up 39% in Two Days",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:38:05.065196-05:00",
-    "symbols": [
-      "BE"
-    ],
-    "headline": "Jefferies Maintains Hold on Bloom Energy, Lowers Price Target to $227",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-02T09:38:05.271011-05:00",
     "symbols": [
       "PNTG"
@@ -4950,6 +4840,26 @@
     "sentiment": null
   },
   {
+    "ts": "2026-12-02T12:13:44.799293-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Gemini 4 Live Translate Is Rolling Out In Google Translate And Google Meet",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T12:13:44.802988-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Google Introducing Gemini 4 Live And Gemini 4 Live Translate",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
     "ts": "2026-12-02T12:13:44.826948-05:00",
     "symbols": [
       "RDHL"
@@ -4958,6 +4868,16 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T12:13:45.077227-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "&#39;Amazon Is Removing AI-Enabled Toys After Advocates\u2019 Criticism&#39; - Bloomberg Law",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   },
   {
     "ts": "2026-12-02T12:13:46.551096-05:00",
@@ -4980,6 +4900,16 @@
     "sentiment": null
   },
   {
+    "ts": "2026-12-02T12:13:48.146905-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Morgan Stanley Maintains Equal-Weight on Marvell Technology, Raises Price Target to $210",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
     "ts": "2026-12-02T12:13:48.823408-05:00",
     "symbols": [
       "STEM"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T12:13:52.780234-05:00",
+    "symbols": [
+      "MDB"
+    ],
+    "headline": "MongoDB Posts Q3 Beat And Raise; 3 Reasons Why Investors Were Disappointed",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T12:13:52.783892-05:00",
+    "symbols": [
+      "MDB"
+    ],
+    "headline": "Morgan Stanley Maintains Overweight on MongoDB, Lowers Price Target to $420",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T12:13:52.787372-05:00",
+    "symbols": [
+      "MDB"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Wednesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T12:13:59.968189-05:00",
+    "symbols": [
+      "GTLB"
+    ],
+    "headline": "Macquarie Maintains Neutral on GitLab, Raises Price Target to $60",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T12:14:00.868313-05:00",
+    "symbols": [
+      "SIGA"
+    ],
+    "headline": "12 Health Care Stocks Moving In Wednesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T12:14:02.052716-05:00",
+    "symbols": [
+      "AKAN"
+    ],
+    "headline": "12 Health Care Stocks Moving In Wednesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T12:14:02.639969-05:00",
+    "symbols": [
+      "PSIX"
+    ],
+    "headline": "Jiwen (James) Zhang Resigns from Power Solutions International Board",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

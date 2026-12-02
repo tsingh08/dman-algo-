@@ -10537,6 +10537,20 @@ def run_premarket_early_scan() -> None:
 
     news_map = _fetch_alpaca_news(scan_universe, hours_back=20)
 
+    # Pre-market price and reference close from Alpaca SIP snapshots, NOT
+    # yfinance's quote cache. Its last price is the last DAILY close (before
+    # the open: yesterday's regular close) and its previous close is the
+    # last EXTENDED-HOURS bar of the prior date (yesterday's after-hours
+    # print) -- so this loop measured MINUS yesterday's after-hours move and
+    # never saw a pre-market trade at all. 2026-12-01 04:48 ET it sent
+    # "FCUV +41.7% MOON SHOT" (closed 5.40, crashed to 3.81 after hours, ~3.7-4.2
+    # before the open, so really down ~30%) and "MEDS -23.5%" (really up ~40%).
+    # _premarket_gaps() is what the briefing has used since 2026-09-21 for the
+    # same reason. A name with no trade today is absent: it has no gap.
+    _pm_gaps = _premarket_gaps(scan_universe)
+    print(f"  Pre-market prices (Alpaca SIP): {len(_pm_gaps)}/{len(scan_universe)} "
+          f"name(s) traded today", flush=True)
+
     mover_blocks:    list[tuple[float, str]] = []   # (abs_gap, telegram_block)
     news_alerts:     list[str] = []
     pm_auto_entries: list[dict] = []               # moon-shot auto-submit candidates
@@ -10556,12 +10570,13 @@ def run_premarket_early_scan() -> None:
                   f"— sending what's found so far.", file=sys.stderr)
             break
         try:
-            info       = yf.Ticker(ticker).fast_info
-            pre_px     = float(info.last_price or 0)
-            prev_close = float(info.previous_close or 0)
-            if pre_px <= 0 or prev_close <= 0:
-                continue
-            gap_pct = (pre_px - prev_close) / prev_close * 100
+            _g = _pm_gaps.get(str(ticker).upper())
+            if _g:
+                pre_px, prev_close, gap_pct = _g
+            else:
+                # No pre-market print today: not a mover, but a catalyst
+                # headline still makes it a "no gap yet" watch below.
+                pre_px, prev_close, gap_pct = 0.0, 0.0, 0.0
 
             fl_m, si_pct, _, _ = _get_short_float_data(ticker)
             headlines = news_map.get(ticker, [])
@@ -10675,11 +10690,13 @@ def run_premarket_early_scan() -> None:
                 kw_str = ", ".join(set(kw for _, kw in bull_news[:2]))
                 hl_str = bull_news[0][0][:120]
                 edgar_note = f"\n   SEC: {edgar_summary}" if edgar_found else ""
+                _px_note = (f"Pre-mkt: ${pre_px:.4f}  ({gap_pct:+.1f}% — gap not triggered yet)"
+                            if pre_px > 0 else "Pre-mkt: no trade yet today")
                 news_alerts.append(
                     f"📰 <b>{ticker}</b>  [Catalyst Tier {tier}]  "
                     f"Float: {fl_m:.2f}M  SI: {si_pct:.0f}%\n"
                     f"   [{kw_str}] \"{hl_str}\"{edgar_note}\n"
-                    f"   Pre-mkt: ${pre_px:.4f}  ({gap_pct:+.1f}% — gap not triggered yet)"
+                    f"   {_px_note}"
                 )
 
         except Exception as _e:
@@ -10688,7 +10705,13 @@ def run_premarket_early_scan() -> None:
 
     mover_blocks.sort(key=lambda x: x[0], reverse=True)
 
-    lines = [f"⚡ <b>DMan 7 AM Pre-Market Scan</b>  {now_et.astimezone(MT).strftime('%a %b %d, %I:%M %p MT')}"]
+    lines = [f"⚡ <b>DMan Pre-Market Scan</b>  {now_et.astimezone(MT).strftime('%a %b %d, %I:%M %p MT')}"]
+
+    if not _pm_gaps and scan_universe:
+        # Every name absent means the price feed failed, not a quiet tape --
+        # "no movers" below would otherwise read as a clean pre-market.
+        lines.append("\n⚠️ Pre-market prices unavailable (Alpaca snapshots returned "
+                     "nothing) — movers were NOT checked.")
 
     if mover_blocks:
         lines.append(f"\n🚨 <b>PRE-MARKET MOVERS</b> ({len(mover_blocks)} play(s) ≥5%)\n")

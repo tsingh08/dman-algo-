@@ -17,6 +17,11 @@ on:
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  # Unbuffered stdout: with a pipe, Python block-buffers print(), so lines
+  # reached the log only when log() flushed -- every timestamp was the next
+  # flush, not the print. 2026-12-01 that showed 10-minute "holes" between
+  # "submitting" and the PDT line that were just the 600s scan interval.
+  PYTHONUNBUFFERED: "1"
 
 concurrency:
   group: dman-premarket
@@ -151,8 +156,11 @@ jobs:
                   subprocess.run(["git", "fetch", "-q", "origin", "main"], timeout=60)
                   _pm = subprocess.run(["git", "show", "FETCH_HEAD:dman_premarket_marker.json"],
                                        capture_output=True, text=True, timeout=30)
-                  _early_done = (_pm.returncode == 0
-                                 and json.loads(_pm.stdout).get("date") == str(now.date()))
+                  # A scanner run before 06:30 ET was only an early look (see
+                  # dman_scanner.yml): it does not stand in for this one.
+                  _pmk = json.loads(_pm.stdout) if _pm.returncode == 0 else {}
+                  _early_done = (_pmk.get("date") == str(now.date())
+                                 and (int(_pmk.get("hm", 9999)) >= 630 or cur_hhmm < 630))
               except Exception as _e:
                   print(f"Early-scan marker check failed ({_e}) — running it.")
               if _early_done:
@@ -166,7 +174,7 @@ jobs:
                                            timeout=max(_left_s, 60))
                       if _er.returncode == 0:
                           with open("dman_premarket_marker.json", "w") as _mf:
-                              json.dump({"date": str(now.date())}, _mf)
+                              json.dump({"date": str(now.date()), "hm": cur_hhmm}, _mf)
                   except subprocess.TimeoutExpired:
                       print("premarket-early hit its cap — moving on to the briefing.")
                   except Exception as _e:

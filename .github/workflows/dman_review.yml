@@ -785,6 +785,16 @@ jobs:
           # report is still in this run's log. Anything other than a clean
           # run that opens with STATUS: OK is sent -- including a reply that
           # forgot the status line, so a format slip cannot hide a problem.
+          # The status line may follow a short preamble: 2026-12-01 12:35 the
+          # model opened with "All state files check out. Compiling the
+          # check-in." and put STATUS: OK on line 3, so an OK report went to
+          # the phone. Look at the first 3 non-empty lines; drop the preamble.
+          _lines = body.splitlines()
+          _nonempty = [i for i, l in enumerate(_lines) if l.strip()][:3]
+          for _i in _nonempty:
+              if _lines[_i].strip().upper().startswith("STATUS:"):
+                  body = "\n".join(_lines[_i:]).strip()
+                  break
           if kind == "midday" and status == "0" and body.upper().startswith("STATUS: OK"):
               print("Intraday check-in: STATUS OK -- not sent to Telegram.\n")
               print(body)

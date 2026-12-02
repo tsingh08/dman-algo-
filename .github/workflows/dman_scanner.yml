@@ -83,6 +83,11 @@ concurrency:
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  # Unbuffered stdout: with a pipe, Python block-buffers print(), so lines
+  # reached the log only when log() flushed -- every timestamp was the next
+  # flush, not the print. 2026-12-01 that showed 10-minute "holes" between
+  # "submitting" and the PDT line that were just the 600s scan interval.
+  PYTHONUNBUFFERED: "1"
 
 jobs:
   scan:
@@ -261,13 +266,22 @@ jobs:
               # The extra slots exist because GitHub drops scheduled events;
               # the marker exists so that redundancy never costs a duplicate
               # scan or a second movers alert.
+              # A run before 06:30 ET is an EARLY LOOK and does not use up the
+              # day: it sees only the thin 4 AM tape and misses the 06:00-07:30
+              # BMO prints. 2026-12-01 the 4:41 slot landed (04:48 ET) for the
+              # first time in a month and its marker blocked every later slot,
+              # so "the 7 AM scan" was a 4:48 AM one and NIO's BMO print was
+              # never scanned. Markers without "hm" (older format) count as a
+              # full run.
               import json as _json
               _marker = "dman_premarket_marker.json"
               try:
                   with open(_marker) as _mf:
-                      if _json.load(_mf).get("date") == str(today):
-                          print(f"premarket-early already ran today ({today}) — skipping duplicate.")
-                          sys.exit(0)
+                      _pmk = _json.load(_mf)
+                  if _pmk.get("date") == str(today) and (
+                          int(_pmk.get("hm", 9999)) >= 630 or t < 630):
+                      print(f"premarket-early already ran today ({today}) — skipping duplicate.")
+                      sys.exit(0)
               except Exception:
                   pass
               result = subprocess.run(
@@ -277,7 +291,7 @@ jobs:
               if result.returncode == 0:
                   try:
                       with open(_marker, "w") as _mf:
-                          _json.dump({"date": str(today)}, _mf)
+                          _json.dump({"date": str(today), "hm": t}, _mf)
                   except Exception:
                       pass   # a missing marker only risks a duplicate, never a miss
               sys.exit(result.returncode)

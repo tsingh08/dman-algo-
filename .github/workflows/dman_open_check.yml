@@ -31,6 +31,11 @@ on:
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  # Unbuffered stdout: with a pipe, Python block-buffers print(), so lines
+  # reached the log only when log() flushed -- every timestamp was the next
+  # flush, not the print. 2026-12-01 that showed 10-minute "holes" between
+  # "submitting" and the PDT line that were just the 600s scan interval.
+  PYTHONUNBUFFERED: "1"
 
 concurrency:
   group: dman-open-check

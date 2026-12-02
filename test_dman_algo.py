@@ -19773,6 +19773,17 @@ class TestPremarketScansDoNotUseYfinance(unittest.TestCase):
         self.assertIn("_premarket_gaps(", block)
         self.assertNotIn("fast_info", block)
 
+    def test_the_early_scan_uses_alpaca_not_fast_info(self):
+        """2026-12-01 04:48 ET: fast_info's last_price (last DAILY close) vs
+        previous_close (prior date's last AFTER-HOURS bar) inverted the move --
+        FCUV, really ~-30% pre-market, went out as "+41.7% MOON SHOT"."""
+        src = inspect.getsource(a.run_premarket_early_scan)
+        self.assertIn("_premarket_gaps(scan_universe)", src)
+        self.assertNotIn("fast_info", src)
+        self.assertNotIn("previous_close", src)
+        # a dead feed must say so, not read as a clean pre-market
+        self.assertIn("if not _pm_gaps and scan_universe:", src)
+
     def test_the_market_wide_screen_is_session_aware(self):
         src = inspect.getsource(a.screen_market_wide)
         self.assertIn("_snapshot_gap(", src)

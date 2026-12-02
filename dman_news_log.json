@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-01T16:03:30.632563-05:00",
-    "symbols": [
-      "GLUE"
-    ],
-    "headline": "Wedbush Reiterates Outperform on Monte Rosa Therapeutics, Maintains $27 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T16:03:30.699002-05:00",
-    "symbols": [
-      "NTAP"
-    ],
-    "headline": "NetApp Raises FY2027 Adj EPS Guidance from $9.73-$10.03 to $11.10-$11.40 vs $10.03 Est; Raises FY2027 Sales Guidance from $7.975B-$8.225B to $8.925B-$9.175B vs $8.196B Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-01T16:03:30.702162-05:00",
     "symbols": [
       "NTAP"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T09:51:07.405363-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "OpenAI Announces Dots Persoanl Assistants Are Now Available Globally On Plus, Pro, Business Standard, And Business Premium Plans",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:51:19.037357-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Jamie Dimon Reveals What Most Investors Get Wrong About Warren Buffett",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

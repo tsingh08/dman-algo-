@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-01T14:23:21.235734-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla and SpaceX Are Already 22% of Cathie Wood&#39;s ARKK. A Merger Could Bring a 25% Rule Into Play",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T14:23:24.404825-05:00",
-    "symbols": [
-      "MDB"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings \u2014 NVDA, MRVL, RBRK in Spotlight (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T14:23:24.408353-05:00",
-    "symbols": [
-      "MDB"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings \u2014 NVDA, MRVL, RBRK in Spotlight",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T14:23:24.411128-05:00",
-    "symbols": [
-      "MDB"
-    ],
-    "headline": "MongoDB Likely To Report Higher Q3 Earnings; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T14:23:24.543138-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "Megaspeed Recorded Billions in Restricted Nvidia AI Chip Contracts, Including Alibaba-Linked Deal: Report (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-01T14:23:24.546264-05:00",
     "symbols": [
       "BABA"
@@ -4998,5 +4948,55 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:39:10.311236-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Rand Paul Releases Biden-Era Emails, Says Officials Targeted Elon Musk Over \u2018Free-Speech\u2019 Stance During Twitter Takeover",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:39:11.995035-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "How Meta Platforms Stacks Up Against Alphabet And Reddit, And The Rest Of The Interactive Media &amp; Services Sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:39:12.773568-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Rand Paul Releases Biden-Era Emails, Says Officials Targeted Elon Musk Over \u2018Free-Speech\u2019 Stance During Twitter Takeover",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:39:21.820127-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Jefferies Maintains Hold on JPMorgan Chase, Lowers Price Target to $360",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:39:30.474191-05:00",
+    "symbols": [
+      "GTLB"
+    ],
+    "headline": "Mizuho Maintains Neutral on GitLab, Raises Price Target to $63",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-02T09:38:12.965348-05:00",
-    "symbols": [
-      "AIR"
-    ],
-    "headline": "BofA Raises Airbus Price Target to 290 Euros",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T09:38:12.968354-05:00",
-    "symbols": [
-      "AIR"
-    ],
-    "headline": "Airbus Receives Helicopter Order from Ostnes Helicopters",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T09:38:12.971057-05:00",
-    "symbols": [
-      "AIR"
-    ],
-    "headline": "Airbus Receives Helicopter Order from Tahiti Nui Helicopters",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T09:38:12.973698-05:00",
-    "symbols": [
-      "AIR"
-    ],
-    "headline": "Airbus Signs Framework Agreement for Three H215 Helicopters with Slovakia",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T09:38:12.976319-05:00",
-    "symbols": [
-      "AIR"
-    ],
-    "headline": "Forsyth Barr Upgrades Air New Zealand to Neutral",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T09:38:13.176319-05:00",
-    "symbols": [
-      "HLF"
-    ],
-    "headline": "Top 3 Risk Off Stocks That May Crash In Q4",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:38:13.384390-05:00",
-    "symbols": [
-      "ACRS"
-    ],
-    "headline": "Aclaris Therapeutics to Participate in the Piper Sandler 38th Annual Healthcare Conference",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:38:13.580001-05:00",
-    "symbols": [
-      "AX"
-    ],
-    "headline": "Jefferies Maintains Buy on Axos Financial, Lowers Price Target to $110",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-02T09:38:13.779833-05:00",
     "symbols": [
       "IPGP"
@@ -4998,5 +4918,85 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T13:05:56.616453-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "&#39;Trump and Jensen Huang considering joint appearance following week of Congressional scrutiny&#39;- MS Now",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T13:06:02.215593-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "CNBC Halftime Report Final Trades: Celestica, Charles Schwab, Eli Lilly, Thermo Fisher Scientific",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T13:06:06.762949-05:00",
+    "symbols": [
+      "ACHR"
+    ],
+    "headline": "Why Is Joby Aviation Stock Falling Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T13:06:06.988672-05:00",
+    "symbols": [
+      "JOBY"
+    ],
+    "headline": "Why Is Joby Aviation Stock Falling Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-02T13:06:11.252246-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "&#39;Trump and Jensen Huang considering joint appearance following week of Congressional scrutiny&#39;- MS Now",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T13:06:20.261744-05:00",
+    "symbols": [
+      "SLE"
+    ],
+    "headline": "Metaplanet Completes Strategic Investment In Superplanet, Contributes 2,100 Bitcoin And $2.5M; Holds 92.2% Stake",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T13:06:20.266525-05:00",
+    "symbols": [
+      "SLE"
+    ],
+    "headline": "Super League Rebrands as Superplanet, Begins Nasdaq Trading Under SUPA Ticker on December 3",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T13:06:26.786036-05:00",
+    "symbols": [
+      "SANA"
+    ],
+    "headline": "Sana Biotechnology Releases Updated Corporate Presentation",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

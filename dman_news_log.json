@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-01T14:12:56.978780-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "Fortinet Collaborates with NVIDIA to Accelerate Cybersecurity Platform Performance",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T14:12:57.044997-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "Citizens Downgrades Zscaler to Market Perform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T14:12:58.720475-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "Jefferies Maintains Hold on JPMorgan Chase, Lowers Price Target to $360",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T14:13:02.880685-05:00",
-    "symbols": [
-      "BE"
-    ],
-    "headline": "QUICK SPARK: Bloom Energy Stock Gets SpaceX Lift \u2014 Up 39% in Two Days",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T14:13:02.883931-05:00",
-    "symbols": [
-      "BE"
-    ],
-    "headline": "Jefferies Maintains Hold on Bloom Energy, Lowers Price Target to $227",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T14:23:20.335394-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Tesla and SpaceX Are Already 22% of Cathie Wood&#39;s ARKK. A Merger Could Bring a 25% Rule Into Play",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-01T14:23:21.235734-05:00",
     "symbols": [
       "TSLA"
@@ -4996,6 +4936,66 @@
     ],
     "headline": "BofA Securities Adjusts Oklo Price Target to $40 From $80",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:33:37.588232-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Adobe Advertising Cloud Launches Creative Studio AI Modules",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:33:37.826934-05:00",
+    "symbols": [
+      "FDX"
+    ],
+    "headline": "Rothschild & Co Redburn Adjusts FedEx Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T09:33:37.833878-05:00",
+    "symbols": [
+      "MDB"
+    ],
+    "headline": "Analysts Adjust Price Targets for MongoDB Following Q3 Earnings",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T09:33:37.838725-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Raises $6.2 Billion for Global Equity Fund",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:33:38.041946-05:00",
+    "symbols": [
+      "ACHR"
+    ],
+    "headline": "Archer Aviation Closes Acquisition of Boeing's Wisk, Insitu and SkyGrid",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:33:38.047502-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Reports Decline in China-Made EV Sales for November",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
   }

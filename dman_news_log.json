@@ -1,135 +1,5 @@
 [
   {
-    "ts": "2026-12-02T11:02:18.773151-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "Boeing Short Interest Falls From October Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T11:02:20.101655-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T11:02:20.755253-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T11:02:21.519464-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T11:02:22.168091-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T11:02:22.171337-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "&#39;US House of Representatives Set to Vote on Chinese Car Ban Next Week&#39; - Congressional Aides",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T11:02:22.397440-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T11:02:22.614419-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T11:02:22.830083-05:00",
-    "symbols": [
-      "VGAS"
-    ],
-    "headline": "US Stocks Mixed; Macy\u2019s Shares Fall After Q3 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T11:02:22.833260-05:00",
-    "symbols": [
-      "VGAS"
-    ],
-    "headline": "Why GitLab Shares Are Trading Higher By Over 30%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T11:02:22.836242-05:00",
-    "symbols": [
-      "VGAS"
-    ],
-    "headline": "Verde Clean Fuels Board Declares Special Cash Dividend Of $0.54 Per Share Of Class A Common Stock; Company Continues To Evaluate Strategic Alternatives And Capital-Lite Opportunities To Deploy STG+ Technology",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T11:02:23.044027-05:00",
-    "symbols": [
-      "TWG"
-    ],
-    "headline": "US Stocks Mixed; Macy\u2019s Shares Fall After Q3 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T11:02:23.263376-05:00",
-    "symbols": [
-      "INN"
-    ],
-    "headline": "Marvell Posts Mixed Q3 Results, Joins Credo Technology, MongoDB And Other Big Stocks Moving Lower In Wednesday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-02T11:02:23.266583-05:00",
     "symbols": [
       "INN"
@@ -4995,6 +4865,136 @@
       "LFTO"
     ],
     "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:39:20.933791-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:39:23.373704-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:39:24.699969-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "'Exxon inspects large Venezuela oil project in which Russia has a stake, sources say'- Reuters Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:39:26.679170-05:00",
+    "symbols": [
+      "MDB"
+    ],
+    "headline": "Citigroup Maintains Buy on MongoDB, Lowers Price Target to $490",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:39:28.212522-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Boeing Short Interest Falls From October Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:39:28.439594-05:00",
+    "symbols": [
+      "RTX"
+    ],
+    "headline": "Boeing Short Interest Falls From October Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:39:28.741026-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "Boeing Short Interest Falls From October Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:39:30.177577-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:39:30.622283-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:39:31.445635-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:39:32.366472-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T14:39:32.589860-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T14:39:40.689373-05:00",
+    "symbols": [
+      "KSCP"
+    ],
+    "headline": "Knightscope Cuts Quarterly Operating Cash Costs By $6M, Targets Cash Burn Below $5M; Expects Fourth Consecutive Quarter of Triple-Digit Revenue Growth",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"

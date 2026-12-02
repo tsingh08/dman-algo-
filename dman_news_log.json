@@ -1,155 +1,5 @@
 [
   {
-    "ts": "2026-12-01T17:33:35.765170-05:00",
-    "symbols": [
-      "XNDU"
-    ],
-    "headline": "Xanadu Concludes QHack 2026 Quantum Coding Championship",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T17:33:35.910405-05:00",
-    "symbols": [
-      "YSS"
-    ],
-    "headline": "York Space Systems Announces ReadyNow Inventory Program",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T17:33:35.964237-05:00",
-    "symbols": [
-      "LXEO"
-    ],
-    "headline": "Ashley Kaplowitz Departs Lexeo Therapeutics",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T17:33:36.050158-05:00",
-    "symbols": [
-      "GTM"
-    ],
-    "headline": "ZoomInfo Unveils GTM One AI Workspace",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T17:33:36.100869-05:00",
-    "symbols": [
-      "VRTX"
-    ],
-    "headline": "Vertex Pharmaceuticals Insider Executes Stock Sale",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T18:02:35.865597-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Supermicro Launches 1U All-Flash DBox for AI Workloads",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T18:02:35.927635-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Coinbase Addresses Anthropic Quantum Research and Announces Advisory Board",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-01T18:02:35.992079-05:00",
-    "symbols": [
-      "MDB"
-    ],
-    "headline": "MongoDB Announces Third Quarter Fiscal 2027 Financial Results",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T18:03:35.765059-05:00",
-    "symbols": [
-      "AFRM"
-    ],
-    "headline": "Affirm Implements Amazon Connect Customer for Predictive Insights",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T18:03:35.834329-05:00",
-    "symbols": [
-      "APLD"
-    ],
-    "headline": "Applied Digital Director Douglas S. Miller Purchases $275,800 in Company Stock",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T18:03:35.897510-05:00",
-    "symbols": [
-      "MARA"
-    ],
-    "headline": "MARA Holdings, Inc. Completes Acquisition of Long Ridge Energy and Financing",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T19:02:35.773692-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft to Issue SLA Credits Following November Outlook Outage",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T19:02:35.997221-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "ExxonMobil Announces 2027 Production and Capital Investment Guidance",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T19:03:35.815606-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon Launches Discovery Labs with $100 Million Research Commitment",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T20:02:35.849927-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft Confirms Financial Impact and SLA Credits for November Outlook Outage",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-01T20:02:35.957408-05:00",
     "symbols": [
       "QFIN"
@@ -4995,6 +4845,156 @@
       "DCI"
     ],
     "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T10:54:25.882227-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "What&#39;s Going On With Meta Platforms Stock Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T10:54:26.382883-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Leopold Aschenbrenner Predicts AI Could Destroy Nvidia and ASML. Joseph Carlson Says He&#39;s Overlooking One Crucial Thing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T10:54:26.616452-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Leopold Aschenbrenner Predicts AI Could Destroy Nvidia and ASML. Joseph Carlson Says He&#39;s Overlooking One Crucial Thing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T10:54:26.861700-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "What&#39;s Going On With Meta Platforms Stock Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T10:54:27.130788-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "What&#39;s Going On With Meta Platforms Stock Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T10:54:30.466804-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Marvell Stock Dips After Mixed Q3 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T10:54:33.412739-05:00",
+    "symbols": [
+      "DDOG"
+    ],
+    "headline": "Datadog Named a Leader in 2026 Gartner Magic Quadrant for Cloud and AI Financial Management Tools",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T10:54:33.626710-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Coinbase Addresses Anthropic Quantum Research and Announces Advisory Board",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T10:54:35.894869-05:00",
+    "symbols": [
+      "BBAI"
+    ],
+    "headline": "BigBear.ai Included in Legal Challenge Against SEC Regarding Regulation SHO Locate Requirement",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T10:54:40.050554-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "What&#39;s Going On With Meta Platforms Stock Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T10:54:42.038218-05:00",
+    "symbols": [
+      "GTM"
+    ],
+    "headline": "ZoomInfo Unveils GTM One AI Workspace",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T10:54:43.234976-05:00",
+    "symbols": [
+      "LXEO"
+    ],
+    "headline": "Ashley Kaplowitz Departs Lexeo Therapeutics",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T10:54:44.062544-05:00",
+    "symbols": [
+      "PLUG"
+    ],
+    "headline": "Andy Marsh Named Board Chair of Fuel Cell & Hydrogen Energy Association for 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T10:54:45.504048-05:00",
+    "symbols": [
+      "XNDU"
+    ],
+    "headline": "Xanadu Concludes QHack 2026 Quantum Coding Championship",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T10:54:48.038127-05:00",
+    "symbols": [
+      "KSCP"
+    ],
+    "headline": "Knightscope Cuts Quarterly Operating Cash Costs By $6M, Targets Cash Burn Below $5M; Expects Fourth Consecutive Quarter of Triple-Digit Revenue Growth",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

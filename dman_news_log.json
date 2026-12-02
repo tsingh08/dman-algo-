@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-01T14:03:35.909293-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Mastercard and Visa Face New UK Financial Reporting Requirements",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T14:03:35.913180-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta and Mercedes-Benz Announce Strategic Partnership for AI Glasses Integration",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T14:03:35.917253-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Announces Upcoming Launch of Social Event App 'IRL'",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T14:03:36.071667-05:00",
-    "symbols": [
-      "LUNR"
-    ],
-    "headline": "Intuitive Machines Announces Executive Leadership Change",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T14:03:36.159349-05:00",
-    "symbols": [
-      "PARA"
-    ],
-    "headline": "Parabolic Technologies Announces CAS AI Dashboard",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-01T14:03:36.162809-05:00",
     "symbols": [
       "OKLO"
@@ -4995,6 +4945,56 @@
       "PLTK"
     ],
     "headline": "Playtika Announces 15% Workforce Reduction, Expects $15M In Associated Costs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T09:30:29.640010-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "Spotify to Open First Permanent 'Casa Spotify' in the United States in Miami",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T09:30:29.648066-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Rocket Lab Expands Strategic Partnership with Synspective",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T09:30:29.655314-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Why Is Coinbase Stock Surging Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:30:29.690824-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Adobe Data Shows Strong Cyber Monday Spending Exceeding Expectations",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T09:30:29.714642-05:00",
+    "symbols": [
+      "LUMN"
+    ],
+    "headline": "Lumen Technologies and Pac-12 Conference Expand Partnership",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-12-01T16:32:36.004533-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Snowflake Data Clean Rooms Power The Trade Desk's Open Measurement Initiative",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T16:32:36.100384-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "NVIDIA Expands Industry-Specific AI Platforms for Energy, Robotics, and Quantum Research",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T16:32:36.189756-05:00",
-    "symbols": [
-      "DDOG"
-    ],
-    "headline": "Datadog Named a Leader in 2026 Gartner Magic Quadrant for Cloud and AI Financial Management Tools",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T16:33:35.776356-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Marvell Technology Reports Fiscal Q3 2026 Financial Results",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T17:32:35.746109-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon Announces Release of Ergo Open-Weight AI Model",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-01T17:32:35.803803-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Mastercard Increases Quarterly Dividend by 15%",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T17:32:35.808780-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Mastercard Board Approves $16 Billion Share Repurchase Program",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-01T17:32:35.862629-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Incedo Partners with Snowflake to Support Enterprise Data Foundations",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T17:32:35.915816-05:00",
-    "symbols": [
-      "PLUG"
-    ],
-    "headline": "Andy Marsh Named Board Chair of Fuel Cell & Hydrogen Energy Association for 2027",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-01T17:32:35.968701-05:00",
-    "symbols": [
-      "BBAI"
-    ],
-    "headline": "BigBear.ai Included in Legal Challenge Against SEC Regarding Regulation SHO Locate Requirement",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-01T17:33:35.765170-05:00",
     "symbols": [
       "XNDU"
@@ -4995,6 +4895,106 @@
       "SHMD"
     ],
     "headline": "William Blair Initiates Coverage On Schmid Group with Outperform Rating",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T10:43:19.366042-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia CEO Jensen Huang Arrived At Nvidia Conference, Says He Feels Great To Be Back -Fox Business",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T10:43:23.264715-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "UBS Maintains Buy on Marvell Technology, Raises Price Target to $210",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T10:43:38.848142-05:00",
+    "symbols": [
+      "GTLB"
+    ],
+    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T10:43:38.854021-05:00",
+    "symbols": [
+      "GTLB"
+    ],
+    "headline": "UBS Maintains Neutral on GitLab, Raises Price Target to $57",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T10:43:40.523584-05:00",
+    "symbols": [
+      "NWL"
+    ],
+    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T10:43:41.573776-05:00",
+    "symbols": [
+      "ASAN"
+    ],
+    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T10:43:41.778672-05:00",
+    "symbols": [
+      "OOMA"
+    ],
+    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T10:43:42.400135-05:00",
+    "symbols": [
+      "FAC"
+    ],
+    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T10:43:43.461055-05:00",
+    "symbols": [
+      "LFTO"
+    ],
+    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T10:43:44.328255-05:00",
+    "symbols": [
+      "DCI"
+    ],
+    "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

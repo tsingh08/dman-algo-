@@ -552,8 +552,8 @@
     "IWM Breadth": "IWM -3.9% vs SPY -2.8%",
     "News Sentiment Breadth (obs. only, not scored)": "no scored sentiment in last 24h (0 logged, 0 unscored)",
     "QQQ EMA20 dist": -0.08,
-    "QQQ Note": "✗ EMA20  ✓ EMA50  5d +0.9%",
-    "QQQ vs EMA20": false,
+    "QQQ Note": "✓ EMA20  ✓ EMA50  5d +0.9%",
+    "QQQ vs EMA20": true,
     "QQQ vs EMA50": true,
     "SPY EMA20 dist": -0.88,
     "SPY EMA50 dist": -0.37,
@@ -577,7 +577,7 @@
     "unknown": 0
    },
    "regime": "CHOP",
-   "score": 6,
+   "score": 7,
    "spy_trend": false,
    "vix_ok": true,
    "vix_shock": false
@@ -1007,7 +1007,7 @@
     "QQQ vs EMA50": true,
     "SPY EMA20 dist": -0.11,
     "SPY EMA50 dist": 1.26,
-    "SPY vs EMA20": false,
+    "SPY vs EMA20": true,
     "SPY vs EMA50": true,
     "SPY vs SMA200": true,
     "TLT Note": "$89.8  20d +1.4%  (flat)",
@@ -1027,7 +1027,7 @@
     "unknown": 0
    },
    "regime": "BULL",
-   "score": 13,
+   "score": 17,
    "spy_trend": true,
    "vix_ok": true,
    "vix_shock": false
@@ -1637,7 +1637,7 @@
     "QQQ vs EMA50": false,
     "SPY EMA20 dist": 0.03,
     "SPY EMA50 dist": 0.25,
-    "SPY vs EMA20": true,
+    "SPY vs EMA20": false,
     "SPY vs EMA50": true,
     "SPY vs SMA200": true,
     "TLT Note": "$89.9  20d +1.8%  (rising)",
@@ -1657,7 +1657,7 @@
     "unknown": 0
    },
    "regime": "CHOP",
-   "score": 17,
+   "score": 13,
    "spy_trend": true,
    "vix_ok": true,
    "vix_shock": false
@@ -1812,8 +1812,8 @@
     "IWM Breadth": "IWM -4.8% vs SPY -1.7%",
     "News Sentiment Breadth (obs. only, not scored)": "no scored sentiment in last 24h (0 logged, 0 unscored)",
     "QQQ EMA20 dist": 0.08,
-    "QQQ Note": "✓ EMA20  ✓ EMA50  5d -0.4%",
-    "QQQ vs EMA20": true,
+    "QQQ Note": "✗ EMA20  ✓ EMA50  5d -0.4%",
+    "QQQ vs EMA20": false,
     "QQQ vs EMA50": true,
     "SPY EMA20 dist": -0.09,
     "SPY EMA50 dist": 0.77,
@@ -1837,7 +1837,7 @@
     "unknown": 0
    },
    "regime": "BULL",
-   "score": 11,
+   "score": 10,
    "spy_trend": true,
    "vix_ok": true,
    "vix_shock": false

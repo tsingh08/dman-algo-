@@ -33395,3 +33395,41 @@ class TestSpySma200Hysteresis(unittest.TestCase):
     def test_regime_uses_the_banded_reading(self):
         src = inspect.getsource(a.get_market_regime)
         self.assertIn("spy_above_200 = _spy_above_sma200_banded(spy)", src)
+
+
+class TestRegimeEmaHysteresis(unittest.TestCase):
+    """2026-12-01 09:25-09:45: SPY ~735.5 sat ON its EMA20 (735.5); the score
+    went 4 -> 11 -> 4 -> 11 between scans -- BEAR <-> CHOP on single ticks."""
+
+    def _df(self, col, pairs):
+        import pandas as pd
+        return pd.DataFrame({"Close": [c for c, _ in pairs], col: [s for _, s in pairs]})
+
+    def test_tick_above_the_ema20_after_closing_below_stays_below(self):
+        # Mon close 732.92 vs EMA20 735.46 (-0.35%, decisive); Tue open 735.6 vs 735.5
+        df = self._df("EMA20", [(732.92, 735.46), (735.6, 735.5)])
+        self.assertFalse(a._above_ma_banded(df, "EMA20", a.REGIME_EMA_BAND_PCT))
+
+    def test_tick_below_after_closing_above_stays_above(self):
+        df = self._df("EMA50", [(760.0, 748.0), (747.5, 748.0)])
+        self.assertTrue(a._above_ma_banded(df, "EMA50", a.REGIME_EMA_BAND_PCT))
+
+    def test_a_decisive_move_flips_it(self):
+        df = self._df("EMA20", [(732.92, 735.46), (739.05, 735.8)])   # Tue close +0.44%
+        self.assertTrue(a._above_ma_banded(df, "EMA20", a.REGIME_EMA_BAND_PCT))
+
+    def test_missing_ema_is_not_above(self):
+        self.assertFalse(a._above_ma_banded(self._df("EMA20", [(750.0, float("nan"))]),
+                                            "EMA20", a.REGIME_EMA_BAND_PCT))
+
+    def test_regime_and_qqq_use_the_banded_reading(self):
+        src = inspect.getsource(a.get_market_regime)
+        self.assertIn('spy_above_20  = _above_ma_banded(spy, "EMA20", REGIME_EMA_BAND_PCT)', src)
+        self.assertIn('spy_above_50  = _above_ma_banded(spy, "EMA50", REGIME_EMA_BAND_PCT)', src)
+        q = inspect.getsource(a._regime_qqq)
+        self.assertIn('_above_ma_banded(qqq_ind, "EMA20", REGIME_EMA_BAND_PCT)', q)
+
+    def test_the_sma200_wrapper_still_bands(self):
+        import pandas as pd
+        df = pd.DataFrame({"Close": [728.5, 734.3], "SMA200": [733.6, 733.6]})
+        self.assertFalse(a._spy_above_sma200_banded(df))

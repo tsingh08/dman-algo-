@@ -17303,8 +17303,8 @@ def _regime_qqq(qqq_above_ema20, qqq_above_ema50, qqq_ema20_dist, score):
             qqq_ind = compute_indicators(qqq_df.copy())
             qqq_ind = qqq_ind.dropna(subset=["Close"])
             qr = qqq_ind.iloc[-1]
-            qqq_above_ema20 = float(qr["Close"]) > float(qr["EMA20"])
-            qqq_above_ema50 = float(qr["Close"]) > float(qr["EMA50"])
+            qqq_above_ema20 = _above_ma_banded(qqq_ind, "EMA20", REGIME_EMA_BAND_PCT)
+            qqq_above_ema50 = _above_ma_banded(qqq_ind, "EMA50", REGIME_EMA_BAND_PCT)
             qqq_ema20_dist  = (float(qr["Close"]) - float(qr["EMA20"])) / float(qr["EMA20"]) * 100
             _qqq_clean = qqq_df.dropna(subset=["Close"])
             qqq_chg5 = (float(_qqq_clean["Close"].iloc[-1]) / float(_qqq_clean["Close"].iloc[-6]) - 1) * 100
@@ -17481,17 +17481,26 @@ def _regime_news_breadth():
 # OUTSIDE it, so only a decisive cross changes the regime.
 SPY_SMA200_BAND_PCT = 0.25
 
+# Same dead zone for the moving-average components worth the most points:
+# SPY vs EMA20 (+4) and vs EMA50 (+4), and QQQ vs EMA20 (+1, and it decides
+# BULL_TECH). 2026-12-01 09:25-09:45 SPY sat at ~735.5, ON its EMA20 (735.5)
+# and on the SMA200 band edge, and the score went 4 -> 4 -> 11 -> 4 -> 11 ->
+# 12 between scans minutes apart: BEAR (no longs) <-> CHOP on single ticks.
+# The EMAs include today's live bar, so price and line move together and a
+# raw cross is even noisier than the SMA200's.
+REGIME_EMA_BAND_PCT = 0.25
 
-def _spy_above_sma200_banded(spy: "pd.DataFrame", band_pct: float = SPY_SMA200_BAND_PCT,
-                             lookback: int = 60) -> bool:
-    """SPY above its SMA200, with a +/-band_pct dead zone (see
-    SPY_SMA200_BAND_PCT). Stateless: inside the band it walks back to the
-    most recent bar that closed decisively above or below and keeps that
-    side; with none in `lookback` bars, the raw comparison. Any missing
-    value reads as NOT above, as the raw float comparison always did."""
+
+def _above_ma_banded(df: "pd.DataFrame", col: str, band_pct: float,
+                     lookback: int = 60) -> bool:
+    """Close above df[col], with a +/-band_pct dead zone. Stateless: inside
+    the band it walks back to the most recent bar that closed decisively above
+    or below and keeps that side; with none in `lookback` bars, the raw
+    comparison. Any missing value reads as NOT above, as the raw float
+    comparison always did."""
     def _side(row):
         try:
-            c, s = float(row["Close"]), float(row["SMA200"])
+            c, s = float(row["Close"]), float(row[col])
         except Exception:
             return False
         if not (c > 0 and s > 0):                 # NaN/0 -> not above
@@ -17503,15 +17512,21 @@ def _spy_above_sma200_banded(spy: "pd.DataFrame", band_pct: float = SPY_SMA200_B
         return None                               # inside the band
 
     try:
-        n = len(spy)
+        n = len(df)
         for i in range(n - 1, max(-1, n - 1 - lookback), -1):
-            side = _side(spy.iloc[i])
+            side = _side(df.iloc[i])
             if side is not None:
                 return side
-        sr = spy.iloc[-1]
-        return float(sr["Close"]) > float(sr["SMA200"])
+        sr = df.iloc[-1]
+        return float(sr["Close"]) > float(sr[col])
     except Exception:
         return False
+
+
+def _spy_above_sma200_banded(spy: "pd.DataFrame", band_pct: float = SPY_SMA200_BAND_PCT,
+                             lookback: int = 60) -> bool:
+    """SPY above its SMA200 with the SPY_SMA200_BAND_PCT dead zone."""
+    return _above_ma_banded(spy, "SMA200", band_pct, lookback)
 
 
 def get_market_regime() -> dict:
@@ -17544,8 +17559,8 @@ def get_market_regime() -> dict:
             return result
         sr  = spy.iloc[-1]
 
-        spy_above_20  = float(sr["Close"]) > float(sr["EMA20"])
-        spy_above_50  = float(sr["Close"]) > float(sr["EMA50"])
+        spy_above_20  = _above_ma_banded(spy, "EMA20", REGIME_EMA_BAND_PCT)
+        spy_above_50  = _above_ma_banded(spy, "EMA50", REGIME_EMA_BAND_PCT)
         spy_above_200 = _spy_above_sma200_banded(spy)
         adx_val       = float(sr["ADX"]) if not pd.isna(sr["ADX"]) else 0
         adx_strong    = adx_val >= ADX_TREND_MIN

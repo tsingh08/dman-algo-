@@ -1,255 +1,5 @@
 [
   {
-    "ts": "2026-12-02T09:26:10.447749-05:00",
-    "symbols": [
-      "VSTS"
-    ],
-    "headline": "Amgen To Rally Around 18%? Here Are 10 Top Analyst Forecasts For Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:26:10.451860-05:00",
-    "symbols": [
-      "VSTS"
-    ],
-    "headline": "Baird Upgrades Vestis to Outperform, Raises Price Target to $21",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:26:10.657202-05:00",
-    "symbols": [
-      "SANA"
-    ],
-    "headline": "Sana Biotechnology Releases Updated Corporate Presentation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:26:10.857667-05:00",
-    "symbols": [
-      "GTN"
-    ],
-    "headline": "Getin Holding S.A. to Acquire Remaining 65% Stake in FaktorOne S.A.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:26:11.059443-05:00",
-    "symbols": [
-      "SMMT"
-    ],
-    "headline": "This MSA Safety Analyst Turns Bullish; Here Are Top 5 Upgrades For Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:26:11.064665-05:00",
-    "symbols": [
-      "SMMT"
-    ],
-    "headline": "Wolfe Research Upgrades Summit Therapeutics to Outperform, Announces $37 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:26:11.457383-05:00",
-    "symbols": [
-      "AGLT"
-    ],
-    "headline": "Agility Robotics Expands Software Monetization and Licensing Strategy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:26:11.661022-05:00",
-    "symbols": [
-      "NNE"
-    ],
-    "headline": "Needham Reiterates Buy on Nano Nuclear Energy, Maintains $33 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:26:11.856922-05:00",
-    "symbols": [
-      "PLTK"
-    ],
-    "headline": "Playtika Announces 15% Workforce Reduction, Expects $15M In Associated Costs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:30:29.640010-05:00",
-    "symbols": [
-      "SPOT"
-    ],
-    "headline": "Spotify to Open First Permanent 'Casa Spotify' in the United States in Miami",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:30:29.648066-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "Rocket Lab Expands Strategic Partnership with Synspective",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:30:29.655314-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Why Is Coinbase Stock Surging Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T09:30:29.690824-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Adobe Data Shows Strong Cyber Monday Spending Exceeding Expectations",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T09:30:29.714642-05:00",
-    "symbols": [
-      "LUMN"
-    ],
-    "headline": "Lumen Technologies and Pac-12 Conference Expand Partnership",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:32:37.553601-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "IFI CLAIMS Patent Services Reports Decline in Broadcom Patent Holdings",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:32:37.776879-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "unlabel LAB Launches R Essence in Costco Stores",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:32:37.783472-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "AU10TIX Expands Microsoft Entra Integration",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T09:32:37.789285-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "Uber Launches Fully Driverless Robotaxi Service in Las Vegas with Motional",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:32:37.793664-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Cayton Children's Museum Honors Netflix Executive at Playmakers Gala",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T09:32:37.800948-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Skyvia Approved as Snowflake Ready Technology Validation Partner",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:32:37.817820-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Check Point Software Integrates Security Solutions with Amazon Bedrock AgentCore",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:32:37.828989-05:00",
-    "symbols": [
-      "GILD"
-    ],
-    "headline": "Genesis Molecular AI Expands Strategic Collaboration with Gilead Sciences",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:32:38.051355-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "Fortinet Announces Collaboration with Crime Stoppers International",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T09:32:38.057084-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Palo Alto Networks Reports Strong Fiscal Q1 2026 Results",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T09:32:38.061879-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "OneLine Health Achieves Oracle Validated Expertise for EHR Integration",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-02T09:32:38.066586-05:00",
     "symbols": [
       "ORCL"
@@ -4998,5 +4748,255 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T11:48:52.202120-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "The Information Reported ByteDance, Other Chinese AI Companies Discover They Can Train AI Models By Connecting Large Numbers Of Nvidia RTX PRO 5500 Desktop Chips Together",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:48:52.206545-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "&#39;Chinese Companies Have Ordered More Than 10 Million Of Nvidia\u2019s RTX Pro 5500&#39; - The Information",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:48:52.210601-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "&#39;Companies Including ByteDance Recently Found The RTX Pro 5500 Chips Can Handle Smaller AI Model Training When Bundled Together&#39; - The Information",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:48:52.853402-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Netflix Stock Remains Near 52-Week Low as Shares Struggle to Recover",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:48:53.268288-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "Supermicro Launches 1U All-Flash DBox for AI Workloads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T11:48:58.523014-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "The Information Reported ByteDance, Other Chinese AI Companies Discover They Can Train AI Models By Connecting Large Numbers Of Nvidia RTX PRO 5500 Desktop Chips Together",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T11:48:59.215919-05:00",
+    "symbols": [
+      "SU"
+    ],
+    "headline": "Schneider Electric and Delta Electronics Announce Strategic R&D Partnership",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T11:48:59.220185-05:00",
+    "symbols": [
+      "SU"
+    ],
+    "headline": "Schneider Electric Announces Leadership Expansion for UK and Ireland",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T11:48:59.421417-05:00",
+    "symbols": [
+      "GTLB"
+    ],
+    "headline": "Truist Securities Reiterates Hold on GitLab, Raises Price Target to $60",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T11:48:59.625333-05:00",
+    "symbols": [
+      "ARGX"
+    ],
+    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill\u2014 MRVL, OKTA, CRDO in Focus (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T11:48:59.629901-05:00",
+    "symbols": [
+      "ARGX"
+    ],
+    "headline": "12 Health Care Stocks Moving In Wednesday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T11:48:59.633869-05:00",
+    "symbols": [
+      "ARGX"
+    ],
+    "headline": "Argenx Stock Hits 52-Week High - Here&#39;s Why",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T11:48:59.637804-05:00",
+    "symbols": [
+      "ARGX"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill \u2014 MRVL, OKTA, CRDO in Focus",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T11:48:59.947263-05:00",
+    "symbols": [
+      "HELP"
+    ],
+    "headline": "Marvell Posts Mixed Q3 Results, Joins Credo Technology, MongoDB And Other Big Stocks Moving Lower In Wednesday\u2019s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T11:48:59.951634-05:00",
+    "symbols": [
+      "HELP"
+    ],
+    "headline": "Helus Pharma Prices US$125M Public Offering Of Common Shares",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T11:48:59.955634-05:00",
+    "symbols": [
+      "HELP"
+    ],
+    "headline": "Helus Pharma Prices $125M Public Offering Of 15,625,000 Common Shares At $8.00 Per Share, Net Proceeds To Fund HLP003, HLP004 Programs, Working Capital",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T11:48:59.959509-05:00",
+    "symbols": [
+      "HELP"
+    ],
+    "headline": "12 Health Care Stocks Moving In Tuesday&#39;s After-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T11:48:59.963440-05:00",
+    "symbols": [
+      "HELP"
+    ],
+    "headline": "Helus Pharma Announces Proposed Underwritten Public Offering Of Common Shares And Pre-Funded Warrants; Size Not Disclosed",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T11:49:00.253942-05:00",
+    "symbols": [
+      "TECH"
+    ],
+    "headline": "Bio-Techne Completes Merger; Shareholders To Receive $73/Share In Cash, Stock To Be Delisted",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T11:49:00.353239-05:00",
+    "symbols": [
+      "AGPU"
+    ],
+    "headline": "Axe Compute Starts Operations At Its AI Factory In Columbus, Georgia, Generating Revenue Under Five-Year, $352.6M Contract Using 2,304 NVIDIA B300 GPUs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T11:49:00.454038-05:00",
+    "symbols": [
+      "M"
+    ],
+    "headline": "US Stocks Mixed; Macy\u2019s Shares Fall After Q3 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:49:00.458215-05:00",
+    "symbols": [
+      "M"
+    ],
+    "headline": "Macy&#39;s Boosts Annual Outlook As Wealthy Shoppers Keep Spending",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:49:00.462144-05:00",
+    "symbols": [
+      "M"
+    ],
+    "headline": "Macy\u2019s Executive Says Early Response to Black Friday, Cyber Monday Has Been Positive on Conference Call",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:49:00.466069-05:00",
+    "symbols": [
+      "M"
+    ],
+    "headline": "Macy\u2019s Raises Full-Year Tariff And Fuel Gross Margin Headwind Forecast To 15-25 Bps From 5-15 Bps Previously",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:49:00.469968-05:00",
+    "symbols": [
+      "M"
+    ],
+    "headline": "Macy&#39;s Sees Q4 Adj EPS $1.50-$1.65 vs $1.73 Est; Sees Sales $7.475B-$7.575B vs $7.551B Est",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

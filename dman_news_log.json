@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-02T09:26:05.072295-05:00",
-    "symbols": [
-      "ARGX"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill \u2014 MRVL, OKTA, CRDO in Focus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:26:05.076409-05:00",
-    "symbols": [
-      "ARGX"
-    ],
-    "headline": "Argenx Reports Empasiprubart Met Primary Endpoint In First Successful Phase 3 Study Of Targeted Therapy In MMN, Validating C2 Inhibition, Supporting Second Medicine For Argenx",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:26:05.277707-05:00",
-    "symbols": [
-      "CRNC"
-    ],
-    "headline": "Cantor Fitzgerald Reiterates Overweight on Cerence, Maintains $12 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-02T09:26:05.282911-05:00",
-    "symbols": [
-      "CRNC"
-    ],
-    "headline": "Cerence Sees FY2027 GAAP EPS $0.28-$0.65 vs $0.02 Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-02T09:26:05.287238-05:00",
-    "symbols": [
-      "CRNC"
-    ],
-    "headline": "Cerence Sees FY2027 Adj EPS $1.00-$1.36 vs $0.79 Est; Sees Sales $310.000M-$330.000M vs $288.870M Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-02T09:26:05.291282-05:00",
-    "symbols": [
-      "CRNC"
-    ],
-    "headline": "Cerence Sees Q1 GAAP EPS $(0.12)-$(0.05) vs $(0.05) Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-02T09:26:05.296234-05:00",
-    "symbols": [
-      "CRNC"
-    ],
-    "headline": "Cerence Sees Q1 Adj EPS $0.00-$0.08 vs $0.14 Est; Sees Sales $62.000M-$66.000M vs $69.794M Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-02T09:26:05.491036-05:00",
-    "symbols": [
-      "WFF"
-    ],
-    "headline": "12 Industrials Stocks Moving In Tuesday&#39;s After-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T09:26:05.729553-05:00",
-    "symbols": [
-      "FFR"
-    ],
-    "headline": "FF EAI Robotics Ecosystem Inc. Terminates Unused $10 Million Equity Line of Credit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-02T09:26:05.936350-05:00",
     "symbols": [
       "SIGA"
@@ -4995,6 +4905,96 @@
       "SHC"
     ],
     "headline": "Sotera Health Authorizes $250M Share Repurchase Program",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-02T11:24:34.895315-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Explores Selling Hardware Through AI Chatbots",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:24:39.531075-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Stifel Maintains Buy on Marvell Technology, Lowers Price Target to $240",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-02T11:24:49.450232-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "US Commerce Secretary Lutnick To Testify Before Senate Banking Committee After Subpoena Threat From GOP Senator On Dec 17",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-02T11:24:58.037059-05:00",
+    "symbols": [
+      "CRNC"
+    ],
+    "headline": "Cantor Fitzgerald Reiterates Overweight on Cerence, Maintains $12 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-02T11:24:58.043308-05:00",
+    "symbols": [
+      "CRNC"
+    ],
+    "headline": "Cerence Sees FY2027 GAAP EPS $0.28-$0.65 vs $0.02 Est",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-02T11:24:58.048204-05:00",
+    "symbols": [
+      "CRNC"
+    ],
+    "headline": "Cerence Sees FY2027 Adj EPS $1.00-$1.36 vs $0.79 Est; Sees Sales $310.000M-$330.000M vs $288.870M Est",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-02T11:24:58.053579-05:00",
+    "symbols": [
+      "CRNC"
+    ],
+    "headline": "Cerence Sees Q1 GAAP EPS $(0.12)-$(0.05) vs $(0.05) Est",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-02T11:24:58.058256-05:00",
+    "symbols": [
+      "CRNC"
+    ],
+    "headline": "Cerence Sees Q1 Adj EPS $0.00-$0.08 vs $0.14 Est; Sees Sales $62.000M-$66.000M vs $69.794M Est",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-02T11:24:58.264645-05:00",
+    "symbols": [
+      "WFF"
+    ],
+    "headline": "12 Industrials Stocks Moving In Tuesday&#39;s After-Market Session",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

@@ -8717,7 +8717,18 @@ def _yf_fast_quotes(symbols: list[str], budget_s: float) -> dict[str, dict]:
         try:
             _fi = yf.Ticker(sym).fast_info
             _px = float(_fi.last_price or 0)
-            _pc = float(_fi.previous_close or 0)
+            # The REGULAR prior close, not .previous_close: in yfinance 1.3
+            # that one is the prior date's last EXTENDED-HOURS 1h bar, so SPY
+            # read +0.63% on 12-01 against a true +0.84% and ES +0.39% vs
+            # +0.58% -- across the +/-0.5% scoring line. The regular field is
+            # the prior DAILY close (matched history() on all 11 symbols but
+            # BTC-USD, where it is NaN -> fall back).
+            try:
+                _pc = float(getattr(_fi, "regular_market_previous_close", None) or 0)
+            except (TypeError, ValueError):
+                _pc = 0.0
+            if not (_pc > 0):          # also catches NaN
+                _pc = float(_fi.previous_close or 0)
             if _px > 0 and _pc > 0:
                 with lock:
                     out[sym] = {"price": _px, "prev": _pc, "chg": (_px - _pc) / _pc * 100}

@@ -22395,6 +22395,32 @@ class TestGlobalContextWillNotSizeUpOnThinData(unittest.TestCase):
         self.assertLessEqual(out["risk_mult"], 1.00)
 
 
+class TestGlobalContextUsesTheRegularPriorClose(unittest.TestCase):
+    """yfinance 1.3's fast_info.previous_close is the prior date's last
+    EXTENDED-HOURS bar; on 12-01 SPY read +0.63% (true +0.84%) and ES +0.39%
+    (true +0.58%, across the +/-0.5% scoring line)."""
+
+    class _FI:
+        def __init__(self, last, prev, reg):
+            self.last_price, self.previous_close = last, prev
+            self.regular_market_previous_close = reg
+
+    def _quotes(self, fi):
+        t = MagicMock(); t.fast_info = fi
+        with patch.object(a.yf, "Ticker", return_value=t):
+            return a._yf_fast_quotes(["SPY"], 5.0)
+
+    def test_the_regular_close_wins(self):
+        q = self._quotes(self._FI(739.05, 734.43, 732.92))
+        self.assertAlmostEqual(q["SPY"]["prev"], 732.92)
+        self.assertAlmostEqual(q["SPY"]["chg"], (739.05 / 732.92 - 1) * 100)
+
+    def test_nan_or_missing_regular_close_falls_back(self):
+        for reg in (float("nan"), None, 0):
+            q = self._quotes(self._FI(60027.0, 59631.0, reg))      # BTC-USD case
+            self.assertAlmostEqual(q["SPY"]["prev"], 59631.0)
+
+
 class TestPremarketSurvivesDaylightSaving(unittest.TestCase):
     """The cloud routine that actually triggers the briefing is pinned to
     12:20 UTC -- 08:20 EDT but 07:20 EST. The wait-for-8:00 was capped at 12

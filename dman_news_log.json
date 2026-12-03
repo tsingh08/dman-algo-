@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-03T09:38:11.002924-05:00",
-    "symbols": [
-      "LFST"
-    ],
-    "headline": "'Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients'- TechCrunch",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-03T09:38:11.217466-05:00",
     "symbols": [
       "COLL"
@@ -4996,6 +4986,16 @@
     ],
     "headline": "IBM shares are trading higher amid sympathy with quantum computing-exposed stocks after the NSA and major tech companies called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Investors may be drawn to the company's presence in quantum hardware, research, manufacturing and partnerships.",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:33:20.070690-05:00",
+    "symbols": [
+      "NVO"
+    ],
+    "headline": "Novo Nordisk's Wegovy Receives UK Recommendation for Fatty Liver Disease",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
   }

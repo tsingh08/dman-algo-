@@ -1,195 +1,5 @@
 [
   {
-    "ts": "2026-12-03T09:58:55.894295-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "Piper Sandler Adjusts Price Target on Exxon Mobil to $194 From $185",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.901110-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "Arm CEO Rene Haas Negotiates Compensation Package to Remain at Helm",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.906610-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "Jim Cramer: This Health Care Stock Is Worth Owning, AppLovin Can \u2018Still Go Higher\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.912991-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike Stock Climbs as NSA Pushes Post-Quantum Cryptography",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.918468-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.923226-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Why Is Palo Alto Networks Stock Soaring Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.928916-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.934841-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.939583-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Why Is Palo Alto Networks Stock Soaring Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.944471-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.950634-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T09:58:55.955776-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Why Is Palo Alto Networks Stock Soaring Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T09:58:55.961451-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Are Bitcoin, Ethereum, XRP, Solana at Risk After the NSA\u2019s AI Warning?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T09:58:55.966806-05:00",
-    "symbols": [
-      "DDOG"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.973551-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.979424-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Why Is BitMine Stock Falling Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.984384-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "American Eagle Posts Mixed Q3 Results, Joins Blue Bird, C3.ai And Other Big Stocks Moving Lower In Thursday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.991393-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:58:55.997032-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Fall as Scott Bessent Touts \u2018Unequivocal Success\u2019 in Iran\u2019s Operation Economic Outcast\u2014 CRM, SNOW, MSTR in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-03T09:58:56.002805-05:00",
     "symbols": [
       "MSTR"
@@ -4998,5 +4808,195 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T11:55:42.449173-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Rep. William Keating Sells Microsoft Stake, Selling Up To $50,000 Of MSFT",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T11:55:42.704836-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Jensen Huang Says He Does Not Believe He Is Irreplaceable",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T11:55:44.157099-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Oppenheimer Maintains Outperform on Salesforce, Lowers Price Target to $225",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T11:55:45.499977-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "SanDisk Stock Surges Over 12% as AI Storage Demand, Tight Chip Supply Spark Rebound",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T11:55:45.771032-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "SanDisk Stock Surges Over 12% as AI Storage Demand, Tight Chip Supply Spark Rebound",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T11:55:46.192808-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Marvell Technology President and COO Chris Koopmans Sells Shares",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T11:55:46.606327-05:00",
+    "symbols": [
+      "ON"
+    ],
+    "headline": "Goldman Sachs Downgrades ON Semiconductor to Sell, Lowers Price Target to $70",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T11:55:47.004761-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T11:55:47.202764-05:00",
+    "symbols": [
+      "NIO"
+    ],
+    "headline": "Freedom Broker Upgrades NIO to Buy, Maintains Price Target to $4",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-03T11:55:47.438136-05:00",
+    "symbols": [
+      "FSLR"
+    ],
+    "headline": "Mizuho Maintains Outperform on First Solar, Lowers Price Target to $267",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T11:55:48.054636-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Celestica, Eli Lilly, Thermo Fisher And A Financial Stock: CNBC\u2019s \u2018Final Trades\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T11:55:56.136955-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Truist Securities Maintains Hold on Costco Wholesale, Raises Price Target to $1027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T11:55:56.968820-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Jensen Huang Says He Does Not Believe He Is Irreplaceable",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T11:55:57.165061-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "SanDisk Stock Surges Over 12% as AI Storage Demand, Tight Chip Supply Spark Rebound",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T11:55:57.544064-05:00",
+    "symbols": [
+      "ISPC"
+    ],
+    "headline": "iSpecimen Completes First Development Milestone for FoldLab AI Products",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T11:55:58.914270-05:00",
+    "symbols": [
+      "AI"
+    ],
+    "headline": "JP Morgan Maintains Underweight on C3.ai, Lowers Price Target to $6",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T11:55:59.495560-05:00",
+    "symbols": [
+      "COLL"
+    ],
+    "headline": "Collegium Pharmaceutical Prices $200 Million Convertible Senior Notes Offering",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T11:56:00.066808-05:00",
+    "symbols": [
+      "GRFS"
+    ],
+    "headline": "JP Morgan Maintains Neutral on Grifols, Lowers Price Target to $7.5",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T11:56:00.857138-05:00",
+    "symbols": [
+      "HRL"
+    ],
+    "headline": "Hormel CEO Warns of Another Challenging Year for Consumer Spending",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

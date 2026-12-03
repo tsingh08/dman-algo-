@@ -1,23 +1,5 @@
 [
   {
-    "ts": "2026-11-30T15:01:31.755585-05:00",
-    "regime": "BEAR",
-    "regime_score": 4,
-    "vix": 22.1,
-    "min_score": 85,
-    "universe": "daemon-curated+smallcap+movers",
-    "tickers_total": 326,
-    "signals": 0,
-    "signal_tickers": [],
-    "signal_scores": [],
-    "rejected_no_signal": 324,
-    "rejected_hard_gate": 2,
-    "rejected_low_score": 0,
-    "budget_hit": false,
-    "news_breadth_pct": 89.3,
-    "news_breadth_total": 339
-  },
-  {
     "ts": "2026-11-30T15:02:19.966422-05:00",
     "regime": "BEAR",
     "regime_score": 4,
@@ -2502,5 +2484,29 @@
     "budget_hit": false,
     "news_breadth_pct": 92.7,
     "news_breadth_total": 256
+  },
+  {
+    "ts": "2026-12-03T10:20:12.046389-05:00",
+    "regime": "CHOP",
+    "regime_score": 13,
+    "vix": 19.5,
+    "min_score": 85,
+    "universe": "daemon-curated+smallcap+movers",
+    "tickers_total": 320,
+    "signals": 2,
+    "signal_tickers": [
+      "IBM",
+      "QCLS"
+    ],
+    "signal_scores": [
+      100,
+      97
+    ],
+    "rejected_no_signal": 317,
+    "rejected_hard_gate": 2,
+    "rejected_low_score": 0,
+    "budget_hit": false,
+    "news_breadth_pct": 93.1,
+    "news_breadth_total": 265
   }
 ]

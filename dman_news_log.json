@@ -1,435 +1,5 @@
 [
   {
-    "ts": "2026-12-03T09:33:20.032718-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Adjusts Salesforce Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:33:20.040773-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "The Goldman Sachs Group, Inc. Discloses Major Holding in Irish Residential Properties REIT",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:33:20.047201-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Upgrades Micron Technology to Buy",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:33:20.121984-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Deutsche Bank Downgrades Moderna to Sell",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:33:20.168806-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Supermicro and Epic Semi Sign MoU for Saudi Arabia AI Infrastructure",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:33:20.176135-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Analysts Adjust Price Targets for Costco Wholesale Corporation",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:33:20.186644-05:00",
-    "symbols": [
-      "ONDS"
-    ],
-    "headline": "Ondas Launches AI-Enhanced Battle Resource Optimization Platform",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T09:33:20.195705-05:00",
-    "symbols": [
-      "VST"
-    ],
-    "headline": "ERock Signs Deal With Joint Venture of Vistra, Diamondback, and Helix Digital",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:33:20.216325-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple Announces Winners of the 2026 App Store Awards",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:33:20.231202-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "RBC Lowers Price Target on Adobe",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:33:20.237292-05:00",
-    "symbols": [
-      "AMC"
-    ],
-    "headline": "AMC CEO Adam Aron Petitions SEC for Stricter Rules on Stock Tokenization",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:37:45.927322-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:45.931959-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Bitcoin Crashes 15% as Bernstein Warns \u2018Doing Nothing Is Not a Choice Anymore\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:46.219130-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:46.223767-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Bitcoin Crashes 15% as Bernstein Warns \u2018Doing Nothing Is Not a Choice Anymore\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:47.389124-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:47.393641-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Bitcoin Crashes 15% as Bernstein Warns \u2018Doing Nothing Is Not a Choice Anymore\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:47.664573-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "How Amazon.com Stacks Up Against MercadoLibre And eBay, And The Rest Of The Broadline Retail Sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:47.669123-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Bitcoin Crashes 15% as Bernstein Warns \u2018Doing Nothing Is Not a Choice Anymore\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:48.394514-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "TD Cowen Maintains Buy on Salesforce, Lowers Price Target to $250",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:37:51.567340-05:00",
-    "symbols": [
-      "RIOT"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T09:37:51.804797-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:37:54.254279-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:54.260397-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Bitcoin Crashes 15% as Bernstein Warns \u2018Doing Nothing Is Not a Choice Anymore\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:54.411174-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:54.417010-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Bitcoin Crashes 15% as Bernstein Warns \u2018Doing Nothing Is Not a Choice Anymore\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:54.704281-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:54.711859-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Bitcoin Crashes 15% as Bernstein Warns \u2018Doing Nothing Is Not a Choice Anymore\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:54.852559-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "How Amazon.com Stacks Up Against MercadoLibre And eBay, And The Rest Of The Broadline Retail Sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:54.859254-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Bitcoin Crashes 15% as Bernstein Warns \u2018Doing Nothing Is Not a Choice Anymore\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:55.281317-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "TD Cowen Maintains Buy on Salesforce, Lowers Price Target to $250",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:37:55.539713-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T09:37:55.980260-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:37:55.984801-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Bitcoin Crashes 15% as Bernstein Warns \u2018Doing Nothing Is Not a Choice Anymore\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:37:56.206189-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:37:56.271893-05:00",
-    "symbols": [
-      "RIOT"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T09:37:56.337910-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:37:56.439749-05:00",
-    "symbols": [
-      "MARA"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T09:37:56.652595-05:00",
-    "symbols": [
-      "CLSK"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T09:37:57.393763-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T09:37:57.522581-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:37:57.528708-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Bitcoin Crashes 15% as Bernstein Warns \u2018Doing Nothing Is Not a Choice Anymore\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:37:57.594989-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Elon Musk Warns of &#39;The Inevitable&#39; as Bitcoin Crashes to 2024 Lows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-03T09:37:57.662846-05:00",
     "symbols": [
       "MARA"
@@ -4995,6 +4565,436 @@
       "FIVE"
     ],
     "headline": "Five Below shares are trading higher after the company reported better-than-expected Q3 financial results, raised its FY26 guidance above estimates, and issued Q4 GAAP EPS guidance above estimates.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:19:49.563475-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Senator Warren Says &#39;We Need To Reign In&#39; Artificial Intelligence",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:49.777445-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:49.857098-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:49.929258-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:49.935214-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Jensen Huang Says No Company Alone Can Stop Smuggling; Says He Did Not Believe Megaspeed Was Smuggling Chips To China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:49.941081-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Jensen Huang Says &#39;America Must Win The Global AI Competition&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:49.948675-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Jensen Huang Sworn In To Congress",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:49.955623-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Senator Warren Says &#39;This Is A National Security Scandal&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:50.242130-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:53.948147-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Deutsche Bank Downgrades Moderna to Sell",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:56.004042-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:19:56.009482-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Strategy, BitMine Stocks Tank as NSA Encryption Warning Hits Crypto Treasuries",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:19:56.078440-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T10:19:56.084901-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Strategy, BitMine Stocks Tank as NSA Encryption Warning Hits Crypto Treasuries",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T10:19:56.290762-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Strategy, BitMine Stocks Tank as NSA Encryption Warning Hits Crypto Treasuries",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:56.551390-05:00",
+    "symbols": [
+      "VST"
+    ],
+    "headline": "ERock Signs Deal With Joint Venture of Vistra, Diamondback, and Helix Digital",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:19:57.174556-05:00",
+    "symbols": [
+      "MDB"
+    ],
+    "headline": "Shares of enterprise software-related companies are trading lower amid multiple catalysts including an investor rotation into cybersecurity and quantum computing stocks after the NSA and major tech companies endorsed an immediate move towards NIST post-quantum cryptography to combat threats from AI. Also, Saleforce's weak guidance may be contributing to lower investor confidence in the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:19:57.362933-05:00",
+    "symbols": [
+      "IONQ"
+    ],
+    "headline": "Why Is Rigetti Computing Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:19:57.496557-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "GE Vernova CEO Projects Margin Expansion in Wind Business",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:58.747973-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "RBC Capital Maintains Outperform on Adobe, Lowers Price Target to $280",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:58.753971-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Shares of enterprise software-related companies are trading lower amid multiple catalysts including an investor rotation into cybersecurity and quantum computing stocks after the NSA and major tech companies endorsed an immediate move towards NIST post-quantum cryptography to combat threats from AI. Also, Saleforce's weak guidance may be contributing to lower investor confidence in the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:58.881861-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Why Is Rigetti Computing Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:19:58.887833-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Jensen Huang Says No Company Alone Can Stop Smuggling; Says He Did Not Believe Megaspeed Was Smuggling Chips To China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:19:58.894375-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Jensen Huang Says &#39;America Must Win The Global AI Competition&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:19:58.901650-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Jensen Huang Sworn In To Congress",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:19:58.907783-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Senator Warren Says &#39;This Is A National Security Scandal&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:19:58.974869-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Why Is Rigetti Computing Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:19:59.275476-05:00",
+    "symbols": [
+      "AMC"
+    ],
+    "headline": "AMC CEO Adam Aron Petitions SEC for Stricter Rules on Stock Tokenization",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:20:02.427243-05:00",
+    "symbols": [
+      "ARQQ"
+    ],
+    "headline": "Why Is Rigetti Computing Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T10:20:03.072221-05:00",
+    "symbols": [
+      "SLGB"
+    ],
+    "headline": "10 Industrials Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T10:20:03.080028-05:00",
+    "symbols": [
+      "SLGB"
+    ],
+    "headline": "Why Netskope Shares Are Trading Higher By Over 18%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T10:20:03.086895-05:00",
+    "symbols": [
+      "SLGB"
+    ],
+    "headline": "Arena Investors Discloses 7.8% Stake In Smart Logistics Global",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T10:20:03.215616-05:00",
+    "symbols": [
+      "AGXI"
+    ],
+    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T10:20:03.437869-05:00",
+    "symbols": [
+      "AOUT"
+    ],
+    "headline": "American Outdoor Brands shares are trading higher after the company reported better-than-expected Q2 financial results and raised its FY27 sales guidance with its midpoint above estimates.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:20:03.447491-05:00",
+    "symbols": [
+      "AOUT"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:20:03.455907-05:00",
+    "symbols": [
+      "AOUT"
+    ],
+    "headline": "American Outdoor Brands Raises FY2027 Sales Guidance from $200.000M-$210.000M to $205.000M-$210.000M vs $205.244M Est",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:20:03.463036-05:00",
+    "symbols": [
+      "AOUT"
+    ],
+    "headline": "American Outdoor Brands Q2 Adj. EPS $0.51 Beats $0.36 Estimate, Sales $61.921M Beat $58.975M Estimate",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:20:03.600626-05:00",
+    "symbols": [
+      "NTSK"
+    ],
+    "headline": "RBC Capital Maintains Outperform on Netskope, Raises Price Target to $36",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:20:03.996852-05:00",
+    "symbols": [
+      "SGHC"
+    ],
+    "headline": "Super Group shares are trading higher after the company raised its quarterly dividend.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T10:20:04.005437-05:00",
+    "symbols": [
+      "SGHC"
+    ],
+    "headline": "Super Group Raises Quarterly Dividend 200% To $0.15 Per Share From $0.05, Payable December 30, 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T10:20:04.074649-05:00",
+    "symbols": [
+      "QBTS"
+    ],
+    "headline": "Why Is Rigetti Computing Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-03T10:20:04.211771-05:00",
+    "symbols": [
+      "RGTI"
+    ],
+    "headline": "Why Is Rigetti Computing Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:20:04.417413-05:00",
+    "symbols": [
+      "FIVE"
+    ],
+    "headline": "Evercore ISI Group Maintains In-Line on Five Below, Raises Price Target to $250",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

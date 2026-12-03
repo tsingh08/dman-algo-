@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-12-03T11:13:03.596218-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Jensen Huang Says Vice President Vance Offered Access To Administration To Nvidia Board",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:13:03.600314-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Jensen Huang Says He Does Not Believe Any Of HIs 60 Reports Had Any Conversations With Anyone From Trump Administration Ahead Of His Reinstatement",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:13:03.604310-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "8 Of 11 Sectors Fall Thursday As Cyclicals Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:13:03.698509-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "8 Of 11 Sectors Fall Thursday As Cyclicals Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T11:13:03.768071-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "8 Of 11 Sectors Fall Thursday As Cyclicals Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:13:06.643627-05:00",
-    "symbols": [
-      "FGL"
-    ],
-    "headline": "Founder Group shares are trading higher after the company exchanged $4 million of debt for a new convertible note with Streeterville Capital.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T11:13:07.555375-05:00",
-    "symbols": [
-      "LINK"
-    ],
-    "headline": "Interlink Electronics shares are trading higher after the company announced a $20 million deal to acquire Electro-Mechanical Products, which is expected to generate over $46 million in 2026 revenue.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T11:13:08.092336-05:00",
-    "symbols": [
-      "NTSK"
-    ],
-    "headline": "JP Morgan Maintains Overweight on Netskope, Raises Price Target to $35",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T11:13:08.551338-05:00",
-    "symbols": [
-      "S"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T11:13:08.555467-05:00",
-    "symbols": [
-      "S"
-    ],
-    "headline": "DocuSign Could Swing $1.59 Billion In Value After Earnings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-03T11:13:08.559335-05:00",
     "symbols": [
       "S"
@@ -4998,5 +4898,105 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T14:02:20.195010-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Palantir Technologies UK Subsidiary Donates to Reform UK",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T14:02:20.203736-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Palo Alto Networks Commits to Supporting Customers Following NSA Post-Quantum Cryptography Advisory",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T14:02:20.305294-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "GameStop Auctions Entire Game Informer Magazine Archive",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T14:02:20.309300-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Salesforce and OpenAI Announce ChatGPTforce Partnership",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T14:02:20.313330-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "Wells Fargo Adjusts Price Target on Exxon Mobil to $188",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T14:02:20.560835-05:00",
+    "symbols": [
+      "ON"
+    ],
+    "headline": "Goldman Sachs Downgrades ON Semiconductor to Sell",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T14:02:26.097505-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "8 Of 11 Sectors Fall Thursday As Cyclicals Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T14:02:26.103302-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "8 Of 11 Sectors Fall Thursday As Cyclicals Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T14:02:26.132124-05:00",
+    "symbols": [
+      "FGL"
+    ],
+    "headline": "Founder Group shares are trading higher after the company exchanged $4 million of debt for a new convertible note with Streeterville Capital.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T14:02:26.155962-05:00",
+    "symbols": [
+      "LINK"
+    ],
+    "headline": "Interlink Electronics shares are trading higher after the company announced a $20 million deal to acquire Electro-Mechanical Products, which is expected to generate over $46 million in 2026 revenue.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

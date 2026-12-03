@@ -2928,5 +2928,135 @@
 "extension_pct": 12.7,
 "fresh_base": false,
 "weak_band": true
+},
+{
+"ticker": "SAIL",
+"date": "2026-12-03",
+"close": 27.46,
+"base_days": 298,
+"above_low_pct": 161.8,
+"extension_pct": 28.4,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "ZS",
+"date": "2026-12-03",
+"close": 302.75,
+"base_days": 271,
+"above_low_pct": 156.5,
+"extension_pct": 41.2,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "CVLT",
+"date": "2026-12-03",
+"close": 174.48,
+"base_days": 298,
+"above_low_pct": 132.1,
+"extension_pct": 10.6,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "TENB",
+"date": "2026-12-03",
+"close": 55.97,
+"base_days": 23,
+"above_low_pct": 248.9,
+"extension_pct": 26.4,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "PANW",
+"date": "2026-12-03",
+"close": 461.91,
+"base_days": 40,
+"above_low_pct": 226.0,
+"extension_pct": 33.5,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "QLYS",
+"date": "2026-12-03",
+"close": 243.7,
+"base_days": 25,
+"above_low_pct": 219.8,
+"extension_pct": 26.2,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "AOUT",
+"date": "2026-12-03",
+"close": 20.58,
+"base_days": 32,
+"above_low_pct": 200.4,
+"extension_pct": 12.0,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "SN",
+"date": "2026-12-03",
+"close": 257.99,
+"base_days": 0,
+"above_low_pct": 164.3,
+"extension_pct": 13.5,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "TLS",
+"date": "2026-12-03",
+"close": 9.5,
+"base_days": 2,
+"above_low_pct": 144.8,
+"extension_pct": 29.2,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "NET",
+"date": "2026-12-03",
+"close": 373.65,
+"base_days": 50,
+"above_low_pct": 133.3,
+"extension_pct": 26.0,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "SAIC",
+"date": "2026-12-03",
+"close": 169.18,
+"base_days": 23,
+"above_low_pct": 107.9,
+"extension_pct": 14.4,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "AVPT",
+"date": "2026-12-03",
+"close": 18.66,
+"base_days": 1,
+"above_low_pct": 107.6,
+"extension_pct": 10.4,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "ROIV",
+"date": "2026-12-03",
+"close": 47.19,
+"base_days": 0,
+"above_low_pct": 134.8,
+"extension_pct": 15.9,
+"fresh_base": false,
+"weak_band": true
 }
 ]

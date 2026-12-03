@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-03T11:13:08.559335-05:00",
-    "symbols": [
-      "S"
-    ],
-    "headline": "Royal Bank Of Canada, Toronto-Dominion On Deck Thursday As Bank Results Face Test",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T11:13:09.033231-05:00",
-    "symbols": [
-      "FIVE"
-    ],
-    "headline": "JP Morgan Maintains Overweight on Five Below, Raises Price Target to $379",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-03T11:23:33.645120-05:00",
     "symbols": [
       "SPCX"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T14:03:20.307353-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Halts Bond Sale for Qualtrics",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T14:03:20.396556-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "Arm CEO Rene Haas Negotiates Compensation Deal to Remain at Company",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

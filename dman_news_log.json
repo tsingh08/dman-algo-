@@ -1,195 +1,5 @@
 [
   {
-    "ts": "2026-12-02T19:02:20.170197-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Icelandic Organizations Launch Campaign for Apple to Support Icelandic Language",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T19:02:20.265050-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon MGM Theatrical Receives OOH Media Plan Award",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T19:02:20.398740-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Chevron Announces 2027 Capital Expenditure Budget",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T19:02:20.567763-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "NVIDIA Executives Testify Before Congress Regarding AI Chip Exports",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-02T19:02:20.697862-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft Declares Quarterly Dividend",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T19:02:20.770557-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Schedules Upcoming Falcon 9 Launch for December 4",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T19:02:20.867073-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Visa Reports Holiday Fraud Prevention Data",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T19:02:20.937487-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Promotes AI-Powered Glasses for Holiday Season",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T19:02:21.007499-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Lockheed Martin Awarded $827.2 Million U.S. Navy Contract",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T20:02:20.146498-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "NVIDIA Joins Agentic SOC Alliance to Advance AI-Driven Security Operations",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T20:02:20.340762-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Snowflake Expands Strategic Partnership with Microsoft Azure",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T20:02:20.463516-05:00",
-    "symbols": [
-      "BTDR"
-    ],
-    "headline": "Bitdeer Announces Participation in December 2026 Investor Conferences",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T20:02:20.555291-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple Retail Stores Facing Shortages of iPhone Duo Repair Parts",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T20:02:20.627160-05:00",
-    "symbols": [
-      "POAS"
-    ],
-    "headline": "Phaos Technology Holdings (Cayman) Limited Completes Advanced Photonics Laboratory at Leading Singapore Research Institution",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-02T20:02:20.760028-05:00",
-    "symbols": [
-      "WRD"
-    ],
-    "headline": "WeRide Grants 9.67 Million Restricted Share Units",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T09:25:35.156555-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Senator Warren Says Will Seek To Tighten Up Any Loopholes On Chips To China; Says She Has &#39;Deep Concerns&#39; On China Using Chips Against Banks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.162269-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Elon Musk Wants to Preserve All Human Knowledge on Mars and the Moon in Case Civilization Collapses",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.167125-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Why Is Coinbase Global Stock Sinking Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.172996-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Sam Altman\u2019s Olive Branch to Elon Musk? OpenAI Reverses Cursor Ban, Restores Model Access Under New SpaceX Deal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-03T09:25:35.177830-05:00",
     "symbols": [
       "SPCX"
@@ -4995,6 +4805,196 @@
       "NTSK"
     ],
     "headline": "Amerx Reiterates Hold on Netskopeto Hold",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:43:53.625654-05:00",
+    "symbols": [
+      "FGL"
+    ],
+    "headline": "Dow Falls Over 400 Points; US Initial Jobless Claims Fall Further",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:43:53.632609-05:00",
+    "symbols": [
+      "FGL"
+    ],
+    "headline": "Founder Group Exchanges $4M Secured Promissory Note For Convertible Note With 6% Interest, Maturing December 11, 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:43:53.637926-05:00",
+    "symbols": [
+      "FGL"
+    ],
+    "headline": "10 Industrials Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:43:53.643841-05:00",
+    "symbols": [
+      "FGL"
+    ],
+    "headline": "Why Netskope Shares Are Trading Higher By Over 18%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:43:53.649618-05:00",
+    "symbols": [
+      "FGL"
+    ],
+    "headline": "12 Industrials Stocks Moving In Wednesday&#39;s After-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:43:53.740673-05:00",
+    "symbols": [
+      "QCLS"
+    ],
+    "headline": "Q/C Technologies Begins Development Of Q/C LightDAC Optical Digital-To-Analog Converter, First Device In Five-Phase Optical Computing Roadmap",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:43:53.805708-05:00",
+    "symbols": [
+      "BIAF"
+    ],
+    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-03T09:43:53.902221-05:00",
+    "symbols": [
+      "LINK"
+    ],
+    "headline": "Interlink Electronics To Acquire Electro-Mechanical Products For $5M In Cash, $5M In LINK Shares, And Up To $10M In Earn-Outs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:43:53.982452-05:00",
+    "symbols": [
+      "CAST"
+    ],
+    "headline": "FreeCast Partners With Unity Wireless To Expand Distribution Using The Company&#39;s Platform-As-A-Service",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:43:54.294363-05:00",
+    "symbols": [
+      "SRFM"
+    ],
+    "headline": "10 Industrials Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:43:54.300858-05:00",
+    "symbols": [
+      "SRFM"
+    ],
+    "headline": "Surf Air Mobility Signs First Commercial OwnerOS Agreement With Stratus 9, Launches Third SurfOS Product",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:43:54.519153-05:00",
+    "symbols": [
+      "RGTI"
+    ],
+    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:43:54.527142-05:00",
+    "symbols": [
+      "RGTI"
+    ],
+    "headline": "Why Is SEALSQ Stock Soaring Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:43:54.534062-05:00",
+    "symbols": [
+      "RGTI"
+    ],
+    "headline": "Why Is Arqit Quantum Stock Skyrocketing Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:43:54.540436-05:00",
+    "symbols": [
+      "RGTI"
+    ],
+    "headline": "IonQ Stock Is Soaring Thursday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:43:54.546972-05:00",
+    "symbols": [
+      "RGTI"
+    ],
+    "headline": "Shares of quantum computing-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:43:54.628555-05:00",
+    "symbols": [
+      "SAIC"
+    ],
+    "headline": "Science Applications Intl Raises FY2027 Adj EPS Guidance from $10.65-$10.75 to $11.50; Raises FY2027 Sales Guidance from $7.200B-$7.300B to $7.375B",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:43:54.634573-05:00",
+    "symbols": [
+      "SAIC"
+    ],
+    "headline": "Science Applications Intl Q3 Adj. EPS $3.07 Beats $2.35 Estimate, Sales $1.932B Beat $1.818B Estimate",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:43:54.641091-05:00",
+    "symbols": [
+      "SAIC"
+    ],
+    "headline": "Royal Bank Of Canada, Toronto-Dominion On Deck Thursday As Bank Results Face Test",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"

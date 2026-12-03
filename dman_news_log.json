@@ -1,805 +1,5 @@
 [
   {
-    "ts": "2026-12-03T12:05:12.390627-05:00",
-    "symbols": [
-      "ON"
-    ],
-    "headline": "Goldman Sachs Downgrades ON Semiconductor to Sell, Lowers Price Target to $70",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:05:12.623868-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:05:12.819749-05:00",
-    "symbols": [
-      "FSLR"
-    ],
-    "headline": "Mizuho Maintains Outperform on First Solar, Lowers Price Target to $267",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T12:05:13.312086-05:00",
-    "symbols": [
-      "GILD"
-    ],
-    "headline": "This Honeywell Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:05:13.500842-05:00",
-    "symbols": [
-      "SPOT"
-    ],
-    "headline": "Citizens Maintains Market Outperform on Spotify Technology, Raises Price Target to $720",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:05:13.593251-05:00",
-    "symbols": [
-      "CELH"
-    ],
-    "headline": "Citi Maintains Buy Rating on Celsius Holdings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T12:05:13.706019-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "Shell Short Interest Falls As Bears Retreat From August Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:05:13.910463-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "Arm CEO Rene Haas Negotiates Compensation Package to Remain at Helm",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T12:05:14.955024-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Michael Saylor Says Bitcoin Can Upgrade Its Cryptography, Developers Are Already Preparing For The Post-Quantum Era. No Practical AI Or Quantum Attack On Bitcoin\u2019s Cryptography Has Been Publicly Demonstrated. I Expect Bitcoin To Keep Pace With The Rest Of The Digital World.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T12:05:17.330884-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Shell Short Interest Falls As Bears Retreat From August Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T12:05:18.399289-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Truist Securities Maintains Hold on Costco Wholesale, Raises Price Target to $1027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:05:18.781119-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Jensen Huang Says It Is &#39;Nearly Impossible&#39; For A Chip Company To Understand What The End-User Is Using Chips For",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:05:18.785747-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Jensen Huang Says He Does Not Believe He Is Irreplaceable",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:05:18.885486-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "SanDisk Stock Surges Over 12% as AI Storage Demand, Tight Chip Supply Spark Rebound",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T12:05:19.063545-05:00",
-    "symbols": [
-      "ISPC"
-    ],
-    "headline": "iSpecimen Completes First Development Milestone for FoldLab AI Products",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:05:19.620746-05:00",
-    "symbols": [
-      "AI"
-    ],
-    "headline": "JP Morgan Maintains Underweight on C3.ai, Lowers Price Target to $6",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T12:05:19.978394-05:00",
-    "symbols": [
-      "COLL"
-    ],
-    "headline": "Collegium Pharmaceutical Prices $200 Million Convertible Senior Notes Offering",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:05:20.263971-05:00",
-    "symbols": [
-      "GRFS"
-    ],
-    "headline": "JP Morgan Maintains Neutral on Grifols, Lowers Price Target to $7.5",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:05:20.727767-05:00",
-    "symbols": [
-      "HRL"
-    ],
-    "headline": "Hormel CEO Warns of Another Challenging Year for Consumer Spending",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-03T12:05:20.817362-05:00",
-    "symbols": [
-      "ATEN"
-    ],
-    "headline": "A10 Networks Prices 5M-Share Offering At $30.50 Per Share, Expects Gross Proceeds Of $152.5M, All Shares Sold By Company",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:12:54.392995-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "Hunterbrook Media Claims Softbank Borrows Against Its Arm Holdings Stake To Fund AI Investments",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T12:12:58.419068-05:00",
-    "symbols": [
-      "AKAN"
-    ],
-    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:12:59.096533-05:00",
-    "symbols": [
-      "GP"
-    ],
-    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:12:59.564999-05:00",
-    "symbols": [
-      "LICN"
-    ],
-    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:00.048854-05:00",
-    "symbols": [
-      "POAS"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T12:13:00.370745-05:00",
-    "symbols": [
-      "SMX"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:00.810672-05:00",
-    "symbols": [
-      "FGL"
-    ],
-    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:00.974614-05:00",
-    "symbols": [
-      "CCTG"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:00.978773-05:00",
-    "symbols": [
-      "CCTG"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.057979-05:00",
-    "symbols": [
-      "LOOP"
-    ],
-    "headline": "Loop Industries shares are trading higher after the company announced that it signed a pre-FEED engineering services contract with Infinite Loop Europe.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.062100-05:00",
-    "symbols": [
-      "LOOP"
-    ],
-    "headline": "Why Netskope Shares Are Trading Higher By Over 18%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.065751-05:00",
-    "symbols": [
-      "LOOP"
-    ],
-    "headline": "Loop Industries Signs Pre-FEED Engineering Contract For First European Infinite Loop Facility",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.070087-05:00",
-    "symbols": [
-      "LOOP"
-    ],
-    "headline": "Loop Industries Signs Pre-Front-End Engineering Design Services Contract For First European Infinite Loop Facility; Financial Terms Undisclosed",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.395563-05:00",
-    "symbols": [
-      "ISPC"
-    ],
-    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.399489-05:00",
-    "symbols": [
-      "ISPC"
-    ],
-    "headline": "Why Netskope Shares Are Trading Higher By Over 18%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.477302-05:00",
-    "symbols": [
-      "QNC"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.481114-05:00",
-    "symbols": [
-      "QNC"
-    ],
-    "headline": "Shares of quantum computing-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.557217-05:00",
-    "symbols": [
-      "ARQQ"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.561408-05:00",
-    "symbols": [
-      "ARQQ"
-    ],
-    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.564882-05:00",
-    "symbols": [
-      "ARQQ"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.568555-05:00",
-    "symbols": [
-      "ARQQ"
-    ],
-    "headline": "Arqit, SEALSQ Surge: Here\u2019s How Their Quantum Security Differs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.629184-05:00",
-    "symbols": [
-      "LAES"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.632771-05:00",
-    "symbols": [
-      "LAES"
-    ],
-    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.636301-05:00",
-    "symbols": [
-      "LAES"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.642370-05:00",
-    "symbols": [
-      "LAES"
-    ],
-    "headline": "Arqit, SEALSQ Surge: Here\u2019s How Their Quantum Security Differs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.647876-05:00",
-    "symbols": [
-      "LAES"
-    ],
-    "headline": "Why Is SEALSQ Stock Soaring Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.707707-05:00",
-    "symbols": [
-      "WQEY"
-    ],
-    "headline": "Eco Wave Power, SEALCOIN, SEALSQ And WISeQey Advance Collaboration On Autonomous Energy Transactions, Plan Live Demonstration At Jaffa Port",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.711602-05:00",
-    "symbols": [
-      "WQEY"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.715084-05:00",
-    "symbols": [
-      "WQEY"
-    ],
-    "headline": "Shares of quantum computing-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.796863-05:00",
-    "symbols": [
-      "AUID"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.861416-05:00",
-    "symbols": [
-      "QCLS"
-    ],
-    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.930187-05:00",
-    "symbols": [
-      "SAIQ"
-    ],
-    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:01.995402-05:00",
-    "symbols": [
-      "QTEX"
-    ],
-    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:02.054090-05:00",
-    "symbols": [
-      "BIAF"
-    ],
-    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-03T12:13:02.122835-05:00",
-    "symbols": [
-      "LINK"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:02.186824-05:00",
-    "symbols": [
-      "SLGB"
-    ],
-    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:02.253635-05:00",
-    "symbols": [
-      "SILC"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:13:02.387809-05:00",
-    "symbols": [
-      "BTQ"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:02.391954-05:00",
-    "symbols": [
-      "BTQ"
-    ],
-    "headline": "Why Is SEALSQ Stock Soaring Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:02.396409-05:00",
-    "symbols": [
-      "BTQ"
-    ],
-    "headline": "Why Is Arqit Quantum Stock Skyrocketing Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:02.400522-05:00",
-    "symbols": [
-      "BTQ"
-    ],
-    "headline": "IonQ Stock Is Soaring Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:02.465608-05:00",
-    "symbols": [
-      "LSCC"
-    ],
-    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:13:02.599243-05:00",
-    "symbols": [
-      "CAST"
-    ],
-    "headline": "FreeCast shares are trading higher after Unity Wireless agreed to utilize its Platform-as-a-Service, further expanding U.S. telecom distribution opportunities.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:02.760655-05:00",
-    "symbols": [
-      "RMBS"
-    ],
-    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:02.764981-05:00",
-    "symbols": [
-      "RMBS"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:02.768789-05:00",
-    "symbols": [
-      "RMBS"
-    ],
-    "headline": "Rambus shares are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. The company's positioning as a maker of post-quantum security IP and memory/interface chips to protect legacy systems may be attractive to investors seeking exposure beyond quantum and cybersecurity stocks.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:02.905388-05:00",
-    "symbols": [
-      "QNT"
-    ],
-    "headline": "Quantinuum Stock Rises Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:13:02.909523-05:00",
-    "symbols": [
-      "QNT"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:13:02.913370-05:00",
-    "symbols": [
-      "QNT"
-    ],
-    "headline": "Shares of quantum computing-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:13:02.977433-05:00",
-    "symbols": [
-      "RSI"
-    ],
-    "headline": "10 Consumer Discretionary Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:13:03.042543-05:00",
-    "symbols": [
-      "FFIV"
-    ],
-    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T12:13:04.865478-05:00",
-    "symbols": [
-      "QBTS"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-03T12:13:04.869459-05:00",
-    "symbols": [
-      "QBTS"
-    ],
-    "headline": "Why Is SEALSQ Stock Soaring Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-03T12:13:04.873176-05:00",
-    "symbols": [
-      "QBTS"
-    ],
-    "headline": "IonQ Stock Is Soaring Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-03T12:13:04.877111-05:00",
-    "symbols": [
-      "QBTS"
-    ],
-    "headline": "Shares of quantum computing-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-03T12:13:05.020188-05:00",
-    "symbols": [
-      "INFQ"
-    ],
-    "headline": "Why Is SEALSQ Stock Soaring Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T12:13:05.024749-05:00",
-    "symbols": [
-      "INFQ"
-    ],
-    "headline": "Infleqtion Stock Extends Rally As Investors Pile Into Quantum Computing Stocks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T12:13:05.094662-05:00",
-    "symbols": [
-      "SAIC"
-    ],
-    "headline": "Science Applications shares are trading higher after the company reported better-than-expected Q3 financial results and raised its FY27 guidance.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:13:05.099121-05:00",
-    "symbols": [
-      "SAIC"
-    ],
-    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:13:05.166599-05:00",
-    "symbols": [
-      "FIVE"
-    ],
-    "headline": "These Analysts Raise Their Forecasts On Five Below Following Better-Than-Expected Q3 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-03T12:13:05.170582-05:00",
     "symbols": [
       "FIVE"
@@ -4998,5 +4198,805 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T15:45:45.726501-05:00",
+    "symbols": [
+      "AKAN"
+    ],
+    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:45.796861-05:00",
+    "symbols": [
+      "AMC"
+    ],
+    "headline": "Airtel Money to Join FTSE 100 Index",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T15:45:45.858702-05:00",
+    "symbols": [
+      "ARDX"
+    ],
+    "headline": "Ardelyx Reaffirms 2026 Revenue Guidance And 2027 Profitability Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:45.862839-05:00",
+    "symbols": [
+      "ARDX"
+    ],
+    "headline": "Ardelyx Announces Restructuring To Reduce Annualized Operating Expenses By $50M-$60M, Including 20% Workforce Reduction",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:45.985571-05:00",
+    "symbols": [
+      "AUR"
+    ],
+    "headline": "JP Morgan Initiates Coverage On Aurora Innovation with Neutral Rating, Announces Price Target of $7",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T15:45:46.044917-05:00",
+    "symbols": [
+      "BTDR"
+    ],
+    "headline": "Shares of cryptocurrency-related companies are trading lower after the U.S. NSA and major technology companies supported a faster move to NIST post-quantum cryptography, with investors cutting exposure over concerns regarding security of digital currencies. Also, the outlook for elevated Fed interest rates continues to weigh on the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:46.170127-05:00",
+    "symbols": [
+      "CCOI"
+    ],
+    "headline": "Form 4 Filing by Henry W. Kilmer",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:46.233485-05:00",
+    "symbols": [
+      "CWH"
+    ],
+    "headline": "Camping World Closes Three Dealerships in Michigan",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:46.429075-05:00",
+    "symbols": [
+      "HIVE"
+    ],
+    "headline": "Shares of cryptocurrency-related companies are trading lower after the U.S. NSA and major technology companies supported a faster move to NIST post-quantum cryptography, with investors cutting exposure over concerns regarding security of digital currencies. Also, the outlook for elevated Fed interest rates continues to weigh on the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:46.491121-05:00",
+    "symbols": [
+      "INEO"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:46.552914-05:00",
+    "symbols": [
+      "INLF"
+    ],
+    "headline": "10 Industrials Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:46.557771-05:00",
+    "symbols": [
+      "INLF"
+    ],
+    "headline": "Why Netskope Shares Are Trading Higher By Over 18%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:46.620447-05:00",
+    "symbols": [
+      "LICN"
+    ],
+    "headline": "10 Industrials Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:46.624597-05:00",
+    "symbols": [
+      "LICN"
+    ],
+    "headline": "Why Netskope Shares Are Trading Higher By Over 18%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:46.753055-05:00",
+    "symbols": [
+      "ONDS"
+    ],
+    "headline": "Ondas Announces AI-Enhanced Version Of Subsidiary Omnisys&#39; BRO Defense Planning Platform, Deployed In Regna AI&#39;s Sovereign AI Environment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:46.818323-05:00",
+    "symbols": [
+      "PARA"
+    ],
+    "headline": "Parabolic Technologies Discontinues Its $100M Standby Equity Purchase Agreement With YA II PN; Previously Announced $9.3M In Annualized Cost Cuts Are Improving Operating Profits And Cash Flow",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:46.879257-05:00",
+    "symbols": [
+      "POAS"
+    ],
+    "headline": "Phaos Technology Holdings Appoints Gan Hong Loon As CEO, Names Ng Huijun Interim CFO, Effective November 30, 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T15:45:46.940034-05:00",
+    "symbols": [
+      "QUBT"
+    ],
+    "headline": "Shares of quantum computing-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.002210-05:00",
+    "symbols": [
+      "SABR"
+    ],
+    "headline": "Continuum and Sabre Expand Partnership to Enhance Airline Revenue",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.066228-05:00",
+    "symbols": [
+      "SBET"
+    ],
+    "headline": "American Eagle Posts Mixed Q3 Results, Joins Blue Bird, C3.ai And Other Big Stocks Moving Lower In Thursday\u2019s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.070288-05:00",
+    "symbols": [
+      "SBET"
+    ],
+    "headline": "Shares of cryptocurrency-related companies are trading lower after the U.S. NSA and major technology companies supported a faster move to NIST post-quantum cryptography, with investors cutting exposure over concerns regarding security of digital currencies. Also, the outlook for elevated Fed interest rates continues to weigh on the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.140179-05:00",
+    "symbols": [
+      "SERV"
+    ],
+    "headline": "Seyond and Serve Robotics Collaborate on LiDAR Technology",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T15:45:47.263822-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "This Honeywell Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T15:45:47.268621-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "UBS Downgrades Stellantis to Sell",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T15:45:47.331476-05:00",
+    "symbols": [
+      "SVRE"
+    ],
+    "headline": "SaverOne Signs Agreement with a Leading European OEM to Evaluate its RF-ADAS Sensor",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.513583-05:00",
+    "symbols": [
+      "XNDU"
+    ],
+    "headline": "IonQ Stock Is Soaring Thursday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.518233-05:00",
+    "symbols": [
+      "XNDU"
+    ],
+    "headline": "Shares of quantum computing-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.522655-05:00",
+    "symbols": [
+      "XNDU"
+    ],
+    "headline": "D-Wave Quantum Stock Is Surging Thursday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.593386-05:00",
+    "symbols": [
+      "YSS"
+    ],
+    "headline": "Baird Analyst Issues Price Target for York Space Systems",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.653599-05:00",
+    "symbols": [
+      "FGL"
+    ],
+    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.720127-05:00",
+    "symbols": [
+      "INV"
+    ],
+    "headline": "Dow Falls Over 400 Points; US Initial Jobless Claims Fall Further",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-03T15:45:47.780375-05:00",
+    "symbols": [
+      "CCTG"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.784631-05:00",
+    "symbols": [
+      "CCTG"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.862978-05:00",
+    "symbols": [
+      "LOOP"
+    ],
+    "headline": "Loop Industries shares are trading higher after the company announced that it signed a pre-FEED engineering services contract with Infinite Loop Europe.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.867141-05:00",
+    "symbols": [
+      "LOOP"
+    ],
+    "headline": "Why Netskope Shares Are Trading Higher By Over 18%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.928900-05:00",
+    "symbols": [
+      "ISPC"
+    ],
+    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.933189-05:00",
+    "symbols": [
+      "ISPC"
+    ],
+    "headline": "Why Netskope Shares Are Trading Higher By Over 18%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.992034-05:00",
+    "symbols": [
+      "QNC"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:47.995918-05:00",
+    "symbols": [
+      "QNC"
+    ],
+    "headline": "Shares of quantum computing-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.056633-05:00",
+    "symbols": [
+      "ARQQ"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.134775-05:00",
+    "symbols": [
+      "ARQQ"
+    ],
+    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.139000-05:00",
+    "symbols": [
+      "ARQQ"
+    ],
+    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.288774-05:00",
+    "symbols": [
+      "ARQQ"
+    ],
+    "headline": "Arqit, SEALSQ Surge: Here\u2019s How Their Quantum Security Differs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.352343-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.357711-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.361522-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.366067-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "Arqit, SEALSQ Surge: Here\u2019s How Their Quantum Security Differs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.369776-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "Why Is SEALSQ Stock Soaring Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.444423-05:00",
+    "symbols": [
+      "WQEY"
+    ],
+    "headline": "Eco Wave Power, SEALCOIN, SEALSQ And WISeQey Advance Collaboration On Autonomous Energy Transactions, Plan Live Demonstration At Jaffa Port",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.448370-05:00",
+    "symbols": [
+      "WQEY"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.452180-05:00",
+    "symbols": [
+      "WQEY"
+    ],
+    "headline": "Shares of quantum computing-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.511321-05:00",
+    "symbols": [
+      "AUID"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.573335-05:00",
+    "symbols": [
+      "QCLS"
+    ],
+    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.689468-05:00",
+    "symbols": [
+      "SAIQ"
+    ],
+    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.761394-05:00",
+    "symbols": [
+      "QTEX"
+    ],
+    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.823631-05:00",
+    "symbols": [
+      "BIAF"
+    ],
+    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-03T15:45:48.885578-05:00",
+    "symbols": [
+      "LINK"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:48.948000-05:00",
+    "symbols": [
+      "SLGB"
+    ],
+    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:49.012577-05:00",
+    "symbols": [
+      "SILC"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T15:45:49.134853-05:00",
+    "symbols": [
+      "BTQ"
+    ],
+    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:49.139098-05:00",
+    "symbols": [
+      "BTQ"
+    ],
+    "headline": "Why Is SEALSQ Stock Soaring Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:49.143630-05:00",
+    "symbols": [
+      "BTQ"
+    ],
+    "headline": "Why Is Arqit Quantum Stock Skyrocketing Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:49.244010-05:00",
+    "symbols": [
+      "BTQ"
+    ],
+    "headline": "IonQ Stock Is Soaring Thursday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:49.370401-05:00",
+    "symbols": [
+      "LSCC"
+    ],
+    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T15:45:49.552701-05:00",
+    "symbols": [
+      "CAST"
+    ],
+    "headline": "FreeCast shares are trading higher after Unity Wireless agreed to utilize its Platform-as-a-Service, further expanding U.S. telecom distribution opportunities.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:49.679983-05:00",
+    "symbols": [
+      "RMBS"
+    ],
+    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:49.684454-05:00",
+    "symbols": [
+      "RMBS"
+    ],
+    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:49.727354-05:00",
+    "symbols": [
+      "RMBS"
+    ],
+    "headline": "Rambus shares are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. The company's positioning as a maker of post-quantum security IP and memory/interface chips to protect legacy systems may be attractive to investors seeking exposure beyond quantum and cybersecurity stocks.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:49.848982-05:00",
+    "symbols": [
+      "QNT"
+    ],
+    "headline": "Quantinuum Stock Rises Thursday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T15:45:49.853631-05:00",
+    "symbols": [
+      "QNT"
+    ],
+    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T15:45:49.857608-05:00",
+    "symbols": [
+      "QNT"
+    ],
+    "headline": "Shares of quantum computing-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T15:45:49.994555-05:00",
+    "symbols": [
+      "RSI"
+    ],
+    "headline": "10 Consumer Discretionary Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:45:50.053793-05:00",
+    "symbols": [
+      "FFIV"
+    ],
+    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T15:45:50.407559-05:00",
+    "symbols": [
+      "QBTS"
+    ],
+    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-03T15:45:50.411267-05:00",
+    "symbols": [
+      "QBTS"
+    ],
+    "headline": "Why Is SEALSQ Stock Soaring Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-03T15:45:50.415374-05:00",
+    "symbols": [
+      "QBTS"
+    ],
+    "headline": "IonQ Stock Is Soaring Thursday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-03T15:45:50.477849-05:00",
+    "symbols": [
+      "INFQ"
+    ],
+    "headline": "Why Is SEALSQ Stock Soaring Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T15:45:50.482952-05:00",
+    "symbols": [
+      "INFQ"
+    ],
+    "headline": "Infleqtion Stock Extends Rally As Investors Pile Into Quantum Computing Stocks",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T15:45:50.672611-05:00",
+    "symbols": [
+      "SAIC"
+    ],
+    "headline": "Science Applications shares are trading higher after the company reported better-than-expected Q3 financial results and raised its FY27 guidance.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T15:45:50.676520-05:00",
+    "symbols": [
+      "SAIC"
+    ],
+    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

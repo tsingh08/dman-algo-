@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-03T09:38:17.465249-05:00",
-    "symbols": [
-      "CRDO"
-    ],
-    "headline": "Needham Lowers Price Target for Credo Technology Group Holding Ltd",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:38:17.469915-05:00",
-    "symbols": [
-      "CRDO"
-    ],
-    "headline": "Credo Technology Group Holding Ltd to Present at Barclays 2026 Global Technology Conference",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:38:17.909043-05:00",
-    "symbols": [
-      "UNF"
-    ],
-    "headline": "UniFirst Says Intends To Defend Merger Alongside Cintas Against FTC Lawsuit And Canadian Competition Bureau\u2019s Applications Challenging The Deal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T09:38:17.913549-05:00",
-    "symbols": [
-      "UNF"
-    ],
-    "headline": "Reported Earlier, Cintas Disagrees With FTC And Canadian Competition Commissioner Actions To Block Proposed UniFirst Acquisition, Remains Committed To Defending Transaction",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-03T09:38:17.918024-05:00",
     "symbols": [
       "UNF"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T11:02:20.043567-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Visa and Everli Announce Partnership for Marketplace Payments",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T11:02:20.052149-05:00",
+    "symbols": [
+      "OXY"
+    ],
+    "headline": "Occidental Announces Early Tender Results and Upsize in Cash Tender Offers",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T11:02:20.071390-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Leads $700 Million Credit Facility for AlphaSense",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T11:02:20.081841-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "CrowdStrike Named Visionary Leader in Frost Radar: Endpoint Security 2026",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

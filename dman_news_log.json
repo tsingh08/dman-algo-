@@ -1,395 +1,5 @@
 [
   {
-    "ts": "2026-12-03T10:56:40.093191-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Jensen Huang Says Was First Made Aware Of Megaspeed Investigation In 2024",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T10:56:40.099262-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Jensen Huang Says New Regulations Won&#39;t Hurt Nvidia&#39;s Profits",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T10:56:40.318613-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Why Is Galaxy Digital Stock Falling on Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T10:56:40.322233-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "SailPoint Stock Climbs Thursday on NSA Post-Quantum Push, Q3 Report Due Next Week",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T10:56:41.588272-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "MARA Stock Sinks Amid NIST Post-Quantum Concerns",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:56:42.715063-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Why Is Galaxy Digital Stock Falling on Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T10:56:42.860443-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "MARA Stock Sinks Amid NIST Post-Quantum Concerns",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:56:42.925321-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "MARA Stock Sinks Amid NIST Post-Quantum Concerns",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T10:56:43.002646-05:00",
-    "symbols": [
-      "MARA"
-    ],
-    "headline": "MARA Stock Sinks Amid NIST Post-Quantum Concerns",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T10:56:45.033824-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Jensen Huang Says Nvidia Visited Megaspeed Sites And Co Discovered Megaspeed Did Not Want Nvidia Looking Into Boxes",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:56:45.037676-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Trump Administration Proposing New Consumer-Protection Regulations For Prediction Markets That Would Treat Them More Like Sportsbooks \u2013 CNN",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:56:45.041544-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Jensen Huang Says Was First Made Aware Of Megaspeed Investigation In 2024",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:56:45.059299-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Jensen Huang Says New Regulations Won&#39;t Hurt Nvidia&#39;s Profits",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:56:45.488850-05:00",
-    "symbols": [
-      "BTDR"
-    ],
-    "headline": "MARA Stock Sinks Amid NIST Post-Quantum Concerns",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T10:56:45.834452-05:00",
-    "symbols": [
-      "HIVE"
-    ],
-    "headline": "MARA Stock Sinks Amid NIST Post-Quantum Concerns",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T10:56:48.777294-05:00",
-    "symbols": [
-      "SAIL"
-    ],
-    "headline": "SailPoint Stock Climbs Thursday on NSA Post-Quantum Push, Q3 Report Due Next Week",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T11:02:20.043567-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Visa and Everli Announce Partnership for Marketplace Payments",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:02:20.052149-05:00",
-    "symbols": [
-      "OXY"
-    ],
-    "headline": "Occidental Announces Early Tender Results and Upsize in Cash Tender Offers",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T11:02:20.071390-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Leads $700 Million Credit Facility for AlphaSense",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T11:02:20.081841-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike Named Visionary Leader in Frost Radar: Endpoint Security 2026",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:11:40.545414-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Nebius Group Stock Is Surging Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:11:40.988157-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nebius Group Stock Is Surging Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:11:40.992936-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Jensen Huang Says He Did Not Know Of Trump Family, Administration  Investments In Nvidia",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:11:40.997472-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Jensen Huang Says Vice President Vance Offered Access To Administration To Nvidia Board",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:11:41.001979-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Jensen Huang Says He Does Not Believe Any Of HIs 60 Reports Had Any Conversations With Anyone From Trump Administration Ahead Of His Reinstatement",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:11:41.006428-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "8 Of 11 Sectors Fall Thursday As Cyclicals Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:11:41.086731-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "8 Of 11 Sectors Fall Thursday As Cyclicals Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:11:41.442914-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "8 Of 11 Sectors Fall Thursday As Cyclicals Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T11:11:41.579000-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Salesforce Shares Tank Despite Q3 Beat, Analysts Say There&#39;s \u2018Little To Show\u2019 In AI Revenue",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:11:41.671756-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "JP Morgan Maintains Overweight on Snowflake, Raises Price Target to $445",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:11:41.892783-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "8 Of 11 Sectors Fall Thursday As Cyclicals Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:11:42.188062-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Mentra, Qualcomm, and NVIDIA Collaborate on AI Smart Glasses",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T11:11:42.193031-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Qualcomm Demonstrates Dragonwing and Insight Platforms",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T11:11:42.792857-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "Natera Short Interest Climbs Following Q3 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:11:42.858025-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "8 Of 11 Sectors Fall Thursday As Cyclicals Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:11:42.920127-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "Biogen shares are trading higher after the company announced topline results from its Phase 3 litifilimab program in cutaneous lupus erythematosus and systemic lupus erythematosus.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T11:11:42.989847-05:00",
-    "symbols": [
-      "GILD"
-    ],
-    "headline": "Natera Short Interest Climbs Following Q3 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:11:43.052326-05:00",
-    "symbols": [
-      "VRTX"
-    ],
-    "headline": "Natera Short Interest Climbs Following Q3 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T11:11:44.741183-05:00",
-    "symbols": [
-      "RTX"
-    ],
-    "headline": "8 Of 11 Sectors Fall Thursday As Cyclicals Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-03T11:11:44.807150-05:00",
     "symbols": [
       "GE"
@@ -4998,5 +4608,395 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:01.639236-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Why Is Galaxy Digital Stock Falling on Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:01.643541-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "SailPoint Stock Climbs Thursday on NSA Post-Quantum Push, Q3 Report Due Next Week",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:01.713795-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Zscaler Stock Soars After NSA Urges Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:01.717977-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Why Is Galaxy Digital Stock Falling on Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:01.721857-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "SailPoint Stock Climbs Thursday on NSA Post-Quantum Push, Q3 Report Due Next Week",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:02.118502-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Zscaler Stock Soars After NSA Urges Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:02.122629-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Why Is Galaxy Digital Stock Falling on Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:02.126314-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "SailPoint Stock Climbs Thursday on NSA Post-Quantum Push, Q3 Report Due Next Week",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:02.253822-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Zscaler Stock Soars After NSA Urges Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:02.598189-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "BMO Capital Maintains Outperform on Salesforce, Lowers Price Target to $200",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:55:02.669680-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Zscaler Stock Soars After NSA Urges Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:55:03.797268-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "MARA Stock Sinks Amid NIST Post-Quantum Concerns",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:55:04.884419-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Palo Alto, CrowdStrike and Cloudflare Just Got an Unexpected AI Boost. Which Stock Has More to Gain?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:55:04.888372-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Zscaler Stock Soars After NSA Urges Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:55:04.950999-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Palo Alto, CrowdStrike and Cloudflare Just Got an Unexpected AI Boost. Which Stock Has More to Gain?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:55:04.955033-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Zscaler Stock Soars After NSA Urges Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:55:05.031896-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Palo Alto, CrowdStrike and Cloudflare Just Got an Unexpected AI Boost. Which Stock Has More to Gain?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:05.036732-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Zscaler Stock Soars After NSA Urges Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:05.040505-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Why Is Galaxy Digital Stock Falling on Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:05.106987-05:00",
+    "symbols": [
+      "DDOG"
+    ],
+    "headline": "Zscaler Stock Soars After NSA Urges Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:55:05.185139-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "MARA Stock Sinks Amid NIST Post-Quantum Concerns",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:55:05.282102-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "MARA Stock Sinks Amid NIST Post-Quantum Concerns",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T12:55:05.524188-05:00",
+    "symbols": [
+      "MARA"
+    ],
+    "headline": "MARA Stock Sinks Amid NIST Post-Quantum Concerns",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:05.749854-05:00",
+    "symbols": [
+      "VST"
+    ],
+    "headline": "Why Is ERock Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:55:05.828053-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Zscaler Stock Soars After NSA Urges Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:55:05.895232-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Zscaler Stock Soars After NSA Urges Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:06.179955-05:00",
+    "symbols": [
+      "DKNG"
+    ],
+    "headline": "&#39;Landmark prediction market rule nears completion after White House review&#39; - Politico",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-03T12:55:07.236439-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "How Chevron Stacks Up Against ExxonMobil And TotalEnergies, And The Rest Of The Oil, Gas &amp; Consumable Fuels Sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:07.715717-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Zscaler Stock Soars After NSA Urges Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:08.531267-05:00",
+    "symbols": [
+      "BTDR"
+    ],
+    "headline": "MARA Stock Sinks Amid NIST Post-Quantum Concerns",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T12:55:09.117953-05:00",
+    "symbols": [
+      "HIVE"
+    ],
+    "headline": "MARA Stock Sinks Amid NIST Post-Quantum Concerns",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T12:55:12.341966-05:00",
+    "symbols": [
+      "RSI"
+    ],
+    "headline": "&#39;Landmark prediction market rule nears completion after White House review&#39; - Politico",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T12:55:13.504157-05:00",
+    "symbols": [
+      "SGHC"
+    ],
+    "headline": "&#39;Landmark prediction market rule nears completion after White House review&#39; - Politico",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T12:55:13.670785-05:00",
+    "symbols": [
+      "ANVS"
+    ],
+    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T12:55:13.674747-05:00",
+    "symbols": [
+      "ANVS"
+    ],
+    "headline": "Annovis Bio shares are trading higher after the company published Phase 3 data showing buntanetap improved cognition in Parkinson's patients, with the strongest benefits seen in amyloid-positive patients.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T12:55:13.678462-05:00",
+    "symbols": [
+      "ANVS"
+    ],
+    "headline": "Annovis Reports Phase 3 Parkinson&#39;s Data As Buntanetap Improves Cognition And Lowers Tau Biomarkers",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T12:55:13.859975-05:00",
+    "symbols": [
+      "SAIL"
+    ],
+    "headline": "Zscaler Stock Soars After NSA Urges Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:13.864122-05:00",
+    "symbols": [
+      "SAIL"
+    ],
+    "headline": "SailPoint Stock Climbs Thursday on NSA Post-Quantum Push, Q3 Report Due Next Week",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:55:14.343342-05:00",
+    "symbols": [
+      "FIVE"
+    ],
+    "headline": "Craig-Hallum Maintains Buy on Five Below, Raises Price Target to $355",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

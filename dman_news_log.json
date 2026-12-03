@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-03T12:02:25.763538-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-03T12:02:25.768693-05:00",
     "symbols": [
       "MDB"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T15:14:13.601826-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

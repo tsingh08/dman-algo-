@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-03T09:38:11.217466-05:00",
-    "symbols": [
-      "COLL"
-    ],
-    "headline": "Collegium Pharmaceutical Announces Pricing Of Its Offering Of $200M Aggregate Principal Amount Of 2.50% Convertible Senior Notes Due 2032 In Private Offering",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T09:38:11.486501-05:00",
-    "symbols": [
-      "SMWB"
-    ],
-    "headline": "NIQ And Similarweb Launch Agentic Commerce Measurement To Help Brands Measure AI Product Discovery,  Recommendations, Traffic, Conversion And Online Sales",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T09:38:11.729216-05:00",
-    "symbols": [
-      "BBW"
-    ],
-    "headline": "Build-A-Bear Workshop shares are trading lower after the company reported worse-than-expected Q3 financial results and cut its FY26 sales guidance below estimates.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-03T09:38:11.733838-05:00",
     "symbols": [
       "BBW"
@@ -4998,5 +4968,35 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T10:39:14.305663-05:00",
+    "symbols": [
+      "SAIL"
+    ],
+    "headline": "Shares of cybersecurity-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T10:39:14.375855-05:00",
+    "symbols": [
+      "EROC"
+    ],
+    "headline": "ERock To Supply Generators To Support 486 MW Of Load For The Vistra-Diamondback-Helix AI Data Center Campus In Texas",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T10:39:14.536379-05:00",
+    "symbols": [
+      "CTOR"
+    ],
+    "headline": "Citius Oncology Reports November LYMPHIR Sales Of 576 Units, Up 50% From October; Fiscal Q1-To-Date Sales Reach 960 Units, Exceeding Prior Quarter Total",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

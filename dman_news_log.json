@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-03T11:42:47.582033-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "JP Morgan Maintains Overweight on Salesforce, Lowers Price Target to $260",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-03T11:42:47.682898-05:00",
     "symbols": [
       "SNOW"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T14:24:00.990069-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "YouTube TV\u2019s Base Plan Price Increasing By $7 \u2013 TechCrunch",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

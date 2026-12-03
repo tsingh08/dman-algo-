@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-03T12:05:11.328856-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Truist Securities Reiterates Buy on Snowflake, Raises Price Target to $450",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:05:11.903061-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "SanDisk Stock Surges Over 12% as AI Storage Demand, Tight Chip Supply Spark Rebound",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:05:12.013945-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "SanDisk Stock Surges Over 12% as AI Storage Demand, Tight Chip Supply Spark Rebound",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T12:05:12.202723-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Marvell Technology President and COO Chris Koopmans Sells Shares",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-03T12:05:12.390627-05:00",
     "symbols": [
       "ON"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-03T15:45:39.629945-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "&#39;Tesla and SpaceX aiming to announce merger by Christmas&#39; - CNBC",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T15:45:40.452767-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "&#39;Tesla and SpaceX aiming to announce merger by Christmas&#39; - CNBC",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T15:45:41.127357-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "SanDisk Stock Surges Over 12% as AI Storage Demand, Tight Chip Supply Spark Rebound",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T15:45:41.201268-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "SanDisk Stock Surges Over 12% as AI Storage Demand, Tight Chip Supply Spark Rebound",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

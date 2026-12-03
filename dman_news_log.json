@@ -1,135 +1,5 @@
 [
   {
-    "ts": "2026-12-03T11:55:48.054636-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Celestica, Eli Lilly, Thermo Fisher And A Financial Stock: CNBC\u2019s \u2018Final Trades\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:55:56.136955-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Truist Securities Maintains Hold on Costco Wholesale, Raises Price Target to $1027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:55:56.968820-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Jensen Huang Says He Does Not Believe He Is Irreplaceable",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T11:55:57.165061-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "SanDisk Stock Surges Over 12% as AI Storage Demand, Tight Chip Supply Spark Rebound",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T11:55:57.544064-05:00",
-    "symbols": [
-      "ISPC"
-    ],
-    "headline": "iSpecimen Completes First Development Milestone for FoldLab AI Products",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T11:55:58.914270-05:00",
-    "symbols": [
-      "AI"
-    ],
-    "headline": "JP Morgan Maintains Underweight on C3.ai, Lowers Price Target to $6",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T11:55:59.495560-05:00",
-    "symbols": [
-      "COLL"
-    ],
-    "headline": "Collegium Pharmaceutical Prices $200 Million Convertible Senior Notes Offering",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T11:56:00.066808-05:00",
-    "symbols": [
-      "GRFS"
-    ],
-    "headline": "JP Morgan Maintains Neutral on Grifols, Lowers Price Target to $7.5",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T11:56:00.857138-05:00",
-    "symbols": [
-      "HRL"
-    ],
-    "headline": "Hormel CEO Warns of Another Challenging Year for Consumer Spending",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-03T12:02:20.067419-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Jane Street Discloses 5.8% Stake in Nebius Group",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:02:25.654714-05:00",
-    "symbols": [
-      "GILD"
-    ],
-    "headline": "This Honeywell Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T12:02:25.659729-05:00",
-    "symbols": [
-      "SPOT"
-    ],
-    "headline": "Citizens Maintains Market Outperform on Spotify Technology, Raises Price Target to $720",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T12:02:25.664242-05:00",
-    "symbols": [
-      "CELH"
-    ],
-    "headline": "Citi Maintains Buy Rating on Celsius Holdings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-03T12:02:25.669353-05:00",
     "symbols": [
       "ARM"
@@ -4995,6 +4865,136 @@
       "FIVE"
     ],
     "headline": "Truist Securities Maintains Buy on Five Below, Lowers Price Target to $284",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T14:45:05.019735-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Quantum Computing Threat Could Trigger Cybersecurity Spending Boom: 3 ETFs Positioned to Gain",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T14:45:05.106321-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Quantum Computing Threat Could Trigger Cybersecurity Spending Boom: 3 ETFs Positioned to Gain",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T14:45:05.646891-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Quantum Computing Threat Could Trigger Cybersecurity Spending Boom: 3 ETFs Positioned to Gain",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T14:45:05.988925-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Citigroup Maintains Buy on Snowflake, Raises Price Target to $500",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T14:45:06.377578-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Quantum Computing Threat Could Trigger Cybersecurity Spending Boom: 3 ETFs Positioned to Gain",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T14:45:07.518020-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "$100 Invested In Eli Lilly 20 Years Ago Would Be Worth This Much Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T14:45:08.253015-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Quantum Computing Threat Could Trigger Cybersecurity Spending Boom: 3 ETFs Positioned to Gain",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T14:45:08.317758-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Quantum Computing Threat Could Trigger Cybersecurity Spending Boom: 3 ETFs Positioned to Gain",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T14:45:08.389983-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Quantum Computing Threat Could Trigger Cybersecurity Spending Boom: 3 ETFs Positioned to Gain",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T14:45:08.579671-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Strategy Unrealized Losses Hit $19B as MSTR Dumps Up to 16%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-03T14:45:09.169135-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Quantum Computing Threat Could Trigger Cybersecurity Spending Boom: 3 ETFs Positioned to Gain",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T14:45:10.757110-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Quantum Computing Threat Could Trigger Cybersecurity Spending Boom: 3 ETFs Positioned to Gain",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T14:45:15.114144-05:00",
+    "symbols": [
+      "AOUT"
+    ],
+    "headline": "Lake Street Maintains Buy on American Outdoor Brands, Raises Price Target to $20",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

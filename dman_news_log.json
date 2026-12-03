@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-03T11:11:44.956260-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "8 Of 11 Sectors Fall Thursday As Cyclicals Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-03T11:11:45.156396-05:00",
     "symbols": [
       "MA"
@@ -4996,6 +4986,16 @@
     ],
     "headline": "Canaccord Genuity Maintains Buy on Salesforce, Lowers Price Target to $260",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T13:02:20.081652-05:00",
+    "symbols": [
+      "NVO"
+    ],
+    "headline": "Novo Nordisk Announces New Job Cuts in Denmark",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
   }

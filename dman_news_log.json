@@ -1,435 +1,5 @@
 [
   {
-    "ts": "2026-12-03T09:25:35.177830-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Bill Ackman Calls Elon Musk \u2018a Good Man\u2019 Over SpaceX\u2019s Decision Not to Force Out Boca Chica Residents",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.240228-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Jane Street Group Reports 5.8% Stake In Nebius Group, Or 14,947,676 Class A Shares",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.447399-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Quantinuum Stock Rises Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.453041-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "CrowdStrike Stock Climbs as NSA Pushes Post-Quantum Cryptography",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.461677-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.467246-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Are Bitcoin, Ethereum, XRP, Solana at Risk After the NSA\u2019s AI Warning?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.472826-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "\u2018This Is No Longer a Drill\u2019: Cloudflare CEO Rings the Alarm Bells Over Potential AI Threat to Encryption, Calls for Shift to \u2018Post-AI\u2019 Standards",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.538189-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Quantinuum Stock Rises Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.543411-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "CrowdStrike Stock Climbs as NSA Pushes Post-Quantum Cryptography",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.548551-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.553935-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Are Bitcoin, Ethereum, XRP, Solana at Risk After the NSA\u2019s AI Warning?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.559401-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Elon Musk Wants to Preserve All Human Knowledge on Mars and the Moon in Case Civilization Collapses",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.649918-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Quantinuum Stock Rises Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.656202-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nvidia AI Supply Chain Hits Wall, Server Shipments Grind To a Halt",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.661279-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.666269-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Senator Warren Says Will Seek To Tighten Up Any Loopholes On Chips To China; Says She Has &#39;Deep Concerns&#39; On China Using Chips Against Banks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.671331-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Senator Warren Says Need To Make Sure China Cant Access Most Powerful Chips; Focused On National Security And Corruption",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.739962-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "&#39;Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.&#39; - CNBC Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.807166-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Unveils Muse AI Charm Device For $299",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.812593-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Snap Begins Shipping SPECS To Customers Who Pre-Ordered Online",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.917389-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Quantinuum Stock Rises Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.922792-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "CrowdStrike Stock Climbs as NSA Pushes Post-Quantum Cryptography",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.929618-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Are Bitcoin, Ethereum, XRP, Solana at Risk After the NSA\u2019s AI Warning?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.934997-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "\u2018This Is No Longer a Drill\u2019: Cloudflare CEO Rings the Alarm Bells Over Potential AI Threat to Encryption, Calls for Shift to \u2018Post-AI\u2019 Standards",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:35.956639-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle Back US Government Guidance Urging Faster Migration To NIST Post-Quantum Cryptography Standards, Say They Are Working To Support Organizations And Governments",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.021342-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.026651-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Are Bitcoin, Ethereum, XRP, Solana at Risk After the NSA\u2019s AI Warning?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.056150-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "\u2018This Is No Longer a Drill\u2019: Cloudflare CEO Rings the Alarm Bells Over Potential AI Threat to Encryption, Calls for Shift to \u2018Post-AI\u2019 Standards",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.061321-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Elon Musk Jokes Bitcoin Is Safe \u2018For Now\u2019 as NSA\u2019s Post-Quantum Guidelines Trigger Industry Unease",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.100508-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle Back US Government Guidance Urging Faster Migration To NIST Post-Quantum Cryptography Standards, Say They Are Working To Support Organizations And Governments",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.166190-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "GM CEO Mary Barra Breaks Silence on Retirement Rumors After Reports Suggest Automaker Is Looking for Her Successor: \u2018Sure, But\u2026\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.171281-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla\u2019s 10 Million Robotaxi Miles Under Fire: Dan O\u2019Dowd Slams Elon Musk, Suggests Human Drivers Are Safer \u2014 \u2018Don\u2019t Be Fooled by Elon Musk and Tesla\u2019s Propaganda\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.176545-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Elon Musk Warns &#39;Older Protocols Are No Longer Secure&#39; as NSA Flags AI-Driven Encryption Threat",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.181435-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: \u2018Just Merge and Move On\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.186850-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Elon Musk\u2019s Tesla Scraps AI4.5 Chip Over Memory Issues, Eyes AI5 and AI6 for Cars: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.257277-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Netflix Releases New Adaptation of 'Pride and Prejudice'",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.323853-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Mizuho Maintains Outperform on Salesforce, Lowers Price Target to $240",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.328994-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Fall as Scott Bessent Touts \u2018Unequivocal Success\u2019 in Iran\u2019s Operation Economic Outcast\u2014 CRM, SNOW, MSTR in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.333774-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Guggenheim Reiterates Buy on Salesforce, Maintains $300 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.339223-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Bernstein Maintains Underperform on Salesforce, Lowers Price Target to $174",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.344468-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "American Eagle Posts Mixed Q3 Results, Joins Blue Bird, C3.ai And Other Big Stocks Moving Lower In Thursday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.483716-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Mizuho Maintains Outperform on Snowflake, Raises Price Target to $460",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T09:25:36.489162-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Fall as Scott Bessent Touts \u2018Unequivocal Success\u2019 in Iran\u2019s Operation Economic Outcast\u2014 CRM, SNOW, MSTR in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-03T09:25:36.493977-05:00",
     "symbols": [
       "SNOW"
@@ -4998,5 +4568,435 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.089804-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Senator Warren Says Will Seek To Tighten Up Any Loopholes On Chips To China; Says She Has &#39;Deep Concerns&#39; On China Using Chips Against Banks",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.094789-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Elon Musk Wants to Preserve All Human Knowledge on Mars and the Moon in Case Civilization Collapses",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.100518-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Why Is Coinbase Global Stock Sinking Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.105825-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Sam Altman\u2019s Olive Branch to Elon Musk? OpenAI Reverses Cursor Ban, Restores Model Access Under New SpaceX Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.112313-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Bill Ackman Calls Elon Musk \u2018a Good Man\u2019 Over SpaceX\u2019s Decision Not to Force Out Boca Chica Residents",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.203640-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Applied Digital President & Co-Founder Jason Zhang Shortlisted for PTC'27 Outstanding Young Leader Award",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.351615-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Why Is Cloudflare Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.358851-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Quantinuum Stock Rises Thursday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.364021-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "CrowdStrike Stock Climbs as NSA Pushes Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.427912-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Why Is Cloudflare Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.435219-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Quantinuum Stock Rises Thursday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.441425-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "CrowdStrike Stock Climbs as NSA Pushes Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.530381-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Senator Warren On Jensen Huang Says She Wants To Find Out &#39;What He Knew&#39; And &#39;When He Knew It&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.536834-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Quantinuum Stock Rises Thursday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.542562-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia AI Supply Chain Hits Wall, Server Shipments Grind To a Halt",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.548160-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.553295-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Senator Warren Says Will Seek To Tighten Up Any Loopholes On Chips To China; Says She Has &#39;Deep Concerns&#39; On China Using Chips Against Banks",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:53:56.777334-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Why Is Cloudflare Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:53:57.205962-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "UBS Maintains Neutral on Salesforce, Lowers Price Target to $222",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:53:58.133225-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Mizuho Lowers Broadcom Price Target to $475",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:53:58.138543-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Oppenheimer Projects Upside for Broadcom Ahead of Earnings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:53:58.339481-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "SanDisk Shares Decline Amid First Monthly Drop in NAND Flash Contract Prices in Nearly Two Years",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:53:58.545130-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "BofA Securities Lowers Price Target on Marvell Technology Following Q3 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:53:58.550936-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Tradr ETFs Launches 2X Short Marvell Daily ETF",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:54:00.864758-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Rocket Lab CFO Adam Spice Executes Share Sale",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:54:02.561668-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Why Is Cloudflare Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:54:03.162664-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Why Is Cloudflare Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:54:03.239040-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Why Is Cloudflare Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:54:03.879090-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Why Is Cloudflare Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:54:03.949052-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Why Is Cloudflare Stock Surging Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:54:04.024972-05:00",
+    "symbols": [
+      "MDB"
+    ],
+    "headline": "Citigroup Maintains Buy on MongoDB, Lowers Price Target to $490",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:54:06.076391-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Rep. William Keating Sells JPMorgan Chase &amp; Stake, Selling Up To $50,000 Of JPM",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:54:06.222336-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Visa Reports Holiday Fraud Prevention Data",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:54:06.228940-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "UK Regulator Orders Visa and Mastercard to Submit Audited Financial Statements",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:54:06.300998-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Executive Appointed to ONUG Board",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:54:06.631754-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "UnitedHealth Group Announces $3.5 Million Investment in Georgia Healthcare Workforce",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:54:07.076538-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Senator Warren On Jensen Huang Says She Wants To Find Out &#39;What He Knew&#39; And &#39;When He Knew It&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:54:07.083913-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "S&amp;P Global Services PMI For Nov. 53.8 Vs 54.7 Estimate",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:54:07.089670-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "USA S&amp;P Global Composite PMI For November 53.7 Vs 54.6 Est.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:54:09.196465-05:00",
+    "symbols": [
+      "GTM"
+    ],
+    "headline": "ZoomInfo Unveils Flexible Pricing for GTM One Workspace",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:54:12.333682-05:00",
+    "symbols": [
+      "TLRY"
+    ],
+    "headline": "Tilray Brands' BrewDog Launches \"Choose Craft This Christmas\" Campaign",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:54:12.401277-05:00",
+    "symbols": [
+      "WRD"
+    ],
+    "headline": "WeRide Grants 9.67 Million Restricted Share Units",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:54:12.797324-05:00",
+    "symbols": [
+      "XNDU"
+    ],
+    "headline": "Shares of quantum computing-related companies are trading higher, extending yesterday\u2019s rally as traders digest reports that Anthropic\u2019s theoretical Claude algorithm may validate AI scaling, while the Cryptography Incident Review Group says delays in transitioning to post-quantum cryptography standards prolong reliance on existing systems that can be broken with far fewer quantum resources. Also, Infleqtion\u2019s quantum computer installation at Nvidia\u2019s research center may support the sector\u2019s outlook.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

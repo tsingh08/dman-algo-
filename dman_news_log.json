@@ -1,205 +1,5 @@
 [
   {
-    "ts": "2026-12-03T10:49:31.209875-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Jensen Huang Says He Does Not Know Full Details Of &#39;Megaspeed Affiliate Companies&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T10:49:31.890108-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Barclays Maintains Overweight on Salesforce, Lowers Price Target to $237",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:49:31.970967-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Barclays Maintains Equal-Weight on Snowflake, Raises Price Target to $354",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:49:32.121145-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Palantir Executives Participate in Nvidia GTC Panel",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:49:32.411339-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Why Is Micron Technology Stock Gaining Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:49:32.741911-05:00",
-    "symbols": [
-      "KLAC"
-    ],
-    "headline": "Rep. William Keating Sells KLA Stake, Selling Up To $50,000 Of KLAC",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T10:49:33.090206-05:00",
-    "symbols": [
-      "NIO"
-    ],
-    "headline": "Barclays Maintains Underweight on NIO, Lowers Price Target to $3.5",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-03T10:49:33.426686-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "How Eli Lilly Stacks Up Against Johnson &amp; Johnson, And Merck &amp; Co, And The Rest Of The Pharmaceuticals Sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:49:34.996069-05:00",
-    "symbols": [
-      "MDB"
-    ],
-    "headline": "Stock of the Day: Is MongoDB Breaking Down?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:49:36.915601-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Jensen Huang Says He Does Not Know If President Trump Failed Him; Does Not Believe Alice Huang Is An Intelligence Asset",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:49:36.922242-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Jensen Huang Says President Trump Never Discussed Alice Huang With Him",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:49:36.927095-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Jensen Huang Says It Took Many Years To Realize The Job For A Chip Company Is To Comply With The Law",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:49:36.931967-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "EXCLUSIVE: Stocks Are Pricing In a Recession That Isn&#39;t Coming, Expert Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:49:36.937867-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Jensen Huang Says Co Requires Customers To Comply With Export Controls; Says There Is Still Leakage",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T10:56:39.927769-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Why Is Galaxy Digital Stock Falling on Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T10:56:39.931825-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "SailPoint Stock Climbs Thursday on NSA Post-Quantum Push, Q3 Report Due Next Week",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T10:56:40.003536-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Why Is Galaxy Digital Stock Falling on Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T10:56:40.007546-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "SailPoint Stock Climbs Thursday on NSA Post-Quantum Push, Q3 Report Due Next Week",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T10:56:40.085230-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Lutnick, Deputies Impeded Probes Into Nvidia Chip Smuggling, Insiders Say: \u201cCases Died Inside Commerce\u201d \u2013 CBS News",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T10:56:40.089396-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Jensen Huang Says Nvidia Visited Megaspeed Sites And Co Discovered Megaspeed Did Not Want Nvidia Looking Into Boxes",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-03T10:56:40.093191-05:00",
     "symbols": [
       "NVDA"
@@ -4995,6 +4795,206 @@
       "INFQ"
     ],
     "headline": "Shares of quantum computing-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:44:26.063934-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Jensen Huang Says \u2018No Company Alone Can Stop Smuggling,\u2019 Blames His \u2018Customer&#39;s Customer&#39;s Customer&#39; for Chips in China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:44:26.067888-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "&#39;DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks; The Chinese AI company cites cyber offenses, chemical or biological risks, harmful manipulation, and loss of control&#39; - WSJ",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:44:26.601209-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Stifel Maintains Buy on Salesforce, Lowers Price Target to $260",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:44:26.675462-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Stifel Maintains Buy on Snowflake, Lowers Price Target to $425",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:44:26.681437-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Barclays Maintains Equal-Weight on Snowflake, Raises Price Target to $354",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:44:26.786952-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Palantir Executives Participate in Nvidia GTC Panel",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:44:26.860233-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "Supermicro and Epic Semi Sign MoU for Saudi Arabia AI Infrastructure",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:44:27.076253-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Why Is Micron Technology Stock Gaining Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:44:27.412561-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "Rep. William Keating Sells KLA Stake, Selling Up To $50,000 Of KLAC",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T12:44:27.641172-05:00",
+    "symbols": [
+      "NIO"
+    ],
+    "headline": "Barclays Maintains Underweight on NIO, Lowers Price Target to $3.5",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-03T12:44:27.723847-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Deutsche Bank Downgrades Moderna to Sell, Announces $175 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:44:27.876100-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "How Eli Lilly Stacks Up Against Johnson &amp; Johnson, And Merck &amp; Co, And The Rest Of The Pharmaceuticals Sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:44:29.332511-05:00",
+    "symbols": [
+      "MDB"
+    ],
+    "headline": "Stock of the Day: Is MongoDB Breaking Down?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:44:29.417434-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "&#39;DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks; The Chinese AI company cites cyber offenses, chemical or biological risks, harmful manipulation, and loss of control&#39; - WSJ",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-03T12:44:29.480879-05:00",
+    "symbols": [
+      "BIDU"
+    ],
+    "headline": "&#39;DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks; The Chinese AI company cites cyber offenses, chemical or biological risks, harmful manipulation, and loss of control&#39; - WSJ",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T12:44:30.294479-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Keefe, Bruyette &amp; Woods Maintains Outperform on Visa, Raises Price Target to $500",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T12:44:30.365883-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Keefe, Bruyette &amp; Woods Maintains Outperform on Mastercard, Raises Price Target to $780",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T12:44:32.277196-05:00",
+    "symbols": [
+      "MEDS"
+    ],
+    "headline": "DataMEDS AI Corrects REBOOT Managed Care Opportunity Figure",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T12:44:32.281258-05:00",
+    "symbols": [
+      "MEDS"
+    ],
+    "headline": "Meds Apotek CEO expects full impact of warehouse relocation in 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T12:44:34.887833-05:00",
+    "symbols": [
+      "NTSK"
+    ],
+    "headline": "BMO Capital Maintains Outperform on Netskope, Raises Price Target to $36",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"

@@ -2971,18 +2971,18 @@
 "ticker": "CRWD",
 "entry": 202.01,
 "rsi2": 8.5,
-"pnl_pct": null,
+"pnl_pct": 34.51,
 "entry_lim": 202.01,
-"pnl_lim_pct": null
+"pnl_lim_pct": 34.51
 },
 {
 "date": "2026-11-24",
 "ticker": "COST",
 "entry": 1092.0,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": 0.73,
 "entry_lim": 1092.0,
-"pnl_lim_pct": null
+"pnl_lim_pct": 0.73
 },
 {
 "date": "2026-11-25",
@@ -3162,6 +3162,33 @@
 "rsi2": 0.0,
 "pnl_pct": null,
 "entry_lim": 1082.4453,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-02",
+"ticker": "AAPL",
+"entry": 349.485,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 349.485,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-02",
+"ticker": "MSFT",
+"entry": 470.31,
+"rsi2": 8.4,
+"pnl_pct": null,
+"entry_lim": 470.31,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-02",
+"ticker": "GILD",
+"entry": 173.81,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 173.81,
 "pnl_lim_pct": null
 }
 ]

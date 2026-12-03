@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-09-30T13:09:13.067058-04:00",
-  "ticker": "ESGD",
-  "price": 103.44,
-  "rvol": 1.92,
-  "drift_pct": 0.22,
-  "range_ratio": 0.39,
-  "near_high": 0.96
- },
- {
   "ts": "2026-09-30T14:43:20.663280-04:00",
   "ticker": "TIPX",
   "price": 18.195,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.19,
   "range_ratio": 0.4,
   "near_high": 0.997
+ },
+ {
+  "ts": "2026-12-03T09:39:59.484155-05:00",
+  "ticker": "NWAX",
+  "price": 10.19,
+  "rvol": 4.48,
+  "drift_pct": 0.69,
+  "range_ratio": 0.58,
+  "near_high": 1.0
  }
 ]

@@ -107,6 +107,30 @@
       "score": 100,
       "date": "2026-12-02",
       "timestamp": "2026-12-02T15:59:07.408388-05:00"
+    },
+    {
+      "ticker": "CCTG",
+      "setup": "Low Float Catalyst",
+      "bias": "LONG",
+      "entry": 8.1262,
+      "stop": 6.501,
+      "target1": 12.19,
+      "target2": 20.32,
+      "score": 100,
+      "date": "2026-12-03",
+      "timestamp": "2026-12-03T09:39:59.478979-05:00"
+    },
+    {
+      "ticker": "INEO",
+      "setup": "Low Float Catalyst",
+      "bias": "LONG",
+      "entry": 2.8457,
+      "stop": 2.2766,
+      "target1": 4.27,
+      "target2": 7.11,
+      "score": 98,
+      "date": "2026-12-03",
+      "timestamp": "2026-12-03T09:39:59.481766-05:00"
     }
   ]
 }

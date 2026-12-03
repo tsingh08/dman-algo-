@@ -155,6 +155,54 @@
       "score": 100,
       "date": "2026-12-03",
       "timestamp": "2026-12-03T09:59:05.164603-05:00"
+    },
+    {
+      "ticker": "BIIB",
+      "setup": "Gap & Hold",
+      "bias": "LONG",
+      "entry": 300.58,
+      "stop": 284.44,
+      "target1": 381.3,
+      "target2": 429.74,
+      "score": 100,
+      "date": "2026-12-03",
+      "timestamp": "2026-12-03T10:57:52.448695-05:00"
+    },
+    {
+      "ticker": "NET",
+      "setup": "Morning Runner",
+      "bias": "LONG",
+      "entry": 379.26,
+      "stop": 353.28,
+      "target1": 444.21,
+      "target2": 483.18,
+      "score": 100,
+      "date": "2026-12-03",
+      "timestamp": "2026-12-03T10:57:52.451992-05:00"
+    },
+    {
+      "ticker": "LAES",
+      "setup": "Gap & Hold",
+      "bias": "LONG",
+      "entry": 3.96,
+      "stop": 3.42,
+      "target1": 5.34,
+      "target2": 6.16,
+      "score": 100,
+      "date": "2026-12-03",
+      "timestamp": "2026-12-03T10:57:52.455330-05:00"
+    },
+    {
+      "ticker": "QNT",
+      "setup": "Gap & Hold",
+      "bias": "LONG",
+      "entry": 53.4,
+      "stop": 47.03,
+      "target1": 70.82,
+      "target2": 81.28,
+      "score": 100,
+      "date": "2026-12-03",
+      "timestamp": "2026-12-03T10:57:52.458711-05:00"
     }
   ]
 }

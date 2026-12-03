@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-03T12:02:25.703217-05:00",
-    "symbols": [
-      "DDOG"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading higher after the U.S. NSA called for an immediate move towards NIST post-quantum cryptography to combat threats from AI. Larger tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI And Oracle said that they support the effort.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-03T12:02:25.708718-05:00",
     "symbols": [
       "COIN"
@@ -4996,6 +4986,16 @@
     ],
     "headline": "CrowdStrike Stock Climbs as NSA Pushes Post-Quantum Cryptography",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T15:03:20.029901-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Oppenheimer Adjusts Salesforce Price Target to $225",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
   }

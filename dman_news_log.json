@@ -1,175 +1,5 @@
 [
   {
-    "ts": "2026-12-02T14:24:46.541811-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "'Amazon Is Removing AI-Enabled Toys After Advocates\u2019 Criticism' - Bloomberg Law",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T14:24:46.546951-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon Stock Rises: What's Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T14:24:46.821686-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "'Elon Musk\u2019s Terafab Blurs the Line Between SpaceX and Tesla as Merger Looms' - The Information",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T14:24:46.827333-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Diablo IV Played by AI? Tesla, SpaceX Unveil New 'Groktimus' Capable of Playing Video Games With Humans in Real Time",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T14:24:47.325258-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill\u2014 MRVL, OKTA, CRDO in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T14:24:48.039170-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "What's Going On With AMD, Intel, and Broadcom Stocks Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T14:24:48.598403-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "What's Going On With Sandisk Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T14:24:48.870861-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "What's Going On With Sandisk Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T14:24:49.099697-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "What's Going On With Sandisk Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T14:24:49.695981-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Qualcomm Ranks Second in 2026 S&P 100 Patent Portfolio Rankings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T14:24:49.920795-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Jefferies Maintains Buy on Marvell Technology, Lowers Price Target to $250",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T14:24:50.166855-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "AMC CEO Takes Robinhood Token Fight to SEC: 'I Am Not Going Away'",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T14:24:52.261942-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "&#39;Exxon inspects large Venezuela oil project in which Russia has a stake, sources say&#39;- Reuters Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T14:24:52.266752-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "ExxonMobil 2027 Ambitions Hinge on the 'Open' Strait of Hormuz",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-02T14:24:53.420260-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Bitcoin, Ethereum, XRP Tick Up, Dogecoin Slides: Analyst Says BTC's Bearish Retesting 'Cannot Go on Forever'",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T14:24:54.537935-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "Warren Buffett's Advice to Airbnb CEO During a 1-Hour Lunch That Turned Into a 4-Hour Lesson: 'It Is the Brand'",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-02T14:24:54.762575-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "'Tencent, Alibaba, And ByteDance Shift Nvidia Budgets To Domestic Chips After US Curbs, Sources Say' - Reuters Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-02T14:24:59.560453-05:00",
     "symbols": [
       "SPY"
@@ -4998,5 +4828,175 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:32:19.359975-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "GE Vernova CEO Projects Margin Expansion in Wind Business",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:32:20.381975-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Mentra, Qualcomm, and NVIDIA Collaborate on AI Smart Glasses",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:32:20.396630-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Ambetter Health Collaborates with Amazon Prime to Reward Healthy Activities",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:32:20.410235-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Kern Medical Expands Relationship with Oracle Health",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:32:20.424500-05:00",
+    "symbols": [
+      "PARA"
+    ],
+    "headline": "Parabolic Technologies, Inc. Discontinues Standby Equity Purchase Agreement",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:32:20.434665-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "California Attorney General Files Amicus Briefs Supporting State Regulation of Prediction Markets",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:33:20.032718-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Adjusts Salesforce Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:33:20.040773-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "The Goldman Sachs Group, Inc. Discloses Major Holding in Irish Residential Properties REIT",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:33:20.047201-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Upgrades Micron Technology to Buy",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:33:20.121984-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Deutsche Bank Downgrades Moderna to Sell",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:33:20.168806-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "Supermicro and Epic Semi Sign MoU for Saudi Arabia AI Infrastructure",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:33:20.176135-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Analysts Adjust Price Targets for Costco Wholesale Corporation",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:33:20.186644-05:00",
+    "symbols": [
+      "ONDS"
+    ],
+    "headline": "Ondas Launches AI-Enhanced Battle Resource Optimization Platform",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-03T09:33:20.195705-05:00",
+    "symbols": [
+      "VST"
+    ],
+    "headline": "ERock Signs Deal With Joint Venture of Vistra, Diamondback, and Helix Digital",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:33:20.216325-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Announces Winners of the 2026 App Store Awards",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-03T09:33:20.231202-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "RBC Lowers Price Target on Adobe",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-03T09:33:20.237292-05:00",
+    "symbols": [
+      "AMC"
+    ],
+    "headline": "AMC CEO Adam Aron Petitions SEC for Stricter Rules on Stock Tokenization",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

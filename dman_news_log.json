@@ -1,115 +1,5 @@
 [
   {
-    "ts": "2026-12-04T09:37:24.735095-05:00",
-    "symbols": [
-      "MUR"
-    ],
-    "headline": "Shares of oil and gas companies are trading lower. The U.S. Energy Information Administration\u2019s weekly petroleum report included a build in U.S. inventories, easing concerns about the impact of tanker attacks in the Persian Gulf.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:24.888574-05:00",
-    "symbols": [
-      "FITB"
-    ],
-    "headline": "Morgan Stanley Maintains Overweight on Fifth Third Bancorp, Lowers Price Target to $63",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:24.892391-05:00",
-    "symbols": [
-      "FITB"
-    ],
-    "headline": "S&amp;P 500 Could Plunge 20% to 6,500, Fund Manager Warns \u2014 But He\u2019s Buying Nvidia and 5 Other Stocks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:25.090939-05:00",
-    "symbols": [
-      "CASH"
-    ],
-    "headline": "Pathward Financial, Inc. Named to Monitor's 2026 Bank 50",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:25.466896-05:00",
-    "symbols": [
-      "TTAN"
-    ],
-    "headline": "BTIG Reiterates Buy on ServiceTitan, Maintains $110 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:37:25.470146-05:00",
-    "symbols": [
-      "TTAN"
-    ],
-    "headline": "Piper Sandler Maintains Overweight on ServiceTitan, Lowers Price Target to $105",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:37:25.473374-05:00",
-    "symbols": [
-      "TTAN"
-    ],
-    "headline": "ServiceTitan Raises FY2027 Sales Guidance from $1.139B-$1.144B to $1.152B-$1.154B vs $1.143B Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:37:25.476717-05:00",
-    "symbols": [
-      "TTAN"
-    ],
-    "headline": "ServiceTitan Sees Q4 Sales $294.000M-$296.000M vs $294.236M Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:37:25.479977-05:00",
-    "symbols": [
-      "TTAN"
-    ],
-    "headline": "ServiceTitan Q3 Adj. EPS $0.35 Beats $0.26 Estimate, Sales $295.982M Beat $286.874M Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:37:25.629575-05:00",
-    "symbols": [
-      "AXTA"
-    ],
-    "headline": "AkzoNobel Shareholders Approve Merger Resolutions with Axalta",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:25.790972-05:00",
-    "symbols": [
-      "ZETA"
-    ],
-    "headline": "&#39;YouTube Discusses Opening Ad Sales to Outside Firms Such as Yahoo&#39; - The Information",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-04T09:37:25.794246-05:00",
     "symbols": [
       "ZETA"
@@ -4995,6 +4885,116 @@
       "ULTA"
     ],
     "headline": "Telsey Advisory Group Maintains Outperform on Ulta Beauty, Raises Price Target to $730",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T12:53:07.015246-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX shares are trading lower amid uncertainty surrounding a potential all-stock merger with Tesla, after Tesla Chair Robyn Denholm said no agreement has been reached yet. Selling pressure is also building ahead of SpaceX\u2019s December 8 IPO lock-up expiration, which could make approximately 798 million additional shares eligible for sale.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T12:53:07.318707-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "QQQ In Focus as Anthropic\u2019s Nasdaq-100 Entry Could Trigger $12.7B In ETF Buying",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T12:53:07.390881-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "QQQ In Focus as Anthropic\u2019s Nasdaq-100 Entry Could Trigger $12.7B In ETF Buying",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T12:53:11.753816-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "QQQ In Focus as Anthropic\u2019s Nasdaq-100 Entry Could Trigger $12.7B In ETF Buying",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T12:53:14.436705-05:00",
+    "symbols": [
+      "PD"
+    ],
+    "headline": "These Analysts Boost Their Forecasts On PagerDuty Following Strong Q3 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T12:53:14.498654-05:00",
+    "symbols": [
+      "DOCU"
+    ],
+    "headline": "UBS Maintains Neutral on Docusign, Raises Price Target to $90",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T12:53:15.056705-05:00",
+    "symbols": [
+      "BZFD"
+    ],
+    "headline": "Why Is BuzzFeed Stock Gaining Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T12:53:15.448940-05:00",
+    "symbols": [
+      "SGP"
+    ],
+    "headline": "This Becton Dickinson Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T12:53:15.454617-05:00",
+    "symbols": [
+      "SGP"
+    ],
+    "headline": "Cantor Fitzgerald Initiates Coverage On SpyGlass Pharma with Overweight Rating, Announces Price Target of $64",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T12:53:15.502476-05:00",
+    "symbols": [
+      "AGLT"
+    ],
+    "headline": "Asylon Robotics Awarded U.S. Air Force Contract Featuring Agility Robotics' Digit",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T12:53:15.792131-05:00",
+    "symbols": [
+      "TTAN"
+    ],
+    "headline": "BTIG Reiterates Buy on ServiceTitan, Maintains $110 Price Target",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-04T14:51:44.347967-05:00",
-    "symbols": [
-      "QNT"
-    ],
-    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:51:44.353098-05:00",
-    "symbols": [
-      "QNT"
-    ],
-    "headline": "ServiceTitan, SentinelOne, Docusign And Other Big Stocks Moving Higher On Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-04T14:51:44.547595-05:00",
     "symbols": [
       "SAIC"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T16:32:20.105765-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Thredd Partners with Visa to Expand Agentic Commerce Capabilities",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T16:32:20.179511-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Salesforce Announces Investor Relations Webinar on Customer Success & Monetization",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

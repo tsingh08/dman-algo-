@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-04T09:52:38.472994-05:00",
-    "symbols": [
-      "S"
-    ],
-    "headline": "Canaccord Genuity Maintains Buy on SentinelOne, Raises Price Target to $33",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T10:02:55.054647-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Why Is Micron Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T10:02:55.973903-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "KLA Short Interest Rises As Bets Remain Below August Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T10:02:56.064891-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Why Is Micron Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T10:02:56.395058-05:00",
-    "symbols": [
-      "KLAC"
-    ],
-    "headline": "KLA Short Interest Rises As Bets Remain Below August Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-04T10:02:56.897536-05:00",
     "symbols": [
       "LLY"
@@ -4995,6 +4945,56 @@
       "DFNS"
     ],
     "headline": "Nasdaq Falls Over 300 Points; US Economy Loses 6,000 Jobs In November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T13:51:38.848140-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower following reports that OpenAI is falling short of its internal Q4 revenue targets, dampening expectations for AI infrastructure demand. Sentiment is further pressured by Nvidia\u2019s expected delay in filing its quarterly report with the SEC, alongside increased congressional scrutiny of its business practices, which raises concerns about potential regulatory risks and slower AI compute buildout growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T13:51:39.691539-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower following reports that OpenAI is falling short of its internal Q4 revenue targets, dampening expectations for AI infrastructure demand. Sentiment is further pressured by Nvidia\u2019s expected delay in filing its quarterly report with the SEC, alongside increased congressional scrutiny of its business practices, which raises concerns about potential regulatory risks and slower AI compute buildout growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T13:51:39.806300-05:00",
+    "symbols": [
+      "ON"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower following reports that OpenAI is falling short of its internal Q4 revenue targets, dampening expectations for AI infrastructure demand. Sentiment is further pressured by Nvidia\u2019s expected delay in filing its quarterly report with the SEC, alongside increased congressional scrutiny of its business practices, which raises concerns about potential regulatory risks and slower AI compute buildout growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T13:51:50.668185-05:00",
+    "symbols": [
+      "MBLY"
+    ],
+    "headline": "Mobileye Global shares are trading lower after Morgan Stanley lowered its price target on the stock from $9 to $6.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T13:51:51.937980-05:00",
+    "symbols": [
+      "TE"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower following reports that OpenAI is falling short of its internal Q4 revenue targets, dampening expectations for AI infrastructure demand. Sentiment is further pressured by Nvidia\u2019s expected delay in filing its quarterly report with the SEC, alongside increased congressional scrutiny of its business practices, which raises concerns about potential regulatory risks and slower AI compute buildout growth.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

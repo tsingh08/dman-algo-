@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-04T09:36:29.591611-05:00",
-    "symbols": [
-      "MDB"
-    ],
-    "headline": "Macquarie Maintains Neutral on MongoDB, Lowers Price Target to $300",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:36:31.211662-05:00",
-    "symbols": [
-      "ARDX"
-    ],
-    "headline": "TD Cowen Maintains Buy on Ardelyx, Lowers Price Target to $9",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:36:31.672540-05:00",
-    "symbols": [
-      "DJT"
-    ],
-    "headline": "Coinbase And Blockchain.com Together Lent Trump Media $450 Million. But One Deal Has a Bigger Catch",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:36:32.181027-05:00",
-    "symbols": [
-      "LCID"
-    ],
-    "headline": "Morgan Stanley Maintains Underweight on Lucid Group, Lowers Price Target to $2",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:36:32.246303-05:00",
-    "symbols": [
-      "MBLY"
-    ],
-    "headline": "Morgan Stanley Maintains Equal-Weight on Mobileye Global, Lowers Price Target to $6",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:36:32.943514-05:00",
-    "symbols": [
-      "CHPT"
-    ],
-    "headline": "TD Cowen Maintains Hold on ChargePoint Hldgs, Raises Price Target to $10",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:37:01.293585-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "What&#39;s Going On With IREN Stock Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-04T09:37:03.644749-05:00",
     "symbols": [
       "AVGO"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T11:23:06.744784-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Reported December 3, &#39;US security agency, Big Tech sound alarm over AI threat to encryption&#39; - Nikkei Asia",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T11:23:06.906250-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Reported December 3, &#39;US security agency, Big Tech sound alarm over AI threat to encryption&#39; - Nikkei Asia",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T11:23:09.256162-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Zscaler CEO Discusses Post-Quantum Cryptography Readiness",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T11:23:10.753761-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Reported December 3, &#39;US security agency, Big Tech sound alarm over AI threat to encryption&#39; - Nikkei Asia",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T11:23:12.037369-05:00",
+    "symbols": [
+      "LCID"
+    ],
+    "headline": "Morgan Stanley Maintains Underweight on Lucid Group, Lowers Price Target to $2",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T11:23:12.091410-05:00",
+    "symbols": [
+      "MBLY"
+    ],
+    "headline": "Morgan Stanley Maintains Equal-Weight on Mobileye Global, Lowers Price Target to $6",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T11:23:13.445891-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "Barclays Maintains Equal-Weight on SentinelOne, Raises Price Target to $30",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

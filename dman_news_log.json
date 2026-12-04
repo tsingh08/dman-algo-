@@ -1,155 +1,5 @@
 [
   {
-    "ts": "2026-12-04T14:35:53.443135-05:00",
-    "symbols": [
-      "FPI"
-    ],
-    "headline": "Deal Dispatch: Farmland Partners Launches Strategic Review, Ashland Buys Clariant for $4.7B, Westchester Medical Group Bankruptcy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:46:37.664448-05:00",
-    "symbols": [
-      "NEM"
-    ],
-    "headline": "Shares of precious metals are trading higher following the U.S. jobs report, relief over fading fears of an aggressive 50-basis-point Federal Reserve rate hike, and dip-buying after a steep recent pullback.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T14:46:47.793851-05:00",
-    "symbols": [
-      "IAM"
-    ],
-    "headline": "Iambic Therapeutics Shares Rise Following ClinicalTrials.gov Listing for IAM217",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T14:46:54.552534-05:00",
-    "symbols": [
-      "NEM"
-    ],
-    "headline": "Shares of precious metals are trading higher following the U.S. jobs report, relief over fading fears of an aggressive 50-basis-point Federal Reserve rate hike, and dip-buying after a steep recent pullback.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T14:46:59.316038-05:00",
-    "symbols": [
-      "PAL"
-    ],
-    "headline": "Palfinger Launches New MLT Range of Loader Cranes",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T14:51:40.970234-05:00",
-    "symbols": [
-      "NEM"
-    ],
-    "headline": "Shares of precious metals are trading higher following the U.S. jobs report, relief over fading fears of an aggressive 50-basis-point Federal Reserve rate hike, and dip-buying after a steep recent pullback.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T14:51:42.248221-05:00",
-    "symbols": [
-      "BLBD"
-    ],
-    "headline": "Blue Bird Corporation Issues Fiscal 2027 Outlook and Faces Securities Investigation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:51:42.504208-05:00",
-    "symbols": [
-      "TLYS"
-    ],
-    "headline": "Tilly's, Inc. Reports Third Quarter 2027 Financial Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:51:42.713014-05:00",
-    "symbols": [
-      "AI"
-    ],
-    "headline": "Levi & Korsinsky Announces Investigation into C3.ai, Inc.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T14:51:42.928869-05:00",
-    "symbols": [
-      "ARQQ"
-    ],
-    "headline": "Arqit Quantum Inc. Schedules Fiscal Year 2026 Financial Results Announcement",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:51:43.136579-05:00",
-    "symbols": [
-      "VSXY"
-    ],
-    "headline": "Wells Fargo Maintains Overweight on Victoria&#39;s Secret, Lowers Price Target to $100",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:51:43.141736-05:00",
-    "symbols": [
-      "VSXY"
-    ],
-    "headline": "ServiceTitan, SentinelOne, Docusign And Other Big Stocks Moving Higher On Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:51:43.145863-05:00",
-    "symbols": [
-      "VSXY"
-    ],
-    "headline": "Victoria\u2019s Secret Stock Jumps as Analyst Sees Long-Term Earnings Upside",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:51:43.149927-05:00",
-    "symbols": [
-      "VSXY"
-    ],
-    "headline": "Barclays Maintains Overweight on Victoria&#39;s Secret, Lowers Price Target to $103",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:51:43.154016-05:00",
-    "symbols": [
-      "VSXY"
-    ],
-    "headline": "BMO Capital Maintains Market Perform on Victoria&#39;s Secret, Lowers Price Target to $70",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-04T14:51:43.360893-05:00",
     "symbols": [
       "DXCM"
@@ -4998,5 +4848,155 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:54:04.321264-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for neocloud demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute demand growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:54:04.435109-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for neocloud demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute demand growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:54:05.277464-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Shares of fabless semiconductor companies are trading are trading lower among multiple catalysts including reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for chip demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:54:05.432824-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Ex-Lehman Brothers Banker Compares Big Tech&#39;s $4.5 Trillion Hidden Commitments to $50 Billion Repo 105, Warns of &#39;Massive Credit Crisis&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:54:05.437946-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Trump AI Task Force Sets 2 Key Deadlines for Big Tech on Safety and Compliance: Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:54:05.601097-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Rep. William Keating Sells Alphabet Stake, Selling Up To $50,000 Of GOOGL",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:54:05.607019-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Cathie Wood Warns Google Could Lose the Business That Built Its Empire",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:54:05.831404-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Bill Ackman Sounds Alarm as Amazon Weighs NYC Pullback Over Mamdani\u2019s Delivery Bill \u2014 Study Warns of up to 10,000 Job Losses",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:54:08.595999-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "Rivian Automotive shares are trading higher after Morgan Stanley upgraded the stock from Underweight to Equal-Weight and raised its price target from $13 to $14.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:54:15.931107-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "Shares of precious metals are trading higher following the U.S. jobs report, relief over fading fears of an aggressive 50-basis-point Federal Reserve rate hike, and dip-buying after a steep recent pullback.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:54:17.280893-05:00",
+    "symbols": [
+      "ALOY"
+    ],
+    "headline": "&#39;Pentagon to Allow Chinese Critical Minerals Despite Trump Ban&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:54:17.398079-05:00",
+    "symbols": [
+      "ARDX"
+    ],
+    "headline": "Deal Dispatch: Farmland Partners Launches Strategic Review, Ashland Buys Clariant for $4.7B, Westchester Medical Group Bankruptcy",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:54:22.752895-05:00",
+    "symbols": [
+      "TMC"
+    ],
+    "headline": "&#39;Pentagon to Allow Chinese Critical Minerals Despite Trump Ban&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:54:23.178303-05:00",
+    "symbols": [
+      "UAMY"
+    ],
+    "headline": "&#39;Pentagon to Allow Chinese Critical Minerals Despite Trump Ban&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:54:27.301076-05:00",
+    "symbols": [
+      "FPI"
+    ],
+    "headline": "Deal Dispatch: Farmland Partners Launches Strategic Review, Ashland Buys Clariant for $4.7B, Westchester Medical Group Bankruptcy",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

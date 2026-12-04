@@ -1,245 +1,5 @@
 [
   {
-    "ts": "2026-12-03T17:32:20.553643-05:00",
-    "symbols": [
-      "STUB"
-    ],
-    "headline": "Analyst Commentary on Potential UK Ticket Resale Regulation",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T17:32:20.707152-05:00",
-    "symbols": [
-      "NRGV"
-    ],
-    "headline": "Energy Vault Achieves R2 Commissioning Milestone for New England BESS in Australia",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T17:32:20.885641-05:00",
-    "symbols": [
-      "NEM"
-    ],
-    "headline": "Newmont Corporation Executive Vice President Peter Toth Sells Shares",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-03T17:32:21.043078-05:00",
-    "symbols": [
-      "DNUT"
-    ],
-    "headline": "Krispy Kreme and Circle K Launch Promotional Offer",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T17:33:20.345695-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Levi & Korsinsky Commences Investigation into Salesforce Following Guidance Miss",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T17:33:20.538675-05:00",
-    "symbols": [
-      "CEG"
-    ],
-    "headline": "Constellation Energy Identified as Investor in DISA Uranium's New Processing Facility Project",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T17:33:20.732642-05:00",
-    "symbols": [
-      "TLRY"
-    ],
-    "headline": "Tilray Brands' BrewDog Subsidiary Announces 10-Year Naming Rights Partnership for Aberdeen Arena",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T19:02:20.295252-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Announces Quarterly Cash Dividend",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T19:02:20.471982-05:00",
-    "symbols": [
-      "ANET"
-    ],
-    "headline": "Arista Networks Executive Files Form 144 for Proposed Sale of Common Stock",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T19:02:20.659186-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "PixelWerks Selects AWS as Cloud Infrastructure Provider",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T19:02:20.849034-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft Dynamics 365 Recognized as a Champion in 2026 ERP Emotional Footprint Report",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T20:02:20.269043-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "SentinelOne Integrates Prompt Security with Amazon Bedrock AgentCore",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T20:02:20.271994-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "3M and Amazon Web Services Announce Strategic AI Collaboration",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:30.851844-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "How Elon Musk Built His First AI Supercomputer in Just 122 Days: Michael Dell Shares the Inside Story",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:30.857041-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Trump AI Task Force Sets 2 Key Deadlines for Big Tech on Safety and Compliance: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:30.862238-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Tesla-SpaceX Merger by Year-End? Gary Black Predicts $500 a Share Deal, But Warns SPCX Stock Could Plunge 20%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:30.866790-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Gene Munster Calls Tesla Investor Meeting a \u2018Non-Event\u2019 as Elon Musk Bets 95% of Revenue on Optimus, Cybercab",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:30.871420-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Elon Musk Calls Jensen Huang\u2019s Senate Hearings \u2018Fake\u2019, Promises \u2018Highly Entertaining\u2019 Testimony When His Time Comes",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:30.921486-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Shares of AI cloud services providers are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for neocloud demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute demand growth.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:30.988785-05:00",
-    "symbols": [
-      "APLD"
-    ],
-    "headline": "Shares of AI cloud services providers are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for neocloud demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute demand growth.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:31.209541-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Ex-Lehman Brothers Banker Compares Big Tech&#39;s $4.5 Trillion Hidden Commitments to $50 Billion Repo 105, Warns of &#39;Massive Credit Crisis&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:31.213997-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Warren Buffett Never Let Activists Tell Berkshire Hathaway What to Do. Now Greg Abel and the Board Are Bracing for a New Era of Investor Pressure: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:31.218956-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "\u2018Impossible to Overstate\u2019: Bill Gates Says Controlling AI Risks Is World\u2019s Most Urgent Priority Despite Its Promise to Transform Healthcare and Education",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:31.224817-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "\u2018At Least 50% Below Where It Should Be\u2019: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-04T09:25:31.300709-05:00",
     "symbols": [
       "NVDA"
@@ -4998,5 +4758,245 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:38:29.110987-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:38:29.366489-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:38:29.450519-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:38:29.660133-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:38:29.766413-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:38:29.823637-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:38:29.970042-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:38:30.036460-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:38:30.894860-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:38:31.399295-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:38:32.157663-05:00",
+    "symbols": [
+      "ANET"
+    ],
+    "headline": "Arista Networks Executive Files Form 144 for Proposed Sale of Common Stock",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:38:32.164074-05:00",
+    "symbols": [
+      "ANET"
+    ],
+    "headline": "Arista Networks Executive Jayshree Ullal Discloses Significant Stock Sale",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:38:32.617735-05:00",
+    "symbols": [
+      "VST"
+    ],
+    "headline": "BMO Capital Maintains Outperform on Vistra, Lowers Price Target to $190",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:38:33.176365-05:00",
+    "symbols": [
+      "CEG"
+    ],
+    "headline": "Constellation Energy Identified as Investor in DISA Uranium's New Processing Facility Project",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:38:33.651934-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Visa Collaborates with Bruno Mars for Global Tour and After-Party Experiences",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:38:33.825873-05:00",
+    "symbols": [
+      "OXY"
+    ],
+    "headline": "Occidental Petroleum Announces Consideration for Cash Tender Offers",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:38:34.020724-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "Newmont Corporation Executive Vice President Peter Toth Sells Shares",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:38:34.191083-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:38:34.249120-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:38:35.027144-05:00",
+    "symbols": [
+      "DNUT"
+    ],
+    "headline": "Krispy Kreme and Circle K Launch Promotional Offer",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:38:35.482357-05:00",
+    "symbols": [
+      "NRGV"
+    ],
+    "headline": "Energy Vault Achieves R2 Commissioning Milestone for New England BESS in Australia",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:38:35.722988-05:00",
+    "symbols": [
+      "STUB"
+    ],
+    "headline": "Analyst Commentary on Potential UK Ticket Resale Regulation",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:38:35.823363-05:00",
+    "symbols": [
+      "TMC"
+    ],
+    "headline": "&#39;Pentagon to Allow Chinese Critical Minerals Despite Trump Ban&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:38:35.919553-05:00",
+    "symbols": [
+      "UAMY"
+    ],
+    "headline": "&#39;Pentagon to Allow Chinese Critical Minerals Despite Trump Ban&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

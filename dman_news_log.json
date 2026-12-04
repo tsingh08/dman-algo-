@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-12-04T09:37:26.545979-05:00",
-    "symbols": [
-      "CTAS"
-    ],
-    "headline": "UniFirst Issues Statement Regarding Regulatory Challenges to Proposed Cintas Acquisition",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:26.549725-05:00",
-    "symbols": [
-      "CTAS"
-    ],
-    "headline": "Cintas Announces Date for Fiscal Year 2027 Second Quarter Earnings Release",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:26.709385-05:00",
-    "symbols": [
-      "BDC"
-    ],
-    "headline": "S&amp;P 500 Could Plunge 20% to 6,500, Fund Manager Warns \u2014 But He\u2019s Buying Nvidia and 5 Other Stocks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:26.824612-05:00",
-    "symbols": [
-      "SECZ"
-    ],
-    "headline": "Securitize CEO Carlos Domingo Sells Over $3.5 Million in Company Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:26.974968-05:00",
-    "symbols": [
-      "DNTH"
-    ],
-    "headline": "Dianthus Therapeutics Announces Inducement Grants Under Nasdaq Listing Rule 5635(C)(4)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:37:27.278787-05:00",
-    "symbols": [
-      "RMNI"
-    ],
-    "headline": "Rimini Street Selected by Spectralink for Oracle Support Services",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:37:27.408432-05:00",
-    "symbols": [
-      "PATK"
-    ],
-    "headline": "Patrick Industries to Participate in Truist Securities 2026 Gaming, Lodging, and Leisure Summit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:27.563797-05:00",
-    "symbols": [
-      "UMAC"
-    ],
-    "headline": "Unusual Machines Holds Investor Day, Reports Significant Growth and Financial Targets",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:27.688747-05:00",
-    "symbols": [
-      "KEY"
-    ],
-    "headline": "Key Investment Services Receives 2026 ThinkAdvisor Luminaries Award",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:27.836002-05:00",
-    "symbols": [
-      "NWBI"
-    ],
-    "headline": "Reddit, Elon Musk\u2019s X Received Social Security Numbers, Other Sensitive Applicant Data From US Banks: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-04T09:37:27.991775-05:00",
     "symbols": [
       "OWL"
@@ -4998,5 +4898,105 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T13:08:00.401182-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "&#39;Hugging Face\u2019s CEO on Jensen Huang, China, and the future of open-source AI; Says Huang Turmoil Won&#39;t Affect Nvidia Deal&#39;- Semafor",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T13:08:01.143381-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "CNBC Halftime Report Final Trades: Visa, Amazon, Lockheed Martin",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T13:08:04.367278-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "Genmab, AbbVie Expect Delay To U.S. Regulatory Submission Of Epcoritamab Plus R-CHOP",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T13:08:05.962197-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Saylor Slams Bitcoin Quantum Panic, Says Cloudflare CEO &#39;Pours Gasoline on the Fire&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T13:08:06.138274-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Saylor Slams Bitcoin Quantum Panic, Says Cloudflare CEO &#39;Pours Gasoline on the Fire&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T13:08:06.293637-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Saylor Slams Bitcoin Quantum Panic, Says Cloudflare CEO &#39;Pours Gasoline on the Fire&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T13:08:08.304564-05:00",
+    "symbols": [
+      "OKLO"
+    ],
+    "headline": "UBS Maintains Neutral on Oklo, Lowers Price Target to $26",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T13:08:08.720060-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "CNBC Halftime Report Final Trades: Visa, Amazon, Lockheed Martin",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T13:08:09.682882-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "CNBC Halftime Report Final Trades: Visa, Amazon, Lockheed Martin",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T13:08:18.889775-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "UBS Maintains Neutral on SentinelOne, Raises Price Target to $32",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

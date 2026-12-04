@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-04T09:25:37.557026-05:00",
-    "symbols": [
-      "TTD"
-    ],
-    "headline": "The Trade Desk shares are trading higher following reports suggesting YouTube is discussing opening ad sales to outside firms.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:37.561498-05:00",
-    "symbols": [
-      "TTD"
-    ],
-    "headline": "&#39;YouTube Discusses Opening Ad Sales to Outside Firms Such as Yahoo&#39; - The Information",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-04T09:25:37.615506-05:00",
     "symbols": [
       "GPRO"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T11:03:20.033740-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "U.S. Government Criticizes UK Proposal to Tax Streaming Services for BBC Funding",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T11:03:20.147652-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "4C Strategies Signs Letter of Intent with Lockheed Martin",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

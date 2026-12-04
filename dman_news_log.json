@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-04T10:49:01.723490-05:00",
-    "symbols": [
-      "DOCU"
-    ],
-    "headline": "JP Morgan Maintains Neutral on Docusign, Raises Price Target to $84",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T10:49:01.890824-05:00",
-    "symbols": [
-      "S"
-    ],
-    "headline": "JP Morgan Maintains Neutral on SentinelOne, Raises Price Target to $33",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T10:49:01.955366-05:00",
-    "symbols": [
-      "WLTH"
-    ],
-    "headline": "Wealthfront Q3 EPS $0.16 Beats $0.08 Estimate, Sales $93.956M Miss $94.030M Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T10:49:02.224097-05:00",
-    "symbols": [
-      "BZFD"
-    ],
-    "headline": "BuzzFeed Partners With Local Now Free-Streaming BuzzFeed TV On December 11",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-04T10:59:18.478418-05:00",
     "symbols": [
       "NVDA"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T14:35:36.824425-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "Rivian Automotive shares are trading higher after Morgan Stanley upgraded the stock from Underweight to Equal-Weight and raised its price target from $13 to $14.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T14:35:45.293587-05:00",
+    "symbols": [
+      "ALOY"
+    ],
+    "headline": "&#39;Pentagon to Allow Chinese Critical Minerals Despite Trump Ban&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T14:35:45.449628-05:00",
+    "symbols": [
+      "ARDX"
+    ],
+    "headline": "Deal Dispatch: Farmland Partners Launches Strategic Review, Ashland Buys Clariant for $4.7B, Westchester Medical Group Bankruptcy",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T14:35:53.443135-05:00",
+    "symbols": [
+      "FPI"
+    ],
+    "headline": "Deal Dispatch: Farmland Partners Launches Strategic Review, Ashland Buys Clariant for $4.7B, Westchester Medical Group Bankruptcy",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

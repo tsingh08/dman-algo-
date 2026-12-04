@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-04T09:37:21.429781-05:00",
-    "symbols": [
-      "AEO"
-    ],
-    "headline": "American Eagle Is &#39;Weak Spot,&#39; But Aerie Remains Robust in Mixed Q3",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-04T09:37:21.583552-05:00",
     "symbols": [
       "ZUMZ"
@@ -4996,6 +4986,16 @@
     ],
     "headline": "ServiceTitan, SentinelOne, Docusign And Other Big Stocks Moving Higher On Friday",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T12:33:20.036131-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Peel Hunt Upgrades Netcall plc to Buy",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
   }

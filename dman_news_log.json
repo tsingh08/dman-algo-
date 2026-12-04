@@ -1,125 +1,5 @@
 [
   {
-    "ts": "2026-12-04T10:38:32.157663-05:00",
-    "symbols": [
-      "ANET"
-    ],
-    "headline": "Arista Networks Executive Files Form 144 for Proposed Sale of Common Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T10:38:32.164074-05:00",
-    "symbols": [
-      "ANET"
-    ],
-    "headline": "Arista Networks Executive Jayshree Ullal Discloses Significant Stock Sale",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T10:38:32.617735-05:00",
-    "symbols": [
-      "VST"
-    ],
-    "headline": "BMO Capital Maintains Outperform on Vistra, Lowers Price Target to $190",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T10:38:33.176365-05:00",
-    "symbols": [
-      "CEG"
-    ],
-    "headline": "Constellation Energy Identified as Investor in DISA Uranium's New Processing Facility Project",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T10:38:33.651934-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Visa Collaborates with Bruno Mars for Global Tour and After-Party Experiences",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T10:38:33.825873-05:00",
-    "symbols": [
-      "OXY"
-    ],
-    "headline": "Occidental Petroleum Announces Consideration for Cash Tender Offers",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T10:38:34.020724-05:00",
-    "symbols": [
-      "NEM"
-    ],
-    "headline": "Newmont Corporation Executive Vice President Peter Toth Sells Shares",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T10:38:34.191083-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T10:38:34.249120-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T10:38:35.027144-05:00",
-    "symbols": [
-      "DNUT"
-    ],
-    "headline": "Krispy Kreme and Circle K Launch Promotional Offer",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T10:38:35.482357-05:00",
-    "symbols": [
-      "NRGV"
-    ],
-    "headline": "Energy Vault Achieves R2 Commissioning Milestone for New England BESS in Australia",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T10:38:35.722988-05:00",
-    "symbols": [
-      "STUB"
-    ],
-    "headline": "Analyst Commentary on Potential UK Ticket Resale Regulation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-04T10:38:35.823363-05:00",
     "symbols": [
       "TMC"
@@ -4996,6 +4876,126 @@
     ],
     "headline": "Vistra Corp. Receives Analyst Rating Updates",
     "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T14:13:44.826035-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T14:13:45.357291-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T14:13:45.837279-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T14:13:45.976190-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T14:13:46.326016-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T14:13:46.448096-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T14:13:47.663483-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T14:13:48.799028-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T14:13:50.931755-05:00",
+    "symbols": [
+      "ANET"
+    ],
+    "headline": "Arista Networks Executive Files Form 144 for Proposed Sale of Common Stock",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T14:13:52.301103-05:00",
+    "symbols": [
+      "VST"
+    ],
+    "headline": "BMO Capital Maintains Outperform on Vistra, Lowers Price Target to $190",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T14:13:56.673235-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T14:14:03.226023-05:00",
+    "symbols": [
+      "MIRA"
+    ],
+    "headline": "MIRA Pharmaceuticals shares are trading higher after the company reported favorable preclinical data for its non-opioid pain drug candidate, MIRA-55, as it advances toward a planned 2027 IND filing.",
+    "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
   }

@@ -1,135 +1,5 @@
 [
   {
-    "ts": "2026-12-03T16:02:31.626553-05:00",
-    "symbols": [
-      "SGHC"
-    ],
-    "headline": "Super Group Raises Quarterly Dividend 200% To $0.15 Per Share From $0.05, Payable December 30, 2026",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T16:02:31.631251-05:00",
-    "symbols": [
-      "RGTI"
-    ],
-    "headline": "Why Is Rigetti Computing Stock Surging Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.638535-05:00",
-    "symbols": [
-      "QBTS"
-    ],
-    "headline": "Why Is Rigetti Computing Stock Surging Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.646317-05:00",
-    "symbols": [
-      "SAIC"
-    ],
-    "headline": "Gold Gains Over 2%; ISM Services PMI Rises In November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:32:20.253770-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "American Council of the Blind and Microsoft Collaborate on Accessibility Training",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T16:32:20.256751-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "NVIDIA CEO Comments on New Chip Export Rules",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T16:32:20.400249-05:00",
-    "symbols": [
-      "OXY"
-    ],
-    "headline": "Occidental Petroleum Announces Consideration for Cash Tender Offers",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T16:32:20.573240-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "Fortinet Reports Blocking 18 Million Cyber Threats in the Philippines",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:32:20.748014-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Visa Collaborates with Bruno Mars for Global Tour and After-Party Experiences",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:32:20.907839-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Cloudflare Commits to Full Post-Quantum Migration by 2027",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T16:32:20.910565-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "CalPERS Votes Against Elon Musk's Compensation Package",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T16:33:20.162662-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Rapidise Partners with Qualcomm Technologies for Edge AI Surveillance",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T17:32:20.368842-05:00",
-    "symbols": [
-      "ANET"
-    ],
-    "headline": "Arista Networks Executive Jayshree Ullal Discloses Significant Stock Sale",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-03T17:32:20.553643-05:00",
     "symbols": [
       "STUB"
@@ -4995,6 +4865,136 @@
       "S"
     ],
     "headline": "Jefferies Maintains Buy on SentinelOne, Raises Price Target to $35",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:28:05.147301-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX Stock Forecast: Jim Cramer Sees 50% Upside, but a $108B Share Unlock Looms",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:28:05.448518-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Hassett Says Blackwell Chips Are Already Obsolete; Says New Chip Outperforms Blackwell\u2019s Technology",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:28:05.813571-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "SpaceX Stock Forecast: Jim Cramer Sees 50% Upside, but a $108B Share Unlock Looms",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:28:07.354474-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna Officer Files Notice of Intent to Sell Shares",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:28:08.176720-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Bitcoin Eyes 9th Straight Week of Losses: Here&#39;s What Happened Last Time",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T10:28:08.253273-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Bitcoin Eyes 9th Straight Week of Losses: Here&#39;s What Happened Last Time",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T10:28:10.015384-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Hassett Says Blackwell Chips Are Already Obsolete; Says New Chip Outperforms Blackwell\u2019s Technology",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:28:10.736213-05:00",
+    "symbols": [
+      "CRML"
+    ],
+    "headline": "&#39;Pentagon to Allow Chinese Critical Minerals Despite Trump Ban&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:28:13.430215-05:00",
+    "symbols": [
+      "BV"
+    ],
+    "headline": "BrightView shares are trading higher after the company announced the pricing of a secondary offering of 21.5 million shares at $9.10 per share by a KKR affiliate.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:28:13.435948-05:00",
+    "symbols": [
+      "BV"
+    ],
+    "headline": "BrightView Increases Stock Buyback Program From $150M To $175M",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:28:13.440500-05:00",
+    "symbols": [
+      "BV"
+    ],
+    "headline": "BrightView Prices $196M Secondary Offering By KKR-Affiliated Stockholder",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:28:13.509511-05:00",
+    "symbols": [
+      "CIGL"
+    ],
+    "headline": "Concorde International Group Ltd. Announces 15-for-1 Reverse Stock Split",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:28:13.667511-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "Morgan Stanley Maintains Equal-Weight on SentinelOne, Raises Price Target to $29",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

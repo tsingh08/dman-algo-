@@ -55728,8 +55728,8 @@
 "ai_score": 2,
 "ai_v": 2,
 "ai_p": 0.15,
-"seen": 36,
-"last_ts": "2026-12-04T15:32:45.778245-05:00",
+"seen": 38,
+"last_ts": "2026-12-04T15:43:42.929097-05:00",
 "entry_min": 102.48,
 "entry_max": 103.18
 },
@@ -55817,8 +55817,8 @@
 "rvol": 1.53,
 "atr": 0.4824928571428571,
 "beta": 3.979,
-"catalyst_tier": "",
-"news_boost": false,
+"catalyst_tier": "C",
+"news_boost": true,
 "regime": "BEAR",
 "regime_score": 4,
 "mtf_ok": false,
@@ -55829,7 +55829,7 @@
 "breakdown": {
 "Regime": 0,
 "MTF": 0,
-"Rel Strength": 10,
+"Rel Strength": 5,
 "Sector": 6,
 "Sector ETF": 0,
 "AI Theme": 0,
@@ -55853,10 +55853,10 @@
 "Float/Short": 0,
 "RVOL Tier": 0,
 "Gap Size": 0,
-"News Catalyst": 0
+"News Catalyst": 5
 },
-"seen": 32,
-"last_ts": "2026-12-04T15:32:47.380555-05:00",
+"seen": 34,
+"last_ts": "2026-12-04T15:43:44.113115-05:00",
 "entry_min": 6.14,
 "entry_max": 6.14
 },
@@ -55917,8 +55917,8 @@
 "Gap Size": 3,
 "News Catalyst": 5
 },
-"seen": 32,
-"last_ts": "2026-12-04T15:32:49.657966-05:00",
+"seen": 34,
+"last_ts": "2026-12-04T15:43:44.846296-05:00",
 "entry_min": 42.05,
 "entry_max": 42.05
 }

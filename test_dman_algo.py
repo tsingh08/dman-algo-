@@ -32580,6 +32580,37 @@ class TestZonesOffNoticeIsSentOnce(unittest.TestCase):
         self.assertEqual(len(self._manage(datetime.now(a.ET) - timedelta(days=8))), 0)
 
 
+class TestFomcWeekWarningOncePerMeeting(unittest.TestCase):
+    """2026-12-02/03: the FOMC week warning repeated on a 12h key (and twice
+    within 4 minutes from scanner + daemon). One send per meeting."""
+
+    def _send(self, today, alerts):
+        sent = []
+        with patch.object(a, "_FOMC_DATES", {date(2026, 12, 9), date(2027, 1, 27)}), \
+             patch.object(a, "_load_last_alerts", return_value=alerts), \
+             patch.object(a, "_ALERT_DEDUP_FILE", os.path.join(tempfile.gettempdir(), "no_such_dedup.json")), \
+             patch.object(a, "_save_last_alert", side_effect=lambda k: alerts.__setitem__(k, datetime.now(a.ET).isoformat())), \
+             patch.object(a, "send_telegram", side_effect=sent.append):
+            a._fomc_week_warning(today)
+        return sent
+
+    def test_sent_once_for_the_whole_week(self):
+        alerts = {}
+        first = self._send(date(2026, 12, 2), alerts)
+        self.assertEqual(len(first), 1)
+        self.assertIn("Dec 09", first[0])
+        # A day later (past the old 12h cooldown) it must not repeat.
+        alerts["__FOMC_WARN__:2026-12-09"] = (datetime.now(a.ET) - timedelta(hours=25)).isoformat()
+        self.assertEqual(self._send(date(2026, 12, 3), alerts), [])
+
+    def test_next_meeting_gets_its_own_warning(self):
+        alerts = {"__FOMC_WARN__:2026-12-09": datetime.now(a.ET).isoformat()}
+        self.assertEqual(len(self._send(date(2027, 1, 21), alerts)), 1)
+
+    def test_silent_outside_the_week(self):
+        self.assertEqual(self._send(date(2026, 11, 30), {}), [])
+
+
 class TestAiScorecardCountsSignalsNotRows(unittest.TestCase):
     """The AI scorecard inside report_signal_features() must read DEDUPED
     rows, like every other bucket in that report.

@@ -33636,6 +33636,32 @@ def _shares_fallback_allowed(ticker: str, setup: str = "", score: float = 0) -> 
     return bool(ticker in WATCHLIST and score >= SHARES_FALLBACK_MIN_SCORE)
 
 
+def _fomc_week_warning(today: date) -> None:
+    """Warn (but do not block) once per FOMC meeting when it is within 7 days.
+
+    Was a single "__FOMC_WARN__" key on a 12h cooldown: up to two Telegrams a
+    day for the whole week before every meeting, and on 2026-12-03 the
+    scanner (09:40 ET) and the daemon (09:44 ET) each sent it, because the
+    scanner publishes its alert state only when its run ends. The briefing
+    already lists the approaching meeting and every signal alert within 5
+    days carries an FOMC note, so one heads-up per meeting is enough.
+    """
+    for _ev in sorted(_FOMC_DATES):
+        _d = (_ev - today).days
+        if 0 <= _d <= 7:
+            _key = f"__FOMC_WARN__:{_ev.isoformat()}"
+            if not _is_duplicate_alert(_key, 8 * 24 * 60):
+                send_telegram(f"⚠️ <b>DMan LIVE mode</b>: FOMC {_ev.strftime('%a %b %d')} "
+                              f"in {_d}d — elevated risk. The macro gate blocks new "
+                              f"entries the day before, of and after (unless lifted for "
+                              f"this meeting). Monitor open positions closely.")
+                _save_last_alert(_key)
+                print(f"  ⚠️  LIVE: FOMC in {_d}d — high-risk week warning sent")
+            return
+        if _d > 7:
+            return
+
+
 def _live_mode_preflight(signals: list) -> Optional[tuple]:
     """Live-account preflight: ACCOUNT_SIZE sanity, PDT budget / options-only /
     swing-mode routing (including the PDT-zero shares fallback), and the
@@ -33859,23 +33885,8 @@ def _live_mode_preflight(signals: list) -> Optional[tuple]:
             print(f"  🚫 PDT check failed — halting to prevent ghost positions: {_pdt_exc}")
             return
 
-        # Warn (but do not block) if FOMC is within 7 days — 12h dedup so it fires
-        # at most twice per day, not on every signal submission.
         _today_live = _et_today()
-        for _ev_live in sorted(_FOMC_DATES):
-            _d_live = (_ev_live - _today_live).days
-            if 0 <= _d_live <= 7:
-                if not _is_duplicate_alert("__FOMC_WARN__", 720):
-                    msg = (f"⚠️ <b>DMan LIVE mode</b>: FOMC {_ev_live.strftime('%a %b %d')} "
-                           f"in {_d_live}d — elevated risk. "
-                           "Recommend paper mode until after FOMC + OPEX clear. "
-                           "Proceeding anyway — monitor positions closely.")
-                    send_telegram(msg)
-                    _save_last_alert("__FOMC_WARN__")
-                    print(f"  ⚠️  LIVE: FOMC in {_d_live}d — high-risk week warning sent")
-                break
-            if _d_live > 7:
-                break
+        _fomc_week_warning(_today_live)
 
         # Major unscheduled macro events (tariff deadlines, etc.) — check_macro_safe()
         # already HARD-blocks new entries on these days; this alert exists so the

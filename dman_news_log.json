@@ -1,225 +1,5 @@
 [
   {
-    "ts": "2026-12-03T16:02:31.436923-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Morgan Stanley Maintains Overweight on Snowflake, Lowers Price Target to $435",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.442132-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "Morgan Stanley Maintains Equal-Weight on Applied Materials, Lowers Price Target to $375",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.448503-05:00",
-    "symbols": [
-      "KLAC"
-    ],
-    "headline": "Morgan Stanley Maintains Overweight on KLA, Lowers Price Target to $190",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T16:02:31.454412-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Arrowhead Pharmaceuticals Experimental Drug Showcases Enhanced Fat Reduction",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.458400-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "Biogen Stock Hits 52-Week High - Here&#39;s Why",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.468922-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.471792-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Strategy, BitMine Stocks Tank as NSA Encryption Warning Hits Crypto Treasuries",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.480526-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Strategy, BitMine Stocks Tank as NSA Encryption Warning Hits Crypto Treasuries",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.487163-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.491804-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.496286-05:00",
-    "symbols": [
-      "MDB"
-    ],
-    "headline": "Shares of enterprise software-related companies are trading lower amid multiple catalysts including an investor rotation into cybersecurity and quantum computing stocks after the NSA and major tech companies endorsed an immediate move towards NIST post-quantum cryptography to combat threats from AI. Also, Saleforce's weak guidance may be contributing to lower investor confidence in the sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.503119-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "Why Is Rigetti Computing Stock Surging Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.506623-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "GE Vernova CEO Projects Margin Expansion in Wind Business",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.519090-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "Raymond James Upgrades UnitedHealth Group to Strong Buy, Maintains Price Target to $450",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.521856-05:00",
-    "symbols": [
-      "NVO"
-    ],
-    "headline": "UK Health Watchdog Backs Novo Nordisk Drug Wegovy As First Targeted Therapy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.526561-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Wells Fargo Maintains Equal-Weight on Costco Wholesale, Raises Price Target to $1050",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.530825-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "&#39;Big Short&#39; Investor Sees a Market Correction Coming in 2027, Says Nvidia&#39;s Financing Worries Him More Than Data Center Bans",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.534130-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "RBC Capital Maintains Outperform on Adobe, Lowers Price Target to $280",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.536867-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Shares of enterprise software-related companies are trading lower amid multiple catalysts including an investor rotation into cybersecurity and quantum computing stocks after the NSA and major tech companies endorsed an immediate move towards NIST post-quantum cryptography to combat threats from AI. Also, Saleforce's weak guidance may be contributing to lower investor confidence in the sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.540980-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "U.S. Senate Considering Subpoenas For Full Nvidia Board Over Jensen Scandal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.545748-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Why Is Rigetti Computing Stock Surging Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.550654-05:00",
-    "symbols": [
-      "AMC"
-    ],
-    "headline": "AMC CEO Adam Aron Petitions SEC for Stricter Rules on Stock Tokenization",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-03T16:02:31.576731-05:00",
     "symbols": [
       "ARQQ"
@@ -4998,5 +4778,225 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:02:55.054647-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Why Is Micron Stock Falling Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:02:55.973903-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "KLA Short Interest Rises As Bets Remain Below August Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:02:56.064891-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Why Is Micron Stock Falling Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:02:56.395058-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "KLA Short Interest Rises As Bets Remain Below August Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:02:56.897536-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Guggenheim Maintains Buy on Eli Lilly, Raises Price Target to $1553",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:02:57.050889-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "Spotify and ESCO Trading Cards Announce 2026 Wrapped x ESCO Trading Card Collection",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:02:57.996990-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Fortinet shares are trading higher after Scotiabank upgraded its rating on the stock from Sector Perform to Sector Outperform and raised its price target from $140 to $240. Also, BTIG maintained its Buy rating and raised its price target from $186 to $199.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:02:59.309023-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Michigan Consumer Sentiment For December 55.7 Vs 53.4 Est.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:02:59.315749-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Michigan Consumer Expectations For December 58.8 Vs 52.9 Prior",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:02:59.913678-05:00",
+    "symbols": [
+      "BBD"
+    ],
+    "headline": "Bradesco Relaunches American Express Credit Card",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:03:01.946982-05:00",
+    "symbols": [
+      "OFAL"
+    ],
+    "headline": "OFA Group shares are trading higher after the company announced it regained compliance with the Nasdaq.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:03:02.243976-05:00",
+    "symbols": [
+      "GRAN"
+    ],
+    "headline": "Grande Group shares are trading higher after the company announced an agreement to acquire Qidian Media Culture for $200 million.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:03:02.253085-05:00",
+    "symbols": [
+      "GRAN"
+    ],
+    "headline": "Grande Group To Acquire Qidian Media Culture HK From Origin Culture Smart For $200M Including $100M Of GRAN Stock Valued At $1.10/Share",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:03:02.314738-05:00",
+    "symbols": [
+      "EZGO"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:03:02.320093-05:00",
+    "symbols": [
+      "EZGO"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Thursday&#39;s After-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:03:02.446994-05:00",
+    "symbols": [
+      "OPTH"
+    ],
+    "headline": "Optimi Health shares are trading higher after the company announces that it has formed a special committee of the board of directors of Optimi comprised of independent directors following inbound strategic interest. The Special Committee will consider a broad range of opportunities to maximize shareholder value.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:03:02.743176-05:00",
+    "symbols": [
+      "DOCU"
+    ],
+    "headline": "Citizens Maintains Market Outperform on Docusign, Raises Price Target to $110",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:03:02.748698-05:00",
+    "symbols": [
+      "DOCU"
+    ],
+    "headline": "Jefferies Maintains Hold on Docusign, Raises Price Target to $85",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:03:02.809926-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "Guggenheim Maintains Buy on SentinelOne, Raises Price Target to $35",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:03:02.888046-05:00",
+    "symbols": [
+      "TTAN"
+    ],
+    "headline": "ServiceTitan shares are trading higher after the company reported better-than-expected Q3 financial results and issued Q4 sales guidance with its midpoint above estimates. Also, the company raised its FY27 sales guidance above estimates.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:03:02.892881-05:00",
+    "symbols": [
+      "TTAN"
+    ],
+    "headline": "Jefferies Maintains Hold on ServiceTitan, Lowers Price Target to $80",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:03:02.967647-05:00",
+    "symbols": [
+      "KR"
+    ],
+    "headline": "Morgan Stanley Maintains Equal-Weight on Kroger, Raises Price Target to $68",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

@@ -203,6 +203,30 @@
       "score": 100,
       "date": "2026-12-03",
       "timestamp": "2026-12-03T16:02:42.123676-05:00"
+    },
+    {
+      "ticker": "OFAL",
+      "setup": "Low Float Catalyst",
+      "bias": "LONG",
+      "entry": 2.3898,
+      "stop": 1.9118,
+      "target1": 3.58,
+      "target2": 5.97,
+      "score": 95,
+      "date": "2026-12-04",
+      "timestamp": "2026-12-04T10:03:08.261473-05:00"
+    },
+    {
+      "ticker": "EHGO",
+      "setup": "Low Float Catalyst",
+      "bias": "LONG",
+      "entry": 1.9539,
+      "stop": 1.5631,
+      "target1": 2.93,
+      "target2": 4.88,
+      "score": 94,
+      "date": "2026-12-04",
+      "timestamp": "2026-12-04T10:03:08.264605-05:00"
     }
   ]
 }

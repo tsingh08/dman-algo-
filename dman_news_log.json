@@ -1,345 +1,5 @@
 [
   {
-    "ts": "2026-12-04T14:03:17.220556-05:00",
-    "symbols": [
-      "CELH"
-    ],
-    "headline": "Celsius Holdings Plans 2027 Strategy to Stabilize Core Brand",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T14:03:17.369662-05:00",
-    "symbols": [
-      "GME"
-    ],
-    "headline": "GameStop Announces Release Date for Third Quarter Fiscal 2026 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T14:03:17.387997-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Bitcoin Eyes 9th Straight Week of Losses: Here&#39;s What Happened Last Time",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T14:03:17.394051-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Coinbase Global shares are trading lower after Needham lowered its price target on the stock from $197 to $143.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T14:03:17.511550-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "Evercore Initiates Coverage of Uber Technologies with Buy Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:03:17.574770-05:00",
-    "symbols": [
-      "CRML"
-    ],
-    "headline": "&#39;Pentagon to Allow Chinese Critical Minerals Despite Trump Ban&#39; - Bloomberg Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:03:17.596386-05:00",
-    "symbols": [
-      "RXT"
-    ],
-    "headline": "Rackspace Technology shares are trading lower after Form 4 filings revealed insider stock sales by company executives.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T14:03:17.646046-05:00",
-    "symbols": [
-      "TTD"
-    ],
-    "headline": "The Trade Desk Stock Surges on YouTube Ad Sales Buzz",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:03:17.679081-05:00",
-    "symbols": [
-      "BV"
-    ],
-    "headline": "BrightView shares are trading higher after the company announced the pricing of a secondary offering of 21.5 million shares at $9.10 per share by a KKR affiliate.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T14:03:17.683986-05:00",
-    "symbols": [
-      "BV"
-    ],
-    "headline": "BrightView Increases Stock Buyback Program From $150M To $175M",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T14:03:17.688987-05:00",
-    "symbols": [
-      "BV"
-    ],
-    "headline": "BrightView Prices $196M Secondary Offering By KKR-Affiliated Stockholder",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T14:03:17.693971-05:00",
-    "symbols": [
-      "CIGL"
-    ],
-    "headline": "Concorde International Group Ltd. Announces 15-for-1 Reverse Stock Split",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T14:03:20.398685-05:00",
-    "symbols": [
-      "ON"
-    ],
-    "headline": "onsemi CFO Provides Strategic and Financial Update on AI Growth and Synaptics Acquisition",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:03:20.410061-05:00",
-    "symbols": [
-      "KLAC"
-    ],
-    "headline": "S&P Upgrades KLA Corporation Credit Rating to 'A'",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T14:03:20.420689-05:00",
-    "symbols": [
-      "OKLO"
-    ],
-    "headline": "UBS Adjusts Oklo Price Target to $26 From $41, Maintains Neutral Rating",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:03:20.428052-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "France to Support Approval of Tesla Assisted Driving in EU",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:03:20.433144-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla Rolls Out Assisted Driving Features in China",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:03:20.438716-05:00",
-    "symbols": [
-      "VST"
-    ],
-    "headline": "Vistra Corp. Receives Analyst Rating Updates",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:13:44.826035-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T14:13:45.357291-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:13:45.837279-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:13:45.976190-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:13:46.326016-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:13:46.448096-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:13:47.663483-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:13:48.799028-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T14:13:50.931755-05:00",
-    "symbols": [
-      "ANET"
-    ],
-    "headline": "Arista Networks Executive Files Form 144 for Proposed Sale of Common Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:13:52.301103-05:00",
-    "symbols": [
-      "VST"
-    ],
-    "headline": "BMO Capital Maintains Outperform on Vistra, Lowers Price Target to $190",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:13:56.673235-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:14:03.226023-05:00",
-    "symbols": [
-      "MIRA"
-    ],
-    "headline": "MIRA Pharmaceuticals shares are trading higher after the company reported favorable preclinical data for its non-opioid pain drug candidate, MIRA-55, as it advances toward a planned 2027 IND filing.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:17:14.087202-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T14:17:14.358811-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:17:14.448227-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft Stock Plunges: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:17:14.572598-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "EXCLUSIVE: Top 12 Most-Searched Tickers on Benzinga Pro in November \u2014 Nvidia Soars, Anthropic Joins Leaderboard After IPO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-04T14:17:14.667388-05:00",
     "symbols": [
       "META"
@@ -4995,6 +4655,346 @@
       "AKAM"
     ],
     "headline": "HSBC Upgrades Akamai Technologies to Buy, Raises Price Target to $163",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:32:19.457845-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Oracle Stock Tanks, Larry Ellison Falls Out of Top 10 Richest in World With $10 Billion Loss Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:32:19.465128-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "SpaceX Stock Forecast: Jim Cramer Sees 50% Upside, but a $108B Share Unlock Looms",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:32:20.152837-05:00",
+    "symbols": [
+      "INTR"
+    ],
+    "headline": "Inter & Co Issues 350 Million Reais in Subordinated Financial Bills",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:32:20.300033-05:00",
+    "symbols": [
+      "SGML"
+    ],
+    "headline": "A10 Global Fund, L.P. Increases Position in Sigma Lithium Corporation",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:32:20.618319-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower following reports that OpenAI is falling short of its internal Q4 revenue targets, dampening expectations for AI infrastructure demand. Sentiment is further pressured by Nvidia\u2019s expected delay in filing its quarterly report with the SEC, alongside increased congressional scrutiny of its business practices, which raises concerns about potential regulatory risks and slower AI compute buildout growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:32:20.625361-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "KLA Short Interest Rises As Bets Remain Below August Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:32:20.814526-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Why Is Micron Stock Falling Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:32:21.748485-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower following reports that OpenAI is falling short of its internal Q4 revenue targets, dampening expectations for AI infrastructure demand. Sentiment is further pressured by Nvidia\u2019s expected delay in filing its quarterly report with the SEC, alongside increased congressional scrutiny of its business practices, which raises concerns about potential regulatory risks and slower AI compute buildout growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:32:21.753535-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "KLA Short Interest Rises As Bets Remain Below August Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:32:21.905597-05:00",
+    "symbols": [
+      "ON"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower following reports that OpenAI is falling short of its internal Q4 revenue targets, dampening expectations for AI infrastructure demand. Sentiment is further pressured by Nvidia\u2019s expected delay in filing its quarterly report with the SEC, alongside increased congressional scrutiny of its business practices, which raises concerns about potential regulatory risks and slower AI compute buildout growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:32:22.389098-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "Rivian Stock Rises After Morgan Stanley Upgrade",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:32:22.657069-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna Officer Files Notice of Intent to Sell Shares",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:32:23.243895-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Guggenheim Maintains Buy on Eli Lilly, Raises Price Target to $1553",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:32:23.818695-05:00",
+    "symbols": [
+      "CELH"
+    ],
+    "headline": "Celsius Holdings Plans 2027 Strategy to Stabilize Core Brand",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:32:23.939232-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "GameStop Announces Release Date for Third Quarter Fiscal 2026 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T15:32:24.109094-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "Wells Fargo Maintains Equal-Weight on ExxonMobil Holdings, Lowers Price Target to $188",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:32:24.723356-05:00",
+    "symbols": [
+      "ANET"
+    ],
+    "headline": "KeyBanc Maintains Buy Rating on Arista Networks and Sets Price Target at $250",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:32:25.364419-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Bitcoin Eyes 9th Straight Week of Losses: Here&#39;s What Happened Last Time",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T15:32:25.369136-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Coinbase Global shares are trading lower after Needham lowered its price target on the stock from $197 to $143.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T15:32:25.930881-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Evercore Initiates Coverage of Uber Technologies with Buy Rating",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:32:26.245599-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Fortinet shares are trading higher after Scotiabank upgraded its rating on the stock from Sector Perform to Sector Outperform and raised its price target from $140 to $240. Also, BTIG maintained its Buy rating and raised its price target from $186 to $199.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:32:29.882917-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Stock Tanks, Larry Ellison Falls Out of Top 10 Richest in World With $10 Billion Loss Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:32:31.926639-05:00",
+    "symbols": [
+      "CRML"
+    ],
+    "headline": "&#39;Pentagon to Allow Chinese Critical Minerals Despite Trump Ban&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:32:32.733256-05:00",
+    "symbols": [
+      "HIHO"
+    ],
+    "headline": "Highway Holdings shares are trading higher after the company announced it regained compliance with Nasdaq's minimum bid price requirement.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:32:34.930528-05:00",
+    "symbols": [
+      "RXT"
+    ],
+    "headline": "Rackspace Technology shares are trading lower after Form 4 filings revealed insider stock sales by company executives.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:32:37.489092-05:00",
+    "symbols": [
+      "DPU"
+    ],
+    "headline": "Nexpu shares are trading higher after the company announced its subsidiary Top Kingwin Technology has entered into an agreement to develop an AI knowledge base agent for BrightWisdom Consulting.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:32:37.654279-05:00",
+    "symbols": [
+      "OFAL"
+    ],
+    "headline": "OFA Group shares are trading higher after the company announced it regained compliance with the Nasdaq.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:32:38.372881-05:00",
+    "symbols": [
+      "TTD"
+    ],
+    "headline": "The Trade Desk Stock Surges on YouTube Ad Sales Buzz",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:32:39.051528-05:00",
+    "symbols": [
+      "TTAN"
+    ],
+    "headline": "ServiceTitan shares are trading higher after the company reported better-than-expected Q3 financial results and issued Q4 sales guidance with its midpoint above estimates. Also, the company raised its FY27 sales guidance above estimates.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:32:39.057139-05:00",
+    "symbols": [
+      "TTAN"
+    ],
+    "headline": "Jefferies Maintains Hold on ServiceTitan, Lowers Price Target to $80",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:32:41.064314-05:00",
+    "symbols": [
+      "BV"
+    ],
+    "headline": "BrightView shares are trading higher after the company announced the pricing of a secondary offering of 21.5 million shares at $9.10 per share by a KKR affiliate.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:32:41.069501-05:00",
+    "symbols": [
+      "BV"
+    ],
+    "headline": "BrightView Increases Stock Buyback Program From $150M To $175M",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:32:41.074288-05:00",
+    "symbols": [
+      "BV"
+    ],
+    "headline": "BrightView Prices $196M Secondary Offering By KKR-Affiliated Stockholder",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:32:41.218901-05:00",
+    "symbols": [
+      "CIGL"
+    ],
+    "headline": "Concorde International Group Ltd. Announces 15-for-1 Reverse Stock Split",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

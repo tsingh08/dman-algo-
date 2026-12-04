@@ -55728,8 +55728,8 @@
 "ai_score": 2,
 "ai_v": 2,
 "ai_p": 0.15,
-"seen": 40,
-"last_ts": "2026-12-04T15:54:32.752375-05:00",
+"seen": 42,
+"last_ts": "2026-12-04T16:05:30.832790-05:00",
 "entry_min": 102.48,
 "entry_max": 103.18
 },
@@ -55806,8 +55806,8 @@
 "bias": "LONG",
 "taken": false,
 "reject": "regime: LONG in BEAR",
-"score": 90,
-"final_score": 90.0,
+"score": 95,
+"final_score": 95.0,
 "ai_scored": false,
 "entry": 6.14,
 "stop": 6.02,
@@ -55829,7 +55829,7 @@
 "breakdown": {
 "Regime": 0,
 "MTF": 0,
-"Rel Strength": 5,
+"Rel Strength": 10,
 "Sector": 6,
 "Sector ETF": 0,
 "AI Theme": 0,
@@ -55855,8 +55855,8 @@
 "Gap Size": 0,
 "News Catalyst": 5
 },
-"seen": 36,
-"last_ts": "2026-12-04T15:54:34.172052-05:00",
+"seen": 38,
+"last_ts": "2026-12-04T16:05:31.912310-05:00",
 "entry_min": 6.14,
 "entry_max": 6.14
 },
@@ -55917,8 +55917,8 @@
 "Gap Size": 3,
 "News Catalyst": 5
 },
-"seen": 36,
-"last_ts": "2026-12-04T15:54:35.857979-05:00",
+"seen": 38,
+"last_ts": "2026-12-04T16:05:32.644526-05:00",
 "entry_min": 42.05,
 "entry_max": 42.05
 }

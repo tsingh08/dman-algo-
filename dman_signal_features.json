@@ -55380,14 +55380,14 @@
 "catalyst_tier": "D",
 "news_boost": true,
 "regime": "CHOP",
-"regime_score": 8,
+"regime_score": 5,
 "mtf_ok": true,
 "regime_ok": true,
 "earnings_ok": true,
 "macro_ok": false,
 "divergence_free": true,
 "breakdown": {
-"Regime": 8,
+"Regime": 5,
 "MTF": 20,
 "Rel Strength": 15,
 "Sector": 0,
@@ -55415,8 +55415,8 @@
 "Gap Size": 5,
 "News Catalyst": -10
 },
-"seen": 6,
-"last_ts": "2026-12-04T09:47:55.613961-05:00",
+"seen": 7,
+"last_ts": "2026-12-04T09:52:41.405870-05:00",
 "entry_min": 308.25,
 "entry_max": 308.25
 },

@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-03T15:57:07.803629-05:00",
-    "symbols": [
-      "PVH"
-    ],
-    "headline": "PVH Raises FY2026 Adj EPS Guidance from $11.80-$12.10 to $11.95-$12.10 vs $11.99 Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:20.224115-05:00",
-    "symbols": [
-      "SPOT"
-    ],
-    "headline": "Spotify and ESCO Trading Cards Announce 2026 Wrapped x ESCO Trading Card Collection",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T16:02:20.372659-05:00",
-    "symbols": [
-      "BBD"
-    ],
-    "headline": "Bradesco Relaunches American Express Credit Card",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T16:02:31.410749-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Nebius Group shares are trading higher after Rosenblatt maintained its Buy rating and reaffirmed its $304 price target on the stock.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.416712-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Rosenblatt Maintains Buy on Nebius Group, Maintains $304 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-03T16:02:31.436923-05:00",
     "symbols": [
       "SNOW"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T09:52:37.380878-05:00",
+    "symbols": [
+      "POLA"
+    ],
+    "headline": "Nasdaq Falls Over 300 Points; US Economy Loses 6,000 Jobs In November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T09:52:37.388744-05:00",
+    "symbols": [
+      "EHGO"
+    ],
+    "headline": "Nasdaq Falls Over 300 Points; US Economy Loses 6,000 Jobs In November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T09:52:38.136166-05:00",
+    "symbols": [
+      "DFNS"
+    ],
+    "headline": "Nasdaq Falls Over 300 Points; US Economy Loses 6,000 Jobs In November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T09:52:38.464187-05:00",
+    "symbols": [
+      "DOCU"
+    ],
+    "headline": "Morgan Stanley Maintains Equal-Weight on Docusign, Raises Price Target to $84",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T09:52:38.472994-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "Canaccord Genuity Maintains Buy on SentinelOne, Raises Price Target to $33",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

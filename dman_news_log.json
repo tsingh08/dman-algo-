@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-04T09:37:25.794246-05:00",
-    "symbols": [
-      "ZETA"
-    ],
-    "headline": "DA Davidson Maintains Buy on Zeta Global Holdings, Raises Price Target to $44",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:25.920042-05:00",
-    "symbols": [
-      "SAN"
-    ],
-    "headline": "Banco de Espa\u00f1a Maintains Santander's Global Systemic Importance Capital Buffer",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:25.923322-05:00",
-    "symbols": [
-      "SAN"
-    ],
-    "headline": "Banco Santander Completes Webster Acquisition and Updates US Financial Reporting",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:25.926576-05:00",
-    "symbols": [
-      "SAN"
-    ],
-    "headline": "Cembra Confirms Financial Outlook Following Acquisition of Santander's Swiss Auto-Finance Business",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:26.083635-05:00",
-    "symbols": [
-      "AEE"
-    ],
-    "headline": "Ameren Missouri Seeks Approval For New Solar And Battery Projects To Boost Energy Supply And Grid Reliability",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:26.214726-05:00",
-    "symbols": [
-      "ABT"
-    ],
-    "headline": "Abbott Laboratories shares are trading lower following reports suggesting a proposed expansion of Medicare coverage for continuous glucose monitors, raising concerns over patient access and future device sales growth.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:37:26.368846-05:00",
-    "symbols": [
-      "CAMT"
-    ],
-    "headline": "Goldman Buys the Micron Dip, Cools on Seagate&#39;s Rally",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-04T09:37:26.545979-05:00",
     "symbols": [
       "CTAS"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T12:56:16.406366-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Bill Gates Unveils 7-Step AI Plan to Protect Americans, Urges Congress to Act",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T12:56:17.084685-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Bill Gates Unveils 7-Step AI Plan to Protect Americans, Urges Congress to Act",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T12:56:25.795227-05:00",
+    "symbols": [
+      "ETN"
+    ],
+    "headline": "Eaton shares are trading lower after BMO Capital lowered its price target on the stock from $486 to $460.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T12:56:27.424556-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Icahn Enterprises Stock Hits All-Time Low As Debt Concerns Intensify",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T12:56:27.585742-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Icahn Enterprises Stock Hits All-Time Low As Debt Concerns Intensify",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T12:56:30.172098-05:00",
+    "symbols": [
+      "IEP"
+    ],
+    "headline": "Icahn Enterprises Stock Hits All-Time Low As Debt Concerns Intensify",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T12:56:35.807805-05:00",
+    "symbols": [
+      "BZFD"
+    ],
+    "headline": "BuzzFeed Partners With Local Now To Launch Free-Streaming BuzzFeed TV On December 11",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

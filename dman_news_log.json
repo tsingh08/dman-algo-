@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-04T09:37:13.695542-05:00",
-    "symbols": [
-      "BTQ"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Friday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:13.851833-05:00",
-    "symbols": [
-      "SAIC"
-    ],
-    "headline": "Stifel Maintains Buy on Science Applications Intl, Raises Price Target to $183",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:37:13.855280-05:00",
-    "symbols": [
-      "SAIC"
-    ],
-    "headline": "Nasdaq Records Gains, But Dow Falls 100 Points: Investor Sentiment Improves, Fear &amp; Greed Index Moves To \u2018Neutral\u2019 Zone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:37:13.984115-05:00",
-    "symbols": [
-      "LSCC"
-    ],
-    "headline": "Shares of fabless semiconductor companies are trading are trading lower among multiple catalysts including reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for chip demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:37:14.130262-05:00",
-    "symbols": [
-      "XXI"
-    ],
-    "headline": "Twenty One Capital Buys 93.59 Bitcoin For $5M Amid Selloff, Total Holdings Reach 43,935 BTC",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:14.397692-05:00",
-    "symbols": [
-      "URGN"
-    ],
-    "headline": "UroGen Pharma Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:37:14.545696-05:00",
-    "symbols": [
-      "ATEN"
-    ],
-    "headline": "A10 Networks Highlights Post-Quantum Cryptography Capabilities, With Hybrid Key Exchange Available Now And Hardware PQC Planned For 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-04T09:37:14.549245-05:00",
     "symbols": [
       "ATEN"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T11:53:10.083969-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia Stock Tumbles Amid 10-Q Filing Delay Reports",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T11:53:10.344930-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Rep. William Keating Sells Amazon.com Stake, Selling Up To $50,000 Of AMZN",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T11:53:14.080403-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "Why Is Newmont Stock Surging Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T11:53:16.426620-05:00",
+    "symbols": [
+      "ALVO"
+    ],
+    "headline": "Alvotech Obtains FDA Approval For AVT05; AVT05 Is Approved As GOMOSD And GOMOSDI VICI",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T11:53:16.485191-05:00",
+    "symbols": [
+      "PD"
+    ],
+    "headline": "Craig-Hallum Maintains Hold on PagerDuty, Raises Price Target to $15",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T11:53:17.382069-05:00",
+    "symbols": [
+      "OTLK"
+    ],
+    "headline": "Outlook Therapeutics to Host Analyst Day on December 10, 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T11:53:17.532973-05:00",
+    "symbols": [
+      "RH"
+    ],
+    "headline": "RH Announces Date for Third Quarter Fiscal 2026 Financial Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-04T09:37:18.579169-05:00",
-    "symbols": [
-      "CNM"
-    ],
-    "headline": "Deutsche Bank Lowers Price Target on Core & Main",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:18.698590-05:00",
-    "symbols": [
-      "CVLT"
-    ],
-    "headline": "Commvault Announces Winners of Second Annual Fearless Awards and Launches Impact Awards",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:37:18.860618-05:00",
-    "symbols": [
-      "GCO"
-    ],
-    "headline": "Truist Adjusts Price Target on Genesco to $30 From $38",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:37:19.014482-05:00",
-    "symbols": [
-      "CHPT"
-    ],
-    "headline": "TD Cowen Maintains Hold on ChargePoint Hldgs, Raises Price Target to $10",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-04T09:37:19.140897-05:00",
     "symbols": [
       "GWRE"
@@ -4995,6 +4955,46 @@
       "TTAN"
     ],
     "headline": "ServiceTitan Raises Sales Outlook, Stock Jumps",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T12:24:20.004518-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "SanDisk Stock Moves Higher Despite OpenAI&#39;s Revenue Woes",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T12:24:21.018568-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "SanDisk Stock Moves Higher Despite OpenAI&#39;s Revenue Woes",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T12:24:24.257075-05:00",
+    "symbols": [
+      "ARDX"
+    ],
+    "headline": "TD Cowen Maintains Buy on Ardelyx, Lowers Price Target to $9",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T12:24:26.311948-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "Oppenheimer Maintains Outperform on SentinelOne, Raises Price Target to $32",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

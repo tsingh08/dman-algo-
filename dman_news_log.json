@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-04T09:42:19.961474-05:00",
-    "symbols": [
-      "KOS"
-    ],
-    "headline": "Shares of oil and gas companies are trading lower. The U.S. Energy Information Administration\u2019s weekly petroleum report included a build in U.S. inventories, easing concerns about the impact of tanker attacks in the Persian Gulf.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:47:45.917111-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Shares See Volume; Seeing Reports Bernstein Predicts SpaceX Stock Will Nearly Double As It Begins Sending Data Centers Into Space",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:47:48.605903-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Cardano Founder: Satoshi\u2019s Bitcoin Will \u2018Get Stolen,\u2019 Maximalists Can \u2018Go to Hell\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:47:48.611631-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Will Strategy Sell Bitcoin Monday? Metaplanet Says It May Offload 15% of Its Holdings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:52:37.380878-05:00",
-    "symbols": [
-      "POLA"
-    ],
-    "headline": "Nasdaq Falls Over 300 Points; US Economy Loses 6,000 Jobs In November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:52:37.388744-05:00",
-    "symbols": [
-      "EHGO"
-    ],
-    "headline": "Nasdaq Falls Over 300 Points; US Economy Loses 6,000 Jobs In November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:52:38.136166-05:00",
-    "symbols": [
-      "DFNS"
-    ],
-    "headline": "Nasdaq Falls Over 300 Points; US Economy Loses 6,000 Jobs In November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:52:38.464187-05:00",
-    "symbols": [
-      "DOCU"
-    ],
-    "headline": "Morgan Stanley Maintains Equal-Weight on Docusign, Raises Price Target to $84",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-04T09:52:38.472994-05:00",
     "symbols": [
       "S"
@@ -4995,6 +4915,86 @@
       "HIT"
     ],
     "headline": "Health In Tech Highlights Technology Collaboration With Mint Health Plans To Streamline Stop-Loss Insurance Placement",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T13:40:50.262734-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "Rivian Stock Rises After Morgan Stanley Upgrade",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T13:40:51.420431-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "Wells Fargo Maintains Equal-Weight on ExxonMobil Holdings, Lowers Price Target to $188",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T13:40:56.208193-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Wells Fargo Maintains Overweight on Chevron, Lowers Price Target to $266",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T13:40:57.162999-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "&#39;Vance meets Qatari, Emirati officials to coordinate Iran outreach&#39;- Axios",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T13:40:59.882259-05:00",
+    "symbols": [
+      "IEP"
+    ],
+    "headline": "Icahn Enterprises shares are trading lower following a report suggesting that holders of some Icahn Enterprises LP bonds have banded together with Davis Polk & Wardwell to assess their options as the firm's debt slides deeper into distress.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T13:41:02.649076-05:00",
+    "symbols": [
+      "POLA"
+    ],
+    "headline": "Nasdaq Falls Over 300 Points; US Economy Loses 6,000 Jobs In November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T13:41:02.800384-05:00",
+    "symbols": [
+      "EHGO"
+    ],
+    "headline": "Nasdaq Falls Over 300 Points; US Economy Loses 6,000 Jobs In November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T13:41:05.894835-05:00",
+    "symbols": [
+      "DFNS"
+    ],
+    "headline": "Nasdaq Falls Over 300 Points; US Economy Loses 6,000 Jobs In November",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

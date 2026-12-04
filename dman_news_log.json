@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-03T15:57:07.793915-05:00",
-    "symbols": [
-      "PVH"
-    ],
-    "headline": "UPDATE: PVH Raises FY2026 Adj EPS Guidance from $11.80-$12.10 to $11.95-$12.10 vs $11.99 Est; Lowers FY2026 Sales Guidance from $8.950B to $8.771B-$8.861B vs $8.901B Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T15:57:07.797977-05:00",
-    "symbols": [
-      "PVH"
-    ],
-    "headline": "PVH Sees Q4 Adj EPS $3.40-$3.55 vs $3.83 Est; Sees Sales $2.405B-$2.455B vs $2.519B Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T15:57:07.800815-05:00",
-    "symbols": [
-      "PVH"
-    ],
-    "headline": "PVH Sees FY2026 Revenue Declining 1%-2% vs. Prior Outlook of Flat",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-03T15:57:07.803629-05:00",
     "symbols": [
       "PVH"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T09:47:45.917111-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX Shares See Volume; Seeing Reports Bernstein Predicts SpaceX Stock Will Nearly Double As It Begins Sending Data Centers Into Space",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T09:47:48.605903-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Cardano Founder: Satoshi\u2019s Bitcoin Will \u2018Get Stolen,\u2019 Maximalists Can \u2018Go to Hell\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T09:47:48.611631-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Will Strategy Sell Bitcoin Monday? Metaplanet Says It May Offload 15% of Its Holdings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

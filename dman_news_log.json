@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-04T11:12:48.225128-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Defensives Lead Sectors Friday As Cyclicals Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T11:12:48.289715-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "Defensives Lead Sectors Friday As Cyclicals Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T11:12:50.388687-05:00",
-    "symbols": [
-      "PD"
-    ],
-    "headline": "Morgan Stanley Maintains Underweight on PagerDuty, Raises Price Target to $11",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-04T11:12:50.394001-05:00",
     "symbols": [
       "PD"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T14:55:40.385467-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Why Is ChargePoint Stock Soaring Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T14:55:40.391138-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Elizabeth Warren Blasts Trump as Skydance Reportedly Eyes Thousands of Job Cuts, Says He \u2018Rubber Stamped\u2019 Paramount-Warner Bros. Merger: \u2018I Warned\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T14:55:40.396883-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Why Is Veeva Systems Stock Falling Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

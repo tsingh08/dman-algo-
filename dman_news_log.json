@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-04T09:37:03.644749-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "How Broadcom Stacks Up Against NVIDIA And Micron Technology, And The Rest Of The Semiconductors &amp; Semiconductor Equipment Sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:37:08.777075-05:00",
-    "symbols": [
-      "MDB"
-    ],
-    "headline": "Macquarie Maintains Neutral on MongoDB, Lowers Price Target to $300",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:37:12.664710-05:00",
-    "symbols": [
-      "BLBD"
-    ],
-    "headline": "Blue Bird Corporation Issues Fiscal 2027 Outlook and Faces Securities Investigation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-04T09:37:12.668105-05:00",
     "symbols": [
       "BLBD"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T11:32:20.033985-05:00",
+    "symbols": [
+      "NVO"
+    ],
+    "headline": "Citi Maintains Neutral Rating on Novo Nordisk",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T11:32:28.987874-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "How Broadcom Stacks Up Against NVIDIA And Micron Technology, And The Rest Of The Semiconductors &amp; Semiconductor Equipment Sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T11:32:29.285234-05:00",
+    "symbols": [
+      "BZFD"
+    ],
+    "headline": "BuzzFeed shares are trading higher after the company announced that it has partnered with \u2018Local Now\u2019 to launch Free-Streaming Service \u2018BuzzFeed TV\u2019 on Friday, December 11.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

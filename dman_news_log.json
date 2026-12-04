@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-03T16:02:31.576731-05:00",
-    "symbols": [
-      "ARQQ"
-    ],
-    "headline": "Why Is Rigetti Computing Stock Surging Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T16:02:31.588621-05:00",
-    "symbols": [
-      "SLGB"
-    ],
-    "headline": "10 Industrials Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T16:02:31.591373-05:00",
-    "symbols": [
-      "SLGB"
-    ],
-    "headline": "Why Netskope Shares Are Trading Higher By Over 18%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T16:02:31.594550-05:00",
-    "symbols": [
-      "AGXI"
-    ],
-    "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-03T16:02:31.602394-05:00",
-    "symbols": [
-      "AOUT"
-    ],
-    "headline": "American Outdoor Brands shares are trading higher after the company reported better-than-expected Q2 financial results and raised its FY27 sales guidance with its midpoint above estimates.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.605192-05:00",
-    "symbols": [
-      "AOUT"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.609447-05:00",
-    "symbols": [
-      "NTSK"
-    ],
-    "headline": "Gold Gains Over 2%; ISM Services PMI Rises In November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.612547-05:00",
-    "symbols": [
-      "NTSK"
-    ],
-    "headline": "Morgan Stanley Maintains Equal-Weight on Netskope, Raises Price Target to $27",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-03T16:02:31.623744-05:00",
-    "symbols": [
-      "SGHC"
-    ],
-    "headline": "Super Group shares are trading higher after the company raised its quarterly dividend.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-03T16:02:31.626553-05:00",
     "symbols": [
       "SGHC"
@@ -4998,5 +4908,95 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:17:40.878325-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Hassett Says Nvidia Decision Is Now With The Board",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:17:43.116991-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Coinbase Global shares are trading lower after Needham lowered its price target on the stock from $197 to $143.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T10:17:45.212489-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Hassett Says Productivity May Be Growing Faster Than Even 2.5; Lower Payroll Numbers Happen Even In Strong Economy",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:17:45.218347-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Hassett Says Jobs Number Surprised On The Downside",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:17:46.683721-05:00",
+    "symbols": [
+      "RXT"
+    ],
+    "headline": "Rackspace Technology shares are trading lower after Form 4 filings revealed insider stock sales by company executives.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:17:48.007675-05:00",
+    "symbols": [
+      "TTD"
+    ],
+    "headline": "The Trade Desk Stock Surges on YouTube Ad Sales Buzz",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:17:48.732601-05:00",
+    "symbols": [
+      "DOCU"
+    ],
+    "headline": "Docusign Q3 Revenue Growth Accelerates; IAM Expansion Story Is Better Than The Most Bullish Views, Says Analyst",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:17:48.738370-05:00",
+    "symbols": [
+      "DOCU"
+    ],
+    "headline": "DocuSign shares are trading higher after the company reported better-than-expected Q3 financial results and raised its FY27 sales guidance above estimates. Also, multiple analysts raised their respective price targets on the stock.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:17:48.870166-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "Jefferies Maintains Buy on SentinelOne, Raises Price Target to $35",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

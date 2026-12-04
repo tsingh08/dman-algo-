@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-04T09:37:14.549245-05:00",
-    "symbols": [
-      "ATEN"
-    ],
-    "headline": "BTIG Maintains Buy on A10 Networks, Raises Price Target to $39",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:37:14.995742-05:00",
-    "symbols": [
-      "HRL"
-    ],
-    "headline": "Piper Sandler Maintains Neutral on Hormel Foods, Lowers Price Target to $21",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-04T09:37:15.154402-05:00",
     "symbols": [
       "FFIV"
@@ -4995,6 +4975,26 @@
       "RH"
     ],
     "headline": "RH Announces Date for Third Quarter Fiscal 2026 Financial Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T12:03:32.240524-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia Analyst Ives Still Bullish After Huang Hearings: \u2018Road is Bumpy, Thesis Does Not Change\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T12:03:38.675742-05:00",
+    "symbols": [
+      "CHPT"
+    ],
+    "headline": "B. Riley Securities Maintains Neutral on ChargePoint Hldgs, Raises Price Target to $10",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

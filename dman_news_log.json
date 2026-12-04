@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-04T10:59:18.478418-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Why Is Broadcom Stock Falling on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T10:59:18.483545-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Why Is Oracle Stock Surging on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-04T10:59:19.013553-05:00",
     "symbols": [
       "NFLX"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T14:46:54.552534-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "Shares of precious metals are trading higher following the U.S. jobs report, relief over fading fears of an aggressive 50-basis-point Federal Reserve rate hike, and dip-buying after a steep recent pullback.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T14:46:59.316038-05:00",
+    "symbols": [
+      "PAL"
+    ],
+    "headline": "Palfinger Launches New MLT Range of Loader Cranes",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

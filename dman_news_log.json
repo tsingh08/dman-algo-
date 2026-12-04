@@ -1,785 +1,5 @@
 [
   {
-    "ts": "2026-12-04T12:32:29.303117-05:00",
-    "symbols": [
-      "ULTA"
-    ],
-    "headline": "Barclays Maintains Overweight on Ulta Beauty, Raises Price Target to $756",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:32:29.307960-05:00",
-    "symbols": [
-      "ULTA"
-    ],
-    "headline": "Morgan Stanley Maintains Overweight on Ulta Beauty, Raises Price Target to $700",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:32:29.312475-05:00",
-    "symbols": [
-      "ULTA"
-    ],
-    "headline": "Ulta Beauty shares are trading higher after the company reported better-than-expected Q3 financial results and raised its FY2026 GAAP EPS and FY2026 sales guidance above estimates. Also, multiple analysts raised their respective price targets on the stock.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:32:29.318481-05:00",
-    "symbols": [
-      "TTAN"
-    ],
-    "headline": "ServiceTitan, SentinelOne, Docusign And Other Big Stocks Moving Higher On Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:33:20.036131-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Peel Hunt Upgrades Netcall plc to Buy",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:42:43.519534-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Why Is Galaxy Digital Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:42:43.577939-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:42:43.582503-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Why Is Galaxy Digital Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:42:43.639856-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:42:43.695080-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:42:43.802475-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Why Is Galaxy Digital Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:42:44.207821-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Palantir Technologies CTO Shyam Sankar Sells Shares Worth Over $20 Million",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:42:44.311960-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:42:45.161251-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Shares of cryptocurrency-related companies are trading lower as Bitcoin extends its selloff, approaching the $50,000 price amid concerns that advances in AI and quantum computing could eventually threaten the encryption technology underpinning digital assets. Persistent risk aversion and continued liquidations across crypto markets are adding to selling pressure.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T12:42:45.991779-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Why Is Galaxy Digital Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:42:46.045723-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Why Is Galaxy Digital Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T12:42:46.101462-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Why Is Galaxy Digital Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T12:42:46.106781-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Shares of cryptocurrency-related companies are trading lower as Bitcoin extends its selloff, approaching the $50,000 price amid concerns that advances in AI and quantum computing could eventually threaten the encryption technology underpinning digital assets. Persistent risk aversion and continued liquidations across crypto markets are adding to selling pressure.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T12:42:46.250549-05:00",
-    "symbols": [
-      "VST"
-    ],
-    "headline": "Shares of uranium and nuclear-related companies traded lower following reports suggesting that OpenAI missed its internal Q4 revenue targets, raising investor concerns about a slowdown in AI investment that could cut power demand.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:42:46.407533-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "Baird Downgrades Zscaler to Neutral, Announces $285 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:42:46.778485-05:00",
-    "symbols": [
-      "CEG"
-    ],
-    "headline": "Shares of uranium and nuclear-related companies traded lower following reports suggesting that OpenAI missed its internal Q4 revenue targets, raising investor concerns about a slowdown in AI investment that could cut power demand.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:42:46.824508-05:00",
-    "symbols": [
-      "OKLO"
-    ],
-    "headline": "Shares of uranium and nuclear-related companies traded lower following reports suggesting that OpenAI missed its internal Q4 revenue targets, raising investor concerns about a slowdown in AI investment that could cut power demand.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:42:46.873730-05:00",
-    "symbols": [
-      "SMR"
-    ],
-    "headline": "Shares of uranium and nuclear-related companies traded lower following reports suggesting that OpenAI missed its internal Q4 revenue targets, raising investor concerns about a slowdown in AI investment that could cut power demand.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T12:42:47.621000-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "RBC Capital Maintains Sector Perform on Costco Wholesale, Raises Price Target to $1003",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:42:47.673148-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:42:47.681296-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Why Is Oracle Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:42:47.779717-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:42:47.832595-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:42:48.141277-05:00",
-    "symbols": [
-      "BTDR"
-    ],
-    "headline": "Shares of cryptocurrency-related companies are trading lower as Bitcoin extends its selloff, approaching the $50,000 price amid concerns that advances in AI and quantum computing could eventually threaten the encryption technology underpinning digital assets. Persistent risk aversion and continued liquidations across crypto markets are adding to selling pressure.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T12:42:48.508939-05:00",
-    "symbols": [
-      "FRMI"
-    ],
-    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T12:42:48.736921-05:00",
-    "symbols": [
-      "JMIA"
-    ],
-    "headline": "ServiceTitan, SentinelOne, Docusign And Other Big Stocks Moving Higher On Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T12:42:49.175926-05:00",
-    "symbols": [
-      "SBET"
-    ],
-    "headline": "Shares of cryptocurrency-related companies are trading lower as Bitcoin extends its selloff, approaching the $50,000 price amid concerns that advances in AI and quantum computing could eventually threaten the encryption technology underpinning digital assets. Persistent risk aversion and continued liquidations across crypto markets are adding to selling pressure.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T12:42:49.221853-05:00",
-    "symbols": [
-      "SERV"
-    ],
-    "headline": "Elevate Service Group Announces C$15 Million Bought Deal Private Placement",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T12:42:49.226283-05:00",
-    "symbols": [
-      "SERV"
-    ],
-    "headline": "Diligent Robotics and BD Announce Collaboration on Medication Management Robotics",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T12:42:49.817182-05:00",
-    "symbols": [
-      "CHPT"
-    ],
-    "headline": "RBC Capital Maintains Sector Perform on ChargePoint Hldgs, Raises Price Target to $9",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:42:50.050394-05:00",
-    "symbols": [
-      "PD"
-    ],
-    "headline": "RBC Capital Maintains Sector Perform on PagerDuty, Raises Price Target to $16",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:42:50.101284-05:00",
-    "symbols": [
-      "DOCU"
-    ],
-    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:42:50.239825-05:00",
-    "symbols": [
-      "S"
-    ],
-    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:42:50.244931-05:00",
-    "symbols": [
-      "S"
-    ],
-    "headline": "Deutsche Bank Maintains Hold on SentinelOne, Raises Price Target to $30",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:42:51.165223-05:00",
-    "symbols": [
-      "ULTA"
-    ],
-    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:42:51.171070-05:00",
-    "symbols": [
-      "ULTA"
-    ],
-    "headline": "Telsey Advisory Group Maintains Outperform on Ulta Beauty, Raises Price Target to $730",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:53:07.015246-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX shares are trading lower amid uncertainty surrounding a potential all-stock merger with Tesla, after Tesla Chair Robyn Denholm said no agreement has been reached yet. Selling pressure is also building ahead of SpaceX\u2019s December 8 IPO lock-up expiration, which could make approximately 798 million additional shares eligible for sale.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:53:07.318707-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "QQQ In Focus as Anthropic\u2019s Nasdaq-100 Entry Could Trigger $12.7B In ETF Buying",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:53:07.390881-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "QQQ In Focus as Anthropic\u2019s Nasdaq-100 Entry Could Trigger $12.7B In ETF Buying",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:53:11.753816-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "QQQ In Focus as Anthropic\u2019s Nasdaq-100 Entry Could Trigger $12.7B In ETF Buying",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:53:14.436705-05:00",
-    "symbols": [
-      "PD"
-    ],
-    "headline": "These Analysts Boost Their Forecasts On PagerDuty Following Strong Q3 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:53:14.498654-05:00",
-    "symbols": [
-      "DOCU"
-    ],
-    "headline": "UBS Maintains Neutral on Docusign, Raises Price Target to $90",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:53:15.056705-05:00",
-    "symbols": [
-      "BZFD"
-    ],
-    "headline": "Why Is BuzzFeed Stock Gaining Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T12:53:15.448940-05:00",
-    "symbols": [
-      "SGP"
-    ],
-    "headline": "This Becton Dickinson Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T12:53:15.454617-05:00",
-    "symbols": [
-      "SGP"
-    ],
-    "headline": "Cantor Fitzgerald Initiates Coverage On SpyGlass Pharma with Overweight Rating, Announces Price Target of $64",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T12:53:15.502476-05:00",
-    "symbols": [
-      "AGLT"
-    ],
-    "headline": "Asylon Robotics Awarded U.S. Air Force Contract Featuring Agility Robotics' Digit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T12:53:15.792131-05:00",
-    "symbols": [
-      "TTAN"
-    ],
-    "headline": "BTIG Reiterates Buy on ServiceTitan, Maintains $110 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:56:16.406366-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Bill Gates Unveils 7-Step AI Plan to Protect Americans, Urges Congress to Act",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:56:17.084685-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Bill Gates Unveils 7-Step AI Plan to Protect Americans, Urges Congress to Act",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:56:25.795227-05:00",
-    "symbols": [
-      "ETN"
-    ],
-    "headline": "Eaton shares are trading lower after BMO Capital lowered its price target on the stock from $486 to $460.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T12:56:27.424556-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Icahn Enterprises Stock Hits All-Time Low As Debt Concerns Intensify",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:56:27.585742-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Icahn Enterprises Stock Hits All-Time Low As Debt Concerns Intensify",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T12:56:30.172098-05:00",
-    "symbols": [
-      "IEP"
-    ],
-    "headline": "Icahn Enterprises Stock Hits All-Time Low As Debt Concerns Intensify",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T12:56:35.807805-05:00",
-    "symbols": [
-      "BZFD"
-    ],
-    "headline": "BuzzFeed Partners With Local Now To Launch Free-Streaming BuzzFeed TV On December 11",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T13:08:00.401182-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "&#39;Hugging Face\u2019s CEO on Jensen Huang, China, and the future of open-source AI; Says Huang Turmoil Won&#39;t Affect Nvidia Deal&#39;- Semafor",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T13:08:01.143381-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "CNBC Halftime Report Final Trades: Visa, Amazon, Lockheed Martin",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T13:08:04.367278-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "Genmab, AbbVie Expect Delay To U.S. Regulatory Submission Of Epcoritamab Plus R-CHOP",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T13:08:05.962197-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Saylor Slams Bitcoin Quantum Panic, Says Cloudflare CEO &#39;Pours Gasoline on the Fire&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T13:08:06.138274-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Saylor Slams Bitcoin Quantum Panic, Says Cloudflare CEO &#39;Pours Gasoline on the Fire&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T13:08:06.293637-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Saylor Slams Bitcoin Quantum Panic, Says Cloudflare CEO &#39;Pours Gasoline on the Fire&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T13:08:08.304564-05:00",
-    "symbols": [
-      "OKLO"
-    ],
-    "headline": "UBS Maintains Neutral on Oklo, Lowers Price Target to $26",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T13:08:08.720060-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "CNBC Halftime Report Final Trades: Visa, Amazon, Lockheed Martin",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T13:08:09.682882-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "CNBC Halftime Report Final Trades: Visa, Amazon, Lockheed Martin",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T13:08:18.889775-05:00",
-    "symbols": [
-      "S"
-    ],
-    "headline": "UBS Maintains Neutral on SentinelOne, Raises Price Target to $32",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T13:18:59.634934-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "&#39;Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes&#39;- Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T13:18:59.809790-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Cerebras Stock Tanks as OpenAI Misses Q4 Revenue Targets",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T13:19:10.403623-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "&#39;Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes&#39;- Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T13:19:10.408612-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "U.S. Baker Hughes Oil Rig Count Unchanged To 470; U.S. Baker Hughes NatGas Rig Count Unchanged To 127",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T13:19:16.359118-05:00",
-    "symbols": [
-      "CHPT"
-    ],
-    "headline": "ChargePoint Analysts Increase Their Forecasts Following Q3 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T13:19:17.821560-05:00",
-    "symbols": [
-      "IDT"
-    ],
-    "headline": "IDT Corporation Reports Fiscal First Quarter 2027 Financial Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T13:19:19.911424-05:00",
-    "symbols": [
-      "ALG"
-    ],
-    "headline": "Alamo Group Inc. Announces New $100 Million Share Repurchase Program",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T13:25:29.911938-05:00",
-    "symbols": [
-      "IDCC"
-    ],
-    "headline": "InterDigital Increases Share Repurchase Authorization and Declares Quarterly Dividend",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T13:25:30.885379-05:00",
-    "symbols": [
-      "GMAB"
-    ],
-    "headline": "Genmab, AbbVie Expect Delay To U.S. Regulatory Submission Of Epcoritamab Plus R-CHOP",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-04T13:25:31.096515-05:00",
     "symbols": [
       "DOCU"
@@ -4998,5 +4218,785 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.765245-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX Stock In Focus As Tesla Chair Casts Doubt On Merger Timeline",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.770880-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Elon Musk Said \u2018I\u2019m Not Selling Any Shares\u2019 Before SpaceX\u2019s Record-Breaking IPO \u2014 But Anthropic\u2019s Cofounders Cashed Out $1.96 Billion in Theirs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.779711-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Why Is Nebius Stock Falling Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.788740-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple\u2019s Former Design Chief Now Building Meta\u2019s iPhone Challenger",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.801818-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "SanDisk Stock Moves Higher Despite OpenAI&#39;s Revenue Woes",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.807657-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "CNBC Reporter Seema Mody Posts On X &#34;Nvidia says CEO Jensen Huang is in Santa Clara today conducting work. Senior leaders from the company will attend the TSMC campus event in Phoenix alongside @realDonaldTrump and AMD CEO @LisaSu $NVDA $AMD&#34;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.813654-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "AMD Stock Sinks as OpenAI Misses Q4 Targets",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.820640-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Apple\u2019s Former Design Chief Now Building Meta\u2019s iPhone Challenger",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.829832-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "ServiceTitan Raises Sales Outlook, Stock Jumps",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.834877-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Elon Musk Said \u2018I\u2019m Not Selling Any Shares\u2019 Before SpaceX\u2019s Record-Breaking IPO \u2014 But Anthropic\u2019s Cofounders Cashed Out $1.96 Billion in Theirs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.842522-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Rep. William Keating Sells Amazon.com Stake, Selling Up To $50,000 Of AMZN",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.852619-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "How Tesla Stacks Up Against Ferrari And General Motors, And The Rest Of The Automobiles Sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.860930-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Live On CNBC, Kevin Simpson Announces Bought Nike; Bought Salesforce",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.867066-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Snowflake and Invest Seoul Conclude AI Startup Launchpad Program",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.872090-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Palantir Technologies CTO Shyam Sankar Sells Shares Worth Over $20 Million",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.877522-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.882793-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Defensives Lead Sectors Friday As Cyclicals Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.889240-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "How Broadcom Stacks Up Against NVIDIA And Micron Technology, And The Rest Of The Semiconductors &amp; Semiconductor Equipment Sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.900341-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "SanDisk Stock Moves Higher Despite OpenAI&#39;s Revenue Woes",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.912106-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Shares of cryptocurrency-related companies are trading lower as Bitcoin extends its selloff, approaching the $50,000 price amid concerns that advances in AI and quantum computing could eventually threaten the encryption technology underpinning digital assets. Persistent risk aversion and continued liquidations across crypto markets are adding to selling pressure.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.916598-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Technical Analysis: Can Robinhood (HOOD) Stock Hold $70 Support After Its Death Cross as Quantum Fears Hammer Bitcoin?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.923148-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "&#39;Rivian Job Listings Show Autonomy Training Expanding Beyond One Cloud&#39;- Electric Vehicles",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.935250-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Defensives Lead Sectors Friday As Cyclicals Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.940486-05:00",
+    "symbols": [
+      "BIIB"
+    ],
+    "headline": "Goldman Sachs Maintains Buy on Biogen, Raises Price Target to $374",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.948847-05:00",
+    "symbols": [
+      "BIIB"
+    ],
+    "headline": "Stoke Therapeutics And Biogen Say Dravet Syndrome Patients On Zorevunersen Gained Median 6 Seizure-Free Days Per 28 Days In Open-Label Phase 1/2a, Extension Studies; Phase 3 Readout Expected Q3 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.970135-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Why Is Galaxy Digital Stock Falling Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.977405-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Why Is Galaxy Digital Stock Falling Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.982397-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "JPMorgan: Bitcoin Bets Turn \u2018Extreme,\u2019 No Immediate Risk for Now, Musk Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.990067-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Why Is Galaxy Digital Stock Falling Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T15:10:50.995495-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Shares of cryptocurrency-related companies are trading lower as Bitcoin extends its selloff, approaching the $50,000 price amid concerns that advances in AI and quantum computing could eventually threaten the encryption technology underpinning digital assets. Persistent risk aversion and continued liquidations across crypto markets are adding to selling pressure.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.000803-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "JPMorgan: Bitcoin Bets Turn \u2018Extreme,\u2019 No Immediate Risk for Now, Musk Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.009070-05:00",
+    "symbols": [
+      "VST"
+    ],
+    "headline": "Shares of uranium and nuclear-related companies traded lower following reports suggesting that OpenAI missed its internal Q4 revenue targets, raising investor concerns about a slowdown in AI investment that could cut power demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.018200-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Baird Downgrades Zscaler to Neutral, Announces $285 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.030049-05:00",
+    "symbols": [
+      "CEG"
+    ],
+    "headline": "Shares of uranium and nuclear-related companies traded lower following reports suggesting that OpenAI missed its internal Q4 revenue targets, raising investor concerns about a slowdown in AI investment that could cut power demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.036080-05:00",
+    "symbols": [
+      "OKLO"
+    ],
+    "headline": "Shares of uranium and nuclear-related companies traded lower following reports suggesting that OpenAI missed its internal Q4 revenue targets, raising investor concerns about a slowdown in AI investment that could cut power demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.042107-05:00",
+    "symbols": [
+      "SMR"
+    ],
+    "headline": "Shares of uranium and nuclear-related companies traded lower following reports suggesting that OpenAI missed its internal Q4 revenue targets, raising investor concerns about a slowdown in AI investment that could cut power demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.058982-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan: Bitcoin Bets Turn \u2018Extreme,\u2019 No Immediate Risk for Now, Musk Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.075191-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "Why Is Newmont Stock Surging Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.082587-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "RBC Capital Maintains Sector Perform on Costco Wholesale, Raises Price Target to $1003",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.091533-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.107104-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.116400-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.126834-05:00",
+    "symbols": [
+      "AKAN"
+    ],
+    "headline": "12 Health Care Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.140057-05:00",
+    "symbols": [
+      "ARDX"
+    ],
+    "headline": "TD Cowen Maintains Buy on Ardelyx, Lowers Price Target to $9",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.146855-05:00",
+    "symbols": [
+      "BTDR"
+    ],
+    "headline": "Shares of cryptocurrency-related companies are trading lower as Bitcoin extends its selloff, approaching the $50,000 price amid concerns that advances in AI and quantum computing could eventually threaten the encryption technology underpinning digital assets. Persistent risk aversion and continued liquidations across crypto markets are adding to selling pressure.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.154102-05:00",
+    "symbols": [
+      "CLVT"
+    ],
+    "headline": "Clarivate Provides Business Update and Reaffirms 2026 Financial Guidance",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.162955-05:00",
+    "symbols": [
+      "DJT"
+    ],
+    "headline": "JPMorgan: Bitcoin Bets Turn \u2018Extreme,\u2019 No Immediate Risk for Now, Musk Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.169745-05:00",
+    "symbols": [
+      "FRMI"
+    ],
+    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.175879-05:00",
+    "symbols": [
+      "HIHO"
+    ],
+    "headline": "12 Industrials Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.186644-05:00",
+    "symbols": [
+      "IEP"
+    ],
+    "headline": "12 Industrials Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.192493-05:00",
+    "symbols": [
+      "JMIA"
+    ],
+    "headline": "ServiceTitan, SentinelOne, Docusign And Other Big Stocks Moving Higher On Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.198299-05:00",
+    "symbols": [
+      "JMIA"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.205063-05:00",
+    "symbols": [
+      "LICN"
+    ],
+    "headline": "12 Industrials Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.214708-05:00",
+    "symbols": [
+      "SBET"
+    ],
+    "headline": "Shares of cryptocurrency-related companies are trading lower as Bitcoin extends its selloff, approaching the $50,000 price amid concerns that advances in AI and quantum computing could eventually threaten the encryption technology underpinning digital assets. Persistent risk aversion and continued liquidations across crypto markets are adding to selling pressure.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.219787-05:00",
+    "symbols": [
+      "SERV"
+    ],
+    "headline": "Elevate Service Group Announces C$15 Million Bought Deal Private Placement",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.225637-05:00",
+    "symbols": [
+      "SERV"
+    ],
+    "headline": "Diligent Robotics and BD Announce Collaboration on Medication Management Robotics",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.230631-05:00",
+    "symbols": [
+      "SMX"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.255841-05:00",
+    "symbols": [
+      "CHPT"
+    ],
+    "headline": "RBC Capital Maintains Sector Perform on ChargePoint Hldgs, Raises Price Target to $9",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.262169-05:00",
+    "symbols": [
+      "CHPT"
+    ],
+    "headline": "TD Cowen Maintains Hold on ChargePoint Hldgs, Raises Price Target to $10",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.277263-05:00",
+    "symbols": [
+      "PD"
+    ],
+    "headline": "These Analysts Boost Their Forecasts On PagerDuty Following Strong Q3 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.282370-05:00",
+    "symbols": [
+      "PD"
+    ],
+    "headline": "RBC Capital Maintains Sector Perform on PagerDuty, Raises Price Target to $16",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.290474-05:00",
+    "symbols": [
+      "DOCU"
+    ],
+    "headline": "UBS Maintains Neutral on Docusign, Raises Price Target to $90",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.297709-05:00",
+    "symbols": [
+      "DOCU"
+    ],
+    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.303249-05:00",
+    "symbols": [
+      "DOCU"
+    ],
+    "headline": "ServiceTitan, SentinelOne, Docusign And Other Big Stocks Moving Higher On Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.311469-05:00",
+    "symbols": [
+      "TTD"
+    ],
+    "headline": "ServiceTitan, SentinelOne, Docusign And Other Big Stocks Moving Higher On Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.320128-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.324851-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "Deutsche Bank Maintains Hold on SentinelOne, Raises Price Target to $30",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.329625-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "ServiceTitan, SentinelOne, Docusign And Other Big Stocks Moving Higher On Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.334419-05:00",
+    "symbols": [
+      "WLTH"
+    ],
+    "headline": "RBC Capital Maintains Outperform on Wealthfront, Raises Price Target to $13",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.342546-05:00",
+    "symbols": [
+      "TTAN"
+    ],
+    "headline": "ServiceTitan, SentinelOne, Docusign And Other Big Stocks Moving Higher On Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.349679-05:00",
+    "symbols": [
+      "TTAN"
+    ],
+    "headline": "BTIG Reiterates Buy on ServiceTitan, Maintains $110 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.356017-05:00",
+    "symbols": [
+      "SWBI"
+    ],
+    "headline": "Lake Street Maintains Buy on Smith &amp; Wesson Brands, Raises Price Target to $21",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.365218-05:00",
+    "symbols": [
+      "ATRC"
+    ],
+    "headline": "ServiceTitan, SentinelOne, Docusign And Other Big Stocks Moving Higher On Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.370741-05:00",
+    "symbols": [
+      "BZFD"
+    ],
+    "headline": "Why Is BuzzFeed Stock Gaining Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.377562-05:00",
+    "symbols": [
+      "BZFD"
+    ],
+    "headline": "BuzzFeed Partners With Local Now To Launch Free-Streaming BuzzFeed TV On December 11",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.383061-05:00",
+    "symbols": [
+      "FUN"
+    ],
+    "headline": "Six Flags Parks Recognized in 2026 USA TODAY 10BEST Readers' Choice Awards",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T15:10:51.401669-05:00",
+    "symbols": [
+      "SGP"
+    ],
+    "headline": "This Becton Dickinson Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T15:10:51.406797-05:00",
+    "symbols": [
+      "SGP"
+    ],
+    "headline": "Cantor Fitzgerald Initiates Coverage On SpyGlass Pharma with Overweight Rating, Announces Price Target of $64",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

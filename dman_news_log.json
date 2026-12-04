@@ -1,895 +1,5 @@
 [
   {
-    "ts": "2026-12-04T09:25:32.211130-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Shares of fabless semiconductor companies are trading are trading lower among multiple catalysts including reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for chip demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.301905-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Shares of memory and storage-related companies are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dent the sector's demand outlook. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute buildout growth.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.306506-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Goldman Buys the Micron Dip, Cools on Seagate&#39;s Rally",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.311238-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Micron (MU) Stock Is Trending in Pre-Market: Here&#39;s Why",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.367603-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Shares of memory and storage-related companies are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dent the sector's demand outlook. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute buildout growth.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.372062-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "SK Hynix Stock Rockets in Seoul, Kospi Heads Toward Third Bull Market Of 2026 As Chip Stocks Roar Back: SanDisk In Focus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.376640-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "SanDisk, Strategy, IonQ, Palo Alto Networks and SentinelOne: Why These 5 Stocks Are on Investors&#39; Radar Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.425907-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "Shares of memory and storage-related companies are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dent the sector's demand outlook. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute buildout growth.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.430743-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "SK Hynix Unit Solidigm Abandons Plan To Build New NAND Fabrication Plant In Upstate NY",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.435562-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "SK Hynix Stock Rockets in Seoul, Kospi Heads Toward Third Bull Market Of 2026 As Chip Stocks Roar Back: SanDisk In Focus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.485554-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Shares of fabless semiconductor companies are trading are trading lower among multiple catalysts including reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for chip demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.540006-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Shares of fabless semiconductor companies are trading are trading lower among multiple catalysts including reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for chip demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.587093-05:00",
-    "symbols": [
-      "ON"
-    ],
-    "headline": "Goldman Buys the Micron Dip, Cools on Seagate&#39;s Rally",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.633595-05:00",
-    "symbols": [
-      "RIOT"
-    ],
-    "headline": "Shares of AI cloud services providers are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for neocloud demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute demand growth.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.687371-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Needham Maintains Buy on Robinhood Markets, Lowers Price Target to $105",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.745176-05:00",
-    "symbols": [
-      "RIVN"
-    ],
-    "headline": "Morgan Stanley Upgrades Rivian Automotive to Equal-Weight, Raises Price Target to $14",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.749971-05:00",
-    "symbols": [
-      "RIVN"
-    ],
-    "headline": "Ford Takes on Tesla FSD? $28K Fathom EV to Get Automaker\u2019s Own Hands-Free Driving Tech",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.799962-05:00",
-    "symbols": [
-      "NIO"
-    ],
-    "headline": "Macquarie Analysts Cut NIO Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.936558-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Guggenheim Adjusts Price Target on Eli Lilly",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.981592-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "Ford To Rally Over 32%? Here Are 10 Top Analyst Forecasts For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.986181-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "RBC Capital Downgrades Biogen to Sector Perform, Raises Price Target to $284",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.990711-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "This Humana Analyst Turns Bullish; Here Are Top 5 Upgrades For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.995226-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "BMO Capital Upgrades Biogen to Outperform, Raises Price Target to $350",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:32.999670-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "Baird Maintains Outperform on Biogen, Raises Price Target to $307",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.079874-05:00",
-    "symbols": [
-      "GILD"
-    ],
-    "headline": "Gilead Sciences Awards Liver Research Scholarship to Medical University of Vienna Researchers",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.127957-05:00",
-    "symbols": [
-      "SPOT"
-    ],
-    "headline": "Spotify India Partners with Ministry of Culture to Promote Traditional Music",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:25:33.248194-05:00",
-    "symbols": [
-      "GME"
-    ],
-    "headline": "&#39;Neither Credible nor Attractive&#39;: GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.365816-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "Why Is Arm Stock Sinking Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.370298-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "Shares of fabless semiconductor companies are trading are trading lower among multiple catalysts including reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for chip demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.419797-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "&#39;YouTube Discusses Opening Ad Sales to Outside Firms Such as Yahoo&#39; - The Information",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.470248-05:00",
-    "symbols": [
-      "ANET"
-    ],
-    "headline": "Arista Networks Insider Sold Shares Worth $959,339",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.544967-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Keybanc Maintains Overweight on CrowdStrike Holdings, Raises Price Target to $290",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.549589-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Nasdaq Records Gains, But Dow Falls 100 Points: Investor Sentiment Improves, Fear &amp; Greed Index Moves To \u2018Neutral\u2019 Zone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.554156-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Here\u2019s How Much You Would Have Made Owning CrowdStrike Holdings Stock In The Last 5 Years",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.622303-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "BTIG Maintains Buy on Palo Alto Networks, Raises Price Target to $517",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.626829-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "SanDisk, Strategy, IonQ, Palo Alto Networks and SentinelOne: Why These 5 Stocks Are on Investors&#39; Radar Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.677162-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "BTIG Maintains Buy on Cloudflare, Raises Price Target to $412",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.682643-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Nasdaq Records Gains, But Dow Falls 100 Points: Investor Sentiment Improves, Fear &amp; Greed Index Moves To \u2018Neutral\u2019 Zone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.736325-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Needham Maintains Buy on Coinbase Global, Lowers Price Target to $143",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.741145-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Bitcoin Developers Set January Deadline to Draft Proposals Countering Quantum Threat: \u2018Time to Act Is Now\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.745622-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Cathie Wood Buys Crypto Rout as Bernstein Warns &#39;Doing Nothing Is Not a Choice Anymore&#39; on Quantum Threat to Bitcoin, Keeps Dumping Palantir",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.749999-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Bitcoin Drowns Below $52,000, Ethereum, XRP, Dogecoin Also Crumble as Quantum Fears Trigger Bloodbath: Coinbase Triggers &#39;Code Red&#39; Security Overhaul",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.799030-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Reported Earlier, Metaplanet Partially Revises Capital Allocation Policy; May Sell Up To 15% Of Bitcoin Purchases To Fund Buybacks, Investments",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.803542-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Bitcoin Drowns Below $52,000, Ethereum, XRP, Dogecoin Also Crumble as Quantum Fears Trigger Bloodbath: Coinbase Triggers &#39;Code Red&#39; Security Overhaul",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.811770-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "SanDisk, Strategy, IonQ, Palo Alto Networks and SentinelOne: Why These 5 Stocks Are on Investors&#39; Radar Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.860329-05:00",
-    "symbols": [
-      "MARA"
-    ],
-    "headline": "Shares of AI cloud services providers are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for neocloud demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute demand growth.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.908060-05:00",
-    "symbols": [
-      "CLSK"
-    ],
-    "headline": "Shares of AI cloud services providers are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for neocloud demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute demand growth.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.962847-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "Ford To Rally Over 32%? Here Are 10 Top Analyst Forecasts For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.967332-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "Scotiabank Upgrades Fortinet to Sector Outperform, Raises Price Target to $240",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:33.971856-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "BTIG Maintains Buy on Fortinet, Raises Price Target to $199",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:34.118896-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "Warren Buffett Never Let Activists Tell Berkshire Hathaway What to Do. Now Greg Abel and the Board Are Bracing for a New Era of Investor Pressure: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:34.167800-05:00",
-    "symbols": [
-      "DKNG"
-    ],
-    "headline": "DraftKings and ESPN Launch Responsible Gambling Campaign Featuring Doris Burke",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:34.237033-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "Can China Reverse-Engineer Nvidia Chips? This Analyst Says Software Is the \u2018Toughest Part\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:25:34.286557-05:00",
-    "symbols": [
-      "BIDU"
-    ],
-    "headline": "ECARX Integrates Baidu AI Agents into Flyme AI Assistant",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:25:34.334936-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "SanDisk, Strategy, IonQ, Palo Alto Networks and SentinelOne: Why These 5 Stocks Are on Investors&#39; Radar Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:34.452060-05:00",
-    "symbols": [
-      "ACHR"
-    ],
-    "headline": "Archer To Reduce Total Headcount By ~20% Following Completion Of Wisk, SkyGrid And Insitu Acquisitions; To Incur Aggregate Charges Of ~$20M-$30M; Sees Savings Of ~$150M-$190M; Expects Reductions To Be Complete In Q1 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:34.544963-05:00",
-    "symbols": [
-      "SMR"
-    ],
-    "headline": "NuScale Power, Missouri S&amp;T To Assess Feasibility Of 2-MW Thermal Demonstration Microreactor Facility",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T09:25:34.597214-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "Ford To Rally Over 32%? Here Are 10 Top Analyst Forecasts For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:34.601670-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "This GE Vernova Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:34.606845-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "GE Vernova shares are trading lower after Rothschild & Co downgraded the stock from Buy to Neutral and lowered its price target from $1200 to $590.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:34.611359-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "Rothschild &amp; Co Downgrades GE Vernova to Neutral, Lowers Price Target to $590",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:34.666017-05:00",
-    "symbols": [
-      "ETN"
-    ],
-    "headline": "Why Is ChargePoint Stock Soaring Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:34.753924-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Analysts Update Price Target for Roche",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:34.758402-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "Morgan Stanley Adjusts Price Target on JPMorgan Chase",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:34.811851-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Morgan Stanley Adjusts Price Target on Goldman Sachs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.151014-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Analysts Adjust Price Targets for Mastercard",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.203904-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Mizuho Raises Chevron Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.208359-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Carvolix Receives \u20ac1.98 Million in Government Funding for ARTEDRONE",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.298903-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "Here\u2019s How Much You Would Have Made Owning UnitedHealth Group Stock In The Last 20 Years",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.421901-05:00",
-    "symbols": [
-      "NVO"
-    ],
-    "headline": "LifeStance Health Confirms Vendor Breach, Hackers Claim Access to Sensitive Patient Data",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.519380-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Costco Stock Is Gaining Friday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.573661-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Ex-Lehman Brothers Banker Compares Big Tech&#39;s $4.5 Trillion Hidden Commitments to $50 Billion Repo 105, Warns of &#39;Massive Credit Crisis&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.578236-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Oracle Sells 4-Year-Old AI Chips At a 20% Premium, Boosts Cloud Outlook",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.582642-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "OpenAI Trails Revenue Target by Nearly 20% as Anthropic Pulls Ahead: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.586989-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Shares of AI cloud services providers are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for neocloud demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute demand growth.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.591354-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "\u2018At Least 50% Below Where It Should Be\u2019: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.640077-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estimates, Unemployment at 4.0%\u2014 VEEV, ULTA, DOCU in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.644986-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Private Nonfarm Payrolls For Nov. 6K Vs 86K Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.649488-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "USA Participation Rate  61.8% Vs 61.9% Est; 61.9% Prior",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.654363-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Nonfarm Payrolls For Nov. -6,000 Vs 92K Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.658832-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "U.S. U6 Unemployment Rate For Nov 7.5% Vs Prior 7.9%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.711791-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estimates, Unemployment at 4.0%\u2014 VEEV, ULTA, DOCU in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.716635-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall as Trump Calls for Lower Interest Rates Ahead of November&#39;s Jobs Data \u2014 VEEV, ULTA, DOCU in Focus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.721520-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "&#39;We Should Lower Interest Rates&#39;: Trump Says Fed Chair Kevin Warsh Raved About the Economy Ahead of Jobs Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.727059-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Rand Paul Issues National Security Warning As US Debt Interest Tops Defense Spending for Third Straight Year",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.732723-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Stock Market: Will S&amp;P 500 Open Up or Down Today?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T09:25:35.778834-05:00",
-    "symbols": [
-      "ACB"
-    ],
-    "headline": "Paper Titled &#39;Carcinogenicity Of Cannabis Smoking&#39; Published By The Lancet",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:25:35.824623-05:00",
-    "symbols": [
-      "AESI"
-    ],
-    "headline": "Atlas Energy Solutions Integrates Autonomous Fleet Operations with Samsara Platform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T09:25:35.829579-05:00",
-    "symbols": [
-      "AESI"
-    ],
-    "headline": "Atlas Energy Solutions Appoints Jeff Lager to Board of Directors",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-04T09:25:35.876515-05:00",
     "symbols": [
       "AKAN"
@@ -4995,6 +4105,896 @@
       "BZFD"
     ],
     "headline": "BuzzFeed Partners With Local Now Free-Streaming BuzzFeed TV On December 11",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:59:18.478418-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Why Is Broadcom Stock Falling on Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:18.483545-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Why Is Oracle Stock Surging on Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.013553-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Why Is ChargePoint Stock Soaring Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.018812-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Elizabeth Warren Blasts Trump as Skydance Reportedly Eyes Thousands of Job Cuts, Says He \u2018Rubber Stamped\u2019 Paramount-Warner Bros. Merger: \u2018I Warned\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.081144-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Why Is Veeva Systems Stock Falling Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.086716-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Nasdaq Records Gains, But Dow Falls 100 Points: Investor Sentiment Improves, Fear &amp; Greed Index Moves To \u2018Neutral\u2019 Zone",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.265907-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Cathie Wood Buys Crypto Rout as Bernstein Warns &#39;Doing Nothing Is Not a Choice Anymore&#39; on Quantum Threat to Bitcoin, Keeps Dumping Palantir",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.335619-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "How Elon Musk Built His First AI Supercomputer in Just 122 Days: Michael Dell Shares the Inside Story",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.455384-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Why Is Broadcom Stock Falling on Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.462189-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Shares of fabless semiconductor companies are trading are trading lower among multiple catalysts including reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for chip demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.577547-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Shares of memory and storage-related companies are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dent the sector's demand outlook. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute buildout growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.582344-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Goldman Buys the Micron Dip, Cools on Seagate&#39;s Rally",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.587474-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Micron (MU) Stock Is Trending in Pre-Market: Here&#39;s Why",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.643412-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Shares of memory and storage-related companies are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dent the sector's demand outlook. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute buildout growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.649836-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "SK Hynix Stock Rockets in Seoul, Kospi Heads Toward Third Bull Market Of 2026 As Chip Stocks Roar Back: SanDisk In Focus",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.655826-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "SanDisk, Strategy, IonQ, Palo Alto Networks and SentinelOne: Why These 5 Stocks Are on Investors&#39; Radar Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.710526-05:00",
+    "symbols": [
+      "SKHY"
+    ],
+    "headline": "Shares of memory and storage-related companies are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dent the sector's demand outlook. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute buildout growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.715295-05:00",
+    "symbols": [
+      "SKHY"
+    ],
+    "headline": "SK Hynix Unit Solidigm Abandons Plan To Build New NAND Fabrication Plant In Upstate NY",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.721136-05:00",
+    "symbols": [
+      "SKHY"
+    ],
+    "headline": "SK Hynix Stock Rockets in Seoul, Kospi Heads Toward Third Bull Market Of 2026 As Chip Stocks Roar Back: SanDisk In Focus",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.775568-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Shares of fabless semiconductor companies are trading are trading lower among multiple catalysts including reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for chip demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.829005-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Shares of fabless semiconductor companies are trading are trading lower among multiple catalysts including reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for chip demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.930276-05:00",
+    "symbols": [
+      "ON"
+    ],
+    "headline": "Goldman Buys the Micron Dip, Cools on Seagate&#39;s Rally",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:19.991327-05:00",
+    "symbols": [
+      "RIOT"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for neocloud demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute demand growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T10:59:20.048545-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Needham Maintains Buy on Robinhood Markets, Lowers Price Target to $105",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:20.116616-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "Morgan Stanley Upgrades Rivian Automotive to Equal-Weight, Raises Price Target to $14",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:20.122033-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "Ford Takes on Tesla FSD? $28K Fathom EV to Get Automaker\u2019s Own Hands-Free Driving Tech",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:20.213850-05:00",
+    "symbols": [
+      "NIO"
+    ],
+    "headline": "Macquarie Analysts Cut NIO Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:20.463458-05:00",
+    "symbols": [
+      "BIIB"
+    ],
+    "headline": "Ford To Rally Over 32%? Here Are 10 Top Analyst Forecasts For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:20.468713-05:00",
+    "symbols": [
+      "BIIB"
+    ],
+    "headline": "RBC Capital Downgrades Biogen to Sector Perform, Raises Price Target to $284",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:20.474592-05:00",
+    "symbols": [
+      "BIIB"
+    ],
+    "headline": "This Humana Analyst Turns Bullish; Here Are Top 5 Upgrades For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:20.480265-05:00",
+    "symbols": [
+      "BIIB"
+    ],
+    "headline": "BMO Capital Upgrades Biogen to Outperform, Raises Price Target to $350",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:20.485556-05:00",
+    "symbols": [
+      "BIIB"
+    ],
+    "headline": "Baird Maintains Outperform on Biogen, Raises Price Target to $307",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:20.547392-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Gilead Sciences Awards Liver Research Scholarship to Medical University of Vienna Researchers",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:20.658540-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "Spotify India Partners with Ministry of Culture to Promote Traditional Music",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:59:20.715125-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "&#39;Neither Credible nor Attractive&#39;: GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T10:59:20.767637-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "Why Is Arm Stock Sinking Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:20.772964-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "Shares of fabless semiconductor companies are trading are trading lower among multiple catalysts including reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for chip demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:20.829030-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "&#39;YouTube Discusses Opening Ad Sales to Outside Firms Such as Yahoo&#39; - The Information",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.062795-05:00",
+    "symbols": [
+      "ANET"
+    ],
+    "headline": "Arista Networks Insider Sold Shares Worth $959,339",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.122105-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Keybanc Maintains Overweight on CrowdStrike Holdings, Raises Price Target to $290",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.126628-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Nasdaq Records Gains, But Dow Falls 100 Points: Investor Sentiment Improves, Fear &amp; Greed Index Moves To \u2018Neutral\u2019 Zone",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.131320-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Here\u2019s How Much You Would Have Made Owning CrowdStrike Holdings Stock In The Last 5 Years",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.190211-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "BTIG Maintains Buy on Palo Alto Networks, Raises Price Target to $517",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.195561-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "SanDisk, Strategy, IonQ, Palo Alto Networks and SentinelOne: Why These 5 Stocks Are on Investors&#39; Radar Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.252302-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "BTIG Maintains Buy on Cloudflare, Raises Price Target to $412",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.257522-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Nasdaq Records Gains, But Dow Falls 100 Points: Investor Sentiment Improves, Fear &amp; Greed Index Moves To \u2018Neutral\u2019 Zone",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.310746-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Needham Maintains Buy on Coinbase Global, Lowers Price Target to $143",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.315839-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Bitcoin Developers Set January Deadline to Draft Proposals Countering Quantum Threat: \u2018Time to Act Is Now\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.321072-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Cathie Wood Buys Crypto Rout as Bernstein Warns &#39;Doing Nothing Is Not a Choice Anymore&#39; on Quantum Threat to Bitcoin, Keeps Dumping Palantir",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.521211-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Reported Earlier, Metaplanet Partially Revises Capital Allocation Policy; May Sell Up To 15% Of Bitcoin Purchases To Fund Buybacks, Investments",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.525917-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Bitcoin Drowns Below $52,000, Ethereum, XRP, Dogecoin Also Crumble as Quantum Fears Trigger Bloodbath: Coinbase Triggers &#39;Code Red&#39; Security Overhaul",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.582424-05:00",
+    "symbols": [
+      "MARA"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for neocloud demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute demand growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.638045-05:00",
+    "symbols": [
+      "CLSK"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for neocloud demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute demand growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.763108-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Ford To Rally Over 32%? Here Are 10 Top Analyst Forecasts For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.767712-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Scotiabank Upgrades Fortinet to Sector Outperform, Raises Price Target to $240",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.772176-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "BTIG Maintains Buy on Fortinet, Raises Price Target to $199",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:21.959104-05:00",
+    "symbols": [
+      "ABNB"
+    ],
+    "headline": "Warren Buffett Never Let Activists Tell Berkshire Hathaway What to Do. Now Greg Abel and the Board Are Bracing for a New Era of Investor Pressure: Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.010947-05:00",
+    "symbols": [
+      "DKNG"
+    ],
+    "headline": "DraftKings and ESPN Launch Responsible Gambling Campaign Featuring Doris Burke",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.078971-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "Can China Reverse-Engineer Nvidia Chips? This Analyst Says Software Is the \u2018Toughest Part\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.129233-05:00",
+    "symbols": [
+      "BIDU"
+    ],
+    "headline": "ECARX Integrates Baidu AI Agents into Flyme AI Assistant",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:59:22.184464-05:00",
+    "symbols": [
+      "IONQ"
+    ],
+    "headline": "SanDisk, Strategy, IonQ, Palo Alto Networks and SentinelOne: Why These 5 Stocks Are on Investors&#39; Radar Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.235401-05:00",
+    "symbols": [
+      "ACHR"
+    ],
+    "headline": "Archer To Reduce Total Headcount By ~20% Following Completion Of Wisk, SkyGrid And Insitu Acquisitions; To Incur Aggregate Charges Of ~$20M-$30M; Sees Savings Of ~$150M-$190M; Expects Reductions To Be Complete In Q1 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.346744-05:00",
+    "symbols": [
+      "SMR"
+    ],
+    "headline": "NuScale Power, Missouri S&amp;T To Assess Feasibility Of 2-MW Thermal Demonstration Microreactor Facility",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.397948-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "Ford To Rally Over 32%? Here Are 10 Top Analyst Forecasts For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.402368-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "This GE Vernova Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.408089-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "GE Vernova shares are trading lower after Rothschild & Co downgraded the stock from Buy to Neutral and lowered its price target from $1200 to $590.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.413102-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "Rothschild &amp; Co Downgrades GE Vernova to Neutral, Lowers Price Target to $590",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.516019-05:00",
+    "symbols": [
+      "ETN"
+    ],
+    "headline": "Why Is ChargePoint Stock Soaring Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.574274-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Analysts Update Price Target for Roche",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.579079-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Morgan Stanley Adjusts Price Target on JPMorgan Chase",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.633165-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Morgan Stanley Adjusts Price Target on Goldman Sachs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.735160-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Analysts Adjust Price Targets for Mastercard",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.786606-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Mizuho Raises Chevron Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.791694-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Carvolix Receives \u20ac1.98 Million in Government Funding for ARTEDRONE",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.892314-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "Here\u2019s How Much You Would Have Made Owning UnitedHealth Group Stock In The Last 20 Years",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:22.945749-05:00",
+    "symbols": [
+      "NVO"
+    ],
+    "headline": "LifeStance Health Confirms Vendor Breach, Hackers Claim Access to Sensitive Patient Data",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:23.043224-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Costco Stock Is Gaining Friday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:23.104643-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Why Is Oracle Stock Surging on Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:23.110710-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Ex-Lehman Brothers Banker Compares Big Tech&#39;s $4.5 Trillion Hidden Commitments to $50 Billion Repo 105, Warns of &#39;Massive Credit Crisis&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:23.115876-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Sells 4-Year-Old AI Chips At a 20% Premium, Boosts Cloud Outlook",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:23.120738-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "OpenAI Trails Revenue Target by Nearly 20% as Anthropic Pulls Ahead: Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:23.126119-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for neocloud demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute demand growth.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:23.242366-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estimates, Unemployment at 4.0%\u2014 VEEV, ULTA, DOCU in Focus (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:23.247486-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall as Trump Calls for Lower Interest Rates Ahead of November&#39;s Jobs Data \u2014 VEEV, ULTA, DOCU in Focus",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:23.252911-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "&#39;We Should Lower Interest Rates&#39;: Trump Says Fed Chair Kevin Warsh Raved About the Economy Ahead of Jobs Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:23.257880-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Rand Paul Issues National Security Warning As US Debt Interest Tops Defense Spending for Third Straight Year",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T10:59:23.454169-05:00",
+    "symbols": [
+      "ALOY"
+    ],
+    "headline": "Shares of rare earth element and critical metal-related companies are trading lower after reports suggesting that the Pentagon will allow waivers for Chinese imports even after more restrictive Trump administration guidelines go into effect from January 1, 2027.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T10:59:24.025219-05:00",
+    "symbols": [
+      "CRML"
+    ],
+    "headline": "Shares of rare earth element and critical metal-related companies are trading lower after reports suggesting that the Pentagon will allow waivers for Chinese imports even after more restrictive Trump administration guidelines go into effect from January 1, 2027.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T10:59:25.107655-05:00",
+    "symbols": [
+      "UAMY"
+    ],
+    "headline": "Shares of rare earth element and critical metal-related companies are trading lower after reports suggesting that the Pentagon will allow waivers for Chinese imports even after more restrictive Trump administration guidelines go into effect from January 1, 2027.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

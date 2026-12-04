@@ -121,18 +121,6 @@
       "timestamp": "2026-12-03T09:39:59.478979-05:00"
     },
     {
-      "ticker": "INEO",
-      "setup": "Low Float Catalyst",
-      "bias": "LONG",
-      "entry": 2.8457,
-      "stop": 2.2766,
-      "target1": 4.27,
-      "target2": 7.11,
-      "score": 98,
-      "date": "2026-12-03",
-      "timestamp": "2026-12-03T09:39:59.481766-05:00"
-    },
-    {
       "ticker": "QCLS",
       "setup": "Low Float Catalyst",
       "bias": "LONG",
@@ -181,18 +169,6 @@
       "timestamp": "2026-12-03T10:57:52.451992-05:00"
     },
     {
-      "ticker": "LAES",
-      "setup": "Gap & Hold",
-      "bias": "LONG",
-      "entry": 3.96,
-      "stop": 3.42,
-      "target1": 5.34,
-      "target2": 6.16,
-      "score": 100,
-      "date": "2026-12-03",
-      "timestamp": "2026-12-03T10:57:52.455330-05:00"
-    },
-    {
       "ticker": "QNT",
       "setup": "Gap & Hold",
       "bias": "LONG",
@@ -203,30 +179,6 @@
       "score": 100,
       "date": "2026-12-03",
       "timestamp": "2026-12-03T10:57:52.458711-05:00"
-    },
-    {
-      "ticker": "ISPC",
-      "setup": "Low Float Catalyst",
-      "bias": "LONG",
-      "entry": 3.522,
-      "stop": 2.8176,
-      "target1": 5.28,
-      "target2": 8.8,
-      "score": 100,
-      "date": "2026-12-03",
-      "timestamp": "2026-12-03T11:13:34.079172-05:00"
-    },
-    {
-      "ticker": "LICN",
-      "setup": "Low Float Catalyst",
-      "bias": "LONG",
-      "entry": 2.2846,
-      "stop": 1.8277,
-      "target1": 3.43,
-      "target2": 5.71,
-      "score": 100,
-      "date": "2026-12-03",
-      "timestamp": "2026-12-03T11:13:34.082326-05:00"
     },
     {
       "ticker": "TENB",

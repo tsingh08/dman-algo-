@@ -3058,5 +3058,95 @@
 "extension_pct": 15.9,
 "fresh_base": false,
 "weak_band": true
+},
+{
+"ticker": "SI",
+"date": "2026-12-04",
+"close": 26.55,
+"base_days": 87,
+"above_low_pct": 116.7,
+"extension_pct": 24.8,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "REPL",
+"date": "2026-12-04",
+"close": 26.62,
+"base_days": 1,
+"above_low_pct": 1465.9,
+"extension_pct": 20.9,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "SGHT",
+"date": "2026-12-04",
+"close": 12.88,
+"base_days": 1,
+"above_low_pct": 273.3,
+"extension_pct": 17.6,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "XERS",
+"date": "2026-12-04",
+"close": 18.94,
+"base_days": 2,
+"above_low_pct": 258.0,
+"extension_pct": 12.0,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "SN",
+"date": "2026-12-04",
+"close": 262.71,
+"base_days": 0,
+"above_low_pct": 169.1,
+"extension_pct": 14.6,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "TLS",
+"date": "2026-12-04",
+"close": 10.0,
+"base_days": 0,
+"above_low_pct": 157.7,
+"extension_pct": 32.0,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "OBIO",
+"date": "2026-12-04",
+"close": 8.89,
+"base_days": 10,
+"above_low_pct": 154.7,
+"extension_pct": 32.6,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "DOCU",
+"date": "2026-12-04",
+"close": 88.28,
+"base_days": 29,
+"above_low_pct": 111.4,
+"extension_pct": 12.7,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "S",
+"date": "2026-12-04",
+"close": 31.89,
+"base_days": 41,
+"above_low_pct": 167.1,
+"extension_pct": 34.6,
+"fresh_base": false,
+"weak_band": true
 }
 ]

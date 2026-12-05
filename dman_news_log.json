@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-04T14:51:44.547595-05:00",
-    "symbols": [
-      "SAIC"
-    ],
-    "headline": "SAIC Analysts Boost Their Forecasts Following Better-Than-Expected Q3 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:51:44.552506-05:00",
-    "symbols": [
-      "SAIC"
-    ],
-    "headline": "Truist Securities Maintains Hold on Science Applications Intl, Raises Price Target to $175",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:51:44.556568-05:00",
-    "symbols": [
-      "SAIC"
-    ],
-    "headline": "JP Morgan Maintains Neutral on Science Applications Intl, Raises Price Target to $185",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:51:44.560565-05:00",
-    "symbols": [
-      "SAIC"
-    ],
-    "headline": "Stifel Maintains Buy on Science Applications Intl, Raises Price Target to $183",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:51:44.564506-05:00",
-    "symbols": [
-      "SAIC"
-    ],
-    "headline": "Nasdaq Records Gains, But Dow Falls 100 Points: Investor Sentiment Improves, Fear &amp; Greed Index Moves To \u2018Neutral\u2019 Zone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T14:51:44.834792-05:00",
-    "symbols": [
-      "LSCC"
-    ],
-    "headline": "Shares of fabless semiconductor companies are trading are trading lower among multiple catalysts including reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for chip demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T14:51:45.036575-05:00",
-    "symbols": [
-      "URGN"
-    ],
-    "headline": "UroGen Pharma Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T14:51:45.233923-05:00",
-    "symbols": [
-      "ATEN"
-    ],
-    "headline": "A10 Networks Highlights Post-Quantum Cryptography Capabilities, With Hybrid Key Exchange Available Now And Hardware PQC Planned For 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T14:51:45.238315-05:00",
-    "symbols": [
-      "ATEN"
-    ],
-    "headline": "BTIG Maintains Buy on A10 Networks, Raises Price Target to $39",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-04T14:51:45.440795-05:00",
     "symbols": [
       "RMBS"
@@ -4998,5 +4908,95 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T19:02:20.229276-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase in Talks to Sell Barclays' Paris Headquarters",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T19:02:20.445535-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Marvell Technology Receives Analyst Upgrade",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T19:03:20.226579-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Analyst Coverage Updates for Broadcom Inc.",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T19:03:20.407113-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna Insider Sells $220 Million in Company Stock",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T20:02:20.215438-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Rain Acquires Dipocket to Expand European Payments Infrastructure",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-04T20:02:20.391359-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Salesforce Reports AI Agent Influence on Cyber Week Sales",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T20:02:20.548956-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Jefferies Maintains Buy Rating and Raises Chevron Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-04T20:02:20.701306-05:00",
+    "symbols": [
+      "HIHO"
+    ],
+    "headline": "Highway Holdings Regains Nasdaq Minimum Bid Price Compliance",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-04T20:02:20.852899-05:00",
+    "symbols": [
+      "POAS"
+    ],
+    "headline": "Phaos Technology Holdings (Cayman) Limited Appoints New CEO and Interim CFO",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

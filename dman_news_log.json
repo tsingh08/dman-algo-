@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-04T15:10:51.000803-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "JPMorgan: Bitcoin Bets Turn \u2018Extreme,\u2019 No Immediate Risk for Now, Musk Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T15:10:51.009070-05:00",
-    "symbols": [
-      "VST"
-    ],
-    "headline": "Shares of uranium and nuclear-related companies traded lower following reports suggesting that OpenAI missed its internal Q4 revenue targets, raising investor concerns about a slowdown in AI investment that could cut power demand.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:10:51.018200-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "Baird Downgrades Zscaler to Neutral, Announces $285 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:10:51.030049-05:00",
-    "symbols": [
-      "CEG"
-    ],
-    "headline": "Shares of uranium and nuclear-related companies traded lower following reports suggesting that OpenAI missed its internal Q4 revenue targets, raising investor concerns about a slowdown in AI investment that could cut power demand.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-04T15:10:51.036080-05:00",
     "symbols": [
       "OKLO"
@@ -4998,5 +4958,45 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T10:38:58.559569-05:00",
+    "symbols": [
+      "DAVA"
+    ],
+    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T10:38:58.564831-05:00",
+    "symbols": [
+      "DAVA"
+    ],
+    "headline": "Endava shares are trading higher after the company announced a three-year agreement to support WTW\u2019s Insurance Consulting and Technology practice.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T10:38:58.573191-05:00",
+    "symbols": [
+      "DAVA"
+    ],
+    "headline": "Endava Says It Entered Three-Year Agreement To Support WTW\u2019s Insurance Consulting And Technology Practice In June 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T10:38:58.635472-05:00",
+    "symbols": [
+      "XTND"
+    ],
+    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

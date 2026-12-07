@@ -1,215 +1,5 @@
 [
   {
-    "ts": "2026-12-07T09:25:36.061246-05:00",
-    "symbols": [
-      "PD"
-    ],
-    "headline": "PagerDuty to Present at the 2026 Raymond James Technology, Media, Telecom and Consumer Conference",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:32:20.050191-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "Halozyme Therapeutics and AbbVie Sign Global Collaboration Agreement",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:32:20.064185-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Zephyr 4.5 Adds Support for Qualcomm Hexagon Processor Architectures",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:32:20.103815-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Oracle Announces Date for Second Quarter Fiscal Year 2027 Earnings Release",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:32:20.120585-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Faces Regulatory Scrutiny Over AI Agent Liability Clauses",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:32:20.126984-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Research Identifies Large-Scale SEO Poisoning Campaign Targeting Roblox",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:32:20.256550-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "Analyst Maintains Buy Rating for GE Aerospace",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:32:20.263132-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "GE Aerospace Global CISO Inducted into 2027 CSO Hall of Fame",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:33:20.179561-05:00",
-    "symbols": [
-      "OKLO"
-    ],
-    "headline": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:33:20.200083-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "TD Cowen Adjusts Price Target on Mastercard",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:33:20.233219-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Wedbush Raises Price Target on Palo Alto Networks to $525 From $400",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:33:20.240995-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "Wedbush Raises Price Target on Zscaler to $285 From $260",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-07T09:33:20.368224-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "Citic Securities Adjusts Price Target on Airbnb",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:33:20.374608-05:00",
-    "symbols": [
-      "ACHR"
-    ],
-    "headline": "Archer Aviation Subsidiary Insitu Secures $80 Million Defense Contract",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:36:00.931182-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SPCX stock has given up its prior loss. Space Exploration Technologies shares were trading lower after the company ended potential merger discussions with Tesla.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:36:02.271370-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "How Micron Technology Stacks Up Against NVIDIA And Broadcom, And The Rest Of The Semiconductors &amp; Semiconductor Equipment Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:36:02.909320-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Why Is Roblox Stock Soaring Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:36:07.717785-05:00",
-    "symbols": [
-      "TDS"
-    ],
-    "headline": "Array Digital Infrastructure, Inc. Agrees to Sell C-Band Spectrum Licenses to Verizon for $1.5 Billion",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:36:07.843270-05:00",
-    "symbols": [
-      "CON"
-    ],
-    "headline": "Concentra Expands in Idaho with Meridian Medical Center",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:37:14.806601-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SPCX stock has given up its prior loss. Space Exploration Technologies shares were trading lower after the company ended potential merger discussions with Tesla.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:37:15.724913-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "How Micron Technology Stacks Up Against NVIDIA And Broadcom, And The Rest Of The Semiconductors &amp; Semiconductor Equipment Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-07T09:37:16.106165-05:00",
     "symbols": [
       "RBLX"
@@ -4998,5 +4788,215 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T14:02:08.757787-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "&#39;Apple Weighs an App Store for AI Agents, But Is It Thinking Big Enough?&#39; -Mac Rumors",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T14:02:10.172308-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "New York Times Makes $330 Million Hollywood Play With Letterboxd Acquisition",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T14:02:13.665438-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Why Is CrowdStrike Stock Falling on Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T14:02:13.822352-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Why Is CrowdStrike Stock Falling on Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T14:02:20.042106-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Microsoft Graph API Found Unprepared for Post-Quantum Cryptography",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T14:02:20.051756-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Contributes Velox to the Linux Foundation to Launch Velox Foundation",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T14:02:20.055985-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Trivago Partners with Meta to Integrate Hotel Price Comparisons into Muse AI",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T14:02:20.061715-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "NinjaTrader Launches Single Stock Perpetual Futures Including Palantir",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T14:02:20.070917-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Files Voting Rights Disclosure for Nagarro SE",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T14:02:20.106665-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Rocket Lab's Neutron Forward Dome Passes Inspection",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T14:02:20.323651-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "UBS Adjusts Newmont Price Target to $140 From $150, Maintains Buy Rating",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T14:02:26.467858-05:00",
+    "symbols": [
+      "IMUX"
+    ],
+    "headline": "B. Riley Adjusts Price Target on Immunic to $26 From $27, Keeps Buy Rating",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T14:02:26.624484-05:00",
+    "symbols": [
+      "XRN"
+    ],
+    "headline": "BMO Capital Upgrades Chiron Real Estate to Outperform, Announces $44 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T14:02:50.166059-05:00",
+    "symbols": [
+      "ABNB"
+    ],
+    "headline": "Citic Securities Adjusts Price Target on Airbnb",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T14:03:20.089293-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Roblox Director Files Intent to Sell 80,000 Shares",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T14:03:20.146433-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Applied Digital Announces Proposed Offering of $1.49 Billion in Senior Secured Notes",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T14:03:20.150759-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "StoneX Lowers Broadcom Price Target to $425",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T14:03:20.155904-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan in Talks With AI Firms on Direct Card Payment Integrations",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T14:03:20.370635-05:00",
+    "symbols": [
+      "AMC"
+    ],
+    "headline": "AMC Kips Bay Theater Scheduled for January 2027 Closure",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T14:03:20.373729-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Analysts Update Price Targets and Ratings for Fortinet",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T14:03:20.376566-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Kudelski Security Joins CrowdStrike Project QuiltWorks",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

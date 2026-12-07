@@ -3016,7 +3016,7 @@ def format_signal_telegram(s: "ProSignal", regime: dict) -> str:
         f"T1 (2R): ${s.target1}   T2 (3R): ${s.target2}\n"
         f"R/R: {s.rr}:1   RSI: {s.rsi}   RVOL: {s.rvol}x\n"
         f"Score: {s.confluence_score}/100"
-        + (f"  AI: {s.ai_score}/10" if s.ai_score else "")
+        + _ai_alert_tag(s)
         + f"\nMarket: {regime.get('regime','?')}\n{s.reason}"
         + trade_note
         + _earn_note
@@ -9769,6 +9769,10 @@ def _log_signal_features(sig, regime: dict, taken: bool, reject_reason: str = ""
             "rvol": getattr(sig, "rvol", 0), "atr": getattr(sig, "atr", 0),
             "beta": getattr(sig, "beta", 0),
             "catalyst_tier": getattr(sig, "catalyst_tier", ""),
+            # The headline itself, so a future scorer prompt that reads the
+            # news (the one input an LLM can use that the rules cannot) can be
+            # replayed over labelled rows before it is allowed to vote.
+            "catalyst_headline": str(getattr(sig, "catalyst_headline", "") or "")[:160],
             "news_boost": bool(getattr(sig, "news_boost", False)),
             "regime": regime.get("regime", ""), "regime_score": regime.get("score", 0),
             "mtf_ok": bool(getattr(sig, "mtf_ok", False)),
@@ -9800,6 +9804,7 @@ def _log_signal_features(sig, regime: dict, taken: bool, reject_reason: str = ""
         # without AI and usually logs a signal before the AI scan sees it, so
         # the row is already there -- unscored -- when this runs.
         if ((_hit is None or not _hit.get("ai_score")) and _AI_SHADOW_BUDGET > 0
+                and (not _AI_SHADOW_DEADLINE or time.time() < _AI_SHADOW_DEADLINE)
                 and not getattr(sig, "ai_score", 0) and getattr(sig, "ai_p_win", None) is None):
             _AI_SHADOW_BUDGET -= 1
             try:
@@ -10186,6 +10191,17 @@ def _ai_scorecard_lines(rows: list, min_n: int = 10) -> list[str]:
     _out = [f"   AI scorer (v{AI_SCORE_PROMPT_VERSION}, veto below p {AI_VETO_MIN_P_WIN:.2f}): "
             f"would pass {_bucket(_pass)}  |  would veto {_bucket(_veto)}  "
             f"({_waiting} awaiting a label)"]
+    # The veto only matters on names the account can auto-trade. Sub-$10
+    # small-caps it vetoes (-20% stops) flatter the overall split: on
+    # 2026-12-07 overall read pass -0.54% vs veto -2.57%, while on WATCHLIST
+    # names the vetoed signals did BETTER. Shown separately so the verdict is
+    # read on the population that matters.
+    _wl = set(WATCHLIST)
+    _tp = [r for r in _pass if str(r.get("ticker") or "").upper() in _wl]
+    _tv = [r for r in _veto if str(r.get("ticker") or "").upper() in _wl]
+    if _tp or _tv:
+        _out.append(f"   AI scorer on tradable WATCHLIST names: would pass {_bucket(_tp)}  |  "
+                    f"would veto {_bucket(_tv)}")
     if _pass and _veto:
         _pm = sum(float(r.get("label_pnl_pct") or 0) for r in _pass) / len(_pass)
         _vm = sum(float(r.get("label_pnl_pct") or 0) for r in _veto) / len(_veto)
@@ -19915,6 +19931,23 @@ AI_VETO_MIN_P_WIN       = 0.20   # v2: block when the model's win probability is
 # in two months. Bounded per scan; 0 outside a scan that asked for AI.
 AI_SHADOW_MAX_PER_SCAN  = 12
 _AI_SHADOW_BUDGET       = 0
+# Wall-clock cap on shadow scoring in one scan. The daemon scans every 10
+# minutes and its entries must not wait on numbers that are only collected.
+# A call takes ~2 s (measured 2026-12-07), so 45 s fits the 12-call budget.
+AI_SHADOW_MAX_SECONDS   = 45
+_AI_SHADOW_DEADLINE     = 0.0    # epoch seconds; 0 = no cap (set per scan by run_pro_scanner)
+
+
+def _ai_alert_tag(sig) -> str:
+    """The AI's answer as an alert should show it: its win probability and
+    what the veto would do with it. A v2 1-10 score is derived from p_win and
+    never reaches 6, so "AI: 4/10" read as a bad grade on signals it passed."""
+    _p = getattr(sig, "ai_p_win", None)
+    if _p is not None:
+        return (f"  AI: {float(_p) * 100:.0f}% win "
+                f"({'would veto' if _ai_vetoes(sig) else 'pass'})")
+    _s = int(getattr(sig, "ai_score", 0) or 0)
+    return f"  AI: {_s}/10" if _s else ""
 
 
 def _ai_vetoes(sig) -> bool:
@@ -28496,10 +28529,15 @@ def run_pro_scanner(tickers: list[str] = WATCHLIST,
                     min_score: Optional[int] = None,
                     use_ai: bool = False,
                     universe_label: str = "curated",
-                    include_dynamic_smallcap: bool = True) -> list[ProSignal]:
+                    include_dynamic_smallcap: bool = True,
+                    ai_shadow: bool = False) -> list[ProSignal]:
     """
     Full pro-grade scanner with all 18 filters applied.
     Only returns signals that pass ALL hard gates AND score >= min_score.
+
+    use_ai=True asks the AI scorer about every new signal AND lets its veto
+    block a signal. ai_shadow=True only asks and logs the answer, so it can
+    be graded later. It never blocks anything. The daemon uses ai_shadow.
 
     include_dynamic_smallcap=False skips ONLY the Finviz live-mover
     discovery step (a real yfinance-heavy call to fetch_dman_dynamic_tickers())
@@ -28580,9 +28618,12 @@ def run_pro_scanner(tickers: list[str] = WATCHLIST,
     _cl = stats.get("consec_losses", 0)
     _streak_label = (f"🔥 {_cw}W streak" if _cw >= 2
                      else f"❄️ {_cl}L streak" if _cl >= 1 else "—")
-    global _AI_SHADOW_BUDGET
-    _AI_SHADOW_BUDGET = AI_SHADOW_MAX_PER_SCAN if (use_ai and ANTHROPIC_API_KEY) else 0
-    print(f"  Min score : {min_score}/100  |  AI scoring: {'ON' if use_ai else 'OFF'}")
+    global _AI_SHADOW_BUDGET, _AI_SHADOW_DEADLINE
+    _AI_SHADOW_BUDGET = (AI_SHADOW_MAX_PER_SCAN
+                         if ((use_ai or ai_shadow) and ANTHROPIC_API_KEY) else 0)
+    _AI_SHADOW_DEADLINE = time.time() + AI_SHADOW_MAX_SECONDS
+    print(f"  Min score : {min_score}/100  |  AI scoring: "
+          f"{'ON' if use_ai else 'SHADOW (logged, never blocks)' if _AI_SHADOW_BUDGET else 'OFF'}")
     print(f"  Shorts    : {'ON' if ALLOW_SHORTS else 'OFF'}  |  "
           f"Live WR: {stats['win_rate']*100:.1f}%  ({stats['total']} live trades)  |  Streak: {_streak_label}")
     print(f"{'═'*68}")
@@ -28963,7 +29004,7 @@ def print_pro_signal(s: ProSignal):
     print(f"   Size    : {s.shares} shares  Cost: ${s.cost:,.0f} ({pct}% acct)")
     print(f"   Risk    : ${s.risk_usd:,.0f}  Kelly: {kelly}%{beta_str}")
     print(f"   Score   : {s.confluence_score}/100"
-          + (f"  AI: {s.ai_score}/10" if s.ai_score else ""))
+          + _ai_alert_tag(s))
     print(f"   Gates   : {s.summary()}")
     print(f"   Candle  : {s.candle_pattern if s.candle_pattern else '—'}")
     print(f"   Why     : {s.reason}")

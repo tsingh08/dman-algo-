@@ -1108,9 +1108,17 @@ def scan_loop() -> None:
                             _daemon_universe, verbose=False)
                     except Exception as exc:
                         log(f"mover augmentation failed (scanning curated only): {exc}")
+                    # ai_shadow: the AI scorer is asked about every NEW signal
+                    # and its answer is logged for grading; it never blocks
+                    # here. Until 2026-12-07 the daemon (which sees signals
+                    # first, every 10 min) asked nothing and had no key, so
+                    # only the sparse cron scans were graded: 31 scored
+                    # signals in 3 weeks. The veto itself stays cron-only
+                    # until the scorecard earns it -- see AI_VETO_MIN_P_WIN.
                     signals = algo.run_pro_scanner(
                         _daemon_universe, use_ai=False, universe_label="daemon-curated+smallcap+movers",
                         include_dynamic_smallcap=False,   # broad Finviz net still hourly via cron
+                        ai_shadow=True,
                     )
                     if signals:
                         log(f"{len(signals)} signal(s) found — submitting")

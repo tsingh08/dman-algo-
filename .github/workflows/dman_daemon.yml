@@ -150,6 +150,9 @@ jobs:
           MASSIVE_EARNINGS_API_KEY: ${{ secrets.MASSIVE_EARNINGS_API_KEY }}
           BENZINGA_EARNING_API_KEY: ${{ secrets.BENZINGA_EARNING_API_KEY }}
           MASSIVE_BACKUP_API_KEY:   ${{ secrets.MASSIVE_BACKUP_API_KEY }}
+          # AI shadow scoring of every new signal (never blocks in the daemon)
+          # and plain-English Telegram commands while the daemon owns the poll.
+          ANTHROPIC_API_KEY:   ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN:        ${{ secrets.GITHUB_TOKEN }}
           DAEMON_RUN_UNTIL:    ${{ steps.session.outputs.until }}
           PYTHONIOENCODING:    utf-8

@@ -2739,6 +2739,52 @@ class TestAiScorerV2(unittest.TestCase):
         flipped = a._ai_scorecard_lines([dict(r, label_pnl_pct=-r["label_pnl_pct"]) for r in rows])
         self.assertIn("not earning its keep", flipped[1])
 
+    def test_scorecard_reports_the_tradable_names_on_their_own(self):
+        # Junk the veto blocks at -20% must not decide the verdict on names
+        # the account can actually trade.
+        rows = ([{"ticker": "JUNK", "ai_p": 0.10, "label_outcome": "LOSS", "label_pnl_pct": -20.0}] * 10
+                + [{"ticker": "AAPL", "ai_p": 0.10, "label_outcome": "WIN", "label_pnl_pct": 6.0}] * 2
+                + [{"ticker": "AAPL", "ai_p": 0.30, "label_outcome": "LOSS", "label_pnl_pct": -1.0}] * 10)
+        with patch.object(a, "WATCHLIST", ["AAPL"]):
+            out = a._ai_scorecard_lines(rows)
+        self.assertIn("would veto n=12", out[0])
+        self.assertIn("tradable WATCHLIST names: would pass n=10 mean -1.00%", out[1])
+        self.assertIn("would veto n=2 mean +6.00%", out[1])
+
+    def test_shadow_scoring_stops_at_the_scan_deadline(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d, \
+             patch.object(a, "SIGNAL_FEATURES_FILE", os.path.join(d, "f.json")), \
+             patch.object(a, "ANTHROPIC_API_KEY", "k"), \
+             patch.object(a, "_AI_SHADOW_BUDGET", 5), \
+             patch.object(a, "_AI_SHADOW_DEADLINE", time.time() - 1), \
+             patch.object(a, "requests") as rq:
+            rq.post.return_value = self._reply('{"p_win": 0.31, "score": 4}')
+            a._log_signal_features(self._signal(), _fake_regime(), False, "hard gate")
+            self.assertEqual(rq.post.call_count, 0)
+            with open(os.path.join(d, "f.json")) as f:
+                self.assertEqual(len(json.load(f)), 1)       # the row is still logged
+
+    def test_alert_shows_the_probability_and_what_the_veto_does(self):
+        sig = self._signal()
+        sig.ai_score, sig.ai_p_win = 4, 0.31
+        self.assertEqual(a._ai_alert_tag(sig), "  AI: 31% win (pass)")
+        sig.ai_p_win = 0.12
+        self.assertEqual(a._ai_alert_tag(sig), "  AI: 12% win (would veto)")
+        sig.ai_p_win, sig.ai_score = None, 7                 # v1 answer, no probability
+        self.assertEqual(a._ai_alert_tag(sig), "  AI: 7/10")
+        sig.ai_score = 0
+        self.assertEqual(a._ai_alert_tag(sig), "")
+
+    def test_the_daemon_scan_asks_the_ai_but_never_lets_it_veto(self):
+        with open(os.path.join(os.path.dirname(os.path.abspath(a.__file__)),
+                               "dman_daemon.py"), encoding="utf-8") as f:
+            src = f.read()
+        call = src[src.index("signals = algo.run_pro_scanner("):]
+        call = call[:call.index(")\n")]
+        self.assertIn("ai_shadow=True", call)
+        self.assertIn("use_ai=False", call)
+
 
 class TestNewsKeywordFreshnessCheck(unittest.TestCase):
     """Added 2026-08-21: check_news_keyword_freshness() reviews

@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-04T15:10:50.860930-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Live On CNBC, Kevin Simpson Announces Bought Nike; Bought Salesforce",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.867066-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Snowflake and Invest Seoul Conclude AI Startup Launchpad Program",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-04T15:10:50.872090-05:00",
     "symbols": [
       "PLTR"
@@ -4995,6 +4975,26 @@
       "SM"
     ],
     "headline": "SM Energy shares are trading higher after the company announced that it has entered into a definitive agreement to sell its remaining South Texas assets to a wholly owned subsidiary of BKV Corporation for cash consideration of $2 billion. Also, the company's Board of Directors increased its share repurchase authorization to $1 billion.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T10:20:28.309061-05:00",
+    "symbols": [
+      "ICCM"
+    ],
+    "headline": "IceCure Medical shares are trading higher after the company reported a 131% year-over-year increase in its U.S. ProSense install base for low-risk breast cancer, driven by expanding physician adoption and utilization.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T10:20:28.383990-05:00",
+    "symbols": [
+      "AMRO"
+    ],
+    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

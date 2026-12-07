@@ -1,205 +1,5 @@
 [
   {
-    "ts": "2026-12-04T20:02:20.391359-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Salesforce Reports AI Agent Influence on Cyber Week Sales",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T20:02:20.548956-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Jefferies Maintains Buy Rating and Raises Chevron Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T20:02:20.701306-05:00",
-    "symbols": [
-      "HIHO"
-    ],
-    "headline": "Highway Holdings Regains Nasdaq Minimum Bid Price Compliance",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T20:02:20.852899-05:00",
-    "symbols": [
-      "POAS"
-    ],
-    "headline": "Phaos Technology Holdings (Cayman) Limited Appoints New CEO and Interim CFO",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.492194-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Space Exploration Technologies shares are trading lower after the company ended potential merger discussions with Tesla.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.497577-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Stock Drops As Tesla Merger Talks Collapse",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.502082-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Tesla Stock Plunges 11% As Elon Musk&#39;s SpaceX Merger Dream Falls Apart",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.506517-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX To Continue Stand-Alone Strategy And Mission - SEC Filing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.510987-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Ends Discussions On Potential Combination With Tesla After Failing To Agree On Price And Other Terms",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.568147-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Brighthouse Financial, Tesla And Other Big Stocks Moving Lower In Monday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.636711-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Mark Cuban Says AI Agents Have Created a New Problem He Never Expected: &#39;Agent Anxiety&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.641395-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Why Is Akamai Technologies Stock Soaring Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.645848-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Thomas Massie Warns It Is \u2018Inevitable\u2019 That AI Could Expose Government\u2019s Secret Encryption Backdoors",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.652360-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Trump&#39;s Arch Could Be Paid for With TikTok Settlement Money, and DOJ Says It&#39;s a &#39;Public Gift&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.722605-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Why Is Akamai Technologies Stock Soaring Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.727505-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Thomas Massie Warns It Is \u2018Inevitable\u2019 That AI Could Expose Government\u2019s Secret Encryption Backdoors",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.732394-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Elon Musk Says \u2018Surprising\u2019 That Bill Gates \u2018Does Not Understand\u2019 Technology: \u2018He Doesn\u2019t Even Try\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.737621-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Trump&#39;s Arch Could Be Paid for With TikTok Settlement Money, and DOJ Says It&#39;s a &#39;Public Gift&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.798426-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "CoreWeave Pares Offering Losses on Jane Street&#39;s $3B Bet; Nvidia Filing Delay Weighs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.804957-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Qualcomm Stock Is Falling Monday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-07T09:25:29.810671-05:00",
     "symbols": [
       "NVDA"
@@ -4998,5 +4798,205 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T12:35:58.663116-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T12:35:58.876844-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Applied Digital Unit APLD ComputeCo 4 To Offer $1.49B Of Senior Secured Notes Due 2031",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:35:59.117036-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T12:35:59.281951-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T12:35:59.498956-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T12:35:59.772206-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Snowflake Stock Slips: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:36:00.159244-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T12:36:00.231811-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T12:36:01.114425-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T12:36:06.441814-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T12:36:08.522174-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T12:36:08.599018-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:36:10.811827-05:00",
+    "symbols": [
+      "MOD"
+    ],
+    "headline": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T12:36:11.425043-05:00",
+    "symbols": [
+      "AD"
+    ],
+    "headline": "Verizon Fires Up Broadband Battle With Two Deals Worth $8 Billion",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:36:11.673341-05:00",
+    "symbols": [
+      "TDS"
+    ],
+    "headline": "Verizon Fires Up Broadband Battle With Two Deals Worth $8 Billion",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:36:11.750245-05:00",
+    "symbols": [
+      "SHOP"
+    ],
+    "headline": "Shopify shares are trading higher after Meta Platforms launched its Muse AI agent in the European Union, expanding their previously announced partnership. Muse integrates Shopify\u2019s Shop Pay checkout, allowing users to complete purchases directly through the AI assistant and strengthening Shopify\u2019s position in the growing AI-driven commerce market.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T12:36:11.994253-05:00",
+    "symbols": [
+      "ATEN"
+    ],
+    "headline": "A10 Networks shares are trading higher after B. Riley Securities initiated its coverage on the stock with a Buy rating and announced a price target of $45.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:36:12.123161-05:00",
+    "symbols": [
+      "FIGR"
+    ],
+    "headline": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:36:12.246621-05:00",
+    "symbols": [
+      "KNOP"
+    ],
+    "headline": "683 Capital Partners Commences Proxy Solicitation for KNOT Offshore Partners LP",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:36:12.317580-05:00",
+    "symbols": [
+      "SQQQ"
+    ],
+    "headline": "Retail Traders Buy The Rally And Hedge: What SPY, QQQ Options Activity Reveals",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

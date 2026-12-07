@@ -1,125 +1,5 @@
 [
   {
-    "ts": "2026-12-07T09:25:30.395124-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "SpaceX Ends Discussions On Potential Combination With Tesla After Failing To Agree On Price And Other Terms",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:30.399869-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla shares are trading lower after the company disclosed that it has been unable to reach agreement with SpaceX on merger terms including valuation.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:30.458775-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Salesforce Insider David Kirk Purchases Shares",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-07T09:25:30.463809-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Phillip Securities Upgrades Salesforce to Buy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-07T09:25:30.530007-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Phillip Securities Upgrades Snowflake to Buy From Neutral",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:30.596230-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Trump&#39;s Arch Could Be Paid for With TikTok Settlement Money, and DOJ Says It&#39;s a &#39;Public Gift&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:25:30.655918-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Nvidia\u2019s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: \u2018Highly Concerned\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:30.718976-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Qualcomm Stock Is Falling Monday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:25:30.724333-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Stock Market: Will S&amp;P 500 Open Up or Down Today?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:25:30.729844-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Top Three Stocks to Watch This Week: Planet Labs, Costco, Chewy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:25:30.734326-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "SK Hynix, TSMC Reportedly Look to Cut Dependence on Nvidia Amid Jensen Huang&#39;s Woes",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:25:30.799555-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Rambus To Rally Around 74%? Here Are 10 Top Analyst Forecasts For Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-07T09:25:30.804238-05:00",
     "symbols": [
       "MU"
@@ -4995,6 +4875,126 @@
       "SM"
     ],
     "headline": "Dow Falls Over 200 Points; SM Energy Shares Spike Higher",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:08:09.220449-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "CoreWeave, Nebius, IREN Slide as AI Cloud Spending Forecast Slashed by $515B: Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T13:08:09.223339-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid broader weakness across technology stocks, as investors reassess elevated AI valuations and concerns surrounding the pace of AI monetization. Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development is adding to concerns over future AI infrastructure demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T13:08:09.381510-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid broader weakness across technology stocks, as investors reassess elevated AI valuations and concerns surrounding the pace of AI monetization. Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development is adding to concerns over future AI infrastructure demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:08:09.731036-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "CoreWeave, Nebius, IREN Slide as AI Cloud Spending Forecast Slashed by $515B: Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T13:08:09.942117-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "CoreWeave, Nebius, IREN Slide as AI Cloud Spending Forecast Slashed by $515B: Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T13:08:11.245313-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Salesforce Insider David Kirk Purchases Shares",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T13:08:11.248590-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Phillip Securities Upgrades Salesforce to Buy",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T13:08:12.977866-05:00",
+    "symbols": [
+      "RIOT"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid broader weakness across technology stocks, as investors reassess elevated AI valuations and concerns surrounding the pace of AI monetization. Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development is adding to concerns over future AI infrastructure demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:08:15.264960-05:00",
+    "symbols": [
+      "MARA"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid broader weakness across technology stocks, as investors reassess elevated AI valuations and concerns surrounding the pace of AI monetization. Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development is adding to concerns over future AI infrastructure demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:08:15.377847-05:00",
+    "symbols": [
+      "CLSK"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid broader weakness across technology stocks, as investors reassess elevated AI valuations and concerns surrounding the pace of AI monetization. Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development is adding to concerns over future AI infrastructure demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:08:21.589590-05:00",
+    "symbols": [
+      "HIVE"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid broader weakness across technology stocks, as investors reassess elevated AI valuations and concerns surrounding the pace of AI monetization. Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development is adding to concerns over future AI infrastructure demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:08:21.848106-05:00",
+    "symbols": [
+      "KEEL"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid broader weakness across technology stocks, as investors reassess elevated AI valuations and concerns surrounding the pace of AI monetization. Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development is adding to concerns over future AI infrastructure demand.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

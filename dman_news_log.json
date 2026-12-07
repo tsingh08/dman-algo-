@@ -1,385 +1,5 @@
 [
   {
-    "ts": "2026-12-07T09:25:33.377209-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Trump Calls for a &#39;Giant&#39; Fed Rate Cut \u2014 MOD, RGTI, TOL in Focus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:25:33.381684-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Reported Earlier, Anthropic CEO Dario Amodei Says In Social Media Post That If There Was &#39;Truly Global, Verifiable Pause That Included China, Then Yes, We Should Do It&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:25:33.438893-05:00",
-    "symbols": [
-      "ANGX"
-    ],
-    "headline": "Angel Studios to Distribute 'New York Minute'",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:33.497949-05:00",
-    "symbols": [
-      "APUS"
-    ],
-    "headline": "Apimeds Pharmaceuticals Subsidiary Completes BlockAssure Restructuring, Secures 75% Stake In InsurTech JV",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:33.555168-05:00",
-    "symbols": [
-      "ARDX"
-    ],
-    "headline": "HC Wainwright &amp; Co. Maintains Buy on Ardelyx, Lowers Price Target to $12",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:33.616616-05:00",
-    "symbols": [
-      "BBCI"
-    ],
-    "headline": "12 Financials Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:33.685435-05:00",
-    "symbols": [
-      "BTDR"
-    ],
-    "headline": "Brighthouse Financial, Tesla And Other Big Stocks Moving Lower In Monday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:33.821199-05:00",
-    "symbols": [
-      "BTQ"
-    ],
-    "headline": "BTQ Technologies Completes Quarkslab Security Audit For Bitcoin Quantum; Now Targets Bitcoin Quantum Mainnet Launch In Q1 Of 2027 Amid Growing Focus On Post-Quantum Cryptography",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:33.879371-05:00",
-    "symbols": [
-      "CSIQ"
-    ],
-    "headline": "Goldman Sachs Maintains Sell on Canadian Solar, Lowers Price Target to $4",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:33.941393-05:00",
-    "symbols": [
-      "DJT"
-    ],
-    "headline": "Bitcoin Rebounds to $46,000 on Dip Buying, but Dead Cat Bounce Risks Remain",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:33.998666-05:00",
-    "symbols": [
-      "FGL"
-    ],
-    "headline": "12 Industrials Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.060373-05:00",
-    "symbols": [
-      "IEP"
-    ],
-    "headline": "Icahn Enterprises Engages White & Case for Debt Advisory",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.117331-05:00",
-    "symbols": [
-      "LAES"
-    ],
-    "headline": "WISeQey&#39;s SEALCOIN Outlines Post-Quantum Security And Autonomous Machine Transaction Ecosystem With Hedera Collaboration",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.173576-05:00",
-    "symbols": [
-      "LYG"
-    ],
-    "headline": "Lloyds Banking Group Launches Wallet for Tokenized Deposits",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.229011-05:00",
-    "symbols": [
-      "MBLY"
-    ],
-    "headline": "Qualcomm Stock Is Falling Monday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.287128-05:00",
-    "symbols": [
-      "OCGN"
-    ],
-    "headline": "Ocugen Receives Approval to Supply OCU400 in The Bahamas",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.362348-05:00",
-    "symbols": [
-      "POAS"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.367352-05:00",
-    "symbols": [
-      "POAS"
-    ],
-    "headline": "Phaos Technology Signs Nonbinding MoU To Acquire 20% Of Universal Consultants, The Sole Singapore Distributor Of German Car Care Brand SONAX, For Shares",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.423517-05:00",
-    "symbols": [
-      "PONY"
-    ],
-    "headline": "BNP Paribas Downgrades Pony AI to Hold Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.480953-05:00",
-    "symbols": [
-      "QXL"
-    ],
-    "headline": "Quantum X Labs Launches QEEP Quantum Security Solution To Address Cryptographic Key Vulnerabilities And Post-Quantum Threats",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:34.537930-05:00",
-    "symbols": [
-      "RIG"
-    ],
-    "headline": "Transocean Secures $2 Billion in New Drilling Contracts and Reduces Debt",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.594252-05:00",
-    "symbols": [
-      "SMX"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.651092-05:00",
-    "symbols": [
-      "SPCE"
-    ],
-    "headline": "Tesla Stock Plunges 11% As Elon Musk&#39;s SpaceX Merger Dream Falls Apart",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.655727-05:00",
-    "symbols": [
-      "SPCE"
-    ],
-    "headline": "&#39;U.S. moves to cut rocket launch regs; The U.S. government plans to further ease regulations as it aims for 10,000 federally licensed rocket launches annually by 2035&#39; - Axios Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.713473-05:00",
-    "symbols": [
-      "STLA"
-    ],
-    "headline": "&#39;Stellantis to Cut Output at Italy Plant on Slow Fiat 500 Demand&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:25:34.772628-05:00",
-    "symbols": [
-      "TIGR"
-    ],
-    "headline": "Tiger Brokers (HK) Launches South Korean Stock Trading Services",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-07T09:25:34.828704-05:00",
-    "symbols": [
-      "TWG"
-    ],
-    "headline": "Why Modexus Solutions Shares Are Trading Higher By Around 47%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.883341-05:00",
-    "symbols": [
-      "UAMY"
-    ],
-    "headline": "United States Antimony Reaffirms Expects DLA To Accept ~276K-356K Lbs Of Antimony Ingots In 2026; Says US Govt Share Of Production To Rise Above 50% In 2027 From ~34%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:34.939260-05:00",
-    "symbols": [
-      "YSS"
-    ],
-    "headline": "York Space Systems CEO to Present at Raymond James TMT and Consumer Conference",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:35.002612-05:00",
-    "symbols": [
-      "MOD"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a \u2018Giant\u2019 Fed Rate Cut \u2014 MOD, RGTI, TOL in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:35.008290-05:00",
-    "symbols": [
-      "MOD"
-    ],
-    "headline": "12 Industrials Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:35.013620-05:00",
-    "symbols": [
-      "MOD"
-    ],
-    "headline": "Why Is Modexus Solutions Stock Skyrocketing Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:35.074062-05:00",
-    "symbols": [
-      "NTHI"
-    ],
-    "headline": "NeOnc Technologies CEO Amir F. Heshmatpour Buys ~$187.5K Worth Of Stock On Open Market",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:35.078861-05:00",
-    "symbols": [
-      "NTHI"
-    ],
-    "headline": "12 Health Care Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:35.139677-05:00",
-    "symbols": [
-      "SILC"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:35.144841-05:00",
-    "symbols": [
-      "SILC"
-    ],
-    "headline": "Why Modexus Solutions Shares Are Trading Higher By Around 47%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:35.205934-05:00",
-    "symbols": [
-      "VUZI"
-    ],
-    "headline": "Vuzix Wins $2.7M U.S. Army Contract To Advance Waveguide Technology For Military Helmet-Mounted Displays",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:25:35.262478-05:00",
-    "symbols": [
-      "AD"
-    ],
-    "headline": "Array Digital Infrastructure shares are trading higher after the company announced the sale of its C-band spectrum to Verizon for $1.5 billion.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-07T09:25:35.267072-05:00",
     "symbols": [
       "AD"
@@ -4995,6 +4615,386 @@
       "FDX"
     ],
     "headline": "FedEx Serves as Headline Partner for JA Africa Company of the Year 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:33.451570-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Intel Stock Slides With Chip Sell-Off: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T13:40:33.661239-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Intel Stock Slides With Chip Sell-Off: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T13:40:35.561804-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Intel Stock Slides With Chip Sell-Off: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T13:40:37.279792-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Bullish Outlook for Eli Lilly as Analyst Sees Generational Growth Potential",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T13:40:44.053851-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "President Trump Says &#39;If the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World.&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T13:40:44.494610-05:00",
+    "symbols": [
+      "ANGX"
+    ],
+    "headline": "Angel Studios to Distribute 'New York Minute'",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:44.612960-05:00",
+    "symbols": [
+      "APUS"
+    ],
+    "headline": "Apimeds Pharmaceuticals Subsidiary Completes BlockAssure Restructuring, Secures 75% Stake In InsurTech JV",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T13:40:44.778173-05:00",
+    "symbols": [
+      "ARDX"
+    ],
+    "headline": "HC Wainwright &amp; Co. Maintains Buy on Ardelyx, Lowers Price Target to $12",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:44.892492-05:00",
+    "symbols": [
+      "AUR"
+    ],
+    "headline": "Shares of software companies are trading lower amid broader market weakness fueled by Nvidia\u2019s delayed 10-Q, congressional skepticism and a reported GPU driver data in addition to expectations of an interest rate hike ahead of this week\u2019s Fed meeting pressures growth stocks. Anthropic CEO\u2019s call for a global slowdown in AI development and bearish sentiment that includes possible restrictions for cybersecurity peers may weigh on the industry.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:45.053584-05:00",
+    "symbols": [
+      "BBCI"
+    ],
+    "headline": "12 Financials Stocks Moving In Monday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:45.194029-05:00",
+    "symbols": [
+      "BTDR"
+    ],
+    "headline": "Shares of software companies are trading lower amid broader market weakness fueled by Nvidia\u2019s delayed 10-Q, congressional skepticism and a reported GPU driver data in addition to expectations of an interest rate hike ahead of this week\u2019s Fed meeting pressures growth stocks. Anthropic CEO\u2019s call for a global slowdown in AI development and bearish sentiment that includes possible restrictions for cybersecurity peers may weigh on the industry.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:45.196959-05:00",
+    "symbols": [
+      "BTDR"
+    ],
+    "headline": "Brighthouse Financial, Tesla And Other Big Stocks Moving Lower In Monday\u2019s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:45.308124-05:00",
+    "symbols": [
+      "BTQ"
+    ],
+    "headline": "BTQ Technologies Completes Quarkslab Security Audit For Bitcoin Quantum; Now Targets Bitcoin Quantum Mainnet Launch In Q1 Of 2027 Amid Growing Focus On Post-Quantum Cryptography",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:45.557093-05:00",
+    "symbols": [
+      "CSIQ"
+    ],
+    "headline": "Goldman Sachs Maintains Sell on Canadian Solar, Lowers Price Target to $4",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:45.827271-05:00",
+    "symbols": [
+      "FGL"
+    ],
+    "headline": "Shares of data center infrastructure-related companies are trading lower amid broader weakness across technology stocks, as investors reassess elevated AI valuations and concerns surrounding the pace of AI monetization. Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development is adding to concerns over future data center demand, while expectations of a more hawkish Federal Reserve stance at its upcoming meeting are adding to sector pressure.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:45.830871-05:00",
+    "symbols": [
+      "FGL"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:46.077822-05:00",
+    "symbols": [
+      "IEP"
+    ],
+    "headline": "Icahn Enterprises Engages White & Case for Debt Advisory",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:46.389973-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "WISeQey&#39;s SEALCOIN Outlines Post-Quantum Security And Autonomous Machine Transaction Ecosystem With Hedera Collaboration",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:46.632409-05:00",
+    "symbols": [
+      "LYG"
+    ],
+    "headline": "Lloyds Banking Group Launches Wallet for Tokenized Deposits",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:46.780722-05:00",
+    "symbols": [
+      "MBLY"
+    ],
+    "headline": "Qualcomm Stock Is Falling Monday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:46.887759-05:00",
+    "symbols": [
+      "OCGN"
+    ],
+    "headline": "Ocugen Receives Approval to Supply OCU400 in The Bahamas",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:47.217531-05:00",
+    "symbols": [
+      "PONY"
+    ],
+    "headline": "BNP Paribas Downgrades Pony AI to Hold Rating",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:47.369759-05:00",
+    "symbols": [
+      "QXL"
+    ],
+    "headline": "Quantum X Labs Launches QEEP Quantum Security Solution To Address Cryptographic Key Vulnerabilities And Post-Quantum Threats",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T13:40:47.527210-05:00",
+    "symbols": [
+      "RIG"
+    ],
+    "headline": "Transocean Secures $2 Billion in New Drilling Contracts and Reduces Debt",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:47.646205-05:00",
+    "symbols": [
+      "RZLV"
+    ],
+    "headline": "Shares of software companies are trading lower amid broader market weakness fueled by Nvidia\u2019s delayed 10-Q, congressional skepticism and a reported GPU driver data in addition to expectations of an interest rate hike ahead of this week\u2019s Fed meeting pressures growth stocks. Anthropic CEO\u2019s call for a global slowdown in AI development and bearish sentiment that includes possible restrictions for cybersecurity peers may weigh on the industry.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:47.942241-05:00",
+    "symbols": [
+      "SMX"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:48.083510-05:00",
+    "symbols": [
+      "SPCE"
+    ],
+    "headline": "Tesla Stock Plunges 11% As Elon Musk&#39;s SpaceX Merger Dream Falls Apart",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:48.086581-05:00",
+    "symbols": [
+      "SPCE"
+    ],
+    "headline": "&#39;U.S. moves to cut rocket launch regs; The U.S. government plans to further ease regulations as it aims for 10,000 federally licensed rocket launches annually by 2035&#39; - Axios Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:48.257892-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "&#39;Stellantis to Cut Output at Italy Plant on Slow Fiat 500 Demand&#39; - Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T13:40:48.414230-05:00",
+    "symbols": [
+      "TIGR"
+    ],
+    "headline": "Tiger Brokers (HK) Launches South Korean Stock Trading Services",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T13:40:48.562370-05:00",
+    "symbols": [
+      "TWG"
+    ],
+    "headline": "Why Modexus Solutions Shares Are Trading Higher By Around 47%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:48.716597-05:00",
+    "symbols": [
+      "UAMY"
+    ],
+    "headline": "United States Antimony Reaffirms Expects DLA To Accept ~276K-356K Lbs Of Antimony Ingots In 2026; Says US Govt Share Of Production To Rise Above 50% In 2027 From ~34%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:48.838098-05:00",
+    "symbols": [
+      "YSS"
+    ],
+    "headline": "York Space Systems CEO to Present at Raymond James TMT and Consumer Conference",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:49.001459-05:00",
+    "symbols": [
+      "MOD"
+    ],
+    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a \u2018Giant\u2019 Fed Rate Cut \u2014 MOD, RGTI, TOL in Focus (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T13:40:49.394555-05:00",
+    "symbols": [
+      "NTHI"
+    ],
+    "headline": "NeOnc Technologies CEO Amir F. Heshmatpour Buys ~$187.5K Worth Of Stock On Open Market",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:49.397663-05:00",
+    "symbols": [
+      "NTHI"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:50.725191-05:00",
+    "symbols": [
+      "SILC"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T13:40:50.729580-05:00",
+    "symbols": [
+      "SILC"
+    ],
+    "headline": "Why Modexus Solutions Shares Are Trading Higher By Around 47%; Here Are 20 Stocks Moving Premarket",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

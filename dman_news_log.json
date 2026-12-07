@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-07T09:25:29.810671-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Why Is NVIDIA Stock Sinking Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.815119-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Baird Maintains Neutral on NVIDIA, Lowers Price Target to $154",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.944364-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Jim Cramer Says Trump&#39;s &#39;Pre-Pardon&#39; May Be Jensen Huang&#39;s Only Way Out of Nvidia&#39;s &#39;Financial Nightmare&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.949190-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street\u2019s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:29.953686-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Nasdaq, NYSE Arca Shift To 23-Hour Trading In Wall Street\u2019s Biggest Overhaul Since 1985: SpaceX, Tesla, Nvidia Shares Slip (CORRECTED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:25:30.014033-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "MacRumors Reported Meta&#39;s Muse AI Agent App Now Available In The EU",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:25:30.019665-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "&#39;UK&#39;s Ofcom: Meta To Turn Off Network Expansion Prompts On Facebook And Instagram For UK Teen Users (Age 13-17), Aiming For Completion By Mid-Feb&#39; - Reuters",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:25:30.025626-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "&#39;Meta To Roll Out World-First Anti-Grooming Measures Following Call To Action&#39; - Ofcom",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-07T09:25:30.030852-05:00",
     "symbols": [
       "META"
@@ -4998,5 +4918,85 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:46:30.821454-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Brighthouse Financial, Tesla And Other Big Stocks Moving Lower In Monday\u2019s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T12:46:30.955171-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Mark Cuban Says AI Agents Have Created a New Problem He Never Expected: &#39;Agent Anxiety&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T12:46:31.085965-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Why Is ARM Stock Falling on Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T12:46:31.164610-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Jim Cramer Says Trump&#39;s &#39;Pre-Pardon&#39; May Be Jensen Huang&#39;s Only Way Out of Nvidia&#39;s &#39;Financial Nightmare&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T12:46:32.420899-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Coinbase Stock Rebounds as Crypto Markets Recover From Sell-Off",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:46:32.719305-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "Live On CNBC, Josh Brown Hosts Segment Titled \u201cJosh\u2019s Best Stocks In The Market: Spotify Technology; Live Nation Entertainment\u201d",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:46:32.837918-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "Why Is ARM Stock Falling on Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T12:46:33.221285-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Coinbase Stock Rebounds as Crypto Markets Recover From Sell-Off",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

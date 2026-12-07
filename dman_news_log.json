@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-12-04T15:02:42.267595-05:00",
-    "symbols": [
-      "CHPT"
-    ],
-    "headline": "B. Riley Securities Maintains Neutral on ChargePoint Hldgs, Raises Price Target to $10",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:02:42.850250-05:00",
-    "symbols": [
-      "ALVO"
-    ],
-    "headline": "Alvotech Obtains FDA Approval For AVT05; AVT05 Is Approved As GOMOSD And GOMOSDI VICI",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T15:02:42.992443-05:00",
-    "symbols": [
-      "PD"
-    ],
-    "headline": "Craig-Hallum Maintains Hold on PagerDuty, Raises Price Target to $15",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:02:42.997485-05:00",
-    "symbols": [
-      "PD"
-    ],
-    "headline": "Morgan Stanley Maintains Underweight on PagerDuty, Raises Price Target to $11",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:02:43.001994-05:00",
-    "symbols": [
-      "PD"
-    ],
-    "headline": "Canaccord Genuity Maintains Buy on PagerDuty, Raises Price Target to $20",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:02:43.141835-05:00",
-    "symbols": [
-      "DOCU"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Friday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:02:43.307879-05:00",
-    "symbols": [
-      "GPRO"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T15:02:43.313485-05:00",
-    "symbols": [
-      "GPRO"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T15:02:43.460760-05:00",
-    "symbols": [
-      "TTD"
-    ],
-    "headline": "The Trade Desk shares are trading higher following reports suggesting YouTube is discussing opening ad sales to outside firms.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:02:43.466514-05:00",
-    "symbols": [
-      "TTD"
-    ],
-    "headline": "&#39;YouTube Discusses Opening Ad Sales to Outside Firms Such as Yahoo&#39; - The Information",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-04T15:02:43.707296-05:00",
     "symbols": [
       "WLTH"
@@ -4995,6 +4895,106 @@
       "RDHL"
     ],
     "headline": "RedHill Biopharma Reports $10.3M Preliminary Cash Position, Terminates Existing Equity Line And ATM Facilities",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T09:46:10.047257-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Nasdaq Down Over 300 Points; Tesla Shares Plummet",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T09:46:10.358772-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Micron&#39;s Enterprise SSD Revenue Nearly Quadruples in 6 Months After AI Pivot",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T09:46:10.955058-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "&#39;Tesla FSD Runs Red Light, Scrapes Guardrail in First China Tests&#39; - EV",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T09:46:10.960620-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Nasdaq Down Over 300 Points; Tesla Shares Plummet",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T09:46:11.356762-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Micron&#39;s Enterprise SSD Revenue Nearly Quadruples in 6 Months After AI Pivot",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T09:46:11.451597-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Micron&#39;s Enterprise SSD Revenue Nearly Quadruples in 6 Months After AI Pivot",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T09:46:12.258759-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Strategy Under Pressure After Bitcoin AI Scare; Anthropic, OpenAI Ease Fears",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T09:46:14.572874-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "Watching SEALSQ; Fugazi Research Issues Report On Co Titled, \u2018LAES: A Quantum Mirage and Retail Massacre\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T09:46:14.805347-05:00",
+    "symbols": [
+      "POAS"
+    ],
+    "headline": "Nasdaq Down Over 300 Points; Tesla Shares Plummet",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T09:46:15.276707-05:00",
+    "symbols": [
+      "TWG"
+    ],
+    "headline": "Nasdaq Down Over 300 Points; Tesla Shares Plummet",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

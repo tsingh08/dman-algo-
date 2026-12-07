@@ -1,135 +1,5 @@
 [
   {
-    "ts": "2026-12-04T15:02:34.152872-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Analysts Adjust Price Targets for Mastercard",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:02:34.407059-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Defensives Lead Sectors Friday As Cyclicals Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:02:34.545214-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "Defensives Lead Sectors Friday As Cyclicals Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:02:34.675872-05:00",
-    "symbols": [
-      "NVO"
-    ],
-    "headline": "LifeStance Health Confirms Vendor Breach, Hackers Claim Access to Sensitive Patient Data",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:02:34.784536-05:00",
-    "symbols": [
-      "NEM"
-    ],
-    "headline": "Defensives Lead Sectors Friday As Cyclicals Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T15:02:34.936799-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Defensives Lead Sectors Friday As Cyclicals Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:02:34.941522-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Costco Stock Is Gaining Friday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:02:35.133509-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Reported December 3, &#39;US security agency, Big Tech sound alarm over AI threat to encryption&#39; - Nikkei Asia",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:02:35.138650-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Defensives Lead Sectors Friday As Cyclicals Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:02:35.143074-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Why Is Oracle Stock Surging on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:02:35.288274-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Defensives Lead Sectors Friday As Cyclicals Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:02:35.878926-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Defensives Lead Sectors Friday As Cyclicals Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:02:36.049668-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "Defensives Lead Sectors Friday As Cyclicals Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-04T15:02:36.185759-05:00",
     "symbols": [
       "ACB"
@@ -4998,5 +4868,135 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T09:32:20.050191-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "Halozyme Therapeutics and AbbVie Sign Global Collaboration Agreement",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T09:32:20.064185-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Zephyr 4.5 Adds Support for Qualcomm Hexagon Processor Architectures",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T09:32:20.103815-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Announces Date for Second Quarter Fiscal Year 2027 Earnings Release",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T09:32:20.120585-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Faces Regulatory Scrutiny Over AI Agent Liability Clauses",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T09:32:20.126984-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Research Identifies Large-Scale SEO Poisoning Campaign Targeting Roblox",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T09:32:20.256550-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "Analyst Maintains Buy Rating for GE Aerospace",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T09:32:20.263132-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "GE Aerospace Global CISO Inducted into 2027 CSO Hall of Fame",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T09:33:20.179561-05:00",
+    "symbols": [
+      "OKLO"
+    ],
+    "headline": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T09:33:20.200083-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "TD Cowen Adjusts Price Target on Mastercard",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T09:33:20.233219-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Wedbush Raises Price Target on Palo Alto Networks to $525 From $400",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T09:33:20.240995-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Wedbush Raises Price Target on Zscaler to $285 From $260",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T09:33:20.368224-05:00",
+    "symbols": [
+      "ABNB"
+    ],
+    "headline": "Citic Securities Adjusts Price Target on Airbnb",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T09:33:20.374608-05:00",
+    "symbols": [
+      "ACHR"
+    ],
+    "headline": "Archer Aviation Subsidiary Insitu Secures $80 Million Defense Contract",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

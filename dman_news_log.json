@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-04T15:10:50.970135-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Why Is Galaxy Digital Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.977405-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Why Is Galaxy Digital Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.982397-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "JPMorgan: Bitcoin Bets Turn \u2018Extreme,\u2019 No Immediate Risk for Now, Musk Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.990067-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Why Is Galaxy Digital Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.995495-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Shares of cryptocurrency-related companies are trading lower as Bitcoin extends its selloff, approaching the $50,000 price amid concerns that advances in AI and quantum computing could eventually threaten the encryption technology underpinning digital assets. Persistent risk aversion and continued liquidations across crypto markets are adding to selling pressure.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-04T15:10:51.000803-05:00",
     "symbols": [
       "MSTR"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T10:30:46.643288-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Jim Cramer Rejects the Idea That Stocks Are Falling Because Crypto Is Falling \u2014 \u2018They Have Not Traded Together for Ages\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T10:30:47.498280-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Jim Cramer Rejects the Idea That Stocks Are Falling Because Crypto Is Falling \u2014 \u2018They Have Not Traded Together for Ages\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T10:30:49.303403-05:00",
+    "symbols": [
+      "BBCI"
+    ],
+    "headline": "Bradbury Capital shares are trading higher after a Form 4 filing showed its CEO bought 69,489 shares at an average price of $3.55 each.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T10:30:50.046308-05:00",
+    "symbols": [
+      "QXL"
+    ],
+    "headline": "QXL stock has given up its prior gain. Quantum X Labs shares were trading higher after the company announced the launch of QEEP - Quantum Entropy Evidence Protocol, a quantum security solution for verifying the integrity of cryptographic keys.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T10:32:20.041718-05:00",
+    "symbols": [
+      "NVO"
+    ],
+    "headline": "Novo Nordisk to Present New Rare Blood Disorder Data at ASH 2026",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

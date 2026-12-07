@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-07T09:46:10.955058-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "&#39;Tesla FSD Runs Red Light, Scrapes Guardrail in First China Tests&#39; - EV",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-07T09:46:10.960620-05:00",
     "symbols": [
       "TSLA"
@@ -4995,6 +4985,16 @@
       "MAT"
     ],
     "headline": "Mattel shares are trading higher following reports suggesting that Authentic Brands Group is considering bringing toymaker Zuru on board as an operating partner if it succeeds in its takeover pursuit of Mattel.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T14:56:38.472370-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "UBS Maintains Buy on Newmont, Lowers Price Target to $140",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

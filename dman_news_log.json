@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-07T09:37:19.712949-05:00",
-    "symbols": [
-      "HGTY"
-    ],
-    "headline": "Hagerty Announces 2027 Bull Market List",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:37:19.828906-05:00",
-    "symbols": [
-      "ANIP"
-    ],
-    "headline": "Barclays Downgrades ANI Pharmaceuticals to Equal-Weight, Lowers Price Target to $80",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:37:19.877709-05:00",
-    "symbols": [
-      "MSGK"
-    ],
-    "headline": "BTIG Upgrades MSG Knickerbockers to Buy, Announces $388 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-07T09:37:20.020516-05:00",
     "symbols": [
       "PPBT"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T14:24:05.617552-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "UBS Maintains Buy on NVIDIA, Lowers Price Target to $170",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T14:24:10.565947-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "BlackRock, Coinbase, Strategy Back Bitcoin Quantum Push",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T14:24:10.716592-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "BlackRock, Coinbase, Strategy Back Bitcoin Quantum Push",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

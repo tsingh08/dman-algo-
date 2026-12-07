@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-12-07T11:12:50.111139-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Defensives Lead Sectors In Monday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T11:12:50.117595-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Retail Traders Buy The Rally And Hedge: What SPY, QQQ Options Activity Reveals",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T11:12:50.188021-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Defensives Lead Sectors In Monday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T11:12:50.196658-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Retail Traders Buy The Rally And Hedge: What SPY, QQQ Options Activity Reveals",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T11:12:50.267130-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "Defensives Lead Sectors In Monday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T11:12:51.195595-05:00",
-    "symbols": [
-      "POAS"
-    ],
-    "headline": "Phaos Technology Holdings shares are trading higher after the company announced a non-binding MOU to acquire a 20% interest in Universal Consultants through an all-share transaction.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T11:12:52.135783-05:00",
-    "symbols": [
-      "AVZO"
-    ],
-    "headline": "Guggenheim Initiates Coverage On Avenzo Therapeutics with Buy Rating, Announces Price Target of $16",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T11:12:52.141373-05:00",
-    "symbols": [
-      "AVZO"
-    ],
-    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T11:12:52.147325-05:00",
-    "symbols": [
-      "AVZO"
-    ],
-    "headline": "12 Health Care Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T11:12:52.153282-05:00",
-    "symbols": [
-      "AVZO"
-    ],
-    "headline": "Why Modexus Solutions Shares Are Trading Higher By Around 47%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-07T11:17:55.323944-05:00",
     "symbols": [
       "NBIS"
@@ -4998,5 +4898,105 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T16:32:20.218692-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Eli Lilly Increases Quarterly Dividend and Expands Stock Buyback Authorization",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T16:32:20.447626-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T16:32:20.597096-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Myers-Holum Named 2026 Oracle NetSuite North America Alliance Partner of the Year",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T16:32:20.761064-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "Washington Supreme Court Allows Lawsuit Against Optum Care to Proceed",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T16:32:20.925440-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Mike Wirth to Assume Role of National Petroleum Council Chair",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T16:32:21.079310-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Bernstein Analyst Cuts Target Prices Across Storage Sector",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T16:32:21.261616-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Optimum Launches 'Signal' Low-Latency Data Product for Robinhood Chain",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T16:32:21.446310-05:00",
+    "symbols": [
+      "ETN"
+    ],
+    "headline": "Dana Stockholders Approve Combination with Eaton's Mobility Business",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T16:33:20.246635-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "New Street Research Upgrades Applied Materials to Buy and Raises Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T16:33:20.428509-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Morgan Stanley Adjusts Apple Price Target to $373",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

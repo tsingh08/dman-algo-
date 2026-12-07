@@ -1,265 +1,5 @@
 [
   {
-    "ts": "2026-12-07T10:30:49.303403-05:00",
-    "symbols": [
-      "BBCI"
-    ],
-    "headline": "Bradbury Capital shares are trading higher after a Form 4 filing showed its CEO bought 69,489 shares at an average price of $3.55 each.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T10:30:50.046308-05:00",
-    "symbols": [
-      "QXL"
-    ],
-    "headline": "QXL stock has given up its prior gain. Quantum X Labs shares were trading higher after the company announced the launch of QEEP - Quantum Entropy Evidence Protocol, a quantum security solution for verifying the integrity of cryptographic keys.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T10:32:20.041718-05:00",
-    "symbols": [
-      "NVO"
-    ],
-    "headline": "Novo Nordisk to Present New Rare Blood Disorder Data at ASH 2026",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T10:38:58.559569-05:00",
-    "symbols": [
-      "DAVA"
-    ],
-    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T10:38:58.564831-05:00",
-    "symbols": [
-      "DAVA"
-    ],
-    "headline": "Endava shares are trading higher after the company announced a three-year agreement to support WTW\u2019s Insurance Consulting and Technology practice.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T10:38:58.573191-05:00",
-    "symbols": [
-      "DAVA"
-    ],
-    "headline": "Endava Says It Entered Three-Year Agreement To Support WTW\u2019s Insurance Consulting And Technology Practice In June 2026",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T10:38:58.635472-05:00",
-    "symbols": [
-      "XTND"
-    ],
-    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T10:46:55.462466-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "FAA Announces Two New Proposed Regulatory Actions To Streamline Launch And Reentry License Application Process",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T10:46:55.967925-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Bear Cave Founder Made $928,000 Betting on Jensen Huang&#39;s Nvidia Return, Now Trades Prediction Markets Full-Time",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T10:46:56.042952-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "How Advanced Micro Devices Stacks Up Against NVIDIA And Broadcom, And The Rest Of The Semiconductors &amp; Semiconductor Equipment Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T10:46:56.161245-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Stock Jumps: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T10:46:57.633399-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "FAA Announces Two New Proposed Regulatory Actions To Streamline Launch And Reentry License Application Process",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T10:46:57.966313-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Mizuho Maintains Outperform on Cloudflare, Raises Price Target to $415",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T10:46:58.927859-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "FAA Announces Two New Proposed Regulatory Actions To Streamline Launch And Reentry License Application Process",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T10:46:58.998372-05:00",
-    "symbols": [
-      "RTX"
-    ],
-    "headline": "FAA Announces Two New Proposed Regulatory Actions To Streamline Launch And Reentry License Application Process",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T10:46:59.122570-05:00",
-    "symbols": [
-      "ETN"
-    ],
-    "headline": "JP Morgan Maintains Neutral on Eaton Corp, Lowers Price Target to $382",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T10:46:59.964194-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Major indices are trading lower as the tech-weighted Invesco QQQ faces pressure after Nvidia delayed its 10-Q, continuing the decline in growth stocks that sold off Friday after OpenAI missed its internal Q4 revenue targets. The termination of merger talks between Tesla and SpaceX pressures the Nasdaq while investors expect an interest rate hike ahead of this week\u2019s Fed meeting may contribute to broader market weakness.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T10:47:00.033629-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Major indices are trading lower as the tech-weighted Invesco QQQ faces pressure after Nvidia delayed its 10-Q, continuing the decline in growth stocks that sold off Friday after OpenAI missed its internal Q4 revenue targets. The termination of merger talks between Tesla and SpaceX pressures the Nasdaq while investors expect an interest rate hike ahead of this week\u2019s Fed meeting may contribute to broader market weakness.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T10:47:00.111398-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "Major indices are trading lower as the tech-weighted Invesco QQQ faces pressure after Nvidia delayed its 10-Q, continuing the decline in growth stocks that sold off Friday after OpenAI missed its internal Q4 revenue targets. The termination of merger talks between Tesla and SpaceX pressures the Nasdaq while investors expect an interest rate hike ahead of this week\u2019s Fed meeting may contribute to broader market weakness.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T10:47:01.010541-05:00",
-    "symbols": [
-      "POAS"
-    ],
-    "headline": "Phaos Technology Stock Jumps on SONAX Distributor Stake Deal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T10:47:01.388734-05:00",
-    "symbols": [
-      "SPCE"
-    ],
-    "headline": "FAA Announces Two New Proposed Regulatory Actions To Streamline Launch And Reentry License Application Process",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T10:57:19.625386-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Bloom Energy Retreats as SpaceX-Driven Surge Loses Steam",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T10:57:19.698295-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Bloom Energy Retreats as SpaceX-Driven Surge Loses Steam",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T10:57:19.703270-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Why Is IREN Stock Sinking Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T10:57:19.708484-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Nebius Group Stock Tumbles on Data Center Delays and Funding Concerns\u2014What\u2019s Next?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T10:57:19.918008-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Why Is IREN Stock Sinking Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-07T10:57:19.999735-05:00",
     "symbols": [
       "NVDA"
@@ -4995,6 +4735,266 @@
       "SFNC"
     ],
     "headline": "Simmons First National Corporation Announces Expected Q4 2026 Provision for Credit Losses",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:23:52.550204-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Why Is Applied Digital Stock Falling Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:23:52.689606-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "&#39;Apple might add this iPhone Duo feature to more devices, leak says&#39; - 9to5Mac",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T15:23:53.292240-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Why Is Advanced Micro Devices Stock Falling Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T15:23:56.611090-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "&#39;Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say; Major GLP-1 providers said to lower standards as they compete for customers&#39; - STAT News",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T15:23:56.757155-05:00",
+    "symbols": [
+      "HIMS"
+    ],
+    "headline": "&#39;Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say; Major GLP-1 providers said to lower standards as they compete for customers&#39; - STAT News",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:23:56.907163-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:23:58.470858-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Jim Cramer Rejects the Idea That Stocks Are Falling Because Crypto Is Falling \u2014 \u2018They Have Not Traded Together for Ages\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T15:23:59.076946-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Jim Cramer Rejects the Idea That Stocks Are Falling Because Crypto Is Falling \u2014 \u2018They Have Not Traded Together for Ages\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T15:23:59.771847-05:00",
+    "symbols": [
+      "VST"
+    ],
+    "headline": "Shares of uranium and nuclear-related companies are trading lower, possibly in sympathy with a broader AI infrastructure selloff spurred by Nvidia\u2019s delayed 10-Q filing, a reported GPU driver data breach and increased congressional scrutiny, in addition to Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development. This selloff, alongside expectations of rate hikes ahead of the Fed meeting, dampens energy demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:24:01.312201-05:00",
+    "symbols": [
+      "CEG"
+    ],
+    "headline": "Shares of uranium and nuclear-related companies are trading lower, possibly in sympathy with a broader AI infrastructure selloff spurred by Nvidia\u2019s delayed 10-Q filing, a reported GPU driver data breach and increased congressional scrutiny, in addition to Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development. This selloff, alongside expectations of rate hikes ahead of the Fed meeting, dampens energy demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T15:24:01.468799-05:00",
+    "symbols": [
+      "OKLO"
+    ],
+    "headline": "Shares of uranium and nuclear-related companies are trading lower, possibly in sympathy with a broader AI infrastructure selloff spurred by Nvidia\u2019s delayed 10-Q filing, a reported GPU driver data breach and increased congressional scrutiny, in addition to Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development. This selloff, alongside expectations of rate hikes ahead of the Fed meeting, dampens energy demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T15:24:01.617657-05:00",
+    "symbols": [
+      "SMR"
+    ],
+    "headline": "Shares of uranium and nuclear-related companies are trading lower, possibly in sympathy with a broader AI infrastructure selloff spurred by Nvidia\u2019s delayed 10-Q filing, a reported GPU driver data breach and increased congressional scrutiny, in addition to Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development. This selloff, alongside expectations of rate hikes ahead of the Fed meeting, dampens energy demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T15:24:02.720028-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Jim Cramer Rejects the Idea That Stocks Are Falling Because Crypto Is Falling \u2014 \u2018They Have Not Traded Together for Ages\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T15:24:03.929373-05:00",
+    "symbols": [
+      "NVO"
+    ],
+    "headline": "&#39;Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say; Major GLP-1 providers said to lower standards as they compete for customers&#39; - STAT News",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T15:24:04.331814-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Costco Q1 Preview: Top Line Known, Membership Fees and Margins in Focus",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T15:24:06.112509-05:00",
+    "symbols": [
+      "BBCI"
+    ],
+    "headline": "Bradbury Capital shares are trading higher after a Form 4 filing showed its CEO bought 69,489 shares at an average price of $3.55 each.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:24:07.674669-05:00",
+    "symbols": [
+      "LVWR"
+    ],
+    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:24:08.585949-05:00",
+    "symbols": [
+      "QXL"
+    ],
+    "headline": "QXL stock has given up its prior gain. Quantum X Labs shares were trading higher after the company announced the launch of QEEP - Quantum Entropy Evidence Protocol, a quantum security solution for verifying the integrity of cryptographic keys.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T15:24:10.459465-05:00",
+    "symbols": [
+      "MOD"
+    ],
+    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T15:24:11.219708-05:00",
+    "symbols": [
+      "ICCM"
+    ],
+    "headline": "IceCure Medical shares are trading higher after the company reported a 131% year-over-year increase in its U.S. ProSense install base for low-risk breast cancer, driven by expanding physician adoption and utilization.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:24:13.229770-05:00",
+    "symbols": [
+      "SHOP"
+    ],
+    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T15:24:13.523006-05:00",
+    "symbols": [
+      "DAVA"
+    ],
+    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:24:13.525854-05:00",
+    "symbols": [
+      "DAVA"
+    ],
+    "headline": "Endava shares are trading higher after the company announced a three-year agreement to support WTW\u2019s Insurance Consulting and Technology practice.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:24:13.528642-05:00",
+    "symbols": [
+      "DAVA"
+    ],
+    "headline": "Endava Says It Entered Three-Year Agreement To Support WTW\u2019s Insurance Consulting And Technology Practice In June 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:24:14.179234-05:00",
+    "symbols": [
+      "XTND"
+    ],
+    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:24:14.666804-05:00",
+    "symbols": [
+      "SM"
+    ],
+    "headline": "SM Energy shares are trading higher after the company announced that it has entered into a definitive agreement to sell its remaining South Texas assets to a wholly owned subsidiary of BKV Corporation for cash consideration of $2 billion. Also, the company's Board of Directors increased its share repurchase authorization to $1 billion.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

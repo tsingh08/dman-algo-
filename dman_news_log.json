@@ -1,135 +1,5 @@
 [
   {
-    "ts": "2026-12-04T15:03:20.051475-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Oracle Credit Risk Reaches Record High",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.765245-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Stock In Focus As Tesla Chair Casts Doubt On Merger Timeline",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.770880-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Elon Musk Said \u2018I\u2019m Not Selling Any Shares\u2019 Before SpaceX\u2019s Record-Breaking IPO \u2014 But Anthropic\u2019s Cofounders Cashed Out $1.96 Billion in Theirs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.779711-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Why Is Nebius Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.788740-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple\u2019s Former Design Chief Now Building Meta\u2019s iPhone Challenger",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.801818-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "SanDisk Stock Moves Higher Despite OpenAI&#39;s Revenue Woes",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.807657-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "CNBC Reporter Seema Mody Posts On X &#34;Nvidia says CEO Jensen Huang is in Santa Clara today conducting work. Senior leaders from the company will attend the TSMC campus event in Phoenix alongside @realDonaldTrump and AMD CEO @LisaSu $NVDA $AMD&#34;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.813654-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "AMD Stock Sinks as OpenAI Misses Q4 Targets",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.820640-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Apple\u2019s Former Design Chief Now Building Meta\u2019s iPhone Challenger",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.829832-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "ServiceTitan Raises Sales Outlook, Stock Jumps",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.834877-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Elon Musk Said \u2018I\u2019m Not Selling Any Shares\u2019 Before SpaceX\u2019s Record-Breaking IPO \u2014 But Anthropic\u2019s Cofounders Cashed Out $1.96 Billion in Theirs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.842522-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Rep. William Keating Sells Amazon.com Stake, Selling Up To $50,000 Of AMZN",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:10:50.852619-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "How Tesla Stacks Up Against Ferrari And General Motors, And The Rest Of The Automobiles Sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-04T15:10:50.860930-05:00",
     "symbols": [
       "CRM"
@@ -4995,6 +4865,136 @@
       "SM"
     ],
     "headline": "SM Energy To Sell Remaining South Texas Assets To BKV For $2B, Doubles Share Repurchase Authorization To $1B",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T10:14:57.986424-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "As Musk&#39;s Merger Dream Crumbles, Bezos Builds A $140 Billion Space Challenger",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T10:14:58.338343-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "As Musk&#39;s Merger Dream Crumbles, Bezos Builds A $140 Billion Space Challenger",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T10:14:58.808040-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "As Musk&#39;s Merger Dream Crumbles, Bezos Builds A $140 Billion Space Challenger",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T10:14:58.877614-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "As Musk&#39;s Merger Dream Crumbles, Bezos Builds A $140 Billion Space Challenger",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T10:14:59.821438-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "&#39;Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say; Major GLP-1 providers said to lower standards as they compete for customers&#39; - STAT News",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T10:14:59.955066-05:00",
+    "symbols": [
+      "HIMS"
+    ],
+    "headline": "&#39;Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say; Major GLP-1 providers said to lower standards as they compete for customers&#39; - STAT News",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T10:15:00.015177-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T10:15:01.973648-05:00",
+    "symbols": [
+      "NVO"
+    ],
+    "headline": "&#39;Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say; Major GLP-1 providers said to lower standards as they compete for customers&#39; - STAT News",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T10:15:02.091898-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Costco Q1 Preview: Top Line Known, Membership Fees and Margins in Focus",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T10:15:03.406979-05:00",
+    "symbols": [
+      "LVWR"
+    ],
+    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T10:15:04.295844-05:00",
+    "symbols": [
+      "MOD"
+    ],
+    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T10:15:04.651439-05:00",
+    "symbols": [
+      "SHOP"
+    ],
+    "headline": "Roblox, Endava, Array Digital Infrastructure And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T10:15:04.712317-05:00",
+    "symbols": [
+      "SM"
+    ],
+    "headline": "SM Energy shares are trading higher after the company announced that it has entered into a definitive agreement to sell its remaining South Texas assets to a wholly owned subsidiary of BKV Corporation for cash consideration of $2 billion. Also, the company's Board of Directors increased its share repurchase authorization to $1 billion.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

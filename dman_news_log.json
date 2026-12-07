@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-04T15:32:39.057139-05:00",
-    "symbols": [
-      "TTAN"
-    ],
-    "headline": "Jefferies Maintains Hold on ServiceTitan, Lowers Price Target to $80",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:32:41.064314-05:00",
-    "symbols": [
-      "BV"
-    ],
-    "headline": "BrightView shares are trading higher after the company announced the pricing of a secondary offering of 21.5 million shares at $9.10 per share by a KKR affiliate.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-04T15:32:41.069501-05:00",
     "symbols": [
       "BV"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T11:43:56.882709-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "&#39;Inside Nvidia&#39;s &#34;secret agreement&#34; with Beijing, hidden from the U.S. until last week&#39; - CBS News",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T11:43:59.345553-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Mizuho Maintains Outperform on Zscaler, Raises Price Target to $310",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

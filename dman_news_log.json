@@ -1,235 +1,5 @@
 [
   {
-    "ts": "2026-12-04T15:43:37.834317-05:00",
-    "symbols": [
-      "LVWR"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T15:43:38.899987-05:00",
-    "symbols": [
-      "UP"
-    ],
-    "headline": "Wheels Up Launches Enterprise BrokerOS and OwnerOS",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T15:43:39.016204-05:00",
-    "symbols": [
-      "CALY"
-    ],
-    "headline": "Callaway CEO Criticizes Proposed Golf Distance Rollback Standards",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:54:04.321264-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Shares of AI cloud services providers are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for neocloud demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute demand growth.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:54:04.435109-05:00",
-    "symbols": [
-      "APLD"
-    ],
-    "headline": "Shares of AI cloud services providers are trading lower after reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for neocloud demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations leading to slower compute demand growth.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:54:05.277464-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Shares of fabless semiconductor companies are trading are trading lower among multiple catalysts including reports suggesting that OpenAI isn't meeting its internal Q4 revenue targets amid weakness from its GPT-6.2 rollout, which may dampen the outlook for chip demand. Also, increased Congressional scrutiny of Nvidia's business practices may add to concern about future regulations.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:54:05.432824-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Ex-Lehman Brothers Banker Compares Big Tech&#39;s $4.5 Trillion Hidden Commitments to $50 Billion Repo 105, Warns of &#39;Massive Credit Crisis&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:54:05.437946-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Trump AI Task Force Sets 2 Key Deadlines for Big Tech on Safety and Compliance: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:54:05.601097-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Rep. William Keating Sells Alphabet Stake, Selling Up To $50,000 Of GOOGL",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:54:05.607019-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Cathie Wood Warns Google Could Lose the Business That Built Its Empire",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:54:05.831404-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Bill Ackman Sounds Alarm as Amazon Weighs NYC Pullback Over Mamdani\u2019s Delivery Bill \u2014 Study Warns of up to 10,000 Job Losses",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:54:08.595999-05:00",
-    "symbols": [
-      "RIVN"
-    ],
-    "headline": "Rivian Automotive shares are trading higher after Morgan Stanley upgraded the stock from Underweight to Equal-Weight and raised its price target from $13 to $14.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:54:15.931107-05:00",
-    "symbols": [
-      "NEM"
-    ],
-    "headline": "Shares of precious metals are trading higher following the U.S. jobs report, relief over fading fears of an aggressive 50-basis-point Federal Reserve rate hike, and dip-buying after a steep recent pullback.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T15:54:17.280893-05:00",
-    "symbols": [
-      "ALOY"
-    ],
-    "headline": "&#39;Pentagon to Allow Chinese Critical Minerals Despite Trump Ban&#39; - Bloomberg Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T15:54:17.398079-05:00",
-    "symbols": [
-      "ARDX"
-    ],
-    "headline": "Deal Dispatch: Farmland Partners Launches Strategic Review, Ashland Buys Clariant for $4.7B, Westchester Medical Group Bankruptcy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:54:22.752895-05:00",
-    "symbols": [
-      "TMC"
-    ],
-    "headline": "&#39;Pentagon to Allow Chinese Critical Minerals Despite Trump Ban&#39; - Bloomberg Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T15:54:23.178303-05:00",
-    "symbols": [
-      "UAMY"
-    ],
-    "headline": "&#39;Pentagon to Allow Chinese Critical Minerals Despite Trump Ban&#39; - Bloomberg Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T15:54:27.301076-05:00",
-    "symbols": [
-      "FPI"
-    ],
-    "headline": "Deal Dispatch: Farmland Partners Launches Strategic Review, Ashland Buys Clariant for $4.7B, Westchester Medical Group Bankruptcy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T16:05:03.214252-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "&#39;OpenAI tells employees it must \u2018lean into the pressures\u2019 of being public company&#39;- CNBC",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T16:05:08.643985-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "&#39;Exxon inspected key Venezuela oil project where China has stake, sources say&#39;- Reuters Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T16:05:12.462337-05:00",
-    "symbols": [
-      "NRG"
-    ],
-    "headline": "NRG Energy Reports Unauthorized Third Party Obtained Company Data, Including Customer Information; Incident Did Not Affect Power Generation Facilities Or Ability To Serve Customers",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T16:05:12.611339-05:00",
-    "symbols": [
-      "OKLO"
-    ],
-    "headline": "Oklo And Deep Isolation Say They Placed And Retrieved Nonradioactive Canister In Oklahoma Borehole Using Oilfield Equipment; Say Preliminary Modeling Shows Borehole Disposal May Cut Costs Up To 90%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T16:05:15.704795-05:00",
-    "symbols": [
-      "ACB"
-    ],
-    "headline": "Curaleaf Announces Extension Of Offer To Acquire Aurora Cannabis Until January 25, 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-04T16:05:26.035915-05:00",
     "symbols": [
       "JBS"
@@ -4995,6 +4765,236 @@
       "AD"
     ],
     "headline": "Dow Falls Over 200 Points; SM Energy Shares Spike Higher",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:12.361459-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "Shares of U.S. listed Chinese companies are trading higher, rebounding from last week\u2019s weakness. China\u2019s Double 12 shopping festival lifts investor sentiment for e-commerce and digital platforms.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T12:15:12.563959-05:00",
+    "symbols": [
+      "PDD"
+    ],
+    "headline": "Shares of U.S. listed Chinese companies are trading higher, rebounding from last week\u2019s weakness. China\u2019s Double 12 shopping festival lifts investor sentiment for e-commerce and digital platforms.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T12:15:12.635571-05:00",
+    "symbols": [
+      "JD"
+    ],
+    "headline": "Shares of U.S. listed Chinese companies are trading higher, rebounding from last week\u2019s weakness. China\u2019s Double 12 shopping festival lifts investor sentiment for e-commerce and digital platforms.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:13.278046-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "&#39;JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents&#39; - The Information",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T12:15:13.409091-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "&#39;JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents&#39; - The Information",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T12:15:13.473041-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "&#39;JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents&#39; - The Information",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:14.706779-05:00",
+    "symbols": [
+      "CYPH"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:14.792668-05:00",
+    "symbols": [
+      "FGL"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:15.211440-05:00",
+    "symbols": [
+      "POAS"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:15.962834-05:00",
+    "symbols": [
+      "MOD"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T12:15:16.314514-05:00",
+    "symbols": [
+      "ICCM"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:16.376756-05:00",
+    "symbols": [
+      "JLHL"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:16.581388-05:00",
+    "symbols": [
+      "RDHL"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:16.829985-05:00",
+    "symbols": [
+      "BDMD"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:17.012442-05:00",
+    "symbols": [
+      "INV"
+    ],
+    "headline": "12 Financials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:17.203624-05:00",
+    "symbols": [
+      "TCOM"
+    ],
+    "headline": "Shares of U.S. listed Chinese companies are trading higher, rebounding from last week\u2019s weakness. China\u2019s Double 12 shopping festival lifts investor sentiment for e-commerce and digital platforms.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T12:15:17.318072-05:00",
+    "symbols": [
+      "MORN"
+    ],
+    "headline": "Morningstar shares are trading higher after the company's board of directors authorized a new $1 billion share repurchase program. Also, the company raised its quarterly cash dividend from $0.50 to $0.55 per share.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:17.322915-05:00",
+    "symbols": [
+      "MORN"
+    ],
+    "headline": "Toll Brothers, Modexus And 3 Stocks To Watch Heading Into Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:17.451946-05:00",
+    "symbols": [
+      "WFF"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:17.515854-05:00",
+    "symbols": [
+      "XTND"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:17.583628-05:00",
+    "symbols": [
+      "GEMI"
+    ],
+    "headline": "12 Financials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:17.651249-05:00",
+    "symbols": [
+      "MMSI"
+    ],
+    "headline": "Merit Medical Systems shares are trading higher after the company announced that it has entered into an asset purchase agreement to acquire the peripheral embolization coils portfolio from Boston Scientific for cash consideration of $750 million.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:15:17.656651-05:00",
+    "symbols": [
+      "MMSI"
+    ],
+    "headline": "Merit Medical Systems To Acquire Boston Scientific&#39;s Peripheral Embolization Coils Portfolio For $750M In Cash",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

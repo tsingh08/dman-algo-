@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-07T11:12:47.229497-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Mizuho Maintains Outperform on Micron Technology, Lowers Price Target to $1100",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T11:12:48.041159-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Mizuho Maintains Outperform on Palo Alto Networks, Raises Price Target to $510",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T11:12:48.303624-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Tom Lee Sees \u2018No Imminent Threat\u2019 From AI as Bitmine Buys 8,623 ETH",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-07T11:12:48.427371-05:00",
     "symbols": [
       "FTNT"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:45:34.338393-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "GameStop Could Swing By $963 Million After Earnings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:45:35.857064-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Can Michael Saylor&#39;s Strategy Survive an Extended Bitcoin Crash?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T15:45:37.099388-05:00",
+    "symbols": [
+      "ABNB"
+    ],
+    "headline": "Citigroup Maintains Buy Rating on Airbnb",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

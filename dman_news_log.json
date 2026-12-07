@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-07T09:46:10.960620-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Nasdaq Down Over 300 Points; Tesla Shares Plummet",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:46:11.356762-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Micron&#39;s Enterprise SSD Revenue Nearly Quadruples in 6 Months After AI Pivot",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:46:11.451597-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Micron&#39;s Enterprise SSD Revenue Nearly Quadruples in 6 Months After AI Pivot",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T09:46:12.258759-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Strategy Under Pressure After Bitcoin AI Scare; Anthropic, OpenAI Ease Fears",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T09:46:14.572874-05:00",
-    "symbols": [
-      "LAES"
-    ],
-    "headline": "Watching SEALSQ; Fugazi Research Issues Report On Co Titled, \u2018LAES: A Quantum Mirage and Retail Massacre\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:46:14.805347-05:00",
-    "symbols": [
-      "POAS"
-    ],
-    "headline": "Nasdaq Down Over 300 Points; Tesla Shares Plummet",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:46:15.276707-05:00",
-    "symbols": [
-      "TWG"
-    ],
-    "headline": "Nasdaq Down Over 300 Points; Tesla Shares Plummet",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T10:00:37.921280-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Platforms Short Interest Falls From October Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T10:00:38.038240-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Meta Platforms Short Interest Falls From October Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-07T10:00:38.554018-05:00",
     "symbols": [
       "MU"
@@ -4998,5 +4908,95 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:02:20.252690-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "UnitedHealthcare Wins Gold in 11th Annual Health Plan Monitor Awards",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T15:02:20.258603-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Global Institute Releases 'The AI Swing States' Report",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T15:02:20.262826-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Launches Muse AI Agent in the European Union",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T15:02:40.660771-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Micron&#39;s Enterprise SSD Revenue Nearly Quadruples in 6 Months After AI Pivot",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T15:02:40.684238-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Strategy Under Pressure After Bitcoin AI Scare; Anthropic, OpenAI Ease Fears",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T15:02:40.726116-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "Watching SEALSQ; Fugazi Research Issues Report On Co Titled, \u2018LAES: A Quantum Mirage and Retail Massacre\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:02:40.732349-05:00",
+    "symbols": [
+      "POAS"
+    ],
+    "headline": "Nasdaq Down Over 300 Points; Tesla Shares Plummet",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:02:40.740732-05:00",
+    "symbols": [
+      "TWG"
+    ],
+    "headline": "Nasdaq Down Over 300 Points; Tesla Shares Plummet",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T15:03:20.046146-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Mizuho Adjusts Price Target on Fortinet",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

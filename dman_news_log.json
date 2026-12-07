@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-07T09:37:20.020516-05:00",
-    "symbols": [
-      "PPBT"
-    ],
-    "headline": "Purple Biotech Says That In A Preclinical Model Of Non-Small Cell Lung Cancer, IM1305 Induced Robust Tumor Regressions As A Single Agent",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:37:20.025085-05:00",
-    "symbols": [
-      "PPBT"
-    ],
-    "headline": "12 Health Care Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:37:20.127525-05:00",
-    "symbols": [
-      "ICCM"
-    ],
-    "headline": "IceCure Medical Reports 131% Year-Over-Year Growth In U.S. ProSense Commercial Install Base for Breast Cancer Treatment",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:37:20.176209-05:00",
-    "symbols": [
-      "RDHL"
-    ],
-    "headline": "RedHill Biopharma Reports $10.3M Preliminary Cash Position, Terminates Existing Equity Line And ATM Facilities",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T09:46:10.047257-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Nasdaq Down Over 300 Points; Tesla Shares Plummet",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-07T09:46:10.358772-05:00",
     "symbols": [
       "NVDA"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T14:34:51.399966-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia&#39;s Secret China Deal Promised to Keep Key Technology Out of America: CBS",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T14:35:06.882452-05:00",
+    "symbols": [
+      "PPBT"
+    ],
+    "headline": "Purple Biotech Says That In A Preclinical Model Of Non-Small Cell Lung Cancer, IM1305 Induced Robust Tumor Regressions As A Single Agent",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T14:35:06.885294-05:00",
+    "symbols": [
+      "PPBT"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T14:35:07.223970-05:00",
+    "symbols": [
+      "ICCM"
+    ],
+    "headline": "IceCure Medical Reports 131% Year-Over-Year Growth In U.S. ProSense Commercial Install Base for Breast Cancer Treatment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T14:35:07.782571-05:00",
+    "symbols": [
+      "RDHL"
+    ],
+    "headline": "RedHill Biopharma Reports $10.3M Preliminary Cash Position, Terminates Existing Equity Line And ATM Facilities",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

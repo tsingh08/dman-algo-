@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-04T15:10:51.377562-05:00",
-    "symbols": [
-      "BZFD"
-    ],
-    "headline": "BuzzFeed Partners With Local Now To Launch Free-Streaming BuzzFeed TV On December 11",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T15:10:51.383061-05:00",
-    "symbols": [
-      "FUN"
-    ],
-    "headline": "Six Flags Parks Recognized in 2026 USA TODAY 10BEST Readers' Choice Awards",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T15:10:51.401669-05:00",
-    "symbols": [
-      "SGP"
-    ],
-    "headline": "This Becton Dickinson Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T15:10:51.406797-05:00",
-    "symbols": [
-      "SGP"
-    ],
-    "headline": "Cantor Fitzgerald Initiates Coverage On SpyGlass Pharma with Overweight Rating, Announces Price Target of $64",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T15:21:26.123763-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Bill Gates Unveils 7-Step AI Plan to Protect Americans, Urges Congress to Act",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T15:21:26.129255-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX shares are trading lower amid uncertainty surrounding a potential all-stock merger with Tesla, after Tesla Chair Robyn Denholm said no agreement has been reached yet. Selling pressure is also building ahead of SpaceX\u2019s December 8 IPO lock-up expiration, which could make approximately 798 million additional shares eligible for sale.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-04T15:21:26.653692-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Why Is Galaxy Digital Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:21:26.891192-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "&#39;Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes&#39;- Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:21:26.895842-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Bill Gates Unveils 7-Step AI Plan to Protect Americans, Urges Congress to Act",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-04T15:21:26.900714-05:00",
     "symbols": [
       "MSFT"
@@ -4998,5 +4908,95 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T11:02:20.038345-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "J.P. Morgan Asset Management Releases 2027 Alternative Investments Outlook",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T11:02:20.053931-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "GE Vernova Secures Contract to Supply Three Gas Turbines for 150 MW Canadian Power Project",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T11:02:20.065397-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Uber and Leap Form Partnership for On-Demand Retail Delivery",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T11:03:20.165198-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "New Street Research Adjusts Price Target on KLA to $171 From $175",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T11:03:20.170902-05:00",
+    "symbols": [
+      "ETN"
+    ],
+    "headline": "Dana Incorporated Announces $1.7 Billion Senior Notes Offering to Finance Merger with Eaton's Mobility Business",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T11:03:20.309418-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "New Street Research Adjusts Price Target on Applied Materials to $463 From $425",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T11:03:20.314984-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Wedbush and Mizuho Securities Raise Price Targets on CrowdStrike",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T11:03:20.320042-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Netwrix Integrates CrowdStrike Signals for AI Agent Security",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T11:04:20.032922-05:00",
+    "symbols": [
+      "ABNB"
+    ],
+    "headline": "Citigroup Maintains Buy Rating on Airbnb",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

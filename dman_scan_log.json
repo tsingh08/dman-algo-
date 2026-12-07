@@ -1,31 +1,5 @@
 [
   {
-    "ts": "2026-12-03T12:57:13.403825-05:00",
-    "regime": "CHOP",
-    "regime_score": 13,
-    "vix": 18.2,
-    "min_score": 85,
-    "universe": "daemon-curated+smallcap+movers",
-    "tickers_total": 324,
-    "signals": 3,
-    "signal_tickers": [
-      "BIIB",
-      "QNT",
-      "LICN"
-    ],
-    "signal_scores": [
-      100,
-      100,
-      100
-    ],
-    "rejected_no_signal": 317,
-    "rejected_hard_gate": 5,
-    "rejected_low_score": 0,
-    "budget_hit": false,
-    "news_breadth_pct": 87.4,
-    "news_breadth_total": 348
-  },
-  {
     "ts": "2026-12-03T13:02:51.974454-05:00",
     "regime": "CHOP",
     "regime_score": 13,
@@ -2452,5 +2426,23 @@
     "budget_hit": false,
     "news_breadth_pct": 45.8,
     "news_breadth_total": 397
+  },
+  {
+    "ts": "2026-12-07T14:56:54.193692-05:00",
+    "regime": "BEAR",
+    "regime_score": 4,
+    "vix": 24.0,
+    "min_score": 85,
+    "universe": "daemon-curated+smallcap+movers",
+    "tickers_total": 327,
+    "signals": 0,
+    "signal_tickers": [],
+    "signal_scores": [],
+    "rejected_no_signal": 326,
+    "rejected_hard_gate": 1,
+    "rejected_low_score": 0,
+    "budget_hit": false,
+    "news_breadth_pct": 45.8,
+    "news_breadth_total": 396
   }
 ]

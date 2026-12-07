@@ -3148,5 +3148,35 @@
 "extension_pct": 34.6,
 "fresh_base": false,
 "weak_band": true
+},
+{
+"ticker": "PUBM",
+"date": "2026-12-07",
+"close": 22.26,
+"base_days": 14,
+"above_low_pct": 254.5,
+"extension_pct": 12.8,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "SN",
+"date": "2026-12-07",
+"close": 264.23,
+"base_days": 0,
+"above_low_pct": 170.7,
+"extension_pct": 14.1,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "CRCT",
+"date": "2026-12-07",
+"close": 9.88,
+"base_days": 20,
+"above_low_pct": 170.3,
+"extension_pct": 12.4,
+"fresh_base": false,
+"weak_band": false
 }
 ]

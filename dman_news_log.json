@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-04T15:32:22.657069-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Moderna Officer Files Notice of Intent to Sell Shares",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T15:32:23.243895-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Guggenheim Maintains Buy on Eli Lilly, Raises Price Target to $1553",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T15:32:23.818695-05:00",
-    "symbols": [
-      "CELH"
-    ],
-    "headline": "Celsius Holdings Plans 2027 Strategy to Stabilize Core Brand",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T15:32:23.939232-05:00",
-    "symbols": [
-      "GME"
-    ],
-    "headline": "GameStop Announces Release Date for Third Quarter Fiscal 2026 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-04T15:32:24.109094-05:00",
     "symbols": [
       "XOM"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T11:23:08.757914-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "OpenAI, Anthropic Say No Immediate Quantum Threat, Yet Fast-Track Security Upgrades; Fed Chair&#39;s Dilemma",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T11:23:08.763678-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Oracle Stock Dips: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T11:23:08.936987-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Platforms shares are trading higher after the company announced the launch of its Muse AI agent platform in the European Union, expanding the availability of its AI technology and opening new opportunities for AI-driven engagement and monetization.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T11:23:12.546432-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Stock Dips: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-04T16:05:26.035915-05:00",
-    "symbols": [
-      "JBS"
-    ],
-    "headline": "JBS N.V. Insider Purchases Shares Worth $4.7 Million",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T16:05:26.580029-05:00",
-    "symbols": [
-      "USNA"
-    ],
-    "headline": "USANA Named Official Nutrition Partner of Reading Football Club",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-04T16:32:20.105765-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Thredd Partners with Visa to Expand Agentic Commerce Capabilities",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T16:32:20.179511-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Salesforce Announces Investor Relations Webinar on Customer Success & Monetization",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T19:02:20.229276-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase in Talks to Sell Barclays' Paris Headquarters",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T19:02:20.445535-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Marvell Technology Receives Analyst Upgrade",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T19:03:20.226579-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Analyst Coverage Updates for Broadcom Inc.",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-04T19:03:20.407113-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Moderna Insider Sells $220 Million in Company Stock",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-04T20:02:20.215438-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Rain Acquires Dipocket to Expand European Payments Infrastructure",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-04T20:02:20.391359-05:00",
     "symbols": [
       "CRM"
@@ -4998,5 +4908,95 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:25:32.875432-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Alphabet Stock Moves Higher: What&#39;s Happening?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T12:25:32.881375-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Dell Stock Slides as Nvidia Filing Delay, Supply Risks Fuel AI Spending Worries",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T12:25:32.886963-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "&#39;Nvidia Hires Recruiter to Find Firm\u2019s First-Ever Chief Compliance Officer&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-07T12:25:33.168841-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Alphabet Stock Moves Higher: What&#39;s Happening?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T12:25:33.173919-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "DoorDash Stock Jumps as Alphabet Drone Delivery Partnership Expands",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T12:25:33.301053-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "DoorDash Stock Jumps as Alphabet Drone Delivery Partnership Expands",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-07T12:25:33.766121-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "Dell Stock Slides as Nvidia Filing Delay, Supply Risks Fuel AI Spending Worries",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-07T12:25:35.334667-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "DoorDash Stock Jumps as Alphabet Drone Delivery Partnership Expands",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-07T12:25:37.374900-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "&#39;House GOP leaders prepare to advance bare-bones funding bill&#39; - Politico",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

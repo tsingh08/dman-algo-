@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-08T11:15:31.824931-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-08T11:15:31.886695-05:00",
     "symbols": [
       "NVDA"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T15:32:20.270805-05:00",
+    "symbols": [
+      "SGML"
+    ],
+    "headline": "Sigma Lithium Concludes Arbitration with LG Energy Solution",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

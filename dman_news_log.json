@@ -1,255 +1,5 @@
 [
   {
-    "ts": "2026-12-08T10:33:53.280864-05:00",
-    "symbols": [
-      "GT"
-    ],
-    "headline": "Tires Easy Expands Installation Network with Goodyear Auto Service and Just Tires",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T10:33:54.080040-05:00",
-    "symbols": [
-      "PACB"
-    ],
-    "headline": "Pacific Biosciences of California Names Brian Donnelly Chief Business Officer and Neil Ward Global Sales Chief",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T10:33:56.864642-05:00",
-    "symbols": [
-      "TOON"
-    ],
-    "headline": "Kartoon Studios shares are trading higher after the company announced a multi-year deal with Prime Video for children's and family entertainment.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T10:44:17.530186-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Here&#39;s How Much $1,000 Invested In NVIDIA 20 Years Ago Would Be Worth Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T10:44:22.158010-05:00",
-    "symbols": [
-      "MARA"
-    ],
-    "headline": "CEO Frederick Thiel Sells Shares of MARA Holdings, Inc.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T10:44:24.317217-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Wells Fargo Maintains Overweight on Goldman Sachs Group, Lowers Price Target to $990",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T10:44:24.323990-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs CFO Says AI-Related Balance Sheet Funded Loans Commitments Are Mid Single Percentage",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T10:44:25.614608-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "SEC Proposes Amendments To Broker-Dealer Financial Responsibility Requirements For Crypto Assets",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T10:44:29.847133-05:00",
-    "symbols": [
-      "DBI"
-    ],
-    "headline": "Designer Brands Jumps as Brand Portfolio Profits Surge 79% Despite Retail Weakness",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T10:44:30.200086-05:00",
-    "symbols": [
-      "HNRG"
-    ],
-    "headline": "Hallador Energy shares are trading higher after the company announced its Board has approved a final investment decision to build the 460-megawatt Turtle Creek Gas Generation Plant.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T10:44:30.908290-05:00",
-    "symbols": [
-      "YEXT"
-    ],
-    "headline": "Yext shares are trading higher after the company reported better-than-expected third-quarter EPS.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T10:44:31.098837-05:00",
-    "symbols": [
-      "NVA"
-    ],
-    "headline": "Nova Minerals shares are trading higher after the company announced that it has been selected for inclusion in the small-cap Russell 2000 Index and the broad-market Russell 3000 Index, effective December 11, 2026.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T10:44:31.281372-05:00",
-    "symbols": [
-      "GSIT"
-    ],
-    "headline": "GSI Technology shares are trading higher after the company announced the initial release of GRINN.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T10:44:31.464854-05:00",
-    "symbols": [
-      "DXPE"
-    ],
-    "headline": "DA Davidson Initiates Coverage On DXP Enterprises with Buy Rating, Announces Price Target of $210",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T10:54:53.471470-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "&#39;SpaceX, Blue Origin Are Tapping Supercooled LNG for Rocket Fuel&#39; - Bloomberg Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T10:54:53.476904-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Cathie Wood&#39;s ARKK Dodges Musk Risk Trap As Tesla-SpaceX Merger Falls Through",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T10:54:53.481515-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Tesla Stock Can Surge Nearly 36% Without SpaceX Merger, Dan Ives Says \u2014 Bets on Physical AI and Optimus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T10:54:53.486968-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Elon Musk Says 10% Wealth Tax Would Hurt SpaceX Shares, Predicts Robots and Superintelligence Will Make Money Obsolete: \u2018Universal Epic Income\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T10:54:53.746539-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple Closes In on Qualcomm As Smartphone Chip Market Faces Brutal Downturn",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T10:54:53.751997-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Michael Burry Gives Big Tech \u20183 Years of Crazy\u2019 Before the AI Spending Stops",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T10:54:53.756611-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "What Happens to Berkshire Hathaway After Buffett\u2019s Death? Will Greg Abel Sell More Longtime Holdings?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T10:54:53.862986-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Tigress Financial Maintains Buy on Microsoft, Raises Price Target to $710",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T10:54:53.868942-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft Says AI Safety Can\u2019t Wait, Need Bold Action Now To Protect The Public; Proposes Five Points In White Paper",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T10:54:53.873563-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Meta Joins Amazon, Microsoft in Scrapping NDAs With Local Officials Amid Data Center Transparency Push: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T10:54:53.879203-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Reported Earlier, European Commission designates Amazon&#39;s and Microsoft&#39;s cloud services under the Digital Markets Act; Companies Have Six Months To Comply",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-08T10:54:54.766353-05:00",
     "symbols": [
       "CRM"
@@ -4998,5 +4748,255 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:22:17.817322-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "What Is Going On With Meta Platforms Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:22:17.822229-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "What Is Going On With Meta Platforms Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:22:17.853258-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Wedbush Maintains Outperform on CrowdStrike Holdings, Raises Price Target to $300",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:22:17.856807-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Wedbush Reiterates Outperform on Palo Alto Networks, Raises Price Target to $525",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:22:17.869051-05:00",
+    "symbols": [
+      "CLSK"
+    ],
+    "headline": "Wall Street Zen Downgrades CleanSpark to 'Strong Sell'",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:22:17.876054-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Wedbush Maintains Neutral on Fortinet, Raises Price Target to $170",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:22:17.879878-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Wedbush Maintains Neutral on Zscaler, Raises Price Target to $285",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:22:17.898256-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Wells Fargo Maintains Overweight on Goldman Sachs Group, Lowers Price Target to $990",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:22:17.901572-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs CFO Says AI-Related Balance Sheet Funded Loans Commitments Are Mid Single Percentage",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:22:17.904621-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs CFO Denis Coleman Says We Are Vigilant To Risks; Says Outlook For 2027 Is Very Constructive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:22:17.911214-05:00",
+    "symbols": [
+      "ISRG"
+    ],
+    "headline": "First da Vinci Robotic General Surgery Performed in West Africa",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:22:17.921728-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "SEC Proposes Amendments To Broker-Dealer Financial Responsibility Requirements For Crypto Assets",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:22:17.935698-05:00",
+    "symbols": [
+      "GT"
+    ],
+    "headline": "Tires Easy Expands Installation Network with Goodyear Auto Service and Just Tires",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:22:17.943595-05:00",
+    "symbols": [
+      "PACB"
+    ],
+    "headline": "Pacific Biosciences of California Names Brian Donnelly Chief Business Officer and Neil Ward Global Sales Chief",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:22:17.963072-05:00",
+    "symbols": [
+      "DBI"
+    ],
+    "headline": "Designer Brands Jumps as Brand Portfolio Profits Surge 79% Despite Retail Weakness",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:22:17.972783-05:00",
+    "symbols": [
+      "HNRG"
+    ],
+    "headline": "Hallador Energy shares are trading higher after the company announced its Board has approved a final investment decision to build the 460-megawatt Turtle Creek Gas Generation Plant.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:22:17.976072-05:00",
+    "symbols": [
+      "HNRG"
+    ],
+    "headline": "Yext, Sailpoint, Comcast And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:22:17.980971-05:00",
+    "symbols": [
+      "TOON"
+    ],
+    "headline": "Kartoon Studios shares are trading higher after the company announced a multi-year deal with Prime Video for children's and family entertainment.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:22:17.986013-05:00",
+    "symbols": [
+      "SAIL"
+    ],
+    "headline": "Yext, Sailpoint, Comcast And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:22:17.990006-05:00",
+    "symbols": [
+      "RPGL"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Tuesday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:22:17.993347-05:00",
+    "symbols": [
+      "CISO"
+    ],
+    "headline": "CISO Global shares are trading higher after the company announced the launch of Preemptor.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:22:18.012168-05:00",
+    "symbols": [
+      "MANU"
+    ],
+    "headline": "Manchester United shares are trading higher after reports suggesting that investors in Saudi Arabia are interesting in making a takeover bid for the company.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:22:18.015264-05:00",
+    "symbols": [
+      "MANU"
+    ],
+    "headline": "&#39;Saudis explore Man Utd Takeover&#39; - The Telegraph",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:22:18.018702-05:00",
+    "symbols": [
+      "YEXT"
+    ],
+    "headline": "Yext shares are trading higher after the company reported better-than-expected third-quarter EPS.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:22:18.022495-05:00",
+    "symbols": [
+      "GSIT"
+    ],
+    "headline": "GSI Technology shares are trading higher after the company announced the initial release of GRINN.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

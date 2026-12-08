@@ -1,23 +1,5 @@
 [
  {
-  "ts": "2026-09-30T15:55:11.659437-04:00",
-  "ticker": "XTRE",
-  "price": 47.875,
-  "rvol": 10.84,
-  "drift_pct": 0.04,
-  "range_ratio": 0.16,
-  "near_high": 0.979
- },
- {
-  "ts": "2026-09-30T15:55:11.659440-04:00",
-  "ticker": "SCHC",
-  "price": 49.74,
-  "rvol": 1.51,
-  "drift_pct": 0.38,
-  "range_ratio": 0.33,
-  "near_high": 0.959
- },
- {
   "ts": "2026-09-30T15:55:11.659443-04:00",
   "ticker": "MEAR",
   "price": 49.63,
@@ -4498,5 +4480,23 @@
   "drift_pct": 0.72,
   "range_ratio": 0.26,
   "near_high": 0.989
+ },
+ {
+  "ts": "2026-12-08T15:55:35.501214-05:00",
+  "ticker": "ALH",
+  "price": 26.16,
+  "rvol": 1.88,
+  "drift_pct": 0.34,
+  "range_ratio": 0.26,
+  "near_high": 0.993
+ },
+ {
+  "ts": "2026-12-08T15:55:35.501231-05:00",
+  "ticker": "PPLC",
+  "price": 46.18,
+  "rvol": 2.05,
+  "drift_pct": 0.84,
+  "range_ratio": 0.36,
+  "near_high": 0.977
  }
 ]

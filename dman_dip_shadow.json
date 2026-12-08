@@ -3061,27 +3061,27 @@
 "ticker": "ABBV",
 "entry": 291.0,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": -0.77,
 "entry_lim": 291.0,
-"pnl_lim_pct": null
+"pnl_lim_pct": -0.77
 },
 {
 "date": "2026-11-30",
 "ticker": "VRTX",
 "entry": 515.0,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": 4.33,
 "entry_lim": 515.0,
-"pnl_lim_pct": null
+"pnl_lim_pct": 4.33
 },
 {
 "date": "2026-11-30",
 "ticker": "GME",
 "entry": 25.74,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": -0.33,
 "entry_lim": 25.6978,
-"pnl_lim_pct": null
+"pnl_lim_pct": -0.17
 },
 {
 "date": "2026-12-01",
@@ -3324,6 +3324,96 @@
 "rsi2": 0.0,
 "pnl_pct": null,
 "entry_lim": 213.3715,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-07",
+"ticker": "XBI",
+"entry": 160.89,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 160.89,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-07",
+"ticker": "PLTR",
+"entry": 179.615,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": null,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-07",
+"ticker": "BIIB",
+"entry": 294.59,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 294.59,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-07",
+"ticker": "ANET",
+"entry": 192.99,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": null,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-07",
+"ticker": "CRWD",
+"entry": 247.69,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": null,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-07",
+"ticker": "ELF",
+"entry": 119.5,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 119.5,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-07",
+"ticker": "ZS",
+"entry": 275.0,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 275.0,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-07",
+"ticker": "TLN",
+"entry": 371.23,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 370.6138,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-07",
+"ticker": "GE",
+"entry": 333.5,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 333.5,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-07",
+"ticker": "CVX",
+"entry": 213.0,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 213.0,
 "pnl_lim_pct": null
 }
 ]

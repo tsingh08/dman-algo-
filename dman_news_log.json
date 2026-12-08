@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-08T09:36:46.599989-05:00",
-    "symbols": [
-      "CNS"
-    ],
-    "headline": "Corero Network Security Accelerates Post-Quantum Cryptography Roadmap",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:46.686990-05:00",
-    "symbols": [
-      "UL"
-    ],
-    "headline": "Sarantis Group acquires Baba brand from Unilever in Hungary",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:46.783122-05:00",
-    "symbols": [
-      "LYB"
-    ],
-    "headline": "Deutsche Bank Adjusts Price Target on LyondellBasell Industries",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:36:46.873764-05:00",
-    "symbols": [
-      "NWG"
-    ],
-    "headline": "NatWest Group Publishes Prospectus for \u00a340 Billion Euro Medium Term Note Programme",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-08T09:36:47.048221-05:00",
     "symbols": [
       "LULU"
@@ -4996,6 +4956,46 @@
     ],
     "headline": "BTIG Maintains Buy on SailPoint, Raises Price Target to $30",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T12:02:20.194258-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Cloudflare and Nebius Partner to Simplify and Secure AI Production for Enterprises",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T12:02:34.107962-05:00",
+    "symbols": [
+      "YEXT"
+    ],
+    "headline": "Crude Oil Edges Lower; US Trade Deficit Widens In October",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T12:02:34.125694-05:00",
+    "symbols": [
+      "UNFI"
+    ],
+    "headline": "Crude Oil Edges Lower; US Trade Deficit Widens In October",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T12:03:20.139527-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "Vectorworks Announces Availability of Trace Ultra",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
   }

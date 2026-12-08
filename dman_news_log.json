@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-12-08T11:02:32.965140-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Launches Instagram Parent Alerts In U.S., U.K., Canada And Australia",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:32.971166-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Stifel Initiates Coverage On Alphabet with Hold Rating, Announces Price Target of $185",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:32.976156-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Meta Joins Amazon, Microsoft in Scrapping NDAs With Local Officials Amid Data Center Transparency Push: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:32.981097-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "&#39;Amazon Still Has to Ask?&#39; DuckDuckGo Mocks Alexa&#39;s Holiday Wish Campaign With Fresh Jab at Jeff Bezos&#39; Company",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:32.986140-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Amazon Emerges as Favorite for UK&#39;s Biggest Data Center on Former Steelworks Site: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:32.991071-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "&#39;SpaceX, Blue Origin Are Tapping Supercooled LNG for Rocket Fuel&#39; - Bloomberg Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:32.996046-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Stifel Initiates Coverage On Amazon.com with Buy Rating, Announces Price Target of $325",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.000664-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Microsoft Says AI Safety Can\u2019t Wait, Need Bold Action Now To Protect The Public; Proposes Five Points In White Paper",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.005728-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Meta Joins Amazon, Microsoft in Scrapping NDAs With Local Officials Amid Data Center Transparency Push: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.010733-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "&#39;Amazon Still Has to Ask?&#39; DuckDuckGo Mocks Alexa&#39;s Holiday Wish Campaign With Fresh Jab at Jeff Bezos&#39; Company",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-08T11:02:33.016443-05:00",
     "symbols": [
       "TSLA"
@@ -4995,6 +4895,106 @@
       "IMCC"
     ],
     "headline": "IM Cannabis shares are trading higher after SDI, a company it has agreed to acquire a 51% stake in, entered the evaluation process to become a sole supplier of advanced drone systems in a European country.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:43:50.767996-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Why Is Applied Digital Stock Falling Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:43:51.888787-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Stifel Initiates Coverage On Meta Platforms with Buy Rating, Announces Price Target of $765",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:43:51.892329-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Reported Earlier, Meta Launches Scam Alert On WhatsApp",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:43:52.154766-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Stifel Initiates Coverage On Alphabet with Hold Rating, Announces Price Target of $185",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:43:52.158045-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Meta Joins Amazon, Microsoft in Scrapping NDAs With Local Officials Amid Data Center Transparency Push: Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:43:58.487711-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "CrowdStrike Stock Pops Amid Industry Rebound and AI Insights",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:44:04.584126-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "SLB Wins New Chevron Contracts to Expand Venezuela Drilling",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:44:04.788297-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "SLB Wins New Chevron Contracts to Expand Venezuela Drilling",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:44:17.157048-05:00",
+    "symbols": [
+      "SAIL"
+    ],
+    "headline": "CrowdStrike Stock Pops Amid Industry Rebound and AI Insights",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:44:17.785261-05:00",
+    "symbols": [
+      "ZBIO"
+    ],
+    "headline": "Morgan Stanley Upgrades Zenas BioPharma to Overweight, Raises Price Target to $44",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

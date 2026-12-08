@@ -1,585 +1,5 @@
 [
   {
-    "ts": "2026-12-08T09:25:48.082772-05:00",
-    "symbols": [
-      "PIPR"
-    ],
-    "headline": "Piper Sandler Initiates Coverage of Corpay",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:48.087522-05:00",
-    "symbols": [
-      "PIPR"
-    ],
-    "headline": "Piper Sandler Initiates Coverage of Dick's Sporting Goods",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:48.184548-05:00",
-    "symbols": [
-      "ECOR"
-    ],
-    "headline": "electroCore Receives FDA Acceptance Of Its 510(K) Premarket Notification For Its Quell Wearable Neuromodulation Platform For Treatment Of Chronic Chemotherapy-Induced Peripheral Neuropathy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T09:25:48.274717-05:00",
-    "symbols": [
-      "NTHI"
-    ],
-    "headline": "NeOnc Technologies CEO Amir F. Heshmatpour Purchases 34,280 Shares At ~$2.30/Share",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:48.279508-05:00",
-    "symbols": [
-      "NTHI"
-    ],
-    "headline": "12 Health Care Stocks Moving In Monday&#39;s After-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:48.363714-05:00",
-    "symbols": [
-      "EVTL"
-    ],
-    "headline": "Shares of aerospace and defense companies are trading lower amid broader market weakness due to rate hike expectations and a continued tech selloff related to Nvidia, Anthropic\u2019s CEO comments and the termination of merger talks between SpaceX and Tesla. The sector is also being weighed down by reports suggesting that smaller defense firms could face increased competition for Pentagon funding and uncertainty ahead of the December 11 government funding deadline.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:48.448395-05:00",
-    "symbols": [
-      "KRT"
-    ],
-    "headline": "BofA Securities Upgrades Karat Packaging to Buy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:48.539418-05:00",
-    "symbols": [
-      "EU"
-    ],
-    "headline": "Shares of uranium and nuclear-related companies are trading lower, possibly in sympathy with a broader AI infrastructure selloff spurred by Nvidia\u2019s delayed 10-Q filing, a reported GPU driver data breach and increased congressional scrutiny, in addition to Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development. This selloff, alongside expectations of rate hikes ahead of the Fed meeting, dampens energy demand.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:48.624608-05:00",
-    "symbols": [
-      "GOSS"
-    ],
-    "headline": "Gossamer Bio Announces Closing of Second Tranche of Private Placement",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:48.710656-05:00",
-    "symbols": [
-      "MOVE"
-    ],
-    "headline": "Corvex Signs New AI Customer Agreement for NVIDIA H200 Capacity",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:48.794877-05:00",
-    "symbols": [
-      "EQS"
-    ],
-    "headline": "12 Financials Stocks Moving In Tuesday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:48.877793-05:00",
-    "symbols": [
-      "WFF"
-    ],
-    "headline": "WF Holding shares are trading lower after the company announced an $8 million registered direct offering.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:48.882742-05:00",
-    "symbols": [
-      "WFF"
-    ],
-    "headline": "WF Holding Prices $8M Registered Direct Offering Of 8M Shares At $1 Each, Issues 8M Warrants With $1 Exercise Price",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:48.887758-05:00",
-    "symbols": [
-      "WFF"
-    ],
-    "headline": "12 Industrials Stocks Moving In Tuesday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:49.061727-05:00",
-    "symbols": [
-      "MGNI"
-    ],
-    "headline": "Magnite Bets On Global Streaming Advertising With Yospace Acquisition",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:49.066730-05:00",
-    "symbols": [
-      "MGNI"
-    ],
-    "headline": "Magnite To Acquire Streaming Ad Insertion Technology Provider Yospace From RTL Deutschland, Deal Expected To Close In Early January",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:49.155403-05:00",
-    "symbols": [
-      "AD"
-    ],
-    "headline": "Array Digital Infrastructure Announces Sale of C-Band Spectrum to Verizon for $1.5 Billion",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:25:49.245910-05:00",
-    "symbols": [
-      "SM"
-    ],
-    "headline": "BKV Scraps $475 Million Stock Offering, But $2 Billion Acquisition Isn&#39;t Contingent On It",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:25:49.333420-05:00",
-    "symbols": [
-      "CMCSA"
-    ],
-    "headline": "Comcast shares are trading higher after Wolfe Research upgraded its rating on the stock from Peer Perform to Outperform. Company management presented at a UBS investor conference yesterday, with reports suggesting a 2027 corporate reset will be centered around separating NBCUniversal and Sky units by mid-2027, enacting long-term cost savings, maintaining its broadband positioning, and pursuing wireless and enterprise growth.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:25:49.338861-05:00",
-    "symbols": [
-      "CMCSA"
-    ],
-    "headline": "Wolfe Research Upgrades Comcast to Outperform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:25:49.426741-05:00",
-    "symbols": [
-      "BRC"
-    ],
-    "headline": "Brady Lowers FY2026 GAAP EPS Guidance from $4.66-$4.76 to $3.56-$4.01 vs $4.44 Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:25:49.431589-05:00",
-    "symbols": [
-      "BRC"
-    ],
-    "headline": "Brady Affirms FY2027 Adj EPS Guidance of $6.25-$6.75 vs $6.42 Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:25:49.436562-05:00",
-    "symbols": [
-      "BRC"
-    ],
-    "headline": "Brady Q1 Adj. EPS $1.60 Beats $1.44 Estimate, Sales $726.431M Beat $705.756M Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:25:49.441152-05:00",
-    "symbols": [
-      "BRC"
-    ],
-    "headline": "Synopsys, AutoZone On Deck Tuesday As Chip Design, Retail Demand Face Test",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:30:35.785867-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading lower as the sector pulls back from recent strength due to concerns that longer-than-expected transition timelines to meet Post-Quantum Cryptography standards could weigh on budgets. Reports that the U.S. NSA may restrict AI-powered cryptography work, which includes provisions that limit commercial use, and expectations of rate hikes in the upcoming Fed meeting may contribute to industry weakness.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:30:35.827286-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading lower as the sector pulls back from recent strength due to concerns that longer-than-expected transition timelines to meet Post-Quantum Cryptography standards could weigh on budgets. Reports that the U.S. NSA may restrict AI-powered cryptography work, which includes provisions that limit commercial use, and expectations of rate hikes in the upcoming Fed meeting may contribute to industry weakness.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T09:30:35.834858-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading lower as the sector pulls back from recent strength due to concerns that longer-than-expected transition timelines to meet Post-Quantum Cryptography standards could weigh on budgets. Reports that the U.S. NSA may restrict AI-powered cryptography work, which includes provisions that limit commercial use, and expectations of rate hikes in the upcoming Fed meeting may contribute to industry weakness.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:30:35.841361-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading lower as the sector pulls back from recent strength due to concerns that longer-than-expected transition timelines to meet Post-Quantum Cryptography standards could weigh on budgets. Reports that the U.S. NSA may restrict AI-powered cryptography work, which includes provisions that limit commercial use, and expectations of rate hikes in the upcoming Fed meeting may contribute to industry weakness.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:30:35.846910-05:00",
-    "symbols": [
-      "DDOG"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading lower as the sector pulls back from recent strength due to concerns that longer-than-expected transition timelines to meet Post-Quantum Cryptography standards could weigh on budgets. Reports that the U.S. NSA may restrict AI-powered cryptography work, which includes provisions that limit commercial use, and expectations of rate hikes in the upcoming Fed meeting may contribute to industry weakness.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:30:35.865869-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading lower as the sector pulls back from recent strength due to concerns that longer-than-expected transition timelines to meet Post-Quantum Cryptography standards could weigh on budgets. Reports that the U.S. NSA may restrict AI-powered cryptography work, which includes provisions that limit commercial use, and expectations of rate hikes in the upcoming Fed meeting may contribute to industry weakness.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T09:30:35.870922-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading lower as the sector pulls back from recent strength due to concerns that longer-than-expected transition timelines to meet Post-Quantum Cryptography standards could weigh on budgets. Reports that the U.S. NSA may restrict AI-powered cryptography work, which includes provisions that limit commercial use, and expectations of rate hikes in the upcoming Fed meeting may contribute to industry weakness.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T09:32:20.045739-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Micron Participates in Funding Round for Ceres",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T09:32:20.052207-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Mastercard Executive Discusses Growing Interest in Stablecoin-Powered Commercial Payments",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:32:20.057936-05:00",
-    "symbols": [
-      "GILD"
-    ],
-    "headline": "Chai Discovery Announces Partnership with Gilead Sciences",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:32:20.080925-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla Receives Partial Regulatory Approval for Advanced Driver-Assistance Features in China",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T09:32:20.086682-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Cerence and Qualcomm Collaborate to Bring Generative AI to Production Vehicles",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T09:32:20.108680-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T09:32:20.115017-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Netflix and Expedia Launch 'Going Places with Emily' Campaign",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:33:20.058609-05:00",
-    "symbols": [
-      "ANET"
-    ],
-    "headline": "TD Cowen Raises Price Target on Arista Networks to $225",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:33:20.129163-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "Arete Research Adjusts Applied Materials Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T09:33:20.141756-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Chevron CEO Signals Potential Slowdown in Data Center Development",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T09:33:20.161310-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Coinbase Participates in Collaborative Anti-Fraud Sprint with UK Law Enforcement and Financial Institutions",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T09:33:20.185877-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Shirofune Integrates with Adobe Analytics",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T09:33:20.250157-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Cloudflare and Nebius Announce Strategic Partnership for AI Production",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:33:20.414885-05:00",
-    "symbols": [
-      "DUOL"
-    ],
-    "headline": "UK Government Exempts Duolingo from Upcoming Social Media Ban for Minors",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T09:33:28.715085-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Intel Stock Slides With Chip Sell-Off: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T09:33:28.749160-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Intel Stock Slides With Chip Sell-Off: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:33:28.896955-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Bullish Outlook for Eli Lilly as Analyst Sees Generational Growth Potential",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:33:28.996942-05:00",
-    "symbols": [
-      "FGL"
-    ],
-    "headline": "Shares of data center infrastructure-related companies are trading lower amid broader weakness across technology stocks, as investors reassess elevated AI valuations and concerns surrounding the pace of AI monetization. Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development is adding to concerns over future data center demand, while expectations of a more hawkish Federal Reserve stance at its upcoming meeting are adding to sector pressure.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:34:20.271492-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "SLB Wins New and Extended Drilling Contracts for Chevron in Venezuela",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:32.812039-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Tesla&#39;s Megapacks Are Nearly Sold Out for 2027 \u2014 and AI Data Center Battery Demand Is Set to More Than Double",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T09:36:33.203441-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Super Micro Computer Stock Is Gaining Tuesday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T09:36:33.697126-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla&#39;s Megapacks Are Nearly Sold Out for 2027 \u2014 and AI Data Center Battery Demand Is Set to More Than Double",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T09:36:34.123374-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Super Micro Computer Stock Is Gaining Tuesday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T09:36:35.848749-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "How ExxonMobil Holdings Stacks Up Against Chevron And TotalEnergies, And The Rest Of The Oil, Gas &amp; Consumable Fuels Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:36.463162-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Bfore Research Report Identifies SEO Poisoning Network Utilizing Cloudflare Pages",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:37.213676-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "Fortinet Advances AI-Driven Cybersecurity Through a Single Integrated Platform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T09:36:40.609310-05:00",
-    "symbols": [
-      "BHF"
-    ],
-    "headline": "S&amp;P 500 Ends Lower as Tesla, Nvidia Shares Plunge; Investor Sentiment Weakens Further, Fear &amp; Greed Index in \u2018Fear\u2019 Zone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-08T09:36:41.042091-05:00",
     "symbols": [
       "INDP"
@@ -4998,5 +4418,585 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:31.607789-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Tesla Merger Breakdown Positive for SpaceX Shares: Deutsche Bank",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:31.743676-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:31.824931-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:31.886695-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Google Could Nearly Match Nvidia&#39;s AI Chip Shipments in 2027, Research Firm Predicts",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:32.069383-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:32.128976-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Google Could Nearly Match Nvidia&#39;s AI Chip Shipments in 2027, Research Firm Predicts",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:32.261535-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Google Could Nearly Match Nvidia&#39;s AI Chip Shipments in 2027, Research Firm Predicts",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:32.400882-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Merger Breakdown Positive for SpaceX Shares: Deutsche Bank",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T11:15:32.459328-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:32.858914-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Sandisk&#39;s Memory Rally Hits Wall as China Competition, AI Fears Mount",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:32.971557-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Sandisk&#39;s Memory Rally Hits Wall as China Competition, AI Fears Mount",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:33.511694-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "Evercore ISI Group Maintains Outperform on AbbVie, Raises Price Target to $300",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:33.517262-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:33.579782-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "TD Cowen Maintains Buy on Eli Lilly, Raises Price Target to $1700",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:33.584772-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:35.715060-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "&#39;Peru signs second F-16 Block 70 contract and completes 24-fighter deal&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:15:35.829733-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:35.880649-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:15:36.109197-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "What Happens to Berkshire Hathaway After Buffett\u2019s Death? Will Greg Abel Sell More Longtime Holdings?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.163123-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "What Happens to Berkshire Hathaway After Buffett\u2019s Death? Will Greg Abel Sell More Longtime Holdings?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:15:36.223621-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "SLB Awarded New And Extended Well Construction Contracts To Support Chevron\u2019s JVs\u2019 Planned Drilling Activity Across Three Key Assets In Venezuela",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.228884-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Chevron CEO Says Attacks In Strait Of Hormuz Have Increased",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.233592-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "What Happens to Berkshire Hathaway After Buffett\u2019s Death? Will Greg Abel Sell More Longtime Holdings?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.296755-05:00",
+    "symbols": [
+      "OXY"
+    ],
+    "headline": "What Happens to Berkshire Hathaway After Buffett\u2019s Death? Will Greg Abel Sell More Longtime Holdings?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.353134-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "SLB Awarded New And Extended Well Construction Contracts To Support Chevron\u2019s JVs\u2019 Planned Drilling Activity Across Three Key Assets In Venezuela",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:15:36.358301-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "&#39;Namibia and Sonangol Agree to Develop Walvis Bay Oil Supply Base&#39; - Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:15:36.408537-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "UnitedHealth Short Interest Falls As Bears Retreat From September Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.516136-05:00",
+    "symbols": [
+      "NVO"
+    ],
+    "headline": "&#39;Novo Must Prove Skeptical Investors Wrong, CEO Tells Workers&#39; - Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.587027-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:15:36.646587-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Evercore ISI Group Maintains Outperform on Costco Wholesale, Lowers Price Target to $1170",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.651860-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Costco Hot Dog Combo vs. AI: Retailer Made More From One Item than Leading European AI Company",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.656687-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Michael Burry Gives Big Tech \u20183 Years of Crazy\u2019 Before the AI Spending Stops",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.709598-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "What&#39;s Weighing on Oracle Stock Today?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.714751-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.719493-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "RBC Capital Maintains Sector Perform on Oracle, Lowers Price Target to $100",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.724336-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Microsoft Says AI Safety Can\u2019t Wait, Need Bold Action Now To Protect The Public; Proposes Five Points In White Paper",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.729076-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Meta Joins Amazon, Microsoft in Scrapping NDAs With Local Officials Amid Data Center Transparency Push: Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.786775-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Adobe Serves as Creative Content Sponsor for Ad Council's Public Service Award Dinner",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.838967-05:00",
+    "symbols": [
+      "FDX"
+    ],
+    "headline": "Jefferies Adjusts Price Target on FedEx to $390 From $360",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:15:36.844092-05:00",
+    "symbols": [
+      "FDX"
+    ],
+    "headline": "Jefferies & Co. Issues Neutral Rating on FedEx Corporation",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:15:36.849351-05:00",
+    "symbols": [
+      "FDX"
+    ],
+    "headline": "FedEx Concludes 2026 'Protecting One Kilometer of A River Course' Program in China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:15:36.906291-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.961928-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.967545-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "QUICK SPARK: Alexandria Ocasio-Cortez Set to Run for Chuck Schumer&#39;s NY Senate Seat in 2028",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.972331-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "S&amp;P 500 to 10,000 in 2027? James Thorne Says Trump Is Right on Rate Cuts, Calls Bets on Three More Fed Hikes a &#39;Mistake&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.977024-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zero Iran Oil Revenue\u2014 TOL, BKV, LULU in Focus (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:36.981550-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "NVIDIA Stock Is Gaining Tuesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:15:37.036211-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:15:37.133959-05:00",
+    "symbols": [
+      "GDDY"
+    ],
+    "headline": "GoDaddy Prices Upsized $2.2B Convertible Senior Notes Offering Of $1.4B 0.75% 2032 Notes And $800M 0.75% 2033 Notes",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:15:37.232917-05:00",
+    "symbols": [
+      "COGT"
+    ],
+    "headline": "Stifel Downgrades Cogent Biosciences to Hold, Lowers Price Target to $30",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T11:15:37.238046-05:00",
+    "symbols": [
+      "COGT"
+    ],
+    "headline": "Wedbush Maintains Outperform on Cogent Biosciences, Lowers Price Target to $41",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T11:15:37.242758-05:00",
+    "symbols": [
+      "COGT"
+    ],
+    "headline": "Regulatory Safety Requirements Push December Approval Timeline For Cogent Biosciences Therapy",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T11:15:37.247425-05:00",
+    "symbols": [
+      "COGT"
+    ],
+    "headline": "Cogent Biosciences shares are trading lower after the company announced that it was notified by the FDA that it will require a Risk Evaluation and Mitigation Strategy with Elements to Assure Safe Use as part of a potential bezuclastinib approval in NonAdvSM patients. The company expects that its Prescription Drug User Fee Act target action date of December 30, 2026 will be extended.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T11:15:37.252026-05:00",
+    "symbols": [
+      "COGT"
+    ],
+    "headline": "&#39;Cogent Biosciences Shares Drop 31.6% Premarket After FDA Safety Program Likely Delays Blood Disorder Drug Decision&#39; - Reuters",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T11:15:37.411135-05:00",
+    "symbols": [
+      "LTH"
+    ],
+    "headline": "Life Time Group Holdings shares are trading lower after the company priced a public offering of 8.5 million shares at $47.85 per share.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:15:37.416241-05:00",
+    "symbols": [
+      "LTH"
+    ],
+    "headline": "Reported Earlier, Life Time Prices 8.5M-Share Public Offering At $47.85/Share, Expects $406.7M In Gross Proceeds",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:15:37.421042-05:00",
+    "symbols": [
+      "LTH"
+    ],
+    "headline": "Life Time Commences Public Offering Of 8.5M Shares",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:15:37.473502-05:00",
+    "symbols": [
+      "SMX"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Tuesday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

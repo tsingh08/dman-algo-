@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-08T10:33:49.058204-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "Wedbush Maintains Neutral on Fortinet, Raises Price Target to $170",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T10:33:49.161690-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "Wedbush Maintains Neutral on Zscaler, Raises Price Target to $285",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T10:33:49.714093-05:00",
-    "symbols": [
-      "BBAI"
-    ],
-    "headline": "NYSE Files to Delist BigBear.ai Redeemable Warrants",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T10:33:50.910339-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs CFO Denis Coleman Says We Are Vigilant To Risks; Says Outlook For 2027 Is Very Constructive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T10:33:51.470052-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "Washington Supreme Court Allows Lawsuit Against Optum Care to Proceed",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T10:33:51.561207-05:00",
-    "symbols": [
-      "ISRG"
-    ],
-    "headline": "First da Vinci Robotic General Surgery Performed in West Africa",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T10:33:52.009776-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "TD Cowen Maintains Hold Rating and $245 Price Target on Adobe",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-08T10:33:53.280864-05:00",
     "symbols": [
       "GT"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:19:24.981444-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "Stifel Initiates Coverage On Spotify Technology with Buy Rating, Announces Price Target of $750",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:19:26.649037-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Wedbush Maintains Outperform on Palo Alto Networks, Raises Price Target to $525",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:19:27.063789-05:00",
+    "symbols": [
+      "DDOG"
+    ],
+    "headline": "Datadog Stock Soars as Industry Recovers from Monday&#39;s Sell-Off",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:19:27.484520-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Strategy Stock Dips: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:19:28.100006-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Stifel Initiates Coverage On Uber Technologies with Hold Rating, Announces Price Target of $70",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:19:47.304595-05:00",
+    "symbols": [
+      "SAIL"
+    ],
+    "headline": "Datadog Stock Soars as Industry Recovers from Monday&#39;s Sell-Off",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:19:48.809131-05:00",
+    "symbols": [
+      "IRD"
+    ],
+    "headline": "JP Morgan Initiates Coverage On Opus Genetics with Overweight Rating, Announces Price Target of $15",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

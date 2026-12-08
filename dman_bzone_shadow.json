@@ -3178,5 +3178,65 @@
 "extension_pct": 12.4,
 "fresh_base": false,
 "weak_band": false
+},
+{
+"ticker": "RPD",
+"date": "2026-12-08",
+"close": 19.35,
+"base_days": 297,
+"above_low_pct": 283.2,
+"extension_pct": 22.2,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "PUBM",
+"date": "2026-12-08",
+"close": 23.15,
+"base_days": 0,
+"above_low_pct": 268.6,
+"extension_pct": 16.0,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "AMPL",
+"date": "2026-12-08",
+"close": 20.32,
+"base_days": 3,
+"above_low_pct": 262.2,
+"extension_pct": 14.8,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "TENB",
+"date": "2026-12-08",
+"close": 57.54,
+"base_days": 2,
+"above_low_pct": 258.7,
+"extension_pct": 25.3,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "QLYS",
+"date": "2026-12-08",
+"close": 251.35,
+"base_days": 2,
+"above_low_pct": 229.9,
+"extension_pct": 26.3,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "S",
+"date": "2026-12-08",
+"close": 33.68,
+"base_days": 1,
+"above_low_pct": 182.1,
+"extension_pct": 36.2,
+"fresh_base": false,
+"weak_band": true
 }
 ]

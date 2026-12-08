@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-08T11:12:55.567230-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "What Happens to Berkshire Hathaway After Buffett\u2019s Death? Will Greg Abel Sell More Longtime Holdings?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:12:55.658623-05:00",
-    "symbols": [
-      "OXY"
-    ],
-    "headline": "What Happens to Berkshire Hathaway After Buffett\u2019s Death? Will Greg Abel Sell More Longtime Holdings?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-08T11:12:55.743967-05:00",
     "symbols": [
       "SLB"
@@ -4995,6 +4975,26 @@
       "RC"
     ],
     "headline": "Ready Capital Corporation Announces Effectiveness of One-for-Ten Reverse Stock Split",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:37:13.510091-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Seeing Reports Nvidia&#39;s Auditor Of 22 Years, PricewaterhouseCoopers, Is Reportedly Considering Resigning As Company Auditor",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:37:21.412020-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Cloudflare shares are trading higher after the company and Nebius announced a partnership to help enterprises deploy and secure AI applications at scale.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

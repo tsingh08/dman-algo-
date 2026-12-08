@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-08T10:12:54.594893-05:00",
-    "symbols": [
-      "YEXT"
-    ],
-    "headline": "Yext, Sailpoint, Comcast And Other Big Stocks Moving Higher On Tuesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T10:12:54.685231-05:00",
-    "symbols": [
-      "OCUL"
-    ],
-    "headline": "Ocular Therapeutix Shares Volatile on FDA Fast Track Nod for AXPAXLI, NDA Filing Underway",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T10:12:55.055251-05:00",
-    "symbols": [
-      "UNFI"
-    ],
-    "headline": "Yext, Sailpoint, Comcast And Other Big Stocks Moving Higher On Tuesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T10:23:14.175701-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Kevin O\u2019Leary Says \u2018You Can\u2019t Pardon the Company\u2019 as Trump Weighs a Government Stake in Nvidia After Helping Jensen Huang Reclaim His CEO Job",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T10:23:16.813037-05:00",
-    "symbols": [
-      "SPOT"
-    ],
-    "headline": "Stifel Initiates Coverage On Spotify Technology with Buy Rating, Announces Price Target of $750",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T10:23:17.030171-05:00",
-    "symbols": [
-      "GME"
-    ],
-    "headline": "GameStop Could Swing By $963 Million After Earnings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T10:23:17.578984-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Wedbush Maintains Outperform on Palo Alto Networks, Raises Price Target to $525",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T10:23:17.972679-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Strategy Stock Dips: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-08T10:23:18.236996-05:00",
     "symbols": [
       "UBER"
@@ -4995,6 +4915,86 @@
       "MANU"
     ],
     "headline": "Manchester United Stock Rises as Saudi Investors Explore Takeover Bid",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:08:11.446115-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "What&#39;s Going On With Intel Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T13:08:12.690098-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "BNP Paribas Downgrades Tesla to Underperform, Lowers Price Target to $268",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T13:08:19.780223-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Uber Technologies shares are trading lower after MoffettNathanson downgraded the stock from Buy to Neutral and lowered its price target from $97 to $82.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:08:19.783730-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "MoffettNathanson Downgrades Uber Technologies to Neutral, Lowers Price Target to $82",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:08:27.040931-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "What&#39;s Going On With Intel Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:08:41.234505-05:00",
+    "symbols": [
+      "UNFI"
+    ],
+    "headline": "Yext, Sailpoint, Comcast And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:08:41.896870-05:00",
+    "symbols": [
+      "WTS"
+    ],
+    "headline": "Stifel Maintains Buy on Watts Water Technologies, Raises Price Target to $450",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:08:42.306055-05:00",
+    "symbols": [
+      "YEXT"
+    ],
+    "headline": "Yext, Sailpoint, Comcast And Other Big Stocks Moving Higher On Tuesday",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

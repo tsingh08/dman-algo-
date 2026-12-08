@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-08T09:36:43.207181-05:00",
-    "symbols": [
-      "OVV"
-    ],
-    "headline": "RBC Capital Reiterates Outperform on Ovintiv, Maintains $92 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:43.394357-05:00",
-    "symbols": [
-      "SONY"
-    ],
-    "headline": "New York Times Makes $330 Million Hollywood Play With Letterboxd Acquisition",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T09:36:43.488105-05:00",
-    "symbols": [
-      "ENIC"
-    ],
-    "headline": "Enel Generaci\u00f3n Chile Participates in National Energy Commission Power Supply Tender",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:43.577008-05:00",
-    "symbols": [
-      "EQH"
-    ],
-    "headline": "Argus Research Initiates Coverage On Equitable Holdings with Buy Rating, Announces Price Target of $65",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:43.662611-05:00",
-    "symbols": [
-      "IP"
-    ],
-    "headline": "BofA Securities Adjusts International Paper Price Target to $36 From $40",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:43.747380-05:00",
-    "symbols": [
-      "TOL"
-    ],
-    "headline": "Citizens Reiterates Market Outperform on Toll Brothers, Maintains $175 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-08T09:36:43.751956-05:00",
     "symbols": [
       "TOL"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:33:20.263209-05:00",
+    "symbols": [
+      "LYG"
+    ],
+    "headline": "Lloyds Banking Group Participates in Industry-Wide Anti-Fraud Operational Sprint",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:33:20.269244-05:00",
+    "symbols": [
+      "LYG"
+    ],
+    "headline": "Lloyds Banking Group Appoints Rob McCann as Lead Director for Strategic Debt Finance Asset Management",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:34:00.330686-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "How JPMorgan Chase Stacks Up Against Bank of America, Royal Bank of Canada, And The Rest Of The Banks Sector",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:34:02.734846-05:00",
+    "symbols": [
+      "FRMI"
+    ],
+    "headline": "Fermi Inc. Announces Key Executive Appointments to Lead Project Matador",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:34:02.740307-05:00",
+    "symbols": [
+      "FRMI"
+    ],
+    "headline": "Fermi America Begins Construction on Firebirds Power Plant",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T11:34:08.387913-05:00",
+    "symbols": [
+      "UNFI"
+    ],
+    "headline": "United Natural Foods shares are trading lower after the company reported better-than-expected Q1 adjusted EPS results.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

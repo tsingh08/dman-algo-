@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-08T12:23:33.877184-05:00",
-    "symbols": [
-      "FRMI"
-    ],
-    "headline": "Stifel Maintains Buy on Fermi, Lowers Price Target to $7",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T12:23:37.699549-05:00",
-    "symbols": [
-      "KRT"
-    ],
-    "headline": "BofA Securities Upgrades Karat Packaging to Buy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T12:23:38.429713-05:00",
-    "symbols": [
-      "INVZ"
-    ],
-    "headline": "Innoviz Technologies shares are trading higher after the company announced that Octave integrated Innoviz's long-range LiDAR sensor into its Coda Spatial security and perimeter protection platform.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T12:23:39.183699-05:00",
-    "symbols": [
-      "WRLD"
-    ],
-    "headline": "World Acceptance  Approves Share Repurchase Program Up To $50M Of Common Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T12:33:20.072684-05:00",
-    "symbols": [
-      "RZLV"
-    ],
-    "headline": "Rezolve AI Reports 2026 Year-to-Date Operational Metrics",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T12:33:55.984293-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nvidia Spy Scandal Just Got Bigger: More Megaspeed Execs Were in Contact With China&#39;s Secret Service, NYT Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T12:33:56.979556-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Nvidia Spy Scandal Just Got Bigger: More Megaspeed Execs Were in Contact With China&#39;s Secret Service, NYT Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-08T12:33:57.182619-05:00",
     "symbols": [
       "MU"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T16:32:20.265552-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Palantir Secures $300 Million AI Software Contract with Poland",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T16:32:20.477229-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Co-CEO Discusses AI Strategy and Political Climate",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T16:32:20.688090-05:00",
+    "symbols": [
+      "ABNB"
+    ],
+    "headline": "Airbnb Releases Seasonal Roundup of Most Wishlisted Winter Stays",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T16:32:20.899916-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Reputation Shows Recovery in Western Europe",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T16:33:20.264998-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "Geneva Trader Pleads Guilty to Insider Trading Ahead of 2014 GE-Alstom Deal",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T16:33:20.473770-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs CFO Projects Constructive 2027 Outlook at Financial Services Conference",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T16:34:20.259651-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Rothschild & Co Redburn Adjusts Price Target on Marvell Technology",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

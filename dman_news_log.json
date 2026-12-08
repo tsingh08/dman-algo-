@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-08T11:12:56.047631-05:00",
-    "symbols": [
-      "NVO"
-    ],
-    "headline": "&#39;Novo Must Prove Skeptical Investors Wrong, CEO Tells Workers&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-08T11:12:56.134755-05:00",
     "symbols": [
       "NEM"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:59:27.414027-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "AppLovin Stock Climbs Despite Short Report Alleging &#39;Shell and Scam&#39; Storefronts",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

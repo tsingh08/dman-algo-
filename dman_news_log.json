@@ -1,225 +1,5 @@
 [
   {
-    "ts": "2026-12-08T11:15:35.880649-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:15:36.109197-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "What Happens to Berkshire Hathaway After Buffett\u2019s Death? Will Greg Abel Sell More Longtime Holdings?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.163123-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "What Happens to Berkshire Hathaway After Buffett\u2019s Death? Will Greg Abel Sell More Longtime Holdings?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:15:36.223621-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "SLB Awarded New And Extended Well Construction Contracts To Support Chevron\u2019s JVs\u2019 Planned Drilling Activity Across Three Key Assets In Venezuela",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.228884-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Chevron CEO Says Attacks In Strait Of Hormuz Have Increased",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.233592-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "What Happens to Berkshire Hathaway After Buffett\u2019s Death? Will Greg Abel Sell More Longtime Holdings?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.296755-05:00",
-    "symbols": [
-      "OXY"
-    ],
-    "headline": "What Happens to Berkshire Hathaway After Buffett\u2019s Death? Will Greg Abel Sell More Longtime Holdings?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.353134-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "SLB Awarded New And Extended Well Construction Contracts To Support Chevron\u2019s JVs\u2019 Planned Drilling Activity Across Three Key Assets In Venezuela",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:15:36.358301-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "&#39;Namibia and Sonangol Agree to Develop Walvis Bay Oil Supply Base&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:15:36.408537-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "UnitedHealth Short Interest Falls As Bears Retreat From September Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.516136-05:00",
-    "symbols": [
-      "NVO"
-    ],
-    "headline": "&#39;Novo Must Prove Skeptical Investors Wrong, CEO Tells Workers&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.587027-05:00",
-    "symbols": [
-      "NEM"
-    ],
-    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:15:36.646587-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Evercore ISI Group Maintains Outperform on Costco Wholesale, Lowers Price Target to $1170",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.651860-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Costco Hot Dog Combo vs. AI: Retailer Made More From One Item than Leading European AI Company",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.656687-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Michael Burry Gives Big Tech \u20183 Years of Crazy\u2019 Before the AI Spending Stops",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.709598-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "What&#39;s Weighing on Oracle Stock Today?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.714751-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.719493-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "RBC Capital Maintains Sector Perform on Oracle, Lowers Price Target to $100",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.724336-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Microsoft Says AI Safety Can\u2019t Wait, Need Bold Action Now To Protect The Public; Proposes Five Points In White Paper",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.729076-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Meta Joins Amazon, Microsoft in Scrapping NDAs With Local Officials Amid Data Center Transparency Push: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.786775-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Adobe Serves as Creative Content Sponsor for Ad Council's Public Service Award Dinner",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:15:36.838967-05:00",
-    "symbols": [
-      "FDX"
-    ],
-    "headline": "Jefferies Adjusts Price Target on FedEx to $390 From $360",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-08T11:15:36.844092-05:00",
     "symbols": [
       "FDX"
@@ -4998,5 +4778,225 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T15:46:22.932703-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Merger Breakdown Positive for SpaceX Shares: Deutsche Bank",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T15:46:23.149076-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T15:46:24.750343-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Sandisk&#39;s Memory Rally Hits Wall as China Competition, AI Fears Mount",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T15:46:24.960670-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Sandisk&#39;s Memory Rally Hits Wall as China Competition, AI Fears Mount",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T15:46:26.857822-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "Evercore ISI Group Maintains Outperform on AbbVie, Raises Price Target to $300",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T15:46:26.861471-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T15:46:27.069581-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "TD Cowen Maintains Buy on Eli Lilly, Raises Price Target to $1700",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T15:46:27.072991-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T15:46:33.985157-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "&#39;Peru signs second F-16 Block 70 contract and completes 24-fighter deal&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T15:46:34.404076-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T15:46:34.611830-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T15:46:35.929097-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "SLB Awarded New And Extended Well Construction Contracts To Support Chevron\u2019s JVs\u2019 Planned Drilling Activity Across Three Key Assets In Venezuela",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T15:46:35.932917-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Chevron CEO Says Attacks In Strait Of Hormuz Have Increased",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T15:46:36.140043-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "SLB Awarded New And Extended Well Construction Contracts To Support Chevron\u2019s JVs\u2019 Planned Drilling Activity Across Three Key Assets In Venezuela",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T15:46:36.143660-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "&#39;Namibia and Sonangol Agree to Develop Walvis Bay Oil Supply Base&#39; - Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T15:46:36.352677-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "UnitedHealth Short Interest Falls As Bears Retreat From September Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T15:46:36.566156-05:00",
+    "symbols": [
+      "NVO"
+    ],
+    "headline": "&#39;Novo Must Prove Skeptical Investors Wrong, CEO Tells Workers&#39; - Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T15:46:36.775180-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T15:46:36.985548-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Evercore ISI Group Maintains Outperform on Costco Wholesale, Lowers Price Target to $1170",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T15:46:37.193128-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "What&#39;s Weighing on Oracle Stock Today?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T15:46:37.196524-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T15:46:37.199724-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "RBC Capital Maintains Sector Perform on Oracle, Lowers Price Target to $100",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

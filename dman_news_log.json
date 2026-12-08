@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-08T11:12:56.319538-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "What&#39;s Weighing on Oracle Stock Today?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:12:56.324814-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:12:56.329629-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "RBC Capital Maintains Sector Perform on Oracle, Lowers Price Target to $100",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:12:56.334681-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Microsoft Says AI Safety Can\u2019t Wait, Need Bold Action Now To Protect The Public; Proposes Five Points In White Paper",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-08T11:12:56.339510-05:00",
     "symbols": [
       "ORCL"
@@ -4996,6 +4956,46 @@
     ],
     "headline": "AppLovin Shorted by Culper Research Over Alleged Scam Storefront Activity",
     "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T15:13:21.674047-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Fortinet Shares Up 4% After Key Trading Signal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T15:13:37.739123-05:00",
+    "symbols": [
+      "WNC"
+    ],
+    "headline": "Wabash Reports Backlog Nearing $1.5B, Up 23% From Q3-End, With 2027 Dry Van Backlog Exceeding 26,000 Units",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T15:13:43.894221-05:00",
+    "symbols": [
+      "EXTR"
+    ],
+    "headline": "EMA Releases New Research on NetSecOps Collaboration",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T15:13:44.315095-05:00",
+    "symbols": [
+      "SMWB"
+    ],
+    "headline": "Similarweb Reports X as Only Top 10 Global Website with Traffic Growth in November 2026",
+    "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
   }

@@ -1,23 +1,5 @@
 [
  {
-  "ts": "2026-09-30T14:43:20.663291-04:00",
-  "ticker": "BSCR",
-  "price": 19.54,
-  "rvol": 1.84,
-  "drift_pct": 0.03,
-  "range_ratio": 0.22,
-  "near_high": 0.993
- },
- {
-  "ts": "2026-09-30T14:43:20.663294-04:00",
-  "ticker": "BALT",
-  "price": 35.055,
-  "rvol": 1.54,
-  "drift_pct": 0.44,
-  "range_ratio": 0.54,
-  "near_high": 1.0
- },
- {
   "ts": "2026-09-30T14:43:20.663297-04:00",
   "ticker": "BFLX",
   "price": 25.78,
@@ -4498,5 +4480,23 @@
   "drift_pct": 1.21,
   "range_ratio": 0.46,
   "near_high": 0.951
+ },
+ {
+  "ts": "2026-12-08T13:16:10.540270-05:00",
+  "ticker": "PPLC",
+  "price": 46.2,
+  "rvol": 2.05,
+  "drift_pct": 0.79,
+  "range_ratio": 0.35,
+  "near_high": 0.978
+ },
+ {
+  "ts": "2026-12-08T13:16:10.540287-05:00",
+  "ticker": "ALH",
+  "price": 25.935,
+  "rvol": 1.64,
+  "drift_pct": 1.2,
+  "range_ratio": 0.26,
+  "near_high": 0.984
  }
 ]

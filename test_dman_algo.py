@@ -4747,6 +4747,40 @@ class TestCheckEquityPositionTarget(unittest.TestCase):
         mock_price.assert_called_once_with("CELZ")
         mock_tg.assert_not_called()
 
+    def test_t2_on_trailing_position_tightens_and_needs_no_action(self):
+        # GOVX 2026-12-07: "Sell remaining shares" went to an operator who
+        # was not watching. A trailing position is managed by the bot.
+        with patch.object(a, "_tighten_equity_trail",
+                          return_value="trail tightened 5.0% → 3%") as mock_t:
+            with patch.object(a, "send_telegram", return_value=True) as mock_tg:
+                a._check_equity_position_target(
+                    self._pos(stop_stage="trailing", trail_pct=5.0), cur_price=2.50)
+        mock_t.assert_called_once()
+        mock_tg.assert_called_once()       # ONE message: T2 carries the tighten
+        msg = mock_tg.call_args[0][0]
+        self.assertIn("T2 HIT", msg)
+        self.assertIn("no action needed", msg)
+        self.assertNotIn("Sell remaining", msg)
+
+    def test_untrailed_position_at_t2_still_says_sell(self):
+        with patch.object(a, "_tighten_equity_trail") as mock_t:
+            with patch.object(a, "send_telegram", return_value=True) as mock_tg:
+                a._check_equity_position_target(self._pos(), cur_price=2.50)
+        mock_t.assert_not_called()
+        self.assertIn("Sell remaining", mock_tg.call_args[0][0])
+
+    def test_tighten_below_t2_sends_its_own_notice(self):
+        with patch.object(a, "_tighten_equity_trail", return_value="trail tightened"):
+            with patch.object(a, "_progress_equity_stop_to_trailing", return_value=None):
+                with patch.object(a, "send_telegram", return_value=True) as mock_tg:
+                    a._check_equity_position_target(
+                        self._pos(stop_stage="trailing", trail_pct=5.0, target1=9.0,
+                                  target2=9.5), cur_price=1.40)
+        msgs = [c[0][0] for c in mock_tg.call_args_list]
+        self.assertTrue(any("Trail tightened" in m for m in msgs), msgs)
+
+
+
     def test_unavailable_price_does_not_crash_or_alert(self):
         with patch.object(a, "get_live_price", return_value=None):
             with patch.object(a, "send_telegram", return_value=True) as mock_tg:
@@ -4917,6 +4951,97 @@ class TestCheckEquityPositionTarget(unittest.TestCase):
             a._check_equity_position_target(pos, cur_price=_cur)
         mock_tg.assert_not_called()
         mock_prog.assert_not_called()
+
+
+class TestTightenEquityTrail(unittest.TestCase):
+    """2026-12-08: tighten a live trailing stop to TRAIL_TIGHTEN_PCT at
+    +TRAIL_TIGHTEN_GAIN_PCT or T2 -- and never let the replace LOWER the
+    floor (a replaced trailing order may restart its high-water mark)."""
+
+    def setUp(self):
+        a._trail_tighten_last_fail.clear()
+        self._pos_tmp = tempfile.NamedTemporaryFile(suffix=".json", delete=False)
+        self._pos_tmp.write(json.dumps([self._rec()]).encode())
+        self._pos_tmp.close()
+        self._patch = patch.object(a, "POSITIONS_FILE", self._pos_tmp.name)
+        self._patch.start()
+
+    def tearDown(self):
+        self._patch.stop()
+        os.unlink(self._pos_tmp.name)
+        a._trail_tighten_last_fail.clear()
+
+    def _rec(self, **kw):
+        base = dict(ticker="GOVX", bias="LONG", setup="ADOPTED", entry=4.01, stop=4.01,
+                    target1=4.33, target2=4.57, shares=49, entry_date="2026-12-07",
+                    stop_stage="trailing", trail_pct=4.76)
+        base.update(kw)
+        return base
+
+    def _trail_order(self, stop_price=4.40, status="new"):
+        from alpaca.trading.enums import OrderType
+        o = MagicMock()
+        o.id = "trail-1"
+        o.order_type = OrderType.TRAILING_STOP
+        o.stop_price = stop_price
+        o.status = status
+        return o
+
+    def _call(self, client, cur, **kw):
+        with patch.object(a, "get_alpaca_client", return_value=client):
+            return a._tighten_equity_trail(a.OpenPosition(**self._rec(**kw)), cur)
+
+    def test_tightens_at_gain_threshold_and_records_it(self):
+        c = MagicMock(); c.get_orders.return_value = [self._trail_order(stop_price=4.40)]
+        res = self._call(c, 4.75)                       # +18.5%, 4.75*0.97=4.61 > 4.40
+        self.assertIsNotNone(res)
+        req = c.replace_order_by_id.call_args[0][1]
+        self.assertEqual(req.trail, a.TRAIL_TIGHTEN_PCT)
+        tracker = a.PositionTracker(filepath=self._pos_tmp.name)
+        self.assertEqual(tracker.positions[0].trail_pct, a.TRAIL_TIGHTEN_PCT)
+
+    def test_never_lowers_the_floor_after_a_pullback(self):
+        c = MagicMock(); c.get_orders.return_value = [self._trail_order(stop_price=4.52)]
+        res = self._call(c, 4.62)                       # 4.62*0.97=4.48 < live 4.52
+        self.assertIsNone(res)
+        c.replace_order_by_id.assert_not_called()
+
+    def test_below_threshold_and_t2_makes_no_broker_call(self):
+        c = MagicMock()
+        self.assertIsNone(self._call(c, 4.30, target2=9.0))    # +7%
+        c.get_orders.assert_not_called()
+
+    def test_t2_triggers_even_below_gain_threshold(self):
+        c = MagicMock(); c.get_orders.return_value = [self._trail_order(stop_price=4.30)]
+        self.assertIsNotNone(self._call(c, 4.60, target2=4.57))  # +14.7% < 15, but >= T2
+        c.replace_order_by_id.assert_called_once()
+
+    def test_already_tight_or_not_trailing_is_a_no_op(self):
+        c = MagicMock()
+        self.assertIsNone(self._call(c, 5.0, trail_pct=a.TRAIL_TIGHTEN_PCT))
+        self.assertIsNone(self._call(c, 5.0, stop_stage="initial"))
+        c.get_orders.assert_not_called()
+
+    def test_failure_is_retried_at_most_once_a_minute(self):
+        c = MagicMock(); c.get_orders.return_value = [self._trail_order(stop_price=4.40)]
+        c.replace_order_by_id.side_effect = Exception("broker down")
+        self.assertIsNone(self._call(c, 4.75))
+        self.assertIsNone(self._call(c, 4.75))
+        self.assertEqual(c.replace_order_by_id.call_count, 1)
+
+    def test_not_changed_counts_as_done(self):
+        c = MagicMock(); c.get_orders.return_value = [self._trail_order(stop_price=4.40)]
+        c.replace_order_by_id.side_effect = Exception(
+            '{"code":42210000,"message":"order parameters are not changed"}')
+        self.assertIsNotNone(self._call(c, 4.75))
+
+
+class TestMergeTrailPct(unittest.TestCase):
+    def test_positive_beats_zero_and_smaller_positive_wins(self):
+        self.assertEqual(a._merge_trail_pct(0, 8.5), 8.5)
+        self.assertEqual(a._merge_trail_pct(8.5, 0.0), 8.5)
+        self.assertEqual(a._merge_trail_pct(5.0, 3.0), 3.0)   # tightened copy wins
+        self.assertEqual(a._merge_trail_pct(None, 0), 0.0)
 
 
 class TestRunEquityGuard(unittest.TestCase):

@@ -7461,6 +7461,15 @@ def _stocktwits_quick_take(ticker: str) -> str:
 # target / -20% stop, same-day exit and 1% cost: +2.5%/trade, 58% win (n=69),
 # but -0.3% in the first half vs +4.6% in the second. Unproven, so plays are
 # alert + paper-logged, never auto-executed.
+#
+# Re-measured 2026-12-08 on 574 calls (05-29..12-07, 1-min paths, 1% cost),
+# with the exit this bot now runs on a held position (-20% stop, trail 5% from
+# +5%, 3% from +15%, out by close). The post-timing rule REPLICATED out of
+# sample (calls after this study's 09-15 cutoff): pre-close posts +1.36%/call
+# (n=136, se 0.84; in-sample +1.19, n=248); after-close posts -2.12% (n=76).
+# Holding to the close loses in every bucket; overnight holds dilute it
+# (1 day +0.32 vs 3 days -0.35 across all calls, t=1.9). Still t<2 -> still
+# alert-only.
 DMAN_PLAY_MIN_PX     = 1.0
 DMAN_PLAY_MAX_PX     = 5.0
 DMAN_PLAY_TARGET_PCT = 15.0
@@ -7518,7 +7527,8 @@ def _dman_play_card(ticker: str, body: str, posted_utc: datetime, price: float) 
     return (f"🎯 <b>DMan PLAY — {ticker}</b> ${price:.2f} ({when} post {t_et:%I:%M %p} ET)\n"
             f"\"{body[:120]}\"\n"
             f"Plan: buy ≤ ${price * 1.03:.2f} after 9:30 · stop ${stop:.2f} (−{DMAN_PLAY_STOP_PCT:.0f}%) · "
-            f"target ${tgt:.2f} (+{DMAN_PLAY_TARGET_PCT:.0f}%) · out by close\n"
+            f"at +{EARLY_PROFIT_LOCK_GAIN_PCT:.0f}% the bot trails it, tighter "
+            f"({TRAIL_TIGHTEN_PCT:.0f}%) from ${tgt:.2f} (+{TRAIL_TIGHTEN_GAIN_PCT:.0f}%) · out by close\n"
             f"Size ~{shares} sh (≈${shares * price:.0f}, max loss ≈${shares * (price - stop):.0f}) · "
             f"uses a day trade · rule is paper-tracked, not yet proven")
 
@@ -12745,6 +12755,27 @@ def _wait_for_orders_clear(client, symbol: str,
 _ORDER_IN_FLIGHT_STATUSES = frozenset({"pending_replace", "pending_cancel", "replaced"})
 
 
+def _merge_trail_pct(a, b) -> float:
+    """Reconcile two copies of a position's recorded trail_pct.
+
+    0 means "never trailed", so any positive value beats it. Between two
+    positive values the SMALLER is the newer one: a live trail is only ever
+    tightened (_tighten_equity_trail), never widened. This used to be max(),
+    which was the same thing while a trail had exactly one value -- with
+    tightening, a stale git-synced copy would revert 3% back to 5% and make
+    every stop-restore rebuild the looser order.
+    """
+    _vals = []
+    for _v in (a, b):
+        try:
+            _f = float(_v or 0)
+        except (TypeError, ValueError):
+            _f = 0.0
+        if _f > 0:
+            _vals.append(_f)
+    return min(_vals) if _vals else 0.0
+
+
 def _order_status_str(order) -> str:
     _s = getattr(order, "status", "")
     return str(getattr(_s, "value", _s) or "").lower()
@@ -13483,6 +13514,88 @@ EARLY_PROFIT_LOCK_GAIN_PCT = 5.0   # see _check_equity_position_target's early-l
 # already eligible to make eventually, never invents a new action.
 ORDER_FLOW_EQUITY_LOCK_MIN_GAIN_PCT = EARLY_PROFIT_LOCK_GAIN_PCT / 2
 
+# Once a TRAILING share position is up this much (or reaches T2), the native
+# trailing stop is tightened to TRAIL_TIGHTEN_PCT. The bot used to answer T2
+# with "Sell remaining shares" on Telegram -- an instruction nobody was there
+# to follow (GOVX 2026-12-07 sent T1 and T2 alerts, then rode back to entry).
+#
+# Measured 2026-12-08 on 574 @ProfessorDman1 calls (2026-05-29..12-07, 1-min
+# SIP paths, bar low checked before the high, 1% round-trip cost), over the
+# arm-5%/trail-5% exit this bot now runs: tightening to Z once the peak gain
+# reaches G was >= 0 in all 12 cells (G 10/15/20/30 x Z 2/3/4) and in both
+# halves; G15->3 = +0.04%/call (day-block bootstrap 95% [-0.15, +0.19]). So
+# it is NOT an edge -- it is a give-back limiter that measurably costs
+# nothing, chosen at the conservative end of a flat region (not the best cell,
+# G10->2, which is within noise of it).
+TRAIL_TIGHTEN_GAIN_PCT = 15.0
+TRAIL_TIGHTEN_PCT = 3.0
+_TRAIL_TIGHTEN_RETRY_S = 60.0
+_trail_tighten_last_fail: dict = {}
+
+
+def _tighten_equity_trail(pos: "OpenPosition", cur_price: float) -> Optional[str]:
+    """Tighten a live native trailing stop to TRAIL_TIGHTEN_PCT once the gain
+    reaches TRAIL_TIGHTEN_GAIN_PCT or price reaches T2. Returns a description
+    when it changed the broker order, else None.
+
+    Never loosens: replacing a trailing order may restart its high-water mark
+    at the CURRENT price, so after a pullback a nominally tighter 3% can sit
+    below the live stop. It acts only when cur*(1-3%) is above the order's
+    current stop_price; otherwise it waits for price to make new ground.
+    A failure is retried at most once a minute (the guard loop runs every
+    10s; GOVX showed what an un-throttled retry does to the log).
+    """
+    if getattr(pos, "stop_stage", "") != "trailing":
+        return None
+    if _is_no_stop_by_design(getattr(pos, "setup", ""), getattr(pos, "ticker", "")):
+        return None
+    if _dip_basket_manages(getattr(pos, "ticker", ""), getattr(pos, "setup", "")):
+        return None
+    e = float(getattr(pos, "entry", 0) or 0)
+    if e <= 0 or not cur_price or cur_price <= 0:
+        return None
+    _gain = (cur_price - e) / e * 100
+    _t2 = float(getattr(pos, "target2", 0) or 0)
+    if _gain < TRAIL_TIGHTEN_GAIN_PCT and not (_t2 > 0 and cur_price >= _t2):
+        return None
+    _rec = float(getattr(pos, "trail_pct", 0) or 0)
+    if 0 < _rec <= TRAIL_TIGHTEN_PCT + 1e-9:
+        return None                                   # already tight
+    _t = pos.ticker
+    if time.time() - _trail_tighten_last_fail.get(_t, 0.0) < _TRAIL_TIGHTEN_RETRY_S:
+        return None
+    client = get_alpaca_client()
+    if client is None:
+        return None
+    from alpaca.trading.requests import ReplaceOrderRequest
+    from alpaca.trading.enums import OrderType
+    try:
+        _open = client.get_orders(filter=GetOrdersRequest(
+            symbols=[_t], status=QueryOrderStatus.OPEN, limit=10))
+        _trails = [o for o in _open
+                   if o.order_type == OrderType.TRAILING_STOP
+                   and _order_status_str(o) not in _ORDER_IN_FLIGHT_STATUSES]
+        if not _trails:
+            return None
+        _o = _trails[0]
+        _live_stop = _order_stop_price(_o)
+        _new_stop = cur_price * (1 - TRAIL_TIGHTEN_PCT / 100)
+        if _live_stop > 0 and _new_stop <= _live_stop:
+            return None                               # would not raise the floor
+        try:
+            client.replace_order_by_id(_o.id, ReplaceOrderRequest(trail=TRAIL_TIGHTEN_PCT))
+        except Exception as exc:
+            if "not changed" not in str(exc).lower():
+                raise
+        _update_position_field(_t, trail_pct=TRAIL_TIGHTEN_PCT)
+        _trail_tighten_last_fail.pop(_t, None)
+        return (f"trail tightened {(_rec or 0):.1f}% → {TRAIL_TIGHTEN_PCT:.0f}% "
+                f"(floor ≈ ${_new_stop:.2f}, +{(_new_stop / e - 1) * 100:.1f}% locked)")
+    except Exception as exc:
+        _trail_tighten_last_fail[_t] = time.time()
+        print(f"  ⚠️  {_t}: trail tighten failed — {exc}")
+        return None
+
 def _check_equity_position_target(pos: dict, cur_price: Optional[float] = None) -> None:
     """
     T1/T2 exit alerts + automated stop progression for one equity
@@ -13520,11 +13633,31 @@ def _check_equity_position_target(pos: dict, cur_price: Optional[float] = None) 
     _pnle = round((_cur_eq - e) / e * 100, 1) if e > 0 else 0
     _t2k = f"{t}_T2_{_et_today().isoformat()}"
     _t1k = f"{t}_T1_{_et_today().isoformat()}"
-    if _t2e > 0 and _cur_eq >= _t2e and not _is_alerted_today(_t2k):
+    _t2_due = _t2e > 0 and _cur_eq >= _t2e and not _is_alerted_today(_t2k)
+    _tight_msg = None
+    if pos.get("stop_stage") == "trailing":
+        try:
+            _tight_msg = _tighten_equity_trail(OpenPosition(**pos), _cur_eq)
+        except Exception as _te:
+            print(f"  ⚠️  {t}: trail tighten failed — {_te}")
+    if _tight_msg and not _t2_due:
+        send_telegram(
+            f"🔒 <b>Trail tightened</b> — {t} LONG\n"
+            f"Entry ${e} → Now ${_cur_eq:.2f} (+{_pnle}%)\n"
+            f"{_tight_msg}\nThe bot exits on its own — no action needed."
+        )
+    if _t2_due:
+        if _tight_msg:
+            _t2_tail = f"🔒 {_tight_msg}\nThe bot exits on its own — no action needed."
+        elif pos.get("stop_stage") == "trailing":
+            _t2_tail = ("🔒 Trailing stop is live and ratcheting — the bot exits on "
+                        "its own; selling now is optional.")
+        else:
+            _t2_tail = "<b>Sell remaining shares.</b> Best comfortable exit."
         send_telegram(
             f"🎯 <b>T2 HIT</b> — {t} LONG\n"
             f"Entry ${e} → Now ${_cur_eq:.2f} (+{_pnle}%)  T2 ${_t2e}\n"
-            f"<b>Sell remaining shares.</b> Best comfortable exit."
+            f"{_t2_tail}"
         )
         _mark_alerted(_t2k)
     elif _t1e > 0 and _cur_eq >= _t1e and not _is_alerted_today(_t1k):
@@ -13539,11 +13672,17 @@ def _check_equity_position_target(pos: dict, cur_price: Optional[float] = None) 
                 _stop_msg = f"\n🔒 {_prog}"
         except Exception as _pe:
             print(f"  ⚠️  {t}: stop progression failed — {_pe}")
+        if _stop_msg or pos.get("stop_stage") == "trailing":
+            _t1_tail = (f"Trailing stop manages the exit — no action needed "
+                        f"(tightens to {TRAIL_TIGHTEN_PCT:.0f}% at "
+                        f"+{TRAIL_TIGHTEN_GAIN_PCT:.0f}% or T2 ${_t2e}).{_stop_msg}")
+        else:
+            _t1_tail = (f"Consider selling 50% here manually — the trailing stop "
+                        f"did NOT arm this pass, so nothing is locking gains yet.")
         send_telegram(
             f"✅ <b>T1 HIT</b> — {t} LONG\n"
             f"Entry ${e} → Now ${_cur_eq:.2f} (+{_pnle}%)  T1 ${_t1e}\n"
-            f"Consider selling 50% here manually — the rest is "
-            f"riding to T2 ${_t2e} with a locked-in floor.{_stop_msg}"
+            f"{_t1_tail}"
         )
         _mark_alerted(_t1k)
     elif _pnle >= EARLY_PROFIT_LOCK_GAIN_PCT:
@@ -22019,7 +22158,7 @@ class PositionTracker:
                 pos.milestone_loss_alerted = max(_existing.milestone_loss_alerted, pos.milestone_loss_alerted)
                 if _existing.stop_stage == "trailing":
                     pos.stop_stage = "trailing"
-                    pos.trail_pct = max(_existing.trail_pct, pos.trail_pct)
+                    pos.trail_pct = _merge_trail_pct(_existing.trail_pct, pos.trail_pct)
 
             self.positions = [p for p in self.positions if _position_identity(p.ticker, p.setup) != _ident]
             if len(self.positions) >= MAX_POSITIONS:
@@ -22265,8 +22404,8 @@ def merge_positions_snapshots(local_list: list[dict], remote_list: list[dict],
                                                 float(loser.get("milestone_loss_alerted", 0) or 0))
         if loser.get("stop_stage") == "trailing":
             merged["stop_stage"] = "trailing"
-        merged["trail_pct"] = max(float(winner.get("trail_pct", 0) or 0),
-                                   float(loser.get("trail_pct", 0) or 0))
+        merged["trail_pct"] = _merge_trail_pct(winner.get("trail_pct", 0),
+                                               loser.get("trail_pct", 0))
         by_ident[ident] = merged
     return list(by_ident.values())
 

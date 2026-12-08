@@ -33749,3 +33749,44 @@ class TestRegimeEmaHysteresis(unittest.TestCase):
         import pandas as pd
         df = pd.DataFrame({"Close": [728.5, 734.3], "SMA200": [733.6, 733.6]})
         self.assertFalse(a._spy_above_sma200_banded(df))
+
+
+class TestPendingHealthShortDefaultsSitBelowEntry(unittest.TestCase):
+    """2026-12-08 review: get_pending_health() defaulted a missing target1/
+    target2 to entry*1.25 / entry*1.50 regardless of bias. For a SHORT those
+    sit on the LOSS side, and _signal_health_label()'s "px <= t2" short check
+    then read "T2 HIT!" on a short trading ABOVE its entry."""
+
+    def _one(self, px, bias="SHORT", **extra):
+        pend = [dict(ticker="TT", entry=10.0, stop=11.0, bias=bias,
+                     date=date(2026, 12, 7).isoformat(), **extra)]
+        with tempfile.TemporaryDirectory() as td:
+            f = os.path.join(td, "ls.json")
+            with io.open(f, "w", encoding="utf-8") as fh:
+                fh.write(json.dumps({"pending": pend}))
+            with patch.object(a, "LIVE_SIGNALS_FILE", f), \
+                 patch.object(a, "_et_today", return_value=date(2026, 12, 8)), \
+                 patch.object(a, "get_live_price", return_value=px):
+                rows = a.get_pending_health()
+        self.assertEqual(len(rows), 1)
+        return rows[0]
+
+    def test_a_losing_short_without_targets_is_not_a_t2_hit(self):
+        h = self._one(10.5)                       # above entry: short is losing
+        self.assertEqual(h["emoji"], "🟡")
+        self.assertLess(h["t1"], h["entry"])
+        self.assertLess(h["t2"], h["t1"])
+
+    def test_a_winning_short_without_targets_reads_as_winning(self):
+        h = self._one(8.0)                        # -20% move: +20% on the short
+        # default t1 (entry*0.75 = 7.5) not yet reached, +20% => breakeven nudge
+        self.assertEqual(h["emoji"], "⚡")
+        self.assertIn("breakeven", h["status"])
+
+    def test_long_defaults_are_unchanged(self):
+        h = self._one(15.0, bias="LONG")          # t2 default 15.0 reached
+        self.assertEqual(h["emoji"], "🚀🚀")
+
+    def test_explicit_targets_still_win_over_defaults(self):
+        h = self._one(9.4, target1=9.5, target2=8.5)
+        self.assertEqual(h["emoji"], "🚀")

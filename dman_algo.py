@@ -29951,8 +29951,15 @@ def get_pending_health() -> list[dict]:
             ticker   = p["ticker"]
             entry    = float(p["entry"])
             stop     = float(p["stop"])
-            t1       = float(p.get("target1", entry * 1.25))
-            t2       = float(p.get("target2", entry * 1.50))
+            bias     = str(p.get("bias", "LONG")).upper()
+            # Default targets sit on the PROFIT side of entry, which for a
+            # SHORT is below it. With the long-only defaults a target-less
+            # SHORT had t2 at entry*1.50, and _signal_health_label()'s
+            # "px <= t2" short check made every such signal read "T2 HIT!"
+            # while it was actually under water.
+            _dn      = bias == "SHORT"
+            t1       = float(p.get("target1") or entry * (0.75 if _dn else 1.25))
+            t2       = float(p.get("target2") or entry * (0.50 if _dn else 1.50))
             sig_date = date.fromisoformat(p["date"])
             days_old = (today - sig_date).days
             if days_old > max_age_days:
@@ -29960,7 +29967,6 @@ def get_pending_health() -> list[dict]:
             px = get_live_price(ticker)
             if not px:
                 continue
-            bias = str(p.get("bias", "LONG")).upper()
             emoji, status = _signal_health_label(entry, stop, t1, t2, px, bias)
             results.append({
                 "ticker":   ticker,

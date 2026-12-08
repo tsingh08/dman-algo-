@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-08T09:36:46.220208-05:00",
-    "symbols": [
-      "CSQR"
-    ],
-    "headline": "Shares of companies within the broader tech sector are trading lower amid market weakness due to Nvidia\u2019s delayed 10-Q, congressional skepticism and a reported GPU driver data breach, alongside Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development. The termination of merger talks between Tesla and SpaceX, on top of expectations of rate hikes ahead of the upcoming Fed meeting, contributes to sector weakness.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:46.319858-05:00",
-    "symbols": [
-      "CDNA"
-    ],
-    "headline": "BTIG Maintains Buy on CareDx, Raises Price Target to $105",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:46.493091-05:00",
-    "symbols": [
-      "THO"
-    ],
-    "headline": "Thor Industries shares are trading lower after the company reported worse-than-expected Q1 financial results and issued FY27 EPS and sales guidance below estimates.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:46.497884-05:00",
-    "symbols": [
-      "THO"
-    ],
-    "headline": "Thor Industries Sees FY2027 GAAP EPS $2.00-$3.00 vs $3.51 Est; Sees Sales $8.500B-$9.000B vs $9.638B Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:46.502341-05:00",
-    "symbols": [
-      "THO"
-    ],
-    "headline": "Thor Industries Q1 EPS $0.03 Misses $0.12 Estimate, Sales $2.126B Miss $2.241B Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:46.506782-05:00",
-    "symbols": [
-      "THO"
-    ],
-    "headline": "Synopsys, AutoZone On Deck Tuesday As Chip Design, Retail Demand Face Test",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:36:46.595318-05:00",
-    "symbols": [
-      "CNS"
-    ],
-    "headline": "BofA Securities Adjusts Price Target on Cohen & Steers to $50",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-08T09:36:46.599989-05:00",
     "symbols": [
       "CNS"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T11:54:58.126765-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Tesla Ending Merger Talks With SpaceX Could Hurt the Investment Returns of These 4 Congress Members",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:54:58.421016-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "&#39;Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China&#39; -Department Of Justice",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:54:58.974804-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Ending Merger Talks With SpaceX Could Hurt the Investment Returns of These 4 Congress Members",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T11:55:00.480205-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Rep. Harriet Hageman Buys Eli Lilly and Stock, Buying Up To $15,000 Of LLY",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T11:55:03.386507-05:00",
+    "symbols": [
+      "RCAT"
+    ],
+    "headline": "Class Action Lawsuit Filed Against Red Cat Holdings, Inc.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T11:55:05.452989-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "&#39;Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China&#39; -Department Of Justice",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T11:55:10.108067-05:00",
+    "symbols": [
+      "SAIL"
+    ],
+    "headline": "BTIG Maintains Buy on SailPoint, Raises Price Target to $30",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-08T11:33:20.263209-05:00",
-    "symbols": [
-      "LYG"
-    ],
-    "headline": "Lloyds Banking Group Participates in Industry-Wide Anti-Fraud Operational Sprint",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:33:20.269244-05:00",
-    "symbols": [
-      "LYG"
-    ],
-    "headline": "Lloyds Banking Group Appoints Rob McCann as Lead Director for Strategic Debt Finance Asset Management",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-08T11:34:00.330686-05:00",
     "symbols": [
       "JPM"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T15:57:31.106721-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "&#39;Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027&#39;- Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T15:57:33.126807-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Netflix CEO Hopes Movie Theaters Can Save Falling Stock Price a Year After Calling Model \u2018Outdated\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

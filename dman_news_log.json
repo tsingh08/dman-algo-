@@ -1,165 +1,5 @@
 [
   {
-    "ts": "2026-12-08T10:54:54.766353-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Salesforce Confirms End of Sale for Legacy CPQ Product",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T10:54:55.258882-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "TD Cowen Reiterates Buy on Applied Materials, Maintains $500 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T10:54:57.057066-05:00",
-    "symbols": [
-      "ANET"
-    ],
-    "headline": "TD Cowen Maintains Buy on Arista Networks, Raises Price Target to $225",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T10:55:02.748925-05:00",
-    "symbols": [
-      "MLCO"
-    ],
-    "headline": "City of Dreams Manila Hosts Homecoming Celebration for Miss Universe Philippines 2026",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T10:55:03.104934-05:00",
-    "symbols": [
-      "PONY"
-    ],
-    "headline": "CICC Initiates Coverage on Pony AI Inc. with Outperform Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:02:20.043463-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "Oregon Health Authority Reports on Insurer Primary Care Spending",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:20.060051-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Lithic Launches 'Lithic Strata' Using Visa Intelligent Commerce for AI Agent Payments",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:20.068535-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta to End Nondisclosure Agreements With Government Officials for Data Center Projects",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:20.082265-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft Urges US Congress to Pass Comprehensive AI Safety Legislation by Mid-2027",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:20.108403-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Reco Announces Integration with NVIDIA OpenShell",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:20.145372-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Marvell Unveils New Active Electrical Cable Product Line",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:32.937379-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Stock Market: Will S&amp;P 500 Open Up or Down Today?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:32.943127-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Cathie Wood Buys SpaceX After Tesla Merger Talks Collapse, Adds AMD And CoreWeave",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:32.950108-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Stifel Initiates Coverage On Meta Platforms with Buy Rating, Announces Price Target of $765",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:32.955251-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Reported Earlier, Meta Launches Scam Alert On WhatsApp",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:32.959918-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Microsoft Says AI Safety Can\u2019t Wait, Need Bold Action Now To Protect The Public; Proposes Five Points In White Paper",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-08T11:02:32.965140-05:00",
     "symbols": [
       "META"
@@ -4995,6 +4835,166 @@
       "GSIT"
     ],
     "headline": "GSI Technology shares are trading higher after the company announced the initial release of GRINN.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:32:43.811076-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "&#39;SpaceX, Blue Origin Are Tapping Supercooled LNG for Rocket Fuel&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:32:44.231756-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Closes In on Qualcomm As Smartphone Chip Market Faces Brutal Downturn",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:32:44.486788-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Microsoft shares are trading higher amid tailwinds in the cybersecurity sector, where it provides related software and services. Also, Tigress Financial raised its price target on the stock from $690 to $710.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:32:44.743890-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Broadcom Q4 Preview: Can Company &#39;Climb Out of Nvidia&#39;s Shadows and Rebound?&#39; Expert Says Risk/Reward Favors Bulls",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T13:32:44.747120-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Trump Was Warned About Alice Huang\u2019s Spy Ties Over a Year Ago, NYT Reports. He Still Invited Jensen Huang to Beijing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T13:32:46.418768-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Salesforce Confirms End of Sale for Legacy CPQ Product",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:32:47.261397-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Broadcom Q4 Preview: Can Company &#39;Climb Out of Nvidia&#39;s Shadows and Rebound?&#39; Expert Says Risk/Reward Favors Bulls",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:32:47.471929-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "TD Cowen Reiterates Buy on Applied Materials, Maintains $500 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:32:49.162163-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna Enters Pivotal Ebola Trial in Congo with Investigational Vaccine",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:32:51.429417-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "Watching Applovin; Shares See Volume To The Downside; Culper Research Issues Report On Co.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:32:51.640087-05:00",
+    "symbols": [
+      "ANET"
+    ],
+    "headline": "TD Cowen Maintains Buy on Arista Networks, Raises Price Target to $225",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:32:57.072210-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Stock Falls As Bank Addresses Dark-Web Data Leak Claims",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T13:32:57.491454-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Lithic Launches 'Lithic Strata' Using Visa Intelligent Commerce for AI Agent Payments",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T13:33:03.898619-05:00",
+    "symbols": [
+      "MLCO"
+    ],
+    "headline": "City of Dreams Manila Hosts Homecoming Celebration for Miss Universe Philippines 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:33:04.723230-05:00",
+    "symbols": [
+      "PONY"
+    ],
+    "headline": "CICC Initiates Coverage on Pony AI Inc. with Outperform Rating",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T13:33:08.226331-05:00",
+    "symbols": [
+      "IMCC"
+    ],
+    "headline": "IM Cannabis shares are trading higher after SDI, a company it has agreed to acquire a 51% stake in, entered the evaluation process to become a sole supplier of advanced drone systems in a European country.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

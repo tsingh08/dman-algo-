@@ -899,6 +899,15 @@ DIP_BASKET_SETUP = "Dip in Uptrend"
 # direction for what it is: an emergency placeholder on a position discovered
 # with no protection at all, held only until the real floor is computed.
 ADOPTED_FALLBACK_STOP_PCT = 0.04
+# A manual order placed on a @ProfessorDman1 call carries this client_order_id
+# prefix ("manual-dman-<SYM>-<stamp>"). Adoption reads it off the opening fill
+# and makes THAT position day-only, so it is flattened at the session close.
+# Measured 2026-12-08 on 574 calls with the trail exit: 1-day +0.32%/call,
+# 2-day +0.03, 3-day -0.35 (1d vs 3d paired t=1.9) -- every extra night gave
+# more back. Operator approved "do whatever you recommend" 2026-12-08.
+# Every other adopted position keeps the never-auto-flatten rule: only this
+# tag makes the origin a fact instead of a guess.
+DMAN_CALL_ORDER_PREFIX = "manual-dman-"
 
 # Sessions an UNFILLED buy entry may rest before it is cancelled outright.
 # The stale-entry check alerts from day 1 but deliberately does not cancel,
@@ -13031,8 +13040,11 @@ def _force_close_day_only_positions(_now_et: Optional[datetime] = None) -> int:
             _mark_alerted(_dedup_key)
         if status == "submitted":
             closed += 1
+            _why = ("DMan-call position: same-session exit (overnight holds "
+                    "measured worse, 2026-12-08)." if pos.setup == ADOPTED_SETUP
+                    else "Momentum-watch breakout entry closing per session scope.")
             send_telegram(f"🕓 <b>{pos.ticker} DAY-ONLY EOD CLOSE</b> — id {(order_id or '')[:8]}…\n"
-                          f"Momentum-watch breakout entry closing per session scope.")
+                          f"{_why}")
         elif status == "failed":
             if not _is_duplicate_alert(f"__DAYONLY_CLOSE_FAIL_{pos.ticker}_{today_str}__"):
                 _save_last_alert(f"__DAYONLY_CLOSE_FAIL_{pos.ticker}_{today_str}__")   # mark sent: this check had no mark and re-fired every pass
@@ -31346,19 +31358,36 @@ def adopt_orphan_positions() -> int:
             closed_orders = []
 
         risk = max(entry - stop, 0.01)
+        _setup = (f"{BZONE_SETUP} (adopted)" if _was_bzone
+                  else f"{DIP_BASKET_SETUP} (adopted)" if _dip_basket_entry_on_record(sym)
+                  else ADOPTED_SETUP)
+        _entry_date = _orphan_entry_date(sym, closed_orders)
+        # Never auto-flatten an adopted position -- EXCEPT a tagged DMan-call
+        # fill (see DMAN_CALL_ORDER_PREFIX), and then only with a PDT day
+        # trade to spend when it was opened today: a forced 4th day trade
+        # under $25k is the worse outcome, so without one it rides as before.
+        _dman_call = (is_long and _setup == ADOPTED_SETUP
+                      and _is_dman_call_fill(sym, closed_orders))
+        _day_only, _dman_note = False, ""
+        if _dman_call:
+            if _entry_date < _et_today().isoformat():
+                _day_only = True          # closing tomorrow is not a day trade
+            else:
+                _day_only = int(_get_pdt_status().get("remaining", 0) or 0) >= 1
+            _dman_note = ("DMan call: flattened at the close (same-session exit)"
+                          if _day_only else
+                          "DMan call: NO day trade left, so held overnight")
         pos = OpenPosition(
             ticker     = sym,
             bias       = "LONG" if is_long else "SHORT",
-            setup      = (f"{BZONE_SETUP} (adopted)" if _was_bzone
-                          else f"{DIP_BASKET_SETUP} (adopted)" if _dip_basket_entry_on_record(sym)
-                          else ADOPTED_SETUP),
+            setup      = _setup,
             entry      = round(entry, 4),
             stop       = round(stop, 4),
             target1    = round(entry + risk * 2.0, 4),
             target2    = round(entry + risk * 3.5, 4),
             shares     = abs(qty),
-            entry_date = _orphan_entry_date(sym, closed_orders),
-            day_only   = False,          # never auto-flatten an adopted position
+            entry_date = _entry_date,
+            day_only   = _day_only,
         )
         if pt.open(pos):
             adopted += 1
@@ -31376,9 +31405,34 @@ def adopt_orphan_positions() -> int:
                 f"{abs(qty)} sh @ ${entry:.4f}  |  stop ${stop:.4f}\n"
                 f"Was held at Alpaca but missing from the tracker, so it had no "
                 f"P&L recording, no PDT day-trade counting and no exit management. "
-                f"Now tracked as a swing (never auto-flattened)."
+                + (f"Now managed: trailing stop from +{EARLY_PROFIT_LOCK_GAIN_PCT:.0f}%. "
+                   f"{_dman_note}." if _dman_call else
+                   "Now tracked as a swing (never auto-flattened).")
             )
     return adopted
+
+
+def _is_dman_call_fill(symbol: str, orders: list) -> bool:
+    """True when the most recent FILLED buy of `symbol` in `orders` (a CLOSED
+    order listing) carries DMAN_CALL_ORDER_PREFIX in its client_order_id.
+    Anything unreadable is False: the default is the old never-flatten rule."""
+    best, best_at = None, None
+    try:
+        for o in orders or []:
+            if str(getattr(o, "symbol", "") or "").upper() != symbol.upper():
+                continue
+            if str(getattr(o.side, "value", o.side)).lower() != "buy":
+                continue
+            _fa = getattr(o, "filled_at", None)
+            if _fa is None:
+                continue
+            if best_at is None or _fa > best_at:
+                best, best_at = o, _fa
+        return bool(best is not None and str(getattr(best, "client_order_id", "") or "")
+                    .startswith(DMAN_CALL_ORDER_PREFIX))
+    except Exception as exc:
+        _log_swallowed("dman call fill check", exc)
+        return False
 
 
 def _orphan_entry_date(symbol: str, orders: list) -> str:

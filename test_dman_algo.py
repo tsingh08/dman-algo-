@@ -9638,6 +9638,42 @@ class TestAdoptOrphanPositions(unittest.TestCase):
         self._run([self._remote("YHC", "1166", "1.48")], [self._stop_order("YHC", "1.44")])
         self.assertFalse(self._pt().positions[0].day_only)
 
+    # --- DMan-call fills (2026-12-08): tagged origin -> same-session exit ---
+    def _buy_fill(self, symbol, coid, days_ago=0):
+        from datetime import timezone as _tz
+        o = MagicMock(); o.symbol = symbol
+        o.side = MagicMock(); o.side.value = "buy"
+        o.order_type = MagicMock(); o.order_type.value = "limit"
+        o.stop_price = None; o.legs = None
+        o.client_order_id = coid
+        o.filled_at = datetime.now(_tz.utc) - timedelta(days=days_ago)
+        return o
+
+    def test_tagged_dman_fill_today_is_day_only_when_a_day_trade_is_left(self):
+        with patch.object(a, "_get_pdt_status", return_value={"remaining": 2}):
+            self._run([self._remote("GOVX", "49", "4.01")],
+                      [self._buy_fill("GOVX", "manual-dman-GOVX-202612070150")])
+        self.assertTrue(self._pt().positions[0].day_only)
+        self.assertEqual(self._pt().positions[0].setup, a.ADOPTED_SETUP)
+
+    def test_tagged_dman_fill_today_rides_when_no_day_trade_is_left(self):
+        with patch.object(a, "_get_pdt_status", return_value={"remaining": 0}):
+            self._run([self._remote("GOVX", "49", "4.01")],
+                      [self._buy_fill("GOVX", "manual-dman-GOVX-202612070150")])
+        self.assertFalse(self._pt().positions[0].day_only)
+
+    def test_tagged_dman_fill_from_a_prior_day_needs_no_day_trade(self):
+        with patch.object(a, "_get_pdt_status", side_effect=AssertionError("not needed")):
+            self._run([self._remote("GOVX", "49", "4.01")],
+                      [self._buy_fill("GOVX", "manual-dman-GOVX-x", days_ago=3)])
+        self.assertTrue(self._pt().positions[0].day_only)
+
+    def test_untagged_fill_keeps_the_never_flatten_rule(self):
+        with patch.object(a, "_get_pdt_status", return_value={"remaining": 3}):
+            self._run([self._remote("ABC", "10", "5.0")],
+                      [self._buy_fill("ABC", "some-other-order")])
+        self.assertFalse(self._pt().positions[0].day_only)
+
     def test_already_tracked_position_is_not_duplicated(self):
         self._pt().open(a.OpenPosition(
             ticker="YHC", bias="LONG", setup="Gap & Hold", entry=1.48, stop=1.44,

@@ -1,23 +1,5 @@
 [
  {
-  "ts": "2026-09-30T14:43:20.663297-04:00",
-  "ticker": "BFLX",
-  "price": 25.78,
-  "rvol": 1.57,
-  "drift_pct": 0.11,
-  "range_ratio": 0.4,
-  "near_high": 0.974
- },
- {
-  "ts": "2026-09-30T15:55:11.659422-04:00",
-  "ticker": "TIPX",
-  "price": 18.1883,
-  "rvol": 3.08,
-  "drift_pct": 0.06,
-  "range_ratio": 0.24,
-  "near_high": 0.968
- },
- {
   "ts": "2026-09-30T15:55:11.659437-04:00",
   "ticker": "XTRE",
   "price": 47.875,
@@ -4498,5 +4480,23 @@
   "drift_pct": 1.2,
   "range_ratio": 0.26,
   "near_high": 0.984
+ },
+ {
+  "ts": "2026-12-08T15:17:28.032761-05:00",
+  "ticker": "PPLC",
+  "price": 46.07,
+  "rvol": 2.05,
+  "drift_pct": 1.07,
+  "range_ratio": 0.36,
+  "near_high": 0.975
+ },
+ {
+  "ts": "2026-12-08T15:17:28.032780-05:00",
+  "ticker": "ALH",
+  "price": 26.06,
+  "rvol": 1.79,
+  "drift_pct": 0.72,
+  "range_ratio": 0.26,
+  "near_high": 0.989
  }
 ]

@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-08T11:12:56.134755-05:00",
-    "symbols": [
-      "NEM"
-    ],
-    "headline": "8 Of 11 Sectors Fall In Tuesday Trading As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:12:56.220495-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Evercore ISI Group Maintains Outperform on Costco Wholesale, Lowers Price Target to $1170",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:12:56.225177-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Costco Hot Dog Combo vs. AI: Retailer Made More From One Item than Leading European AI Company",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:12:56.229656-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Michael Burry Gives Big Tech \u20183 Years of Crazy\u2019 Before the AI Spending Stops",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-08T11:12:56.319538-05:00",
     "symbols": [
       "ORCL"
@@ -4996,6 +4956,46 @@
     ],
     "headline": "AppLovin Stock Climbs Despite Short Report Alleging &#39;Shell and Scam&#39; Storefronts",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T15:02:20.101821-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Launches Managed Financing for iPhone in South Africa",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T15:02:20.106815-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "BlindPay Adds Mastercard and Visa Card Payments for Stablecoin Funding",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T15:03:20.068562-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Visa and Airwallex Partner to Modernize Payments for Logistics Networks",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T15:03:20.077580-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "AppLovin Shorted by Culper Research Over Alleged Scam Storefront Activity",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
   }

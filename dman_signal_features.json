@@ -56088,7 +56088,13 @@
 "seen": 38,
 "last_ts": "2026-12-04T16:05:32.644526-05:00",
 "entry_min": 42.05,
-"entry_max": 42.05
+"entry_max": 42.05,
+"label_fill": 42.47,
+"label_exit_reason": "horizon",
+"label_pnl_pct": 1.37,
+"label_outcome": "WIN",
+"label_mfe_pct": 1.57,
+"label_mae_pct": -0.31
 },
 {
 "ts": "2026-12-07T09:25:45.522549-05:00",
@@ -56610,8 +56616,8 @@
 "Gap Size": 0,
 "News Catalyst": 5
 },
-"seen": 38,
-"last_ts": "2026-12-08T15:46:58.875378-05:00",
+"seen": 42,
+"last_ts": "2026-12-08T16:01:39.465460-05:00",
 "entry_min": 26.45,
 "entry_max": 26.45,
 "ai_score": 2,

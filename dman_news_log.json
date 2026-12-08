@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-08T11:12:55.743967-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "SLB Awarded New And Extended Well Construction Contracts To Support Chevron\u2019s JVs\u2019 Planned Drilling Activity Across Three Key Assets In Venezuela",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:12:55.748757-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "&#39;Namibia and Sonangol Agree to Develop Walvis Bay Oil Supply Base&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:12:55.850381-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "UnitedHealth Short Interest Falls As Bears Retreat From September Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-08T11:12:56.047631-05:00",
     "symbols": [
       "NVO"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:48:22.984230-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Snowflake Stock Rebounds: What&#39;s Driving the Move?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:48:28.897051-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "AppLovin shares are trading higher after Stifel initiated coverage on the stock with a Buy rating and announced a price target of $550.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:48:53.711205-05:00",
+    "symbols": [
+      "UNFI"
+    ],
+    "headline": "UNFI stock has given up its prior loss. United Natural Foods shares were trading lower after the company reported better-than-expected Q1 adjusted EPS results.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

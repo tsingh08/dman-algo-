@@ -1,605 +1,5 @@
 [
   {
-    "ts": "2026-12-08T11:02:33.035768-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Stifel Initiates Coverage On Netflix with Hold Rating, Announces Price Target of $65",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.041657-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Salesforce Collaborates with AICTE to Upskill Students",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.046485-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Daiwa Securities Adjusts Price Target on Salesforce",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.053391-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Cathie Wood Buys SpaceX After Tesla Merger Talks Collapse, Adds AMD And CoreWeave",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.059160-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Michael Burry Gives Big Tech \u20183 Years of Crazy\u2019 Before the AI Spending Stops",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.064461-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Why Did Super Micro Computer Stock Fall on Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.069769-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Michael Burry Gives Big Tech \u20183 Years of Crazy\u2019 Before the AI Spending Stops",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.077305-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "Why Is KLA Corp Stock Gaining Today Despite Weak Chart Signals?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.081842-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "What Is Going On With Applied Materials Stock On Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.086762-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "Stock Market: Will S&amp;P 500 Open Up or Down Today?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.093276-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Nvidia, SOXL Dominate $9.4 Billion Overnight Debut as US Stock Volume \u2018Surges 106%\u2019 on Night 1 of 23x5 Trading: Goldman Sachs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.098648-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Ross Gerber Says Micron Should \u2018Buy Back the Whole Company\u2019 as Repurchase Window Opens Wednesday: \u2018Let the Profits Do the Talking\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.105148-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "Earlier: Samsung Electronics Chairman Lee Jae-yong, SK Group Chairman Chey Tae-won To Visit Gwangju Next Month To Sign National Semiconductor Industrial Complex Occupancy Agreement, Discuss Honam Semiconductor Project",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.110348-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "Ross Gerber Says Micron Should \u2018Buy Back the Whole Company\u2019 as Repurchase Window Opens Wednesday: \u2018Let the Profits Do the Talking\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.115694-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Apple Closes In on Qualcomm As Smartphone Chip Market Faces Brutal Downturn",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.120755-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Marvell Technology Launches Active Electrical Cable Product Line; General Availability Expected In Q1 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.126246-05:00",
-    "symbols": [
-      "KLAC"
-    ],
-    "headline": "Why Is KLA Corp Stock Gaining Today Despite Weak Chart Signals?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:02:33.131848-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Rothschild &amp; Co Upgrades Robinhood Markets to Neutral, Announces $70 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.136314-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "&#39;Bitcoin developers unveil a design to protect $BTC from quantum computers and AI-powered code-breaking&#39; - Coin Bureau",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.141696-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "AbbVie Says 7-Day Drug Regimen Reduces Menstrual Migraine Days",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.146649-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "AbbVie Reports Full Phase 3 LUNA Study Results Showing AQUIPTA Reduced Menstrual Migraine Days In Women",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.151182-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Michael Burry Gives Big Tech \u20183 Years of Crazy\u2019 Before the AI Spending Stops",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.156226-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Reported Earlier: Eli Lilly Raises Quarterly Dividend From $1.73 To $1.99",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.161022-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Reported Earlier: Eli Lilly Authorizes New Program To Repurchase Up To $30B",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.165517-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "Eisai, Biogen Reach Agreement With GKV-Spitzenverband On LEQEMBI Reimbursement Price Under German Public Health Insurance For Early Alzheimer&#39;s Disease",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:02:33.170743-05:00",
-    "symbols": [
-      "GILD"
-    ],
-    "headline": "Gilead Partners With Chai Discovery For AI-Enabled Drug Design",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:02:33.175562-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Stifel Initiates Coverage On Roblox with Hold Rating, Announces Price Target of $50",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:02:33.182086-05:00",
-    "symbols": [
-      "GME"
-    ],
-    "headline": "Game Over or Good Game? Polymarket Bettors Size Up Ryan Cohen\u2019s Odds of an Earnings Beat as GameStop Stock Hugs Highs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:02:33.186907-05:00",
-    "symbols": [
-      "GME"
-    ],
-    "headline": "Stock Market: Will S&amp;P 500 Open Up or Down Today?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:02:33.192812-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "ExxonMobil Reportedly Considers Selling $10 Billion Indonesia Oil Asset",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:02:33.197694-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "&#39;SpaceX, Blue Origin Are Tapping Supercooled LNG for Rocket Fuel&#39; - Bloomberg Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:02:33.202480-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "Stifel Initiates Coverage On AppLovin with Buy Rating, Announces Price Target of $550",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:02:33.213450-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "How Bitcoin\u2019s \u2018Crisis of Confidence\u2019 Could Become ETH\u2019s \u2018Huge Opportunity\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.218189-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Bitcoin, ETH Face Fresh Security Fears After AI Labs Find &#39;Serious&#39; Crypto Flaw",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.223118-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "&#39;Bitcoin developers unveil a design to protect $BTC from quantum computers and AI-powered code-breaking&#39; - Coin Bureau",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.227593-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Coinbase CEO Brian Armstrong Looks to Back Potential Venture Exploring Human Intelligence Enhancement: \u2018Could We Safely...\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.232078-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a \u2018Meaningful\u2019 Relief Rally",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.237356-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "How Bitcoin\u2019s \u2018Crisis of Confidence\u2019 Could Become ETH\u2019s \u2018Huge Opportunity\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.242227-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Bitcoin, ETH Face Fresh Security Fears After AI Labs Find &#39;Serious&#39; Crypto Flaw",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.246686-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "&#39;Bitcoin developers unveil a design to protect $BTC from quantum computers and AI-powered code-breaking&#39; - Coin Bureau",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.251794-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a \u2018Meaningful\u2019 Relief Rally",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.260986-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "\u2018Another Debunked Nvidia Hoax\u2019: Uber Co-Founder Travis Kalanick Pushes Back on Mellanox China Deal Claims, Says US Chip Export Controls Came in 2022",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.269868-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "Guggenheim Initiates Coverage On Airbnb with Buy Rating, Announces Price Target of $205",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.275001-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "Nvidia May Pass On 2 Million China Chip Orders Despite 150% Price Jump: FT",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.280238-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "Microsoft Says AI Safety Can\u2019t Wait, Need Bold Action Now To Protect The Public; Proposes Five Points In White Paper",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.285174-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "BlackRock Spots 26 &#39;Top-Ranking AI Adopters&#39; in S&amp;P 500 as Hyperscalers Including GOOGL, META, MSFT, AMZN Eye Nearly $6 Trillion in Spending",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.289615-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "Michael Burry Gives Big Tech \u20183 Years of Crazy\u2019 Before the AI Spending Stops",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.295474-05:00",
-    "symbols": [
-      "JD"
-    ],
-    "headline": "Michael Burry Gives Big Tech \u20183 Years of Crazy\u2019 Before the AI Spending Stops",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:02:33.300348-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "IonQ Stock Rises After the Close: What&#39;s Happening?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.304837-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "IonQ And Notch Compute Sign A Multi-Year, Multi-Product Agreement; Agreement Includes An On-Premise 100-Qubit IonQ Tempo Quantum Computer; Agreement Also Includes Multi-Year Training Programs For Enterprise, Academic, And Government Users Across The State",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.315156-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "&#39;SpaceX, Blue Origin Are Tapping Supercooled LNG for Rocket Fuel&#39; - Bloomberg Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:02:33.320048-05:00",
-    "symbols": [
-      "RTX"
-    ],
-    "headline": "BNP Paribas Adjusts Price Target on RTX Corporation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:02:33.325340-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "Michael Burry Gives Big Tech \u20183 Years of Crazy\u2019 Before the AI Spending Stops",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.330403-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "Stock Market: Will S&amp;P 500 Open Up or Down Today?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T11:02:33.335198-05:00",
-    "symbols": [
-      "ETN"
-    ],
-    "headline": "Eaton Wins UK Government Backing for Ambitious Clean Aviation Project",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.339890-05:00",
-    "symbols": [
-      "ETN"
-    ],
-    "headline": "Wolfe Research Downgrades Eaton Corp to Peer Perform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.344771-05:00",
-    "symbols": [
-      "ETN"
-    ],
-    "headline": "Eaton And Partners Secure UK Government Funding To Develop Liquid Hydrogen Fuel Pumping Technology For Hydrogen-Powered Aircraft",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.349675-05:00",
-    "symbols": [
-      "ETN"
-    ],
-    "headline": "Dana Receives Stockholders&#39; Approval Of  Combination With Eaton&#39;s Mobility Business",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.355631-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "Marco Rubio Downplayed Hacks Days Ago, Now State Department Payment System Breach Puts CIA, FBI Agents at Risk",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T11:02:33.361637-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "Michael Burry Gives Big Tech \u20183 Years of Crazy\u2019 Before the AI Spending Stops",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-08T11:02:33.669027-05:00",
     "symbols": [
       "BH"
@@ -4998,5 +4398,605 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:02:20.061859-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Expands Self Service Repair Program to Include Mac Accessories and New Hardware",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:02:20.071467-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Departure of Tesla's Battery Production Chief",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T14:02:20.075906-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Shanghai Gigafactory Reaches 5 Million Vehicle Production Milestone",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T14:02:20.092263-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "My Arcade Launches NAMCO LEGENDARY Micro Player Max Exclusively at Costco",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:02:20.099599-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Stellar Cyber Joins Oracle Cloud Infrastructure (OCI) Security Solution Alliance",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:02:20.102629-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Visa Philippines Announces Workforce Expansion Plans",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:02:20.110852-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX Insider Share Lockup Expiration",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:02:20.126914-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "Caterpillar Commits $3 Million to Georgia Workforce Development",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:02:20.150807-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Chevron CEO Discusses U.S. Shale Outlook and Data Center Construction",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:02:20.167962-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "UK Government Clarifies Spotify Exemption from Upcoming Social Media Ban",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:02:20.208953-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Corelight Announces New Integration with Zscaler",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:02:20.239082-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Investigates Alleged Dark Web Data Leak",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:02:47.352460-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Stifel Initiates Coverage On Netflix with Hold Rating, Announces Price Target of $65",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:02:47.356152-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Salesforce Collaborates with AICTE to Upskill Students",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:02:47.359335-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Daiwa Securities Adjusts Price Target on Salesforce",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:02:47.365841-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "Why Is KLA Corp Stock Gaining Today Despite Weak Chart Signals?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:02:47.368783-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "What Is Going On With Applied Materials Stock On Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:02:47.372892-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Nvidia, SOXL Dominate $9.4 Billion Overnight Debut as US Stock Volume \u2018Surges 106%\u2019 on Night 1 of 23x5 Trading: Goldman Sachs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:02:47.376276-05:00",
+    "symbols": [
+      "SKHY"
+    ],
+    "headline": "Earlier: Samsung Electronics Chairman Lee Jae-yong, SK Group Chairman Chey Tae-won To Visit Gwangju Next Month To Sign National Semiconductor Industrial Complex Occupancy Agreement, Discuss Honam Semiconductor Project",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:02:47.379210-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Apple Closes In on Qualcomm As Smartphone Chip Market Faces Brutal Downturn",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:02:47.382717-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Marvell Technology Launches Active Electrical Cable Product Line; General Availability Expected In Q1 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:02:47.385626-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "Why Is KLA Corp Stock Gaining Today Despite Weak Chart Signals?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:02:47.388943-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Rothschild &amp; Co Upgrades Robinhood Markets to Neutral, Announces $70 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:02:47.391880-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "&#39;Bitcoin developers unveil a design to protect $BTC from quantum computers and AI-powered code-breaking&#39; - Coin Bureau",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:02:47.396133-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "AbbVie Says 7-Day Drug Regimen Reduces Menstrual Migraine Days",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:02:47.694501-05:00",
+    "symbols": [
+      "RDZN"
+    ],
+    "headline": "Roadzen Launches AI Insurance Platform and Reports Record Financial Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:02:47.907641-05:00",
+    "symbols": [
+      "DGXX"
+    ],
+    "headline": "Shares of cryptocurrency-related companies are trading lower as Bitcoin resumes its crypto winter selloff, spurred by AI and cryptography concerns that spark investor fears about a crash in the digital asset. Rate hike expectations ahead of the upcoming Fed meeting could reduce demand for riskier assets.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:03:20.075836-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Uber Invests in Brazilian Motorcycle Rental Platform Mottu",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:03:20.081990-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "CVS Pharmacy and Uber Eats Launch Rewards Partnership",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:03:20.307151-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "Rivian Announces Upcoming 'Point to Point' Hands-Free Navigation Feature",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T14:03:20.311032-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "DOJ Charges Three Defendants in Conspiracy to Divert NVIDIA Technology to China",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T14:03:20.314550-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "Justice Department Charges Executive in Illegal China Trade Conspiracy",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:03:20.317835-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "L3Harris Awarded $544 Million Contract by Lockheed Martin for Viper Shield Systems",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:03:20.447411-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Oppenheimer Adjusts Price Target on Coinbase Global",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T14:03:20.678268-05:00",
+    "symbols": [
+      "DECK"
+    ],
+    "headline": "Williams Trading Downgrades Deckers Outdoor to Hold",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:04:20.062787-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Stifel Announces Price Target for Roblox at $50.00/Share",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:04:20.072475-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Adjusts Price Target on Eli Lilly",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:04:20.076715-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Lowers Price Target for Glencore",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:04:20.084295-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Upgrades Burberry to Buy Rating",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.501744-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Gilead Partners With Chai Discovery For AI-Enabled Drug Design",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:04:36.506040-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Stifel Initiates Coverage On Roblox with Hold Rating, Announces Price Target of $50",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:04:36.510873-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "ExxonMobil Reportedly Considers Selling $10 Billion Indonesia Oil Asset",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:04:36.513802-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "&#39;SpaceX, Blue Origin Are Tapping Supercooled LNG for Rocket Fuel&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.517118-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "Stifel Initiates Coverage On AppLovin with Buy Rating, Announces Price Target of $550",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.526672-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "How Bitcoin\u2019s \u2018Crisis of Confidence\u2019 Could Become ETH\u2019s \u2018Huge Opportunity\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.529607-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Bitcoin, ETH Face Fresh Security Fears After AI Labs Find &#39;Serious&#39; Crypto Flaw",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.533827-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "How Bitcoin\u2019s \u2018Crisis of Confidence\u2019 Could Become ETH\u2019s \u2018Huge Opportunity\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.537113-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Bitcoin, ETH Face Fresh Security Fears After AI Labs Find &#39;Serious&#39; Crypto Flaw",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.542029-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "\u2018Another Debunked Nvidia Hoax\u2019: Uber Co-Founder Travis Kalanick Pushes Back on Mellanox China Deal Claims, Says US Chip Export Controls Came in 2022",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.548791-05:00",
+    "symbols": [
+      "ABNB"
+    ],
+    "headline": "Guggenheim Initiates Coverage On Airbnb with Buy Rating, Announces Price Target of $205",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.552930-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "Nvidia May Pass On 2 Million China Chip Orders Despite 150% Price Jump: FT",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.555846-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "Microsoft Says AI Safety Can\u2019t Wait, Need Bold Action Now To Protect The Public; Proposes Five Points In White Paper",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.558717-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "BlackRock Spots 26 &#39;Top-Ranking AI Adopters&#39; in S&amp;P 500 as Hyperscalers Including GOOGL, META, MSFT, AMZN Eye Nearly $6 Trillion in Spending",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.565432-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "&#39;SpaceX, Blue Origin Are Tapping Supercooled LNG for Rocket Fuel&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:04:36.568720-05:00",
+    "symbols": [
+      "RTX"
+    ],
+    "headline": "BNP Paribas Adjusts Price Target on RTX Corporation",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:04:36.572429-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "Stock Market: Will S&amp;P 500 Open Up or Down Today?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T14:04:36.575659-05:00",
+    "symbols": [
+      "ETN"
+    ],
+    "headline": "Eaton Wins UK Government Backing for Ambitious Clean Aviation Project",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.578559-05:00",
+    "symbols": [
+      "ETN"
+    ],
+    "headline": "Wolfe Research Downgrades Eaton Corp to Peer Perform",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.581404-05:00",
+    "symbols": [
+      "ETN"
+    ],
+    "headline": "Eaton And Partners Secure UK Government Funding To Develop Liquid Hydrogen Fuel Pumping Technology For Hydrogen-Powered Aircraft",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T14:04:36.586025-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Marco Rubio Downplayed Hacks Days Ago, Now State Department Payment System Breach Puts CIA, FBI Agents at Risk",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

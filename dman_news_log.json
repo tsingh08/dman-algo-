@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-08T09:41:24.011132-05:00",
-    "symbols": [
-      "OKLO"
-    ],
-    "headline": "Shares of uranium and nuclear-related companies are trading lower, possibly in sympathy with a broader AI infrastructure selloff spurred by Nvidia\u2019s delayed 10-Q filing, a reported GPU driver data breach and increased congressional scrutiny, in addition to Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development. This selloff, alongside expectations of rate hikes ahead of the Fed meeting, dampens energy demand.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T09:41:24.103853-05:00",
-    "symbols": [
-      "SMR"
-    ],
-    "headline": "Shares of uranium and nuclear-related companies are trading lower, possibly in sympathy with a broader AI infrastructure selloff spurred by Nvidia\u2019s delayed 10-Q filing, a reported GPU driver data breach and increased congressional scrutiny, in addition to Anthropic CEO Dario Amodei\u2019s renewed call for a global slowdown in AI development. This selloff, alongside expectations of rate hikes ahead of the Fed meeting, dampens energy demand.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T09:41:24.756673-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Global Institute Releases 'The AI Swing States' Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:41:24.762432-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Files Voting Rights Disclosure for Nagarro SE",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T09:41:25.292749-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "UnitedHealthcare Wins Gold in 11th Annual Health Plan Monitor Awards",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T09:41:25.565579-05:00",
-    "symbols": [
-      "NEM"
-    ],
-    "headline": "UBS Maintains Buy on Newmont, Lowers Price Target to $140",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:41:26.199012-05:00",
-    "symbols": [
-      "AMC"
-    ],
-    "headline": "AMC Kips Bay Theater Scheduled for January 2027 Closure",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:41:26.828457-05:00",
-    "symbols": [
-      "CSIQ"
-    ],
-    "headline": "Shares of semiconductor and chip companies are trading lower amid broader technology weakness, as investors reassess AI valuations and future demand. Nvidia\u2019s delayed 10-Q filing, reported GPU driver data breach, and increased congressional scrutiny are adding to sector pressure, while expectations of potential Fed rate hikes at the upcoming meeting are weighing on growth-oriented stocks.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T09:41:27.470060-05:00",
-    "symbols": [
-      "KOPN"
-    ],
-    "headline": "Shares of semiconductor and chip companies are trading lower amid broader technology weakness, as investors reassess AI valuations and future demand. Nvidia\u2019s delayed 10-Q filing, reported GPU driver data breach, and increased congressional scrutiny are adding to sector pressure, while expectations of potential Fed rate hikes at the upcoming meeting are weighing on growth-oriented stocks.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-08T09:41:28.255902-05:00",
     "symbols": [
       "POET"
@@ -4995,6 +4905,96 @@
       "WRLD"
     ],
     "headline": "World Acceptance  Approves Share Repurchase Program Up To $50M Of Common Stock",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T12:33:20.072684-05:00",
+    "symbols": [
+      "RZLV"
+    ],
+    "headline": "Rezolve AI Reports 2026 Year-to-Date Operational Metrics",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T12:33:55.984293-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia Spy Scandal Just Got Bigger: More Megaspeed Execs Were in Contact With China&#39;s Secret Service, NYT Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T12:33:56.979556-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "Nvidia Spy Scandal Just Got Bigger: More Megaspeed Execs Were in Contact With China&#39;s Secret Service, NYT Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T12:33:57.182619-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Stifel Maintains Buy on Micron Technology, Lowers Price Target to $1000",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T12:33:59.367481-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Bitcoin to Crash to $10,000? Coinbase Executive Warns of &#39;No Bottom&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T12:34:00.435418-05:00",
+    "symbols": [
+      "IONQ"
+    ],
+    "headline": "IonQ Secures Strategic Partnership with Notch Compute for Utah Quantum Hub",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T12:34:01.909708-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Visa Reports Surge in Late-Night Visitor Spending During Singapore Grand Prix",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T12:34:02.002762-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Executive Discusses Growing Interest in Stablecoin-Powered Commercial Payments",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T12:34:10.222415-05:00",
+    "symbols": [
+      "LSTR"
+    ],
+    "headline": "Stifel Maintains Hold on Landstar System, Lowers Price Target to $174",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

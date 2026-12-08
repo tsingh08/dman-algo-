@@ -4483,6 +4483,7 @@ class TestProgressEquityStopToTrailing(unittest.TestCase):
         mock_client.get_orders.side_effect = (
             [[self._stop_order()], [self._stop_order()]] + [[] for _ in range(20)])
         mock_client.submit_order.return_value = MagicMock(id="trail-order-1")
+        mock_client.replace_order_by_id.return_value = MagicMock(id="stop-1-replaced")
         with patch.object(a, "get_alpaca_client", return_value=mock_client):
             result = a._progress_equity_stop_to_trailing(self._pos(), cur_price=1.70)
         self.assertIsNotNone(result)
@@ -4492,8 +4493,10 @@ class TestProgressEquityStopToTrailing(unittest.TestCase):
         replace_call = mock_client.replace_order_by_id.call_args
         self.assertEqual(replace_call[0][0], "stop-1")
         self.assertEqual(replace_call[0][1].stop_price, round(1.1398, 2))
-        # cancel called on the same order before the new trailing submission
-        mock_client.cancel_order_by_id.assert_called_once_with("stop-1")
+        # cancel must target the order the REPLACE returned: Alpaca retires
+        # the old id, which answers "original order pending replacement"
+        # (GOVX 2026-12-07).
+        mock_client.cancel_order_by_id.assert_called_once_with("stop-1-replaced")
         # trail% must be capped so initial level can't sit below breakeven:
         # original_stop_pct = (1.1398-0.96)/1.1398*100 = 15.8%
         # current_gain_pct  = (1.70-1.1398)/1.70*100    = 32.9%
@@ -4599,6 +4602,81 @@ class TestProgressEquityStopToTrailing(unittest.TestCase):
         # must not cancel the only live protective order if the replace
         # (which would have made it safe) never actually succeeded
         mock_client.cancel_order_by_id.assert_not_called()
+
+    # --- GOVX 2026-12-07 regressions -------------------------------------
+    # Breakeven PATCH landed, the cancel hit the retired id, and every later
+    # 10s pass re-PATCHed the same price ("order parameters are not changed")
+    # and bailed -- the trailing stop never went in on a +18.5% move.
+
+    def _be_stop(self, order_id="stop-be", stop_price=1.14, status="new"):
+        o = self._stop_order(order_id)
+        o.stop_price = stop_price
+        o.status = status
+        return o
+
+    def test_stop_already_at_breakeven_skips_replace_and_trails(self):
+        mock_client = MagicMock()
+        mock_client.get_orders.side_effect = (
+            [[self._be_stop()]] + [[] for _ in range(20)])
+        mock_client.submit_order.return_value = MagicMock(id="trail-govx")
+        with patch.object(a, "get_alpaca_client", return_value=mock_client):
+            result = a._progress_equity_stop_to_trailing(self._pos(), cur_price=1.70)
+        mock_client.replace_order_by_id.assert_not_called()
+        mock_client.cancel_order_by_id.assert_called_once_with("stop-be")
+        self.assertIsNotNone(result)
+        self.assertIn("trailing", result)
+        tracker = a.PositionTracker(filepath=self._pos_tmp.name)
+        self.assertEqual(tracker.positions[0].stop_stage, "trailing")
+
+    def test_replace_not_changed_is_treated_as_already_at_breakeven(self):
+        mock_client = MagicMock()
+        mock_client.get_orders.side_effect = (
+            [[self._stop_order()]] + [[] for _ in range(20)])
+        mock_client.replace_order_by_id.side_effect = Exception(
+            '{"code":42210000,"message":"order parameters are not changed"}')
+        mock_client.submit_order.return_value = MagicMock(id="trail-x")
+        with patch.object(a, "get_alpaca_client", return_value=mock_client):
+            result = a._progress_equity_stop_to_trailing(self._pos(), cur_price=1.70)
+        self.assertIsNotNone(result)
+        mock_client.cancel_order_by_id.assert_called_once_with("stop-1")
+
+    def test_pending_replace_order_is_not_the_live_stop(self):
+        old = self._be_stop("old-id", stop_price=0.96, status="pending_replace")
+        new = self._be_stop("new-id", stop_price=1.14, status="new")
+        mock_client = MagicMock()
+        mock_client.get_orders.side_effect = (
+            [[old, new]] + [[] for _ in range(20)])
+        mock_client.submit_order.return_value = MagicMock(id="trail-y")
+        with patch.object(a, "get_alpaca_client", return_value=mock_client):
+            a._progress_equity_stop_to_trailing(self._pos(), cur_price=1.70)
+        mock_client.replace_order_by_id.assert_not_called()
+        mock_client.cancel_order_by_id.assert_called_once_with("new-id")
+
+    def test_cancel_refused_defers_without_fallback_or_alarm(self):
+        mock_client = MagicMock()
+        mock_client.get_orders.side_effect = (
+            [[self._stop_order()]] + [[] for _ in range(20)])
+        mock_client.cancel_order_by_id.side_effect = Exception(
+            '{"code":42210000,"message":"original order pending replacement"}')
+        with patch.object(a, "get_alpaca_client", return_value=mock_client):
+            with patch.object(a, "send_telegram", return_value=True) as mock_tg:
+                result = a._progress_equity_stop_to_trailing(self._pos(), cur_price=1.70)
+        self.assertIsNone(result)
+        mock_client.submit_order.assert_not_called()
+        mock_tg.assert_not_called()
+        tracker = a.PositionTracker(filepath=self._pos_tmp.name)
+        self.assertEqual(tracker.positions[0].stop_stage, "initial")
+
+    def test_record_stop_at_entry_does_not_collapse_trail_to_floor(self):
+        mock_client = MagicMock()
+        mock_client.get_orders.side_effect = (
+            [[self._be_stop()]] + [[] for _ in range(20)])
+        mock_client.submit_order.return_value = MagicMock(id="trail-z")
+        with patch.object(a, "get_alpaca_client", return_value=mock_client):
+            a._progress_equity_stop_to_trailing(self._pos(stop=1.14), cur_price=1.70)
+        submit_call = mock_client.submit_order.call_args[0][0]
+        self.assertAlmostEqual(submit_call.trail_percent,
+                               a.ADOPTED_FALLBACK_STOP_PCT * 100, places=2)
 
 
 class TestCheckEquityPositionTarget(unittest.TestCase):

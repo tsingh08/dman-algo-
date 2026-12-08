@@ -12739,6 +12739,25 @@ def _wait_for_orders_clear(client, symbol: str,
         time.sleep(ORDER_CANCEL_SETTLE_POLL_S)
 
 
+# Statuses where an order is still listed as OPEN but is no longer the live
+# order: Alpaca keeps a replaced order's OLD id as pending_replace until the
+# new one is acknowledged, and a cancelled one as pending_cancel.
+_ORDER_IN_FLIGHT_STATUSES = frozenset({"pending_replace", "pending_cancel", "replaced"})
+
+
+def _order_status_str(order) -> str:
+    _s = getattr(order, "status", "")
+    return str(getattr(_s, "value", _s) or "").lower()
+
+
+def _order_stop_price(order) -> float:
+    """The order's stop_price as a float; 0.0 when absent or unreadable."""
+    try:
+        return float(getattr(order, "stop_price", None) or 0.0)
+    except (TypeError, ValueError):
+        return 0.0
+
+
 def _restore_protective_stops(client, symbol: str, saved: list) -> list:
     """Re-place stops that were cancelled for a close that then failed.
 
@@ -13312,26 +13331,65 @@ def _progress_equity_stop_to_trailing(pos: "OpenPosition", cur_price: float,
     )
     from alpaca.trading.enums import QueryOrderStatus, OrderSide, TimeInForce, OrderType, PositionIntent
 
+    _be = round(pos.entry, 2)
     try:
         open_orders = client.get_orders(filter=GetOrdersRequest(
             symbols=[pos.ticker], status=QueryOrderStatus.OPEN, limit=10))
-        stop_orders = [o for o in open_orders if o.order_type in (OrderType.STOP, OrderType.STOP_LIMIT)]
+        # An order mid-replace/mid-cancel is not the live stop: Alpaca keeps
+        # the OLD id listed as pending_replace while the NEW one takes over.
+        stop_orders = [o for o in open_orders
+                       if o.order_type in (OrderType.STOP, OrderType.STOP_LIMIT)
+                       and _order_status_str(o) not in _ORDER_IN_FLIGHT_STATUSES]
         if not stop_orders:
             print(f"  ⚠️  {pos.ticker}: trigger reached but no live stop order found — can't progress it")
             return None
-        stop_order = stop_orders[0]
+        stop_order = max(stop_orders, key=_order_stop_price)
 
-        client.replace_order_by_id(stop_order.id, ReplaceOrderRequest(stop_price=round(pos.entry, 2)))
+        # Step 1, skipped when an earlier pass already landed it. Confirmed
+        # live 2026-12-07 on GOVX: the PATCH succeeded, step 2 failed, and
+        # every 10-second guard pass after that re-PATCHed the same price,
+        # got "order parameters are not changed", and returned -- 335 times
+        # over 1h45m -- so the trailing stop was never placed and an +18.5%
+        # move (4.01 -> 4.75) closed at the 4.00 breakeven stop.
+        if _order_stop_price(stop_order) < _be - 0.005:
+            try:
+                _replaced = client.replace_order_by_id(
+                    stop_order.id, ReplaceOrderRequest(stop_price=_be))
+                # A replace creates a NEW order and retires the old id; the
+                # cancel below must target the new one (the old id answers
+                # "original order pending replacement" -- the GOVX failure).
+                if _replaced is not None and getattr(_replaced, "id", None):
+                    stop_order = _replaced
+            except Exception as exc:
+                if "not changed" not in str(exc).lower():
+                    raise
     except Exception as exc:
         print(f"  ⚠️  {pos.ticker}: failed to raise stop to breakeven — {exc}")
         return None
 
     original_stop_pct = (pos.entry - pos.stop) / pos.entry * 100 if pos.stop > 0 else 0
+    if original_stop_pct <= 0:
+        # The record's stop is already at/above entry (a fallback pass wrote
+        # breakeven into it): the designed cushion is gone from the record,
+        # and min() would collapse the trail to the 0.5% floor -- an exit on
+        # the first tick of noise. Use the adopted-position default instead.
+        original_stop_pct = ADOPTED_FALLBACK_STOP_PCT * 100
     current_gain_pct  = (cur_price - pos.entry) / cur_price * 100
     trail_pct = round(max(0.5, min(original_stop_pct, current_gain_pct)), 2)
 
     try:
         client.cancel_order_by_id(stop_order.id)
+    except Exception as exc:
+        # Nothing was cancelled, so the breakeven stop is still the live
+        # order holding the shares: the position IS protected, and a fallback
+        # submit could only fail for insufficient qty and raise a false
+        # "MAY BE UNPROTECTED" alarm (GOVX 2026-12-07). The next guard pass
+        # finds the stop already at breakeven and retries step 2 alone.
+        print(f"  ⏳ {pos.ticker}: stop at breakeven ${_be:.2f}; trailing deferred "
+              f"to the next pass (cancel refused: {exc})")
+        return None
+
+    try:
         # The cancel is asynchronous and the shares stay reserved until it
         # settles. Without this wait BOTH submissions below fail for the same
         # reason -- insufficient qty -- so the carefully built plain-stop

@@ -1,155 +1,5 @@
 [
   {
-    "ts": "2026-12-07T16:33:20.428509-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Morgan Stanley Adjusts Apple Price Target to $373",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T17:32:20.172132-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Elects Former Speaker Paul Ryan to Board of Directors",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T17:32:20.240338-05:00",
-    "symbols": [
-      "CLSK"
-    ],
-    "headline": "Wall Street Zen Downgrades CleanSpark to 'Strong Sell'",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T17:32:20.306316-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike Receives Five 2026 AWS Partner Awards",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T17:32:20.363896-05:00",
-    "symbols": [
-      "GT"
-    ],
-    "headline": "Tires Easy Expands Installation Network with Goodyear Auto Service and Just Tires",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T17:32:20.428725-05:00",
-    "symbols": [
-      "BBAI"
-    ],
-    "headline": "NYSE Files to Delist BigBear.ai Redeemable Warrants",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-07T17:32:20.486390-05:00",
-    "symbols": [
-      "ISRG"
-    ],
-    "headline": "First da Vinci Robotic General Surgery Performed in West Africa",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T17:32:20.576618-05:00",
-    "symbols": [
-      "MARA"
-    ],
-    "headline": "CEO Frederick Thiel Sells Shares of MARA Holdings, Inc.",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T17:33:20.189314-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Robinhood Markets Insider Sells Shares",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-07T17:33:20.314751-05:00",
-    "symbols": [
-      "FRMI"
-    ],
-    "headline": "Fermi America Begins Construction on Firebirds Power Plant",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T17:33:20.428010-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "TD Cowen Maintains Hold Rating and $245 Price Target on Adobe",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T17:33:20.501781-05:00",
-    "symbols": [
-      "PACB"
-    ],
-    "headline": "Pacific Biosciences of California Names Brian Donnelly Chief Business Officer and Neil Ward Global Sales Chief",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T18:02:20.079872-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Taiwan and US Authorities Investigate Potential Illegal AI Server Transshipment to China",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-07T18:02:20.261340-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "IonQ Secures Strategic Partnership with Notch Compute for Utah Quantum Hub",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-07T18:03:20.180589-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "Biogen Insider Sells Shares",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-07T18:03:20.308234-05:00",
     "symbols": [
       "ZS"
@@ -4995,6 +4845,156 @@
       "MANU"
     ],
     "headline": "&#39;Saudis explore Man Utd Takeover&#39; - The Telegraph",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T10:33:45.097688-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "What Is Going On With Meta Platforms Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T10:33:45.198609-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "What Is Going On With Meta Platforms Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T10:33:48.122561-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Wedbush Maintains Outperform on CrowdStrike Holdings, Raises Price Target to $300",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T10:33:48.222575-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Wedbush Reiterates Outperform on Palo Alto Networks, Raises Price Target to $525",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T10:33:48.785592-05:00",
+    "symbols": [
+      "CLSK"
+    ],
+    "headline": "Wall Street Zen Downgrades CleanSpark to 'Strong Sell'",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T10:33:49.058204-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Wedbush Maintains Neutral on Fortinet, Raises Price Target to $170",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T10:33:49.161690-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Wedbush Maintains Neutral on Zscaler, Raises Price Target to $285",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T10:33:49.714093-05:00",
+    "symbols": [
+      "BBAI"
+    ],
+    "headline": "NYSE Files to Delist BigBear.ai Redeemable Warrants",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T10:33:50.910339-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs CFO Denis Coleman Says We Are Vigilant To Risks; Says Outlook For 2027 Is Very Constructive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T10:33:51.470052-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "Washington Supreme Court Allows Lawsuit Against Optum Care to Proceed",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T10:33:51.561207-05:00",
+    "symbols": [
+      "ISRG"
+    ],
+    "headline": "First da Vinci Robotic General Surgery Performed in West Africa",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T10:33:52.009776-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "TD Cowen Maintains Hold Rating and $245 Price Target on Adobe",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-08T10:33:53.280864-05:00",
+    "symbols": [
+      "GT"
+    ],
+    "headline": "Tires Easy Expands Installation Network with Goodyear Auto Service and Just Tires",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T10:33:54.080040-05:00",
+    "symbols": [
+      "PACB"
+    ],
+    "headline": "Pacific Biosciences of California Names Brian Donnelly Chief Business Officer and Neil Ward Global Sales Chief",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T10:33:56.864642-05:00",
+    "symbols": [
+      "TOON"
+    ],
+    "headline": "Kartoon Studios shares are trading higher after the company announced a multi-year deal with Prime Video for children's and family entertainment.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

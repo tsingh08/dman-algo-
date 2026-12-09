@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-09T11:13:35.160537-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T11:13:35.429592-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T11:13:36.081919-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T11:13:36.302496-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T11:13:36.307960-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Future Rate Hike Risk Lower Than Markets Anticipate; Big Test For AI Trade; New Problem For Bitcoin",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-09T11:13:36.633456-05:00",
     "symbols": [
       "IWM"
@@ -4995,6 +4945,56 @@
       "PL"
     ],
     "headline": "Costco, Ciena On Deck Thursday As Membership, AI Demand Face Test",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T15:42:15.128573-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Shares of enterprise software companies are trading lower after the Federal Reserve raised interest rates at its final policy meeting of the year and signaled further monetary tightening in 2027. Sector weakness may be related to investor concerns about AI\u2019s impact on the industry ahead of Adobe\u2019s Q4 earnings, due after the market closes.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T15:42:21.074870-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Shares of enterprise software companies are trading lower after the Federal Reserve raised interest rates at its final policy meeting of the year and signaled further monetary tightening in 2027. Sector weakness may be related to investor concerns about AI\u2019s impact on the industry ahead of Adobe\u2019s Q4 earnings, due after the market closes.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T15:42:21.260781-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Major indices are trading lower after the Federal Reserve raised interest rates at its final policy meeting of the year and signaled further monetary tightening in 2027, fueling concerns over elevated borrowing costs and a prolonged restrictive monetary policy outlook.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T15:42:21.357752-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Major indices are trading lower after the Federal Reserve raised interest rates at its final policy meeting of the year and signaled further monetary tightening in 2027, fueling concerns over elevated borrowing costs and a prolonged restrictive monetary policy outlook.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T15:42:21.451876-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "Major indices are trading lower after the Federal Reserve raised interest rates at its final policy meeting of the year and signaled further monetary tightening in 2027, fueling concerns over elevated borrowing costs and a prolonged restrictive monetary policy outlook.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

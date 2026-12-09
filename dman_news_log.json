@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-09T11:13:43.907645-05:00",
-    "symbols": [
-      "SGML"
-    ],
-    "headline": "Sigma Lithium Concludes Arbitration with LG Energy Solution",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T11:13:46.231283-05:00",
-    "symbols": [
-      "MBX"
-    ],
-    "headline": "HC Wainwright &amp; Co. Maintains Buy on MBX Biosciences, Raises Price Target to $110",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T11:13:49.409425-05:00",
-    "symbols": [
-      "BNED"
-    ],
-    "headline": "Needham Maintains Buy on Barnes &amp; Noble Education, Raises Price Target to $19",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T11:13:52.133938-05:00",
-    "symbols": [
-      "CRCL"
-    ],
-    "headline": "Shares of crypto-linked companies are trading higher as Bitcoin prices climb above $50,000 ahead of today\u2019s Fed rate decision.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T11:13:52.568064-05:00",
-    "symbols": [
-      "KRMN"
-    ],
-    "headline": "Chewy, MBX Biosciences, Modexus Solutions And Other Big Stocks Moving Higher On Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-09T11:15:23.798015-05:00",
     "symbols": [
       "SPCX"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T16:05:15.038947-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Jefferies Maintains Buy on Oracle, Lowers Price Target to $225",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T16:05:17.961917-05:00",
+    "symbols": [
+      "NRGV"
+    ],
+    "headline": "Jefferies Initiates Coverage On Energy Vault Hldgs with Hold Rating, Announces Price Target of $3.33",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T16:05:20.197117-05:00",
+    "symbols": [
+      "AVAV"
+    ],
+    "headline": "Jefferies Maintains Buy on AeroVironment, Lowers Price Target to $175",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T16:05:20.461708-05:00",
+    "symbols": [
+      "DNTH"
+    ],
+    "headline": "Jefferies Maintains Buy on Dianthus Therapeutics, Raises Price Target to $146",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T16:05:20.655061-05:00",
+    "symbols": [
+      "BNED"
+    ],
+    "headline": "Needham Maintains Buy on Barnes &amp; Noble Education, Raises Price Target to $19",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-09T11:02:20.074003-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "Needham Analyst Adjusts Price Target for Applied Materials",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T11:02:20.080495-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Reduces Voting Interest in Irish Residential Properties REIT",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T11:03:20.059716-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Snowflake and MIT Technology Review Insights Release Report on Agentic Analytics",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T11:03:20.066906-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "3i Infotech Achieves Select Tier in Snowflake Partner Network",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T11:03:20.074409-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Adobe Reports AI-Referral Conversion Performance for Black Friday",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T11:03:20.085861-05:00",
-    "symbols": [
-      "CEG"
-    ],
-    "headline": "KeyBanc Lowers Price Target on Constellation Energy to $308",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T11:03:20.097999-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Simply Launches 'Simply Sing' App for Meta Ray-Ban Smart Glasses",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T11:03:20.103694-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "UK Competition Authority Investigates Meta Over WhatsApp AI Agent Access",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-09T11:03:20.398060-05:00",
     "symbols": [
       "LMT"
@@ -4996,6 +4916,86 @@
     ],
     "headline": "Why Is Nu Holdings Stock Surging Wednesday?",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T15:02:20.044914-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Collaborates with NATO DIANA on AI-Enabled Defense Innovation",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T15:02:20.056694-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Visa Partners with Karta to Launch Visa Infinite Card for Affluent Consumers",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T15:02:20.062508-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Salesforce Releases Seventh Edition of Small and Medium Business Trends Report",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T15:03:20.039720-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "SanDisk Shares Decline Following MiniMax's Open-Source Storage Launch",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-09T15:03:20.045615-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "German Transport Minister Signals Potential EU Approval for Tesla's Full Self-Driving System",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T15:04:20.037740-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "The Goldman Sachs Group, Inc. Files Voting Rights Notification for Adtran Holdings, Inc.",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T15:04:20.047047-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Asset Management Releases Market Commentary on Gold Trends",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T15:04:20.057272-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Adjusts Price Target on AutoZone",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
   }

@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-09T09:36:59.860155-05:00",
-    "symbols": [
-      "PLAB"
-    ],
-    "headline": "Photronics Sees Q1 Adj EPS $0.26-$0.39 vs $0.53 Est; Sees Sales $203.000M-$223.000M vs $228.645M Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:59.863067-05:00",
-    "symbols": [
-      "PLAB"
-    ],
-    "headline": "Photronics Q4 Adj. EPS $0.55 Beats $0.48 Estimate, Sales $220.330M Beat $216.940M Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-09T09:37:00.254465-05:00",
     "symbols": [
       "CASY"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T12:02:20.124193-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "Stellantis Implements Global HR Platform with Workday and Accenture",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T12:02:20.130985-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "Stellantis to Insource Suspension Manufacturing Activities",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

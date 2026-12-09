@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-09T10:59:45.582787-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Future Rate Hike Risk Lower Than Markets Anticipate; Big Test For AI Trade; New Problem For Bitcoin",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T10:59:56.361580-05:00",
-    "symbols": [
-      "MOD"
-    ],
-    "headline": "Keybanc Downgrades Modexus Solutions to Sector Weight",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T10:59:56.798006-05:00",
-    "symbols": [
-      "AVAV"
-    ],
-    "headline": "Piper Sandler Reiterates Overweight on AeroVironment, Lowers Price Target to $223",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T10:59:57.866631-05:00",
-    "symbols": [
-      "PDSB"
-    ],
-    "headline": "HC Wainwright &amp; Co. Reiterates Buy on PDS Biotechnology, Maintains $5 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T11:00:00.903531-05:00",
-    "symbols": [
-      "NU"
-    ],
-    "headline": "Why Is Nu Holdings Stock Surging Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T11:02:20.062715-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "IBM and Amazon Web Services Announce IBM AWS Transformation Group",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-09T11:02:20.074003-05:00",
     "symbols": [
       "AMAT"
@@ -4995,6 +4935,66 @@
       "NU"
     ],
     "headline": "Nu Holdings shares are trading higher after the company announced a share buyback program worth up to $2 billion.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T15:00:06.848642-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Microsoft Stock Falls Wednesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T15:00:19.479425-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Fed&#39;s Warsh Says Have a Good Relationship With Trump, Happy to Engage With Him; Says Geopolitics Have Been Quite Significant During Intermeeting Period",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T15:00:25.018352-05:00",
+    "symbols": [
+      "MOD"
+    ],
+    "headline": "Keybanc Downgrades Modexus Solutions to Sector Weight",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T15:00:25.236793-05:00",
+    "symbols": [
+      "AVAV"
+    ],
+    "headline": "Piper Sandler Reiterates Overweight on AeroVironment, Lowers Price Target to $223",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T15:00:25.957981-05:00",
+    "symbols": [
+      "PDSB"
+    ],
+    "headline": "HC Wainwright &amp; Co. Reiterates Buy on PDS Biotechnology, Maintains $5 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T15:00:27.948856-05:00",
+    "symbols": [
+      "NU"
+    ],
+    "headline": "Why Is Nu Holdings Stock Surging Wednesday?",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

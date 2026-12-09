@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-08T16:05:02.276632-05:00",
-    "symbols": [
-      "AUID"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Tuesday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T16:05:02.281342-05:00",
-    "symbols": [
-      "CRE"
-    ],
-    "headline": "12 Industrials Stocks Moving In Tuesday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T16:05:02.284256-05:00",
-    "symbols": [
-      "CRE"
-    ],
-    "headline": "Crude Oil Edges Lower; US Trade Deficit Widens In October",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T16:05:02.287842-05:00",
-    "symbols": [
-      "CRE"
-    ],
-    "headline": "Cre8 Enterprise shares are trading higher after the company reported a year-over-year increase in its H1 financial results.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T16:05:02.290762-05:00",
-    "symbols": [
-      "CRE"
-    ],
-    "headline": "12 Industrials Stocks Moving In Tuesday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-08T16:05:02.293644-05:00",
     "symbols": [
       "LGHL"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T09:52:32.484811-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Micron Technology shares are trading higher after reports suggesting that the company could announce a buyback this week of up to 15% of its market cap. The company's two-year ban on buybacks under the CHIPS Act expires today, which may allow for repurchases under an existing authorization of approximately $35.2 billion.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-09T09:52:42.351493-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Rep. Carol Miller Trims Chevron Holdings, Selling Up To $50,000 Of CVX",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T09:52:47.768432-05:00",
+    "symbols": [
+      "GTM"
+    ],
+    "headline": "ZoomInfo Launches Plugin For Google Cloud&#39;s Gemini Agent, Enabling Sellers To Build Target Lists And Enrich Contacts Within Gemini",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T09:52:52.489896-05:00",
+    "symbols": [
+      "MOBX"
+    ],
+    "headline": "Mobix Labs shares are trading higher after the company announced that it has won a new six-figure order for custom connectors from a customer in the commercial transportation sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T09:52:52.710600-05:00",
+    "symbols": [
+      "HUBC"
+    ],
+    "headline": "Hub Cyber Security shares are trading higher after the company announced that it has entered into a non-binding letter of intent with Brazilian Transition Metals  for a proposed business combination under which HUB would acquire 100% of BTM in exchange for newly issued HUB ordinary shares.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

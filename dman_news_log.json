@@ -1,445 +1,5 @@
 [
   {
-    "ts": "2026-12-09T09:34:20.434410-05:00",
-    "symbols": [
-      "OXY"
-    ],
-    "headline": "JPMorgan Adjusts Price Target on Occidental Petroleum to $64",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:34:20.440297-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Oppenheimer Adjusts Price Target on Oracle to $225",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:34:41.440586-05:00",
-    "symbols": [
-      "EXTR"
-    ],
-    "headline": "Extreme Networks Recognized in 16th Annual Best in Biz Awards",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:41.923319-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "How Microsoft Stacks Up Against Palo Alto Networks And Oracle, And The Rest Of The Software Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:36:42.094213-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Intel Warns PC Industry Faces Its Worst 2 Years Ever as AI Drives Up Memory Prices",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:36:42.124047-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "How NVIDIA Stacks Up Against Broadcom And Micron, And The Rest Of The Semiconductors &amp; Semiconductor Equipment Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:36:43.326256-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Argus Research Maintains Buy Rating on Snowflake",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:44.319501-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Intel Warns PC Industry Faces Its Worst 2 Years Ever as AI Drives Up Memory Prices",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-09T09:36:52.098468-05:00",
-    "symbols": [
-      "GDDY"
-    ],
-    "headline": "GoDaddy Prices Upsized $2.2 Billion Convertible Senior Notes Offering",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:52.101582-05:00",
-    "symbols": [
-      "GDDY"
-    ],
-    "headline": "GoDaddy Launches Verified Branded Email for Small Businesses",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:52.348887-05:00",
-    "symbols": [
-      "COGT"
-    ],
-    "headline": "Levi & Korsinsky, LLP Announces Securities Investigation into Cogent Biosciences",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-09T09:36:52.352118-05:00",
-    "symbols": [
-      "COGT"
-    ],
-    "headline": "Wedbush Cuts Price Target on Cogent Biosciences to $41 From $55",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-09T09:36:52.498093-05:00",
-    "symbols": [
-      "IVA"
-    ],
-    "headline": "Guggenheim Downgrades Inventiva to Neutral",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:52.654267-05:00",
-    "symbols": [
-      "LTH"
-    ],
-    "headline": "Jefferies Maintains Buy on Life Time Group Holdings, Raises Price Target to $75",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:53.206820-05:00",
-    "symbols": [
-      "OC"
-    ],
-    "headline": "Owens Corning shares are trading higher following reports suggesting that activist investor Ancora Holdings Group is pushing the building materials manufacturer to launch a strategic review to unlock the value of its roofing business, including a potential sale of the entire company.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:36:53.210081-05:00",
-    "symbols": [
-      "OC"
-    ],
-    "headline": "&#39;Ancora Pushes Owens Corning for Strategic Review, Potential Sale&#39;- Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:36:53.510701-05:00",
-    "symbols": [
-      "CYTK"
-    ],
-    "headline": "Cytokinetics shares are trading lower. The company announced a commercialization agreement with Medison for MYQORZO in new international markets, including parts of Europe, Latin America and Asia-Pacific.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:36:53.616258-05:00",
-    "symbols": [
-      "JKHY"
-    ],
-    "headline": "FraudNet Joins Jack Henry Fintech Integration Network",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:53.724462-05:00",
-    "symbols": [
-      "ARXS"
-    ],
-    "headline": "Arxis Prices Upsized Secondary Offering Of 17.1 Million Shares At $52/Share; Company To Repurchase 3.85 Million Shares For $193 Million",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:53.865746-05:00",
-    "symbols": [
-      "ASO"
-    ],
-    "headline": "Academy Sports Analysts Boost Their Forecasts Following Q3 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:36:53.869002-05:00",
-    "symbols": [
-      "ASO"
-    ],
-    "headline": "Morgan Stanley Maintains Equal-Weight on Academy Sports, Raises Price Target to $65",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:36:53.886203-05:00",
-    "symbols": [
-      "ASO"
-    ],
-    "headline": "Truist Securities Maintains Hold on Academy Sports, Raises Price Target to $60",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:36:54.050655-05:00",
-    "symbols": [
-      "LULU"
-    ],
-    "headline": "Evercore ISI Group Maintains In-Line on Lululemon Athletica, Lowers Price Target to $89",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-09T09:36:54.053799-05:00",
-    "symbols": [
-      "LULU"
-    ],
-    "headline": "PulteGroup To Rally More Than 30%? Here Are 10 Top Analyst Forecasts For Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-09T09:36:54.056737-05:00",
-    "symbols": [
-      "LULU"
-    ],
-    "headline": "These Analysts Slash Their Forecasts On Lululemon Following Q3 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-09T09:36:54.059634-05:00",
-    "symbols": [
-      "LULU"
-    ],
-    "headline": "Mama&#39;s Creations Posts Downbeat Q3 Results, Joins Lululemon, GameStop And Other Big Stocks Moving Lower In Wednesday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-09T09:36:54.062536-05:00",
-    "symbols": [
-      "LULU"
-    ],
-    "headline": "Stifel Maintains Hold on Lululemon Athletica, Lowers Price Target to $96",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-09T09:36:54.173205-05:00",
-    "symbols": [
-      "RPAY"
-    ],
-    "headline": "UBS Maintains Neutral on Repay Holdings, Lowers Price Target to $4.1",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:54.426180-05:00",
-    "symbols": [
-      "LYFT"
-    ],
-    "headline": "Arete Downgrades Lyft to Sell",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:54.675186-05:00",
-    "symbols": [
-      "EH"
-    ],
-    "headline": "EHang Completes Emergency Response Flight Validation in Spain",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:54.788581-05:00",
-    "symbols": [
-      "AVTR"
-    ],
-    "headline": "Wells Fargo Initiates Coverage On Avantor with Underweight Rating, Announces Price Target of $12",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:54.933773-05:00",
-    "symbols": [
-      "CRL"
-    ],
-    "headline": "Wells Fargo Initiates Coverage on Charles River Laboratories with Overweight Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:54.937006-05:00",
-    "symbols": [
-      "CRL"
-    ],
-    "headline": "Charles River Laboratories Prices $1 Billion Convertible Senior Notes Offering",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:55.046425-05:00",
-    "symbols": [
-      "W"
-    ],
-    "headline": "Synchrony Agrees to Acquire Wayfair's Credit Card Portfolio",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:55.453478-05:00",
-    "symbols": [
-      "TOL"
-    ],
-    "headline": "RBC Capital Maintains Outperform on Toll Brothers, Lowers Price Target to $141",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:36:55.456749-05:00",
-    "symbols": [
-      "TOL"
-    ],
-    "headline": "Evercore ISI Group Maintains Outperform on Toll Brothers, Lowers Price Target to $139",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:36:55.500539-05:00",
-    "symbols": [
-      "TOL"
-    ],
-    "headline": "Toll Brothers Says Spring 2027 Housing Recovery Remains Possible",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:36:55.609967-05:00",
-    "symbols": [
-      "C"
-    ],
-    "headline": "Citigroup Says Made Significant Progress In Strengthening Our Risk Management, Controls And Data Capabilities Across Firm",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:36:55.755361-05:00",
-    "symbols": [
-      "RRX"
-    ],
-    "headline": "&#39;Regal Rexnord\u2019s Plan for Unit Sales Endorsed by Activist Jana&#39;- Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:55.892456-05:00",
-    "symbols": [
-      "NDAQ"
-    ],
-    "headline": "Piper Sandler Maintains Overweight on Nasdaq, Raises Price Target to $130",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:36:56.015889-05:00",
-    "symbols": [
-      "PAX"
-    ],
-    "headline": "Patria Investments Announces 2030 Strategic Targets",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:56.159979-05:00",
-    "symbols": [
-      "DBVT"
-    ],
-    "headline": "DBV Technologies Reports Total Voting Rights and Shares as of November 30, 2026",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:56.310238-05:00",
-    "symbols": [
-      "WOOF"
-    ],
-    "headline": "RBC Capital Maintains Outperform on Petco Health and Wellness, Lowers Price Target to $3",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:36:56.313412-05:00",
-    "symbols": [
-      "WOOF"
-    ],
-    "headline": "Mama&#39;s Creations Posts Downbeat Q3 Results, Joins Lululemon, GameStop And Other Big Stocks Moving Lower In Wednesday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-09T09:36:56.316346-05:00",
     "symbols": [
       "WOOF"
@@ -4998,5 +4558,445 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T11:15:23.798015-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Why Is Bloom Energy Stock Surging on Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T11:15:24.270138-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Future Rate Hike Risk Lower Than Markets Anticipate; Big Test For AI Trade; New Problem For Bitcoin",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:24.538273-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Future Rate Hike Risk Lower Than Markets Anticipate; Big Test For AI Trade; New Problem For Bitcoin",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:24.803394-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:24.884754-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Future Rate Hike Risk Lower Than Markets Anticipate; Big Test For AI Trade; New Problem For Bitcoin",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:25.414769-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Future Rate Hike Risk Lower Than Markets Anticipate; Big Test For AI Trade; New Problem For Bitcoin",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:25.947865-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Future Rate Hike Risk Lower Than Markets Anticipate; Big Test For AI Trade; New Problem For Bitcoin",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:26.215309-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Future Rate Hike Risk Lower Than Markets Anticipate; Big Test For AI Trade; New Problem For Bitcoin",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:27.150495-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Palantir Secures $300 Million AI Software Contract with Poland",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:27.631118-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T11:15:29.427688-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Why Is Marvell Technology Stock Surging Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T11:15:30.285925-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "Rivian Stock Slips: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T11:15:31.153049-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T11:15:31.407561-05:00",
+    "symbols": [
+      "BIIB"
+    ],
+    "headline": "HC Wainwright &amp; Co. Maintains Buy on Biogen, Raises Price Target to $328",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T11:15:32.724314-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "ExxonMobil Holdings Short Interest Falls From October Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:33.201843-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "Global Compliance Applications Corp. Signs MOU to Explore Acquisition of Altavane Inc.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T11:15:34.979468-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Rivian Stock Slips: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T11:15:35.198209-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Fortinet to Host OT Security Deep Dive Webcast for Investors",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:37.129823-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "GE Vernova Inks Gas Turbine Deals in Japan and Canada, Expands Global Power Footprint",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T11:15:37.133635-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "Why Is Bloom Energy Stock Surging on Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T11:15:37.567398-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T11:15:37.786188-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T11:15:38.868934-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "ExxonMobil Holdings Short Interest Falls From October Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:39.973899-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T11:15:40.187625-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T11:15:40.458575-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T11:15:41.106063-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:41.326358-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:41.330097-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Future Rate Hike Risk Lower Than Markets Anticipate; Big Test For AI Trade; New Problem For Bitcoin",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:41.544315-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "Cyclicals Lead Sectors Wednesday As Defensives Trail",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T11:15:41.970504-05:00",
+    "symbols": [
+      "MBX"
+    ],
+    "headline": "HC Wainwright &amp; Co. Maintains Buy on MBX Biosciences, Raises Price Target to $110",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T11:15:42.218301-05:00",
+    "symbols": [
+      "MAMA"
+    ],
+    "headline": "Mama&#39;s Creations Posts Downbeat Q3 Results, Joins Lululemon, GameStop And Other Big Stocks Moving Lower In Wednesday\u2019s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T11:15:42.222099-05:00",
+    "symbols": [
+      "MAMA"
+    ],
+    "headline": "Stephens &amp; Co. Maintains Overweight on Mama&#39;s Creations, Lowers Price Target to $16",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T11:15:42.225517-05:00",
+    "symbols": [
+      "MAMA"
+    ],
+    "headline": "Why AeroVironment Shares Are Trading Higher By Over 15%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T11:15:42.229010-05:00",
+    "symbols": [
+      "MAMA"
+    ],
+    "headline": "Mama's Creations shares are trading lower after the company reported worse-than-expected Q3 financial results.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T11:15:42.441550-05:00",
+    "symbols": [
+      "ORA"
+    ],
+    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Decline Ahead of Fed Rate Decision \u2014 MOD, SNPS, CASY in Focus (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:42.446142-05:00",
+    "symbols": [
+      "ORA"
+    ],
+    "headline": "Mama&#39;s Creations Posts Downbeat Q3 Results, Joins Lululemon, GameStop And Other Big Stocks Moving Lower In Wednesday\u2019s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:42.451317-05:00",
+    "symbols": [
+      "ORA"
+    ],
+    "headline": "Ormat Technologies shares are trading lower after the company priced an upsized offering of roughly 7.12 million shares at $84.30 per share.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:42.455786-05:00",
+    "symbols": [
+      "ORA"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall Ahead of Fed Rate Decision \u2014 MOD, SNPS, CASY in Focus",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:42.460343-05:00",
+    "symbols": [
+      "ORA"
+    ],
+    "headline": "Reported Earlier, Ormat Upsizes Common Stock Offering To 7,117,438 Shares At $84.30 Per Share, With Underwriters Holding Option For 1,067,615 Additional Shares",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:15:42.746039-05:00",
+    "symbols": [
+      "ASPN"
+    ],
+    "headline": "Mama&#39;s Creations Posts Downbeat Q3 Results, Joins Lululemon, GameStop And Other Big Stocks Moving Lower In Wednesday\u2019s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T11:15:42.749677-05:00",
+    "symbols": [
+      "ASPN"
+    ],
+    "headline": "Aspen Aerogels Prices Underwritten Public Offering Of 11M Common Shares At $4.10 Per Share",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T11:15:42.753140-05:00",
+    "symbols": [
+      "ASPN"
+    ],
+    "headline": "Aspen Aerogels shares are trading lower after the company announced a public offering.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T11:15:44.068134-05:00",
+    "symbols": [
+      "MWH"
+    ],
+    "headline": "SOLV Energy Prices 10M-Share Public Offering At $27/Share; Selling Stockholders To Sell 5.24M Shares",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

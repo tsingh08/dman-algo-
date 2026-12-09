@@ -1,115 +1,5 @@
 [
   {
-    "ts": "2026-12-09T09:26:28.160555-05:00",
-    "symbols": [
-      "SAIL"
-    ],
-    "headline": "Morgan Stanley Maintains Overweight on SailPoint, Raises Price Target to $30",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:26:28.374681-05:00",
-    "symbols": [
-      "GSIT"
-    ],
-    "headline": "GSI Technology Announces Initial Release of GRINN Software Development Kit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:26:28.587749-05:00",
-    "symbols": [
-      "EXTR"
-    ],
-    "headline": "EMA Releases New Research on NetSecOps Collaboration",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:26:29.008916-05:00",
-    "symbols": [
-      "EPRX"
-    ],
-    "headline": "RBC Capital Maintains Buy Rating on Eupraxia Pharmaceuticals, Adjusts Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:26:29.013506-05:00",
-    "symbols": [
-      "EPRX"
-    ],
-    "headline": "Research Capital Analyst Adjusts Eupraxia Pharmaceuticals Price Target Following Phase 2b Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:26:29.224335-05:00",
-    "symbols": [
-      "OOMA"
-    ],
-    "headline": "Ooma Announces New Research Showing 74% of IT Leaders Say POTS Replacement Has Become a Higher Priority",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:26:29.443413-05:00",
-    "symbols": [
-      "UNFI"
-    ],
-    "headline": "Dow Ends Three-Session Slide Ahead Of Fed Decision: Greed Index Remains In \u2018Fear\u2019 Zone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:26:29.447936-05:00",
-    "symbols": [
-      "UNFI"
-    ],
-    "headline": "UNFI stock has given up its prior loss. United Natural Foods shares were trading lower after the company reported better-than-expected Q1 adjusted EPS results.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:26:29.660233-05:00",
-    "symbols": [
-      "LAZ"
-    ],
-    "headline": "Lazard Asset Management Appoints Budha Bhattacharya as Head of Quantitative Sustainable Investment Research",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:26:29.874033-05:00",
-    "symbols": [
-      "CMCSA"
-    ],
-    "headline": "Stock Market: Will S&amp;P 500 Open Up or Down Today?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:26:30.086254-05:00",
-    "symbols": [
-      "ATEN"
-    ],
-    "headline": "Top 3 Tech Stocks That May Implode This Quarter",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-09T09:26:30.090855-05:00",
     "symbols": [
       "ATEN"
@@ -4998,5 +4888,115 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T11:02:20.062715-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "IBM and Amazon Web Services Announce IBM AWS Transformation Group",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:02:20.074003-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "Needham Analyst Adjusts Price Target for Applied Materials",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:02:20.080495-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Reduces Voting Interest in Irish Residential Properties REIT",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:03:20.059716-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Snowflake and MIT Technology Review Insights Release Report on Agentic Analytics",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:03:20.066906-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "3i Infotech Achieves Select Tier in Snowflake Partner Network",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:03:20.074409-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Adobe Reports AI-Referral Conversion Performance for Black Friday",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:03:20.085861-05:00",
+    "symbols": [
+      "CEG"
+    ],
+    "headline": "KeyBanc Lowers Price Target on Constellation Energy to $308",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:03:20.097999-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Simply Launches 'Simply Sing' App for Meta Ray-Ban Smart Glasses",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:03:20.103694-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "UK Competition Authority Investigates Meta Over WhatsApp AI Agent Access",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:03:20.398060-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "UK Ministry of Defence Postpones Satellite Contract Decision",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T11:03:20.403276-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Piper Sandler Adjusts Robinhood Markets Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

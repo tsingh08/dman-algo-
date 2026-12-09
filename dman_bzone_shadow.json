@@ -3238,5 +3238,45 @@
 "extension_pct": 36.2,
 "fresh_base": false,
 "weak_band": true
+},
+{
+"ticker": "XHG",
+"date": "2026-12-09",
+"close": 7.92,
+"base_days": 81,
+"above_low_pct": 921.8,
+"extension_pct": 137.9,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "MBX",
+"date": "2026-12-09",
+"close": 80.38,
+"base_days": 88,
+"above_low_pct": 198.6,
+"extension_pct": 42.4,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "QNST",
+"date": "2026-12-09",
+"close": 22.45,
+"base_days": 84,
+"above_low_pct": 112.6,
+"extension_pct": 17.2,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "PRCH",
+"date": "2026-12-09",
+"close": 23.87,
+"base_days": 0,
+"above_low_pct": 273.0,
+"extension_pct": 11.2,
+"fresh_base": false,
+"weak_band": false
 }
 ]

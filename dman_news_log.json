@@ -1,425 +1,5 @@
 [
   {
-    "ts": "2026-12-09T09:25:57.379806-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "&#39;Elizabeth Warren&#39;s Next Target: AI Companies&#39; - WSJ",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:25:57.384553-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "&#39;Trump administration is recruiting AI engineers to defend federal systems&#39; - Axios Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:25:57.388939-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX CFO Accuses AT&amp;T, Verizon and T-Mobile of Forming \u2018Cartel\u2019 to Stop Elon Musk\u2019s Wireless Push With Starlink Mobile: \u2018Pretty Freaked Out\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:25:57.393233-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Elon Musk Praises Xi Jinping\u2019s \u2018Incredible\u2019 China, Warns US Risks Falling Behind as Tesla, SpaceX Target 100GW Per Year Capacity",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:25:57.630193-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Why Is Cloudflare Stock Falling Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:25:57.840466-05:00",
-    "symbols": [
-      "APLD"
-    ],
-    "headline": "Applied Digital Subsidiary Prices $1.49B Offering Of 8.5% Senior Secured Notes Due 2031 At 95.607% Of Face Value",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:25:58.104450-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Why Is Cloudflare Stock Falling Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.109247-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Jensen Huang Is Nvidia\u2019s Biggest Weakness and Greatest Strength, Deepwater Analysts Say",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.113643-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "\u2018Nobody Believes It\u2019: Micron&#39;s Potential $130 Billion &#39;Rarely Seen&#39; Buyback Could Drive 80% Stock Upside in 2 Years, Analyst Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.118001-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "\u2018The Risks Are Already Emerging\u2019: Bill Gates Says \u2018We Need to Act Now\u2019 as Microsoft Executive Sounds Alarm on the AI Race",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.122532-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Reported Earlier, &#39;Apple Pay launches in Pakistan as US tech giant expands reach&#39; - Nikkei Asia",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.417644-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "&#39;US Examining AWS, Microsoft Role in Enabling Chinese Access to Advanced AI Chips and Models&#39; - Culpium Substack",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.422980-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Meta Joins Amazon, Microsoft in Scrapping NDAs With Local Officials Amid Data Center Transparency Push (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.427794-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft Lifts Stocks, Urges Congress To Pass Sweeping AI Safety Laws; Fed Expected To Raise Interest Rates",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.432168-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "&#39;Elizabeth Warren&#39;s Next Target: AI Companies&#39; - WSJ",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.436547-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "&#39;Trump administration is recruiting AI engineers to defend federal systems&#39; - Axios Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.707534-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Apollo CEO Says Whole AI Ecosystem Is Somewhat At Risk As We Have One Company Which Is Incredibly Dominant",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.712280-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Megaspeed Says Shuwei &#39;Sam&#39; Shao Is Not, And Has Never Been, An Employee Of The Company; Company Has Never Authorized Shao To Act On Its Behalf In Any Capacity; Any Activities Conducted By Shao Under The Name Of The Company Are Entirely Unrelated",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.717432-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Jensen Huang Is Nvidia\u2019s Biggest Weakness and Greatest Strength, Deepwater Analysts Say",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.722025-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Why Is AMD Stock Falling Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.726495-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "What&#39;s Going On With Nokia Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.991728-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Why Is AMD Stock Falling Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:58.996282-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "What&#39;s Going On With Nokia Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.001435-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "&#39;US Examining AWS, Microsoft Role in Enabling Chinese Access to Advanced AI Chips and Models&#39; - Culpium Substack",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.010520-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Reported Earlier, &#39;US House set to consider defense bill with new China chip restrictions; would tighten China&#39;s access to AI chips and \u200bwrite into law a ban on Chinese vehicles in the US&#39; - Reuters",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.275037-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Joins Amazon, Microsoft in Scrapping NDAs With Local Officials Amid Data Center Transparency Push (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.279844-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta And The American Society On Aging Launch Guides For Older Adults And Their Loved Ones To Stay Safe From Scams",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.284221-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "&#39;Elizabeth Warren&#39;s Next Target: AI Companies&#39; - WSJ",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.288657-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "&#39;Trump administration is recruiting AI engineers to defend federal systems&#39; - Axios Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.292990-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "&#39;Meta Platforms Loses Court Fight Against EU Ban On Harvesting Users&#39; Data For Targeted Advertising Based On Contract Necessity Or Legitimate Interest&#39; - Reuters",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.556703-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Meta Joins Amazon, Microsoft in Scrapping NDAs With Local Officials Amid Data Center Transparency Push (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.562110-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Why Is Broadcom Stock Falling Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.566976-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "MIT To Place Google Quantum Computer At Its New Quantum Systems Laboratory",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.571364-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Google Strikes Hydro Deal With TEPCO, Sumitomo For Japan Data Centers - Nikkei Asia",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.576083-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "CIA Creates Secretive Unit to Brief OpenAI, Anthropic, Google, Meta and Elon Musk\u2019s SpaceXSI on China\u2019s AI Advances and Espionage Threats: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.903345-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "IBM And Amazon Web Services Launch Transformation Group To Help Enterprises Redesign Core Business Processes With Agentic AI",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.908251-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "&#39;US Examining AWS, Microsoft Role in Enabling Chinese Access to Advanced AI Chips and Models&#39; - Culpium Substack",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.913066-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Meta Joins Amazon, Microsoft in Scrapping NDAs With Local Officials Amid Data Center Transparency Push (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.917544-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "&#39;Elizabeth Warren&#39;s Next Target: AI Companies&#39; - WSJ",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:25:59.921961-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "&#39;Trump administration is recruiting AI engineers to defend federal systems&#39; - Axios Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:26:00.234945-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Zohran Mamdani Fires Back at Elon Musk\u2019s Tesla Over $48 Million Federal Tax Bill on $12.5 Billion Income: \u2018If Elon Is Worried About\u2026\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T09:26:00.239473-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Elon Musk Praises Xi Jinping\u2019s \u2018Incredible\u2019 China, Warns US Risks Falling Behind as Tesla, SpaceX Target 100GW Per Year Capacity",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-09T09:26:00.244390-05:00",
     "symbols": [
       "TSLA"
@@ -4995,6 +4575,426 @@
       "LICN"
     ],
     "headline": "Lichen International Files Form 6-K with the SEC",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:12.035315-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Elon Musk&#39;s Starlink Is Already Hurting Telecom Valuations \u2014 But T-Mobile Says Customers Barely Use It",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T10:26:12.041113-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "&#39;Elizabeth Warren&#39;s Next Target: AI Companies&#39; - WSJ",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T10:26:12.046069-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "&#39;Trump administration is recruiting AI engineers to defend federal systems&#39; - Axios Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T10:26:12.051039-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX CFO Accuses AT&amp;T, Verizon and T-Mobile of Forming \u2018Cartel\u2019 to Stop Elon Musk\u2019s Wireless Push With Starlink Mobile: \u2018Pretty Freaked Out\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T10:26:12.055438-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Elon Musk Praises Xi Jinping\u2019s \u2018Incredible\u2019 China, Warns US Risks Falling Behind as Tesla, SpaceX Target 100GW Per Year Capacity",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T10:26:12.342666-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Why Is Cloudflare Stock Falling Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T10:26:12.612706-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Applied Digital Subsidiary Prices $1.49B Offering Of 8.5% Senior Secured Notes Due 2031 At 95.607% Of Face Value",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:26:12.880010-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Why Is Cloudflare Stock Falling Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:26:12.886596-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Jensen Huang Is Nvidia\u2019s Biggest Weakness and Greatest Strength, Deepwater Analysts Say",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:26:12.892062-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "\u2018Nobody Believes It\u2019: Micron&#39;s Potential $130 Billion &#39;Rarely Seen&#39; Buyback Could Drive 80% Stock Upside in 2 Years, Analyst Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:26:12.897182-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "\u2018The Risks Are Already Emerging\u2019: Bill Gates Says \u2018We Need to Act Now\u2019 as Microsoft Executive Sounds Alarm on the AI Race",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:26:12.904495-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Reported Earlier, &#39;Apple Pay launches in Pakistan as US tech giant expands reach&#39; - Nikkei Asia",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:26:13.219732-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "&#39;US Examining AWS, Microsoft Role in Enabling Chinese Access to Advanced AI Chips and Models&#39; - Culpium Substack",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:26:13.224658-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Meta Joins Amazon, Microsoft in Scrapping NDAs With Local Officials Amid Data Center Transparency Push (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:26:13.229627-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Microsoft Lifts Stocks, Urges Congress To Pass Sweeping AI Safety Laws; Fed Expected To Raise Interest Rates",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:26:13.239485-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "&#39;Elizabeth Warren&#39;s Next Target: AI Companies&#39; - WSJ",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:26:15.556257-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Salesforce Reports Third-Quarter Fiscal 2027 Financial Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:26:17.077681-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Chewy, MBX Biosciences, Modexus Solutions And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-09T10:26:21.053579-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "ExxonMobil Assumes Control of Roraima Block Offshore Guyana",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:26:22.451974-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Chewy, MBX Biosciences, Modexus Solutions And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T10:26:25.470522-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan CFO On AI Financing Says Are Very Much In The Game And For The Right Clients And In The Right Circumstances, But Not Committed To Chasing Market Share; Says Expecting Fourth Quarter IB Fees To Be Up Low Teens Year On Year",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:26:37.189435-05:00",
+    "symbols": [
+      "MBX"
+    ],
+    "headline": "Chewy, MBX Biosciences, Modexus Solutions And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T10:26:38.051068-05:00",
+    "symbols": [
+      "MOD"
+    ],
+    "headline": "Chewy, MBX Biosciences, Modexus Solutions And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T10:26:38.274782-05:00",
+    "symbols": [
+      "CHWY"
+    ],
+    "headline": "Chewy, MBX Biosciences, Modexus Solutions And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T10:26:38.499438-05:00",
+    "symbols": [
+      "AVAV"
+    ],
+    "headline": "Chewy, MBX Biosciences, Modexus Solutions And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T10:26:38.718465-05:00",
+    "symbols": [
+      "PPIH"
+    ],
+    "headline": "Perma-Pipe International shares are trading higher after the company reported better-than-expected Q3 financial results.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:38.953087-05:00",
+    "symbols": [
+      "DNTH"
+    ],
+    "headline": "Chewy, MBX Biosciences, Modexus Solutions And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:39.175008-05:00",
+    "symbols": [
+      "NAVN"
+    ],
+    "headline": "Chewy, MBX Biosciences, Modexus Solutions And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:39.393824-05:00",
+    "symbols": [
+      "BNED"
+    ],
+    "headline": "Chewy, MBX Biosciences, Modexus Solutions And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T10:26:39.613879-05:00",
+    "symbols": [
+      "PDSB"
+    ],
+    "headline": "PDS Biotechnology shares are trading higher after the company announced that it has submitted to the FDA a registrational Phase 3 clinical trial protocol, for PDS0301.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:39.835526-05:00",
+    "symbols": [
+      "ACTG"
+    ],
+    "headline": "Acacia Research shares are trading higher after the company announced a $10 million stock repurchase program.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:39.841471-05:00",
+    "symbols": [
+      "ACTG"
+    ],
+    "headline": "Acacia Research Authorizes $10M Stock Repurchase Program",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:39.846822-05:00",
+    "symbols": [
+      "ACTG"
+    ],
+    "headline": "Acacia Research Announces $10M Stock Repurchase Program",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:40.060405-05:00",
+    "symbols": [
+      "FFAI"
+    ],
+    "headline": "Faraday Future Intelligent Electric shares are trading higher after the company announced that it has requested a Nasdaq hearing and is executing a plan to regain compliance with Nasdaq\u2019s continued listing standards.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:40.276777-05:00",
+    "symbols": [
+      "BKKT"
+    ],
+    "headline": "Bakkt Reports November Transaction Volume Of $331.1 Million, Up 381% From October; YTD Volume Reaches $957.9 Million",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:40.699964-05:00",
+    "symbols": [
+      "VAC"
+    ],
+    "headline": "Chewy, MBX Biosciences, Modexus Solutions And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:41.128177-05:00",
+    "symbols": [
+      "CRCL"
+    ],
+    "headline": "Chewy, MBX Biosciences, Modexus Solutions And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:41.783018-05:00",
+    "symbols": [
+      "GLOO"
+    ],
+    "headline": "Citizens Maintains Market Outperform on Gloo Holdings, Lowers Price Target to $7",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:41.788001-05:00",
+    "symbols": [
+      "GLOO"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Wednesday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:41.793479-05:00",
+    "symbols": [
+      "GLOO"
+    ],
+    "headline": "Gloo Holdings shares are trading higher after the company reported better-than-expected Q3 sales results and raised its FY26 sales guidance above estimates.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:41.799504-05:00",
+    "symbols": [
+      "GLOO"
+    ],
+    "headline": "Gloo Holdings Raises FY2026 Sales Guidance from $200.000M to $206.000M vs $188.718M Est",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:26:42.437747-05:00",
+    "symbols": [
+      "EPM"
+    ],
+    "headline": "Evolution Petroleum Authorizes $10 Million Share Repurchase Program Through 2028, Completes $2.1 Million New Mexico Farmout",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

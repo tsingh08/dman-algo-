@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-09T11:03:20.398060-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "UK Ministry of Defence Postpones Satellite Contract Decision",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T11:03:20.403276-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Piper Sandler Adjusts Robinhood Markets Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T11:13:19.002181-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Why Is Bloom Energy Stock Surging on Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T11:13:19.505859-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Future Rate Hike Risk Lower Than Markets Anticipate; Big Test For AI Trade; New Problem For Bitcoin",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-09T11:13:19.776610-05:00",
     "symbols": [
       "MSFT"
@@ -4998,5 +4958,45 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T15:14:54.504464-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Fed&#39;s Warsh Asked If He Will Have News Conferences Next Year, Said He Expects Changes In Communications In 2027; Says Changes Won&#39;t Be Done Without Advance Notice; Says At January FOMC One Of Task Forces Will Report Their Findings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T15:14:54.509747-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Fed&#39;s Warsh Says We Understand Housing Market Is Suffering More Than These Other Asset Markets",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T15:14:57.672168-05:00",
+    "symbols": [
+      "TWG"
+    ],
+    "headline": "Food product companies are trading lower, possibly alongside peer Campbell\u2019s, which cited challenges in the U.S. retail business that weighed on its Q1 snacks net sales results. The industry may also be falling after the Federal Reserve raised interest rates at its final policy meeting of the year and signaled further monetary tightening in 2027.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T15:14:59.556665-05:00",
+    "symbols": [
+      "GNLX"
+    ],
+    "headline": "12 Health Care Stocks Moving In Wednesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

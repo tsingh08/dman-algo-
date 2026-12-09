@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-09-30T15:55:11.659443-04:00",
-  "ticker": "MEAR",
-  "price": 49.63,
-  "rvol": 1.67,
-  "drift_pct": 0.22,
-  "range_ratio": 0.7,
-  "near_high": 0.987
- },
- {
   "ts": "2026-09-30T15:55:11.659447-04:00",
   "ticker": "VCSH",
   "price": 77.235,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.84,
   "range_ratio": 0.36,
   "near_high": 0.977
+ },
+ {
+  "ts": "2026-12-09T09:39:06.504292-05:00",
+  "ticker": "ALH",
+  "price": 26.075,
+  "rvol": 1.77,
+  "drift_pct": 1.04,
+  "range_ratio": 0.25,
+  "near_high": 0.99
  }
 ]

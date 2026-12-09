@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-08T12:33:57.182619-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Stifel Maintains Buy on Micron Technology, Lowers Price Target to $1000",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T12:33:59.367481-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Bitcoin to Crash to $10,000? Coinbase Executive Warns of &#39;No Bottom&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-08T12:34:00.435418-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "IonQ Secures Strategic Partnership with Notch Compute for Utah Quantum Hub",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T12:34:01.909708-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Visa Reports Surge in Late-Night Visitor Spending During Singapore Grand Prix",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T12:34:02.002762-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Mastercard Executive Discusses Growing Interest in Stablecoin-Powered Commercial Payments",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T12:34:10.222415-05:00",
-    "symbols": [
-      "LSTR"
-    ],
-    "headline": "Stifel Maintains Hold on Landstar System, Lowers Price Target to $174",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T12:44:32.572667-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Why Is BitMine Immersion Stock Falling Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-08T12:44:32.577602-05:00",
     "symbols": [
       "AAPL"
@@ -4998,5 +4928,75 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T20:02:20.149357-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Developing Robotic Smart Display Device",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T20:02:20.198546-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Serves as Exclusive Financial Partner for Esquire's Best New Restaurants Event",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T20:02:20.332240-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Analysts Adjust Price Targets for Eli Lilly and Company",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-08T20:02:20.452244-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "ExxonMobil Assumes Control of Roraima Block Offshore Guyana",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T20:03:20.116052-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Salesforce Reports Third-Quarter Fiscal 2027 Financial Results",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-08T20:03:20.236369-05:00",
+    "symbols": [
+      "POAS"
+    ],
+    "headline": "Phaos Technology Holdings (Cayman) Limited Signs Memorandum of Understanding to Acquire 20% Interest in Unicons",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-08T20:03:20.308475-05:00",
+    "symbols": [
+      "LICN"
+    ],
+    "headline": "Lichen International Files Form 6-K with the SEC",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

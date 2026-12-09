@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-08T16:34:20.259651-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Rothschild & Co Redburn Adjusts Price Target on Marvell Technology",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T20:02:20.149357-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple Developing Robotic Smart Display Device",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T20:02:20.198546-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Mastercard Serves as Exclusive Financial Partner for Esquire's Best New Restaurants Event",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T20:02:20.332240-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Analysts Adjust Price Targets for Eli Lilly and Company",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-08T20:02:20.452244-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "ExxonMobil Assumes Control of Roraima Block Offshore Guyana",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T20:03:20.116052-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Salesforce Reports Third-Quarter Fiscal 2027 Financial Results",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-08T20:03:20.236369-05:00",
-    "symbols": [
-      "POAS"
-    ],
-    "headline": "Phaos Technology Holdings (Cayman) Limited Signs Memorandum of Understanding to Acquire 20% Interest in Unicons",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-08T20:03:20.308475-05:00",
-    "symbols": [
-      "LICN"
-    ],
-    "headline": "Lichen International Files Form 6-K with the SEC",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T09:25:57.375347-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Elon Musk&#39;s Starlink Is Already Hurting Telecom Valuations \u2014 But T-Mobile Says Customers Barely Use It",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-09T09:25:57.379806-05:00",
     "symbols": [
       "SPCX"
@@ -4995,6 +4905,96 @@
       "ABNB"
     ],
     "headline": "Airbnb Releases Seasonal Roundup of Most Wishlisted Winter Stays",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:15:03.735901-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Amazon Could Burn Through $152B in Cash Over 2 Years. It&#39;s Still TD Cowen&#39;s Top Pick",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:15:04.899000-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "TD Cowen Reiterates Buy on Snowflake, Maintains $450 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:15:07.058561-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Rothschild & Co Redburn Adjusts Price Target on Marvell Technology",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:15:13.126758-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "&#39;OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models&#39; - WSJ",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-09T10:15:13.344014-05:00",
+    "symbols": [
+      "BIDU"
+    ],
+    "headline": "&#39;OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models&#39; - WSJ",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-09T10:15:15.307798-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Serves as Exclusive Financial Partner for Esquire's Best New Restaurants Event",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:15:17.150296-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Amazon Could Burn Through $152B in Cash Over 2 Years. It&#39;s Still TD Cowen&#39;s Top Pick",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-09T10:15:17.811579-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Wholesale Inventories (MoM) October 1.0% Vs 0.9% Est.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-09T10:15:22.771972-05:00",
+    "symbols": [
+      "LICN"
+    ],
+    "headline": "Lichen International Files Form 6-K with the SEC",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

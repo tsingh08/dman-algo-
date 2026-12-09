@@ -31678,6 +31678,33 @@ class TestDaemonStateSync(unittest.TestCase):
         self.assertEqual(drift, ["dman_dip_shadow.json"])   # positions is a state file
         self.assertIn(("checkout", "--", "dman_dip_shadow.json"), calls)
 
+    def test_upstream_updates_are_restored_but_not_warned_as_drift(self):
+        """2026-12-08: the scanner's shadow files and a merged code fix read as
+        'drift' after reset --mixed; only a file that also differs from the
+        pre-reset HEAD was written by this daemon."""
+        calls = []
+
+        def fake_git(*args):
+            calls.append(args)
+            if args[:2] == ("diff", "--name-only"):
+                if len(args) > 2:              # vs prev_head: only this one was written here
+                    return SimpleNamespace(returncode=0, stdout="dman_stray.json\n", stderr="")
+                return SimpleNamespace(returncode=0, stdout="dman_algo.py\ndman_stray.json\n",
+                                       stderr="")
+            return SimpleNamespace(returncode=0, stdout="", stderr="")
+        with patch.dict(os.environ, {"GITHUB_ACTIONS": "true"}), \
+             patch.object(self.d, "_git", side_effect=fake_git), \
+             patch.object(self.d, "log") as lg:
+            drift = self.d._discard_non_state_drift("abc123")
+        self.assertEqual(drift, ["dman_algo.py", "dman_stray.json"])
+        self.assertIn(("checkout", "--", "dman_algo.py", "dman_stray.json"), calls)
+        lines = [c.args[0] for c in lg.call_args_list]
+        warn = [l for l in lines if "⚠️" in l]
+        self.assertEqual(len(warn), 1, lines)
+        self.assertIn("dman_stray.json", warn[0])
+        self.assertNotIn("dman_algo.py", warn[0])
+        self.assertTrue(any("from origin" in l and "dman_algo.py" in l for l in lines), lines)
+
     def test_drift_is_never_touched_off_a_runner(self):
         with patch.dict(os.environ, {"GITHUB_ACTIONS": ""}), \
              patch.object(self.d, "_git") as g:
@@ -31960,6 +31987,24 @@ class TestPullStateAgainstRealGit(unittest.TestCase):
         self._upstream_commit(**{"dman_flags.json": '{"a": 9}\n'})
         self.assertTrue(self.d._pull_state())
         self.assertEqual(self._get("dman_flags.json"), '{"a": 9}\n')
+
+    def test_an_upstream_code_change_is_brought_in_without_a_drift_warning(self):
+        self._upstream_commit(**{"code.py": "v2\n"})
+        with patch.dict(os.environ, {"GITHUB_ACTIONS": "true"}):
+            self.assertTrue(self.d._pull_state())
+        self.assertEqual(self._get("code.py"), "v2\n")
+        lines = [str(c.args[0]) for c in self.d.log.call_args_list]
+        self.assertFalse([l for l in lines if "⚠️" in l], lines)
+        self.assertTrue(any("from origin" in l and "code.py" in l for l in lines), lines)
+
+    def test_a_local_edit_to_a_non_state_file_still_warns(self):
+        self._upstream_commit(**{"dman_flags.json": '{"a": 3}\n'})
+        self._put(self.me, "code.py", "edited here\n")
+        with patch.dict(os.environ, {"GITHUB_ACTIONS": "true"}):
+            self.assertTrue(self.d._pull_state())
+        self.assertEqual(self._get("code.py"), "v1\n")
+        lines = [str(c.args[0]) for c in self.d.log.call_args_list]
+        self.assertTrue(any("⚠️" in l and "code.py" in l for l in lines), lines)
 
     def test_the_workflow_rebase_keeps_both_writers_dedup_keys(self):
         """The persist-state action's path: a real conflicted rebase, resolved

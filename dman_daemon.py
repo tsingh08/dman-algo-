@@ -614,8 +614,10 @@ def _pull_state() -> bool:
     base_rev = mb.stdout.strip() if mb.returncode == 0 and mb.stdout.strip() else "HEAD"
     local = {p: _read_text(p) for p in STATE_FILES}
     base = {p: _show(base_rev, p) for p in STATE_FILES}
+    head = _git("rev-parse", "HEAD")
+    prev_head = head.stdout.strip() if head.returncode == 0 and head.stdout.strip() else None
     _git("reset", "--mixed", "-q", "origin/main")
-    _discard_non_state_drift()
+    _discard_non_state_drift(prev_head)
     merged = []
     for p in STATE_FILES:
         try:
@@ -639,7 +641,7 @@ def _pull_state() -> bool:
     return True
 
 
-def _discard_non_state_drift() -> list[str]:
+def _discard_non_state_drift(prev_head: Optional[str] = None) -> list[str]:
     """Restore any tracked file outside STATE_FILES that this checkout modified.
 
     Nothing outside STATE_FILES can be published from here, but one modified
@@ -647,6 +649,16 @@ def _discard_non_state_drift() -> list[str]:
     the session (see the 2026-10-22 note at the end of STATE_FILES). Restoring
     it keeps the pull working, and the log line names the file, so a future
     missing STATE_FILES entry shows up as a name instead of a silent wedge.
+
+    `prev_head` is HEAD before _pull_state()'s `reset --mixed`. After that
+    reset a file ANOTHER writer changed on origin (the scanner's shadow files,
+    a merged code fix) also differs from the index, because the working tree
+    still holds the old commit's copy. Checking it out is right -- it brings
+    the new copy in -- but it is not drift, and warning about it buried the
+    one name the warning exists to surface (2026-12-08: shadow files at
+    09:40/15:57 ET, dman_algo.py + test_dman_algo.py at 17:00 after the review
+    bot's merge). Only a file that also differs from `prev_head` was written
+    here; the rest are logged as a plain upstream update.
 
     Runner-only: a local run must never throw away someone's working edits.
     """
@@ -659,8 +671,19 @@ def _discard_non_state_drift() -> list[str]:
         _state = set(STATE_FILES)
         drift = [p for p in result.stdout.splitlines() if p and p not in _state]
         if drift:
-            log(f"  ⚠️  restoring {len(drift)} tracked file(s) this daemon cannot "
-                f"publish, so the pull is not blocked: {', '.join(drift)}")
+            written_here = list(drift)
+            if prev_head:
+                mine = _git("diff", "--name-only", prev_head, "--", *drift)
+                if mine.returncode == 0:
+                    _mine = set(mine.stdout.splitlines())
+                    written_here = [p for p in drift if p in _mine]
+            upstream = [p for p in drift if p not in written_here]
+            if written_here:
+                log(f"  ⚠️  restoring {len(written_here)} tracked file(s) this daemon cannot "
+                    f"publish, so the pull is not blocked: {', '.join(written_here)}")
+            if upstream:
+                log(f"  updated {len(upstream)} non-state file(s) from origin: "
+                    f"{', '.join(upstream)}")
             _git("checkout", "--", *drift)
         return drift
     except Exception as exc:

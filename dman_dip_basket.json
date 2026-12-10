@@ -28,5 +28,25 @@
   "fill_px": 215.2,
   "trail_stop": 208.64,
   "exit_reason": "stopped out in session 4"
+ },
+ {
+  "ticker": "ABTS",
+  "order_id": "154eb503-3060-45a0-a709-6b9bb00d66fb",
+  "submitted": "2026-12-10",
+  "entry_date": "2026-12-10",
+  "status": "open",
+  "limit": "1.1",
+  "note": "DMan auto 20% stop",
+  "setup": "DMan Call",
+  "hold_sessions": 1,
+  "exit_hhmm": 1550,
+  "expire_hhmm": 1550,
+  "stop_pct": 0.2,
+  "trail_pct": 5.0,
+  "trail_arm_pct": 5.0,
+  "tight_at_pct": 15.0,
+  "tight_trail_pct": 3.0,
+  "post": "Watching $ABTS here $1 \ud83e\udee3\u2705",
+  "fill_px": 1.0898
  }
 ]

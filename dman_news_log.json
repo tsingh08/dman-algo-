@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-10T09:37:39.270102-05:00",
-    "symbols": [
-      "COF"
-    ],
-    "headline": "Capital One Awards Grant to Stable Home Fund for Rent Relief Expansion",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-10T09:37:39.488254-05:00",
-    "symbols": [
-      "FANG"
-    ],
-    "headline": "Capital One Securities Adjusts Diamondback Energy Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:37:39.705434-05:00",
-    "symbols": [
-      "ANDG"
-    ],
-    "headline": "Andersen Group shares are trading lower after BMO Capital lowered its price target on the stock from $69 to $61.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:37:39.950067-05:00",
-    "symbols": [
-      "LTM"
-    ],
-    "headline": "LATAM Airlines Group Reports November 2026 Operating Statistics",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:37:40.169942-05:00",
-    "symbols": [
-      "AXGN"
-    ],
-    "headline": "Canaccord Genuity Maintains Buy on Axogen, Raises Price Target to $75",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:40.387096-05:00",
-    "symbols": [
-      "KTOS"
-    ],
-    "headline": "Kratos Receives Approximately $70 Million Contract for Military-Grade Air Defense Hardware Production",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:40.604159-05:00",
-    "symbols": [
-      "PNC"
-    ],
-    "headline": "PNC Bank Increases Prime Lending Rate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-10T09:37:40.608709-05:00",
     "symbols": [
       "PNC"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T12:48:54.063633-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Jensen Huang Salary Drops to $1, But He\u2019ll Make $811 Million in Dividends From Nvidia Stock Annually",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T12:48:55.918214-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Raymond James Maintains Outperform on Broadcom, Lowers Price Target to $453",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T12:49:03.996204-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Stock of the Day: Where is the Bottom for Adobe?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T12:49:03.999421-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Mizuho Maintains Neutral on Adobe, Lowers Price Target to $220",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T12:49:11.682426-05:00",
+    "symbols": [
+      "RENT"
+    ],
+    "headline": "Why Is Rent the Runway Stock Soaring Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:49:12.275225-05:00",
+    "symbols": [
+      "ENRD"
+    ],
+    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:49:12.278277-05:00",
+    "symbols": [
+      "ENRD"
+    ],
+    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

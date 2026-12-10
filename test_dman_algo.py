@@ -33975,7 +33975,8 @@ class TestDmanAutoExec(unittest.TestCase):
         r.update(kw)
         return r
 
-    def _run(self, rows, live=4.05, pdt=3, enter="submitted", basket=None, now=None):
+    def _run(self, rows, live=4.05, pdt=3, enter="submitted", basket=None, now=None,
+             macro=(True, 5)):
         io.open(self.log, "w", encoding="utf-8").write(json.dumps(rows))
         if basket is not None:
             io.open(self.basket, "w", encoding="utf-8").write(json.dumps(basket))
@@ -33987,10 +33988,20 @@ class TestDmanAutoExec(unittest.TestCase):
              patch.object(a, "_alpaca_client_or_raise", return_value=self.client), \
              patch.object(a, "get_live_price", return_value=live), \
              patch.object(a, "_tg_cmd_enter", return_value=enter) as ent, \
+             patch.object(a, "check_macro_safe", return_value=macro), \
              patch.object(a, "send_telegram") as tg, \
              contextlib.redirect_stdout(io.StringIO()):
             done = a._dman_auto_enter(now=now or self.NOW)
         return done, json.load(io.open(self.log, encoding="utf-8")), ent, tg
+
+    def test_a_blackout_leaves_the_call_for_later_not_refused(self):
+        # CPI blocks until 10:00; a 09:40 call must still be judged after it.
+        done, log, ent, tg = self._run([self._row()], macro=(False, 0))
+        ent.assert_not_called()
+        tg.assert_not_called()
+        self.assertNotIn("auto", log[0])
+        done, log, ent, _tg = self._run(log)
+        self.assertEqual(done, ["GOVX"])
 
     def test_a_fresh_call_is_bought_with_the_overnight_exit_plan(self):
         done, log, ent, _tg = self._run([self._row()])

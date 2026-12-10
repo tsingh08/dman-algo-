@@ -7794,6 +7794,12 @@ def _dman_auto_enter(now: Optional[datetime] = None) -> list[str]:
     if not (DMAN_AUTO_START_HHMM <= _hm
             < _session_shift_hhmm(DMAN_AUTO_CUTOFF_HHMM, _now.date())):
         return []
+    # A blackout is temporary (CPI blocks only until 10:00). Leave today's
+    # calls UNSTAMPED so they are judged when it lifts -- /enter would refuse
+    # each one and the "refused" stamp is final, so a 09:40 call on a CPI day
+    # was lost for good, and every call cost one refusal Telegram.
+    if not check_macro_safe()[0]:
+        return []
     try:
         with open(DMAN_PLAY_LOG_FILE) as _f:
             _log = json.load(_f)

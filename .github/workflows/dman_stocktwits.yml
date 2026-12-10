@@ -20,13 +20,16 @@ on:
     # right; the extra EDT run lands after the close, where the job's own ET
     # gate no-ops it. Audited 2026-09-29.
     #
-    # 2026-12-09: narrowed to the pre-daemon hours (06:00-07:59 ET in EST).
-    # GitHub delivered this */10 cron 1-2 times a DAY, so in-session calls
-    # were seen hours late or never; dman_daemon.dman_call_loop() now polls
-    # every 2 minutes from 07:00 ET and is the in-session writer of
-    # dman_stocktwits_seen.json / dman_play_log.json. Two writers to those
-    # files would race the daemon's state sync.
-    - cron: '*/10 11-12 * * 1-5'
+    # 2026-12-09: narrowed to the pre-daemon hours. GitHub delivered this
+    # */10 cron 1-2 times a DAY, so in-session calls were seen hours late or
+    # never; dman_daemon.dman_call_loop() now polls every 2 minutes and is
+    # the in-session writer of dman_stocktwits_seen.json / dman_play_log.json.
+    # Two writers to those files would race the daemon's state sync.
+    # 2026-12-10: the morning daemon session waits until 09:10 ET before it
+    # starts any thread, so 11-12 UTC left 08:00-09:10 ET (EST) unpolled.
+    # Widened to 11-13 UTC; scheduled runs from 09:05 ET on skip themselves
+    # (in EDT 13 UTC is 09:00-09:59 ET, where the daemon already owns it).
+    - cron: '*/10 11-13 * * 1-5'
   workflow_dispatch:
 
 env:
@@ -67,7 +70,13 @@ jobs:
           ANTHROPIC_API_KEY:   ${{ secrets.ANTHROPIC_API_KEY }}   # shadow reviewer on DMan plays
           ACCOUNT_SIZE:        ${{ secrets.ACCOUNT_SIZE }}
           PYTHONIOENCODING:    utf-8
-        run: python dman_algo.py --mode stocktwits
+        run: |
+          hm=$(python -c "from datetime import datetime; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo('America/New_York')).strftime('%H%M'))")
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$hm" -ge 905 ]; then
+            echo "$hm ET: the daemon polls StockTwits from 09:10 ET -- skipping (one writer)"
+            exit 0
+          fi
+          python dman_algo.py --mode stocktwits
 
       - name: Commit new tickers and seen cache
         id: commit

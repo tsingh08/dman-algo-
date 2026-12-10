@@ -1203,6 +1203,8 @@ def scan_loop() -> None:
             time.sleep(30)
 
 
+# The cloud morning session starts its threads at 09:10 ET, so in practice
+# the loop begins then; dman_stocktwits.yml covers 06:00-09:05 ET.
 DMAN_LOOP_START_HHMM = 700     # pre-market posts still get alerted and queued
 DMAN_LOOP_END_HHMM   = 1605    # last exit/expiry pass just after the close
 

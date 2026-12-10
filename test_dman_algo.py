@@ -29803,10 +29803,36 @@ class TestTheDipBasketHasATimeExit(unittest.TestCase):
         rows = [{"ticker": "NVDA", "order_id": "x", "submitted": "2026-10-19",
                  "entry_date": "2026-10-19", "status": "open"}]
         out, final, closer, _c, _tg, _o = self._run(
-            rows, positions=[], today=_dt.date(2026, 10, 26))
+            rows, positions=[], today=_dt.date(2026, 10, 26),
+            client=self._flat_client('{"code":40410000,"message":"position does not exist"}'))
         closer.assert_not_called()
         self.assertEqual(final[0]["status"], "closed")
         self.assertEqual(final[0]["exit_reason"], "already flat")
+
+    def test_an_untracked_position_the_broker_holds_is_sold_not_settled(self):
+        """2026-12-10: the cron scanner's checkout can lack the daemon's
+        adoption of a fill. 'Not tracked' marked a live position closed with
+        no sell, and the merge then hid it from the daemon too."""
+        import datetime as _dt
+        rows = [{"ticker": "NVDA", "order_id": "x", "submitted": "2026-10-19",
+                 "entry_date": "2026-10-19", "status": "open"}]
+        cl = MagicMock()
+        cl.get_open_position.return_value = SimpleNamespace(qty="1")
+        out, final, closer, _c, _tg, _o = self._run(
+            rows, positions=[], today=_dt.date(2026, 10, 26), client=cl)
+        closer.assert_called_once()
+        self.assertEqual(closer.call_args.args[0].ticker, "NVDA")
+
+    def test_a_broker_hiccup_at_the_horizon_neither_sells_nor_settles(self):
+        import datetime as _dt
+        rows = [{"ticker": "NVDA", "order_id": "x", "submitted": "2026-10-19",
+                 "entry_date": "2026-10-19", "status": "open"}]
+        out, final, closer, _c, _tg, _o = self._run(
+            rows, positions=[], today=_dt.date(2026, 10, 26),
+            client=self._flat_client("read timed out"))
+        closer.assert_not_called()
+        self.assertEqual(final[0]["status"], "open")
+        self.assertEqual(out["due"], ["NVDA"])
 
     def test_it_reports_even_when_it_did_nothing(self):
         """A silent zero pass is indistinguishable from a crash -- the dip
@@ -31912,6 +31938,46 @@ class TestSyncConflictKeepsBothSides(unittest.TestCase):
     def test_a_file_new_on_both_sides_keeps_the_local_one_for_semantic_merge(self):
         self.assertEqual(self.r(a.POSITIONS_FILE, None, "L", "O"), ("L", "semantic"))
 
+    def test_the_keyed_row_files_are_the_algos_files(self):
+        import dman_state_merge as sm
+        self.assertEqual(set(sm.KEYED_ROW_FILES),
+                         {a.DIP_BASKET_FILE, a.DMAN_PLAY_LOG_FILE})
+
+    def test_basket_rows_appended_on_both_sides_are_both_kept(self):
+        # 2026-12-10: two appends at the list end overlap as lines, and the
+        # old fallback kept origin -- the daemon's DMan row vanished.
+        base = json.dumps([{"order_id": "a", "status": "open"}], indent=1)
+        loc = json.dumps([{"order_id": "a", "status": "open"},
+                          {"order_id": "dman", "status": "pending", "setup": "DMan Call"}], indent=1)
+        org = json.dumps([{"order_id": "a", "status": "closed", "pnl_pct": 3.0},
+                          {"order_id": "dip", "status": "pending"}], indent=1)
+        out, how = self.r(a.DIP_BASKET_FILE, base, loc, org)
+        rows = {r["order_id"]: r for r in json.loads(out)}
+        self.assertEqual(how, "rows")
+        self.assertEqual(set(rows), {"a", "dman", "dip"})
+        self.assertEqual(rows["a"]["status"], "closed")       # further along wins
+        self.assertEqual(rows["a"]["pnl_pct"], 3.0)
+
+    def test_an_older_local_copy_never_reopens_a_closed_row(self):
+        base = json.dumps([{"order_id": "a", "status": "open"}])
+        loc = json.dumps([{"order_id": "a", "status": "open", "peak": 4.4},
+                          {"order_id": "b", "status": "pending"}])
+        org = json.dumps([{"order_id": "a", "status": "closed"}])
+        out, _how = self.r(a.DIP_BASKET_FILE, base, loc, org)
+        rows = {r["order_id"]: r for r in json.loads(out)}
+        self.assertEqual(rows["a"]["status"], "closed")
+        self.assertEqual(rows["a"]["peak"], 4.4)               # gap filled from local
+
+    def test_a_play_log_auto_verdict_survives_the_merge(self):
+        row = {"ticker": "GOVX", "posted": "2026-12-11T14:50:00+00:00"}
+        base = json.dumps([row])
+        loc = json.dumps([dict(row, auto="submitted")])
+        org = json.dumps([row, {"ticker": "JEM", "posted": "2026-12-11T15:00:00+00:00"}])
+        out, _how = self.r(a.DMAN_PLAY_LOG_FILE, base, loc, org)
+        rows = {r["ticker"]: r for r in json.loads(out)}
+        self.assertEqual(rows["GOVX"]["auto"], "submitted")
+        self.assertIn("JEM", rows)
+
     def test_a_local_deletion_survives_when_origin_did_not_touch_it(self):
         self.assertEqual(self.r("dman_halt.json", "B", None, "B"), (None, "local"))
 
@@ -33965,6 +34031,15 @@ class TestDmanAutoExec(unittest.TestCase):
         ent.assert_not_called()
         self.assertNotIn("auto", log[0])
 
+    def test_no_new_entry_after_1230_on_a_1pm_close_day(self):
+        row = self._row(posted="2026-12-24T17:00:00+00:00")
+        done, log, ent, _tg = self._run(
+            [row], now=datetime(2026, 12, 24, 12, 35, tzinfo=a.ET))
+        ent.assert_not_called()
+        done, log, ent, _tg = self._run(
+            [row], now=datetime(2026, 12, 24, 12, 0, tzinfo=a.ET))
+        ent.assert_called_once()
+
     def test_a_refusal_inside_enter_is_recorded_not_retried(self):
         done, log, _e, _tg = self._run([self._row()], enter=None)
         self.assertEqual(done, [])
@@ -34061,6 +34136,24 @@ class TestDmanAutoBasketExit(unittest.TestCase):
         cl.cancel_order_by_id.assert_not_called()
         self.assertEqual(row["status"], "pending")
 
+    def test_a_1pm_close_day_sells_at_1250_not_after_christmas(self):
+        # Bought Wed 12-23; Thu 12-24 closes at 13:00. A fixed 15:50 exit
+        # would have carried the position to Mon 12-28.
+        r = dict(self.ROW, entry_date="2026-12-23", submitted="2026-12-23")
+        row, closer, _r, _tg, _c = self._run(r, date(2026, 12, 24), 1251)
+        closer.assert_called_once()
+        row, closer, _r, _tg, _c = self._run(dict(r), date(2026, 12, 24), 1200)
+        closer.assert_not_called()
+
+    def test_an_unfilled_entry_dies_at_1250_on_a_1pm_close_day(self):
+        pend = dict(self.ROW, status="pending", entry_date=None, submitted="2026-12-24")
+        cl = MagicMock()
+        o = MagicMock(); o.status = "accepted"
+        cl.get_order_by_id.return_value = o
+        row, _cl, _r, _tg, cl = self._run(pend, date(2026, 12, 24), 1251, client=cl)
+        cl.cancel_order_by_id.assert_called_once_with("o1")
+
+
     # --- the trail -----------------------------------------------------------
     def _ratchet(self, peak_live, cur_stop=3.2):
         o = MagicMock(); o.side = "sell"; o.stop_price = cur_stop; o.id = "s1"
@@ -34100,6 +34193,16 @@ class TestDmanAutoBasketExit(unittest.TestCase):
             a._dip_basket_ratchet_stop(row, {})
         self.assertAlmostEqual(cl.replace_order_by_id.call_args.args[1].stop_price,
                                round(101.0 * 0.95, 2))
+
+
+class TestSessionShiftHhmm(unittest.TestCase):
+    def test_full_day_unchanged(self):
+        self.assertEqual(a._session_shift_hhmm(1550, date(2026, 12, 11)), 1550)
+
+    def test_early_close_moves_by_three_hours(self):
+        self.assertEqual(a._session_shift_hhmm(1550, date(2026, 12, 24)), 1250)
+        self.assertEqual(a._session_shift_hhmm(1530, date(2026, 11, 27)), 1230)
+        self.assertEqual(a._session_shift_hhmm(935, date(2026, 12, 24)), 635)
 
 
 class TestDmanEnterPlan(unittest.TestCase):

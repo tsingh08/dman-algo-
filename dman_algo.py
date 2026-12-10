@@ -1817,6 +1817,21 @@ def _session_close_hm(d: Optional[date] = None) -> tuple[int, int]:
     d = d or datetime.now(ET).date()
     return (13, 0) if d in _EARLY_CLOSE_DATES else (16, 0)
 
+
+def _session_shift_hhmm(hhmm: int, d: Optional[date] = None) -> int:
+    """`hhmm`, written for a 16:00 close, moved earlier by however much
+    earlier `d`'s session closes: 15:50 is 12:50 on a 1 PM close day.
+
+    The DMan auto-exec times (cutoff 15:30, exit and expiry 15:50) were fixed
+    clock times, so on 2026-12-24 a call bought 12-23 would have missed its
+    exit (the session ends at 13:00) and been held over Christmas to 12-28."""
+    _ch, _cm = _session_close_hm(d)
+    _shift = 16 * 60 - (_ch * 60 + _cm)
+    if _shift <= 0:
+        return hhmm
+    _m = max(0, (hhmm // 100) * 60 + hhmm % 100 - _shift)
+    return (_m // 60) * 100 + _m % 60
+
 _NON_COMMON_NAME_RE = re.compile(r" - (?:.* )?(?:Warrants?|Rights?|Units?)\s*$", re.I)
 
 
@@ -7762,7 +7777,8 @@ def _dman_auto_enter(now: Optional[datetime] = None) -> list[str]:
         return []
     _now = now or datetime.now(ET)
     _hm = _now.hour * 100 + _now.minute
-    if not (DMAN_AUTO_START_HHMM <= _hm < DMAN_AUTO_CUTOFF_HHMM):
+    if not (DMAN_AUTO_START_HHMM <= _hm
+            < _session_shift_hhmm(DMAN_AUTO_CUTOFF_HHMM, _now.date())):
         return []
     try:
         with open(DMAN_PLAY_LOG_FILE) as _f:
@@ -26930,7 +26946,7 @@ def _run_dip_basket_manage_locked(notify: bool = True) -> dict:
                     _exp = _r.get("expire_hhmm")
                     _now_et = datetime.now(ET)
                     _late = bool(_exp) and (_now_et.hour * 100 + _now_et.minute
-                                            >= int(_exp))
+                                            >= _session_shift_hhmm(int(_exp), _today))
                     if (_sub and (_sessions_between(date.fromisoformat(_sub), _today)
                                   >= DIP_BASKET_ENTRY_EXPIRY_SESSIONS or _late)):
                         try:
@@ -26952,7 +26968,8 @@ def _run_dip_basket_manage_locked(notify: bool = True) -> dict:
                 _hold = int(_r.get("hold_sessions") or DIP_BASKET_HOLD_SESSIONS)
                 _xh = _r.get("exit_hhmm")
                 _hm = datetime.now(ET).hour * 100 + datetime.now(ET).minute
-                _due = _held > _hold or (_held == _hold and (not _xh or _hm >= int(_xh)))
+                _due = _held > _hold or (_held == _hold and (
+                    not _xh or _hm >= _session_shift_hhmm(int(_xh), _today)))
                 if not _due:
                     # A stop that fires mid-hold left NVDA reading "holding
                     # 4/5" for two sessions after the broker sold it on
@@ -26982,6 +26999,24 @@ def _run_dip_basket_manage_locked(notify: bool = True) -> dict:
                     continue
                 _pos = next((p for p in PositionTracker().positions
                              if p.ticker == _tk), None)
+                if _pos is None:
+                    # The tracker adopts a fill a sync late, and the cron
+                    # scanner's --mode orb runs on a checkout that may not
+                    # hold the daemon's adoption yet. "Not tracked" there
+                    # marked a LIVE position closed without selling it, and
+                    # the merge (closed beats open) then took it away from
+                    # the daemon too: no horizon exit, no trail, only the
+                    # 20% stop. Ask the broker before calling it flat.
+                    try:
+                        _client.get_open_position(_tk)
+                        from types import SimpleNamespace as _NS
+                        _pos = _NS(ticker=_tk, setup=str(_r.get("setup") or DIP_BASKET_SETUP))
+                    except Exception as _exc:
+                        if not ("40410000" in str(_exc)
+                                or "position does not exist" in str(_exc)):
+                            _log_swallowed("dip basket due-position check", _exc)
+                            out["due"].append(_tk)
+                            continue
                 if _pos is None:
                     # Stopped out, or closed by hand. Either way it is over.
                     _basket_closed(_r, "already flat", _client, notify)

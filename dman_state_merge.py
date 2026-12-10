@@ -32,6 +32,60 @@ SEMANTIC_MERGE_FILES = {
 # {key: ISO timestamp} dedup stores. A lost key re-sends an alert (or, for
 # __BZONE_ENTRY__, re-arms an entry), so both sides are kept, latest time wins.
 TIMESTAMP_DICT_FILES = {"dman_last_alerts.json", "dman_alerts_dedup.json"}
+# Lists of row dicts, merged row by row on these key fields. Both the daemon
+# (dman_call_loop, scan loop) and the cron scanner's --mode orb manage the
+# basket; from 2026-12-09 the daemon also APPENDS real-money DMan rows to it.
+# A line merge of two appends at the end of the list overlaps, and the
+# fallback "origin wins" then dropped the other side's row -- a live position
+# the exit manager no longer knew about. A row present on both sides keeps
+# the copy that is further along (pending < open < closed/expired; an `auto`
+# verdict beats none), the other side's fields filling any gaps.
+KEYED_ROW_FILES = {
+    "dman_dip_basket.json": ("order_id",),
+    "dman_play_log.json":   ("ticker", "posted"),
+}
+_STATUS_RANK = {"pending": 0, "open": 1, "expired": 2, "closed": 2}
+
+
+def _row_rank(r: dict) -> tuple[int, int]:
+    _auto = r.get("auto")
+    return (_STATUS_RANK.get(str(r.get("status", "")), 0),
+            0 if not _auto else (1 if _auto == "submitting" else 2))
+
+
+def merge_rows(local: str, origin: str, key: tuple) -> Optional[str]:
+    """Row-keyed union of two JSON lists, or None when either is not one."""
+    try:
+        lo = json.loads(local) if local.strip() else []
+        og = json.loads(origin) if origin.strip() else []
+    except ValueError:
+        return None
+    if not isinstance(lo, list) or not isinstance(og, list):
+        return None
+
+    def _k(r):
+        if not isinstance(r, dict):
+            return json.dumps(r, sort_keys=True)
+        kk = tuple(r.get(f) for f in key)
+        return kk if any(v is not None for v in kk) else json.dumps(r, sort_keys=True)
+
+    merged: list = []
+    idx: dict = {}
+    for r in og:
+        idx.setdefault(_k(r), len(merged))
+        merged.append(r)
+    for r in lo:
+        kk = _k(r)
+        if kk not in idx:
+            idx[kk] = len(merged)
+            merged.append(r)
+            continue
+        o = merged[idx[kk]]
+        if not (isinstance(o, dict) and isinstance(r, dict)):
+            continue
+        merged[idx[kk]] = ({**r, **o} if _row_rank(o) > _row_rank(r)
+                           else {**o, **r})
+    return json.dumps(merged, indent=1)
 
 
 def _git(*args: str) -> subprocess.CompletedProcess:
@@ -77,6 +131,10 @@ def reconcile(p: str, base: Optional[str], local: Optional[str],
             if k not in merged or str(v) > str(merged[k]):
                 merged[k] = v
         return json.dumps(merged), "union"
+    if name in KEYED_ROW_FILES:
+        rows = merge_rows(local, origin, KEYED_ROW_FILES[name])
+        if rows is not None:
+            return rows, "rows"
     if p.endswith(".csv"):
         lines = origin.splitlines()
         seen = set(lines)

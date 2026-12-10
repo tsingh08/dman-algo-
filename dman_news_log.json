@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-10T13:17:32.279258-05:00",
-    "symbols": [
-      "BIRK"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T13:17:32.283517-05:00",
-    "symbols": [
-      "BIRK"
-    ],
-    "headline": "Birkenstock Stock Crashes to 52-Week Low on Growth Slowdown Fears",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T13:17:32.286296-05:00",
-    "symbols": [
-      "BIRK"
-    ],
-    "headline": "Oxford Industries Posts Mixed Q3 Results, Joins Methode Electronics, Daktronics And Other Big Stocks Moving Lower In Thursday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T13:17:32.289049-05:00",
-    "symbols": [
-      "BIRK"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T13:17:32.443055-05:00",
-    "symbols": [
-      "DAKT"
-    ],
-    "headline": "Oxford Industries Posts Mixed Q3 Results, Joins Methode Electronics, Daktronics And Other Big Stocks Moving Lower In Thursday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:17:32.446117-05:00",
-    "symbols": [
-      "DAKT"
-    ],
-    "headline": "Why Frequency Electronics Shares Are Trading Higher By Over 26%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:17:32.606733-05:00",
-    "symbols": [
-      "SYM"
-    ],
-    "headline": "Shares of machinery companies are trading lower after reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing difficulties, raising concerns about AI-related equipment demand and project timelines.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-10T13:17:33.082962-05:00",
     "symbols": [
       "UROY"
@@ -4998,5 +4928,75 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T16:32:20.257149-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Emergent Software Achieves Microsoft Frontier Partner Specialization",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T16:32:20.462586-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "HSBC Raises Eli Lilly Price Target to $1,100",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T16:32:20.642754-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Lockheed Martin Announces Midcourse Kill Vehicle Demonstration",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T16:32:20.808866-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Amazon Developing New Mobile AI Devices for 2027",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T16:32:20.996038-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Costco Wholesale Corporation Reports Fiscal 2027 First Quarter Operating Results",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T16:32:21.197425-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Robinhood Markets, Inc. Reports November 2026 Monthly Operating Data",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T16:32:21.423754-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Implements Reach Limits for Unlabeled AI Content",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

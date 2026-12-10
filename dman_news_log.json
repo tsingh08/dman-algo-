@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-10T11:23:45.505185-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Marvell Technology Stock Is Falling Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:23:45.508663-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "AMD Stock Is Falling Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:23:45.511741-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "What&#39;s Going On With NVIDIA Stock Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:23:45.654343-05:00",
-    "symbols": [
-      "KLAC"
-    ],
-    "headline": "Citigroup Adjusts Price Target on KLA to $210 From $275, Keeps Buy Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T11:23:45.816283-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Robinhood Rally Cools Overnight: Here&#39;s Why HOOD Stock Is Trending",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:23:45.961889-05:00",
-    "symbols": [
-      "RIVN"
-    ],
-    "headline": "Needham Reiterates Buy on Rivian Automotive, Maintains $18 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T11:23:45.964998-05:00",
-    "symbols": [
-      "RIVN"
-    ],
-    "headline": "Ross Gerber Praises Rivian\u2019s Anthropic Claude Integration, Takes a Swipe at Tesla: \u2018Love the Direction\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T11:23:46.255578-05:00",
-    "symbols": [
-      "ENPH"
-    ],
-    "headline": "Enphase Energy Demonstrates 34.5 kV to 800 VDC Solid-State Transformer for AI Data Centers",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-10T11:23:46.409811-05:00",
     "symbols": [
       "MRNA"
@@ -4995,6 +4915,86 @@
       "SKYD"
     ],
     "headline": "Skydance And James Cameron\u2019s Lightstorm Announce Film And Television Partnership",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T14:48:46.238213-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Elizabeth Warren says \u2018Toasters are More Carefully Regulated than AI\u2019: Senator Uses \u2018Lying\u2019 Huang as Example",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T14:48:47.228997-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "&#39;Nscale Board Considers Selling Off Flagship West Virginia Site&#39; -Financial Times Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T14:48:47.232794-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Elizabeth Warren says \u2018Toasters are More Carefully Regulated than AI\u2019: Senator Uses \u2018Lying\u2019 Huang as Example",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T14:48:50.624363-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Marvell Technology Stock Is Falling Thursday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T14:48:50.627558-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "AMD Stock Is Falling Thursday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T14:49:01.142576-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "&#39;Nscale Board Considers Selling Off Flagship West Virginia Site&#39; -Financial Times Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T14:49:01.635131-05:00",
+    "symbols": [
+      "ABEV"
+    ],
+    "headline": "UBS Maintains Sell on Ambev, Lowers Price Target to $2.67",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T14:49:15.116855-05:00",
+    "symbols": [
+      "OXM"
+    ],
+    "headline": "UBS Maintains Neutral on Oxford Industries, Lowers Price Target to $18",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

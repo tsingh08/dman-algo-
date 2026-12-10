@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-10T11:23:46.409811-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Moderna Announces Participation in 45th Annual J.P. Morgan Healthcare Conference",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:23:46.566351-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "AbbVie Announces Partnership With Latent Labs For AI Design Of Biologics In Immunology, Neuroscience, And Oncology; Terms Not Disclosed",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T11:23:46.879473-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "This Pfizer Analyst Turns Bullish; Here Are Top 5 Upgrades For Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:23:46.882664-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "HSBC Upgrades Biogen to Hold, Raises Price Target to $250",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:23:47.042311-05:00",
-    "symbols": [
-      "HIMS"
-    ],
-    "headline": "Hims & Hers Expands UK Healthcare Offerings with PMOS and Testosterone Care",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:23:47.045469-05:00",
-    "symbols": [
-      "HIMS"
-    ],
-    "headline": "BofA Global Research Adjusts Hims & Hers Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-10T11:23:47.226178-05:00",
     "symbols": [
       "SPOT"
@@ -4995,6 +4935,66 @@
       "OXM"
     ],
     "headline": "UBS Maintains Neutral on Oxford Industries, Lowers Price Target to $18",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T14:59:38.699250-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Nvidia\u2019s Jensen Huang Has Been the \u2018Fed Chair of AI\u2019 \u2014 Will the Spy Scandal Turn Off the Money Tap?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T14:59:39.668508-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia\u2019s Jensen Huang Has Been the \u2018Fed Chair of AI\u2019 \u2014 Will the Spy Scandal Turn Off the Money Tap?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T14:59:44.179825-05:00",
+    "symbols": [
+      "ENPH"
+    ],
+    "headline": "Enphase Energy Demonstrates 34.5 kV to 800 VDC Solid-State Transformer for AI Data Centers",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T14:59:44.676478-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "AbbVie Announces Partnership With Latent Labs For AI Design Of Biologics In Immunology, Neuroscience, And Oncology; Terms Not Disclosed",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T14:59:45.011428-05:00",
+    "symbols": [
+      "BIIB"
+    ],
+    "headline": "This Pfizer Analyst Turns Bullish; Here Are Top 5 Upgrades For Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T14:59:45.014925-05:00",
+    "symbols": [
+      "BIIB"
+    ],
+    "headline": "HSBC Upgrades Biogen to Hold, Raises Price Target to $250",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

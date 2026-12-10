@@ -1,225 +1,5 @@
 [
   {
-    "ts": "2026-12-10T09:33:20.065761-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Cloudflare Becomes Lead Sponsor of Freedom House's Freedom on the Net Report",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:33:20.118267-05:00",
-    "symbols": [
-      "GME"
-    ],
-    "headline": "GameStop Fully Liquidates Bitcoin Treasury Position",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T09:33:20.224679-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Upgrades Clorox to Neutral",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:33:20.239660-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Salesforce Invests in Pulse Platform LLC",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T09:33:20.250787-05:00",
-    "symbols": [
-      "ENPH"
-    ],
-    "headline": "Enphase Energy Demonstrates IQ Solid-State Transformer Technology for AI Data Centers",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:33:20.292762-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "BTIG Research Adjusts CrowdStrike Price Target to $281 From $239",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:37:10.135009-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "How Meta Platforms Stacks Up Against Alphabet And Reddit, And The Rest Of The Interactive Media &amp; Services Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:37:16.392984-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "ExxonMobil&#39;s Roraima Block Faces Uncertainty Amid Guyana-Venezuela Dispute",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T09:37:24.762249-05:00",
-    "symbols": [
-      "MAMA"
-    ],
-    "headline": "Lake Street Maintains Buy on Mama&#39;s Creations, Lowers Price Target to $16",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-10T09:37:24.766789-05:00",
-    "symbols": [
-      "MAMA"
-    ],
-    "headline": "DA Davidson Maintains Buy on Mama&#39;s Creations, Lowers Price Target to $15",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-10T09:37:25.383022-05:00",
-    "symbols": [
-      "ORA"
-    ],
-    "headline": "Ormat Technologies Offers 7,117,438 Shares Of Common Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T09:37:25.387460-05:00",
-    "symbols": [
-      "ORA"
-    ],
-    "headline": "Citigroup Maintains Neutral on Ormat Technologies, Lowers Price Target to $100",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T09:37:25.601959-05:00",
-    "symbols": [
-      "ARXS"
-    ],
-    "headline": "Arxis, Inc. Prices Upsized Secondary Public Offering",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:25.817952-05:00",
-    "symbols": [
-      "AVAV"
-    ],
-    "headline": "S&amp;P 500 Settles Mostly Flat As Fed Increases Interest Rates; Fear &amp; Greed Index Remains In \u2018Fear\u2019 Zone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:37:25.822571-05:00",
-    "symbols": [
-      "AVAV"
-    ],
-    "headline": "AeroVironment Posts Strong Q2, Reports Record Funded Backlog",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:37:26.070205-05:00",
-    "symbols": [
-      "MOD"
-    ],
-    "headline": "UBS Downgrades Modexus Solutions to Neutral",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:37:26.074789-05:00",
-    "symbols": [
-      "MOD"
-    ],
-    "headline": "Oppenheimer Downgrades Modexus Solutions to Market Perform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:37:26.503284-05:00",
-    "symbols": [
-      "JILL"
-    ],
-    "headline": "Jefferies Downgrades J.Jill to Hold, Lowers Price Target to $15",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T09:37:27.348300-05:00",
-    "symbols": [
-      "VAC"
-    ],
-    "headline": "Citizens Upgrades Marriott Vacations to Market Outperform, Announces $150 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:27.352800-05:00",
-    "symbols": [
-      "VAC"
-    ],
-    "headline": "Marriott Vacations Worldwide Raises Its Quarterly Cash Dividend From $0.80 To $0.83 Per Share",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:27.569225-05:00",
-    "symbols": [
-      "GLOO"
-    ],
-    "headline": "Gloo Reports Third Quarter 2026 Financial Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T09:37:28.686667-05:00",
-    "symbols": [
-      "FHN"
-    ],
-    "headline": "Hovde Group Upgrades First Horizon to Outperform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-10T09:37:29.113543-05:00",
     "symbols": [
       "JACK"
@@ -4995,6 +4775,226 @@
       "XPEV"
     ],
     "headline": "XPeng Shifts from EVs into AI Gear with Hong Kong Hub, Big Robotics Ambitions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:03:20.260187-05:00",
+    "symbols": [
+      "ABEV"
+    ],
+    "headline": "UBS Adjusts Ambev SA Price Target to $2.67 From $2.85, Maintains Sell Rating",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:03:20.397311-05:00",
+    "symbols": [
+      "TE"
+    ],
+    "headline": "Technip Energies Appoints Richard de Visser as Board Observer",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:03:20.401616-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "Maserati Announces Strategic Plan to Reduce Costs and Collaborate with Chinese Automakers",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T12:03:20.405084-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "Stellantis Appoints Enrico Galliera as CEO of Maserati",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T12:05:58.308469-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "What&#39;s Going On With Amazon Stock Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T12:05:59.940365-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Micron, Disney, Amcor And More On CNBC\u2019s \u2018Final Trades\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T12:06:01.391500-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna Short Interest Falls As Bears Retreat From October Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T12:06:01.523515-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "Moderna Short Interest Falls As Bears Retreat From October Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T12:06:01.586665-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "HSBC Maintains Buy on AbbVie, Raises Price Target to $340",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T12:06:02.007576-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Moderna Short Interest Falls As Bears Retreat From October Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:06:02.158277-05:00",
+    "symbols": [
+      "VRTX"
+    ],
+    "headline": "Moderna Short Interest Falls As Bears Retreat From October Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:06:05.133429-05:00",
+    "symbols": [
+      "ACHR"
+    ],
+    "headline": "Jim Cramer Says He Doesn\u2019t Want To Own Corpay, Calls This Tech Company \u2018Fabulous\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T12:06:05.397732-05:00",
+    "symbols": [
+      "SMR"
+    ],
+    "headline": "NuScale Stock Hits 52 Week Low: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-10T12:06:06.642947-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "EU Reaches Agreement on Digital Euro Legal Framework",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T12:06:07.694749-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "Shares of precious metals-related companies are trading lower as a stronger U.S. dollar and expectations of further Fed rate hikes weigh on gold and silver prices, with persistent inflation pressures reinforcing concerns over tighter monetary policy and higher interest rates.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:06:08.156224-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Morgan Stanley Maintains Underweight on Adobe, Lowers Price Target to $210",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T12:06:08.485679-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Major indices are trading lower as persistent inflation pressures reinforce expectations of further Fed tightening, with a January rate hike firmly on the table. Sentiment is also pressured by renewed concerns over AI infrastructure spending following Nscale\u2019s financing difficulties and Nvidia\u2019s warning about funding constraints among neocloud providers.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T12:06:08.642080-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Major indices are trading lower as persistent inflation pressures reinforce expectations of further Fed tightening, with a January rate hike firmly on the table. Sentiment is also pressured by renewed concerns over AI infrastructure spending following Nscale\u2019s financing difficulties and Nvidia\u2019s warning about funding constraints among neocloud providers.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T12:06:08.791724-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "Major indices are trading lower as persistent inflation pressures reinforce expectations of further Fed tightening, with a January rate hike firmly on the table. Sentiment is also pressured by renewed concerns over AI infrastructure spending following Nscale\u2019s financing difficulties and Nvidia\u2019s warning about funding constraints among neocloud providers.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:06:12.253549-05:00",
+    "symbols": [
+      "NRGV"
+    ],
+    "headline": "Energy Vault Secures Australian Grid Approval for 1 GWh Stoney Creek BESS",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:06:13.851635-05:00",
+    "symbols": [
+      "USAS"
+    ],
+    "headline": "Shares of precious metals-related companies are trading lower as a stronger U.S. dollar and expectations of further Fed rate hikes weigh on gold and silver prices, with persistent inflation pressures reinforcing concerns over tighter monetary policy and higher interest rates.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:06:19.169744-05:00",
+    "symbols": [
+      "QSI"
+    ],
+    "headline": "Lucid Capital Markets Initiates Coverage On Quantum-Si with Buy Rating, Announces Price Target of $3",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

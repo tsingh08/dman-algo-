@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-10T13:17:32.276166-05:00",
-    "symbols": [
-      "BIRK"
-    ],
-    "headline": "Gold Down Over 1%; Ciena Shares Tumble After Q4 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-10T13:17:32.279258-05:00",
     "symbols": [
       "BIRK"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T16:02:20.078055-05:00",
+    "symbols": [
+      "BSBR"
+    ],
+    "headline": "Santander to Lead Financial Structuring for Rio-S\u00e3o Paulo High-Speed Rail Project",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-10T09:37:38.176434-05:00",
-    "symbols": [
-      "OR"
-    ],
-    "headline": "L'Or\u00e9al Maintains Top Sustainability Rating for 11th Consecutive Year",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:38.392177-05:00",
-    "symbols": [
-      "GKOS"
-    ],
-    "headline": "BTIG Reiterates Buy on Glaukos, Maintains $252 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:37:38.396819-05:00",
-    "symbols": [
-      "GKOS"
-    ],
-    "headline": "Citigroup Maintains Buy on Glaukos, Raises Price Target to $313",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:37:38.823757-05:00",
-    "symbols": [
-      "CPB"
-    ],
-    "headline": "S&amp;P 500 Settles Mostly Flat As Fed Increases Interest Rates; Fear &amp; Greed Index Remains In \u2018Fear\u2019 Zone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-10T09:37:38.828256-05:00",
-    "symbols": [
-      "CPB"
-    ],
-    "headline": "Campbell's shares are trading lower after the company reported lower Q1 sales and earnings, though results topped analyst estimates and the company reaffirmed its FY27 outlook.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-10T09:37:39.048792-05:00",
-    "symbols": [
-      "ATEC"
-    ],
-    "headline": "Canaccord Genuity Maintains Buy on Alphatec Holdings, Lowers Price Target to $12",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:39.265633-05:00",
-    "symbols": [
-      "COF"
-    ],
-    "headline": "JA Canada and Capital One Launch Finance Park in Canada",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-10T09:37:39.270102-05:00",
     "symbols": [
       "COF"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T12:38:05.407541-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Anthropic CEO Dario Amodei Upsets Donald Trump, Zohran Mamdani to Win TIME Person of the Year",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T12:38:06.241113-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Anthropic CEO Dario Amodei Upsets Donald Trump, Zohran Mamdani to Win TIME Person of the Year",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T12:38:07.118145-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Anthropic CEO Dario Amodei Upsets Donald Trump, Zohran Mamdani to Win TIME Person of the Year",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T12:38:10.352417-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Live On CNBC, Stephanie Link Announces Bought Eli Lilly",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T12:38:12.186805-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Shares of financial services companies are trading lower as the Fed\u2019s 25-basis-point rate hike yesterday and signals of further tightening in 2027 weigh on sentiment. Persistent inflation pressures and expectations of elevated borrowing costs and tighter financial conditions could weigh on dealmaking, lending activity, asset valuations, and overall investment demand",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T12:38:16.012317-05:00",
+    "symbols": [
+      "FCX"
+    ],
+    "headline": "Shares of copper companies are trading lower as a stronger U.S. dollar and expectations about further rate hikes into 2027 weigh on the metal\u2019s price. Cooling sentiment about AI infrastructure spending, which relies on the metal to carry power, may dampen the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:38:16.614173-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Bernstein Downgrades Adobe to Market Perform, Lowers Price Target to $215",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

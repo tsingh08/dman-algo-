@@ -1,195 +1,5 @@
 [
   {
-    "ts": "2026-12-09T15:31:57.049758-05:00",
-    "symbols": [
-      "PL"
-    ],
-    "headline": "Costco, Ciena On Deck Thursday As Membership, AI Demand Face Test",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T15:42:15.128573-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Shares of enterprise software companies are trading lower after the Federal Reserve raised interest rates at its final policy meeting of the year and signaled further monetary tightening in 2027. Sector weakness may be related to investor concerns about AI\u2019s impact on the industry ahead of Adobe\u2019s Q4 earnings, due after the market closes.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T15:42:21.074870-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Shares of enterprise software companies are trading lower after the Federal Reserve raised interest rates at its final policy meeting of the year and signaled further monetary tightening in 2027. Sector weakness may be related to investor concerns about AI\u2019s impact on the industry ahead of Adobe\u2019s Q4 earnings, due after the market closes.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T15:42:21.260781-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Major indices are trading lower after the Federal Reserve raised interest rates at its final policy meeting of the year and signaled further monetary tightening in 2027, fueling concerns over elevated borrowing costs and a prolonged restrictive monetary policy outlook.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T15:42:21.357752-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Major indices are trading lower after the Federal Reserve raised interest rates at its final policy meeting of the year and signaled further monetary tightening in 2027, fueling concerns over elevated borrowing costs and a prolonged restrictive monetary policy outlook.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T15:42:21.451876-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "Major indices are trading lower after the Federal Reserve raised interest rates at its final policy meeting of the year and signaled further monetary tightening in 2027, fueling concerns over elevated borrowing costs and a prolonged restrictive monetary policy outlook.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T15:53:05.030993-05:00",
-    "symbols": [
-      "FGC"
-    ],
-    "headline": "FG Communities Acquires Manufactured Housing Community In Johnson City, Tennessee; Terms Not Disclosed",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T16:05:15.038947-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Jefferies Maintains Buy on Oracle, Lowers Price Target to $225",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T16:05:17.961917-05:00",
-    "symbols": [
-      "NRGV"
-    ],
-    "headline": "Jefferies Initiates Coverage On Energy Vault Hldgs with Hold Rating, Announces Price Target of $3.33",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T16:05:20.197117-05:00",
-    "symbols": [
-      "AVAV"
-    ],
-    "headline": "Jefferies Maintains Buy on AeroVironment, Lowers Price Target to $175",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T16:05:20.461708-05:00",
-    "symbols": [
-      "DNTH"
-    ],
-    "headline": "Jefferies Maintains Buy on Dianthus Therapeutics, Raises Price Target to $146",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T16:05:20.655061-05:00",
-    "symbols": [
-      "BNED"
-    ],
-    "headline": "Needham Maintains Buy on Barnes &amp; Noble Education, Raises Price Target to $19",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T16:32:20.187095-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "University of Arizona Signs Multiyear Broadcasting Agreement with Amazon",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T16:32:20.192404-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "FINTECH.TV Launches Programming on Amazon Fire TV",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T16:33:20.131017-05:00",
-    "symbols": [
-      "OXY"
-    ],
-    "headline": "ExxonMobil and Occidental Petroleum Partner on Roraima Block in Guyana",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T16:33:20.252951-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Broadcom Reports Fiscal Q4 2026 Financial Results and Increases Dividend",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T16:33:20.343381-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Adobe Inc. Reports Fiscal Fourth-Quarter 2026 Results and Provides 2027 Outlook",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T16:33:20.449742-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "European Commission Approves SLB's Acquisition of Kelvion",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T17:32:20.327150-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Broadcom Reports Fiscal Fourth-Quarter 2026 Financial Results and Announces $20 Billion Buyback Authorization",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-09T17:32:20.541099-05:00",
     "symbols": [
       "NVDA"
@@ -4998,5 +4808,195 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:02:20.043998-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Matthews International and Tesla Resolve Legal Dispute Over Battery Technology",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T11:02:20.049449-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Microsoft Issues Urgent Security Alert for Critical IIS Vulnerability",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T11:02:20.053430-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Lockheed Martin Partners with OpenAI to Deploy ChatGPT Desktop for Employees",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T11:02:20.056835-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "BillingPlatform Launches AI-Native Billing Solution on AWS Marketplace",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:02:20.243566-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Chevron Announces Refreshed Delo\u00ae Heavy-Duty Engine Oil Lineup",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:02:20.247673-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Pay Support Returns to Walmart App and Website",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T11:02:20.251753-05:00",
+    "symbols": [
+      "RTX"
+    ],
+    "headline": "Raytheon Completes $53 Million Expansion of Andover Radar Facility",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:02:39.921109-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "Major indices are trading lower after the Federal Reserve raised interest rates at its final policy meeting of the year and signaled further monetary tightening in 2027, fueling concerns over elevated borrowing costs and a prolonged restrictive monetary policy outlook.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:02:39.944018-05:00",
+    "symbols": [
+      "VNDA"
+    ],
+    "headline": "Vanda Pharmaceuticals Rejected Unsolicited Acquisition Proposal From Bausch Health; Board Determined Proposal Substantially Undervalues Company",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:02:39.951329-05:00",
+    "symbols": [
+      "VRA"
+    ],
+    "headline": "Vera Bradley shares are trading higher after the company reported better-than-expected Q3 financial results and raised its FY27 sales guidance.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:02:39.962594-05:00",
+    "symbols": [
+      "NXL"
+    ],
+    "headline": "Nexalin Technology shares are trading higher after the company submitted an amended FDA-feedback protocol for its pivotal HALO Clarity insomnia trial and expanded its agreement with Curavit.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:02:40.162736-05:00",
+    "symbols": [
+      "UNG"
+    ],
+    "headline": "USA Natural Gas Storage -23B Vs -27B Est.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:02:40.328621-05:00",
+    "symbols": [
+      "NEO"
+    ],
+    "headline": "JP Morgan Initiates Coverage On NeoGenomics with Overweight Rating, Announces Price Target of $25",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:03:20.042538-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Adjusts Adobe Price Target to $180",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:03:20.051068-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Brilliant Integrates Hiring Intelligence with Oracle Fusion Cloud Recruiting",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:03:20.063191-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "Wedbush Maintains AppLovin Price Target at $600.00",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:03:20.068749-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase to Construct New London Headquarters in Canary Wharf",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:03:20.073549-05:00",
+    "symbols": [
+      "FDX"
+    ],
+    "headline": "BofA Securities Adjusts Price Target on FedEx to $368 From $359",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:03:20.076351-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Analysts Adjust Price Targets for Adobe Following Fiscal Q4 Results",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

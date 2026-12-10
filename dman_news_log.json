@@ -1,175 +1,5 @@
 [
   {
-    "ts": "2026-12-10T09:37:41.277845-05:00",
-    "symbols": [
-      "SAIL"
-    ],
-    "headline": "JP Morgan Maintains Overweight on SailPoint, Raises Price Target to $31",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:37:41.282187-05:00",
-    "symbols": [
-      "SAIL"
-    ],
-    "headline": "Barclays Maintains Overweight on SailPoint, Raises Price Target to $26",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:37:41.495798-05:00",
-    "symbols": [
-      "DK"
-    ],
-    "headline": "Bank of America Global Research Lowers Delek US Holdings Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:41.711047-05:00",
-    "symbols": [
-      "ACT"
-    ],
-    "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on Enact Holdings, Lowers Price Target to $45",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:41.930485-05:00",
-    "symbols": [
-      "PAAS"
-    ],
-    "headline": "Patagonia Gold Completes Acquisition of Don Sixto Gold Project from Pan American Silver",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T09:37:42.146913-05:00",
-    "symbols": [
-      "RAL"
-    ],
-    "headline": "Oppenheimer Adjusts Price Target on Ralliant to $90 From $80, Maintains Outperform Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:42.364646-05:00",
-    "symbols": [
-      "MTG"
-    ],
-    "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on MGIC Investment, Lowers Price Target to $28",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:42.369354-05:00",
-    "symbols": [
-      "MTG"
-    ],
-    "headline": "MGIC Investment Names Tim Mattke as Next Board Chair  Effective January 27, 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:42.584300-05:00",
-    "symbols": [
-      "TFC"
-    ],
-    "headline": "Truist Adjusts Price Target on Inspire Medical Systems",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:42.588757-05:00",
-    "symbols": [
-      "TFC"
-    ],
-    "headline": "Truist Securities Serves as Financial Advisor for The Ensign Group's Acquisition",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:42.804645-05:00",
-    "symbols": [
-      "DAKT"
-    ],
-    "headline": "Oxford Industries Posts Mixed Q3 Results, Joins Methode Electronics, Daktronics And Other Big Stocks Moving Lower In Thursday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:42.809145-05:00",
-    "symbols": [
-      "DAKT"
-    ],
-    "headline": "Why Frequency Electronics Shares Are Trading Higher By Over 26%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:42.813443-05:00",
-    "symbols": [
-      "DAKT"
-    ],
-    "headline": "Daktronics shares are trading lower after the company reported worse-than-expected Q2 financial results.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:42.818367-05:00",
-    "symbols": [
-      "DAKT"
-    ],
-    "headline": "Daktronics Q2 Adj. EPS $0.18 Misses $0.27 Estimate, Sales $217.227M Miss $225.333M Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:43.030858-05:00",
-    "symbols": [
-      "CNL"
-    ],
-    "headline": "Collective Mining Begins Underground Development on Exploration Decline at Guayabales Project",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:43.246790-05:00",
-    "symbols": [
-      "EFC"
-    ],
-    "headline": "Keefe, Bruyette &amp; Woods Maintains Outperform on Ellington Financial, Lowers Price Target to $13.5",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:43.471854-05:00",
-    "symbols": [
-      "SNDR"
-    ],
-    "headline": "Schneider National Joins Wreaths Across America Honor Fleet",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-10T09:37:43.686129-05:00",
     "symbols": [
       "SWRD"
@@ -4995,6 +4825,176 @@
       "FEIM"
     ],
     "headline": "Why Is Frequency Electronics Stock Trading Higher Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T13:08:22.822503-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "How Jeff Bezos\u2019 Blue Origin Plans to Challenge SpaceX in 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:08:23.571293-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Adobe Stock Slumps Despite AI Revenue Surge: Michael Burry Sees an Opportunity",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:08:24.931612-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "CNBC Halftime Report Final Trades: Micron Technology, Cloudfare, Meta Platforms, JPMorgan Equity Premium Income ETF",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:08:25.329399-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "How Jeff Bezos\u2019 Blue Origin Plans to Challenge SpaceX in 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:08:26.305266-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Adobe Stock Slumps Despite AI Revenue Surge: Michael Burry Sees an Opportunity",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:08:26.976663-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "CNBC Halftime Report Final Trades: Micron Technology, Cloudfare, Meta Platforms, JPMorgan Equity Premium Income ETF",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:08:28.201906-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Shares of crypto-related companies are trading lower as expectations for further Fed rate hikes and tighter financial conditions weigh on digital assets, with Bitcoin falling below $50,000. Renewed crypto winter concerns, including fears that advances in AI and quantum computing could threaten cryptographic security, are adding to selling pressure.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:08:29.827098-05:00",
+    "symbols": [
+      "HIMS"
+    ],
+    "headline": "B of A Securities Maintains Neutral on Hims &amp; Hers Health, Lowers Price Target to $17",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T13:08:30.506430-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "How Jeff Bezos\u2019 Blue Origin Plans to Challenge SpaceX in 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:08:31.030649-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Adobe Stock Slumps Despite AI Revenue Surge: Michael Burry Sees an Opportunity",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:08:31.211508-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Adobe Stock Slumps Despite AI Revenue Surge: Michael Burry Sees an Opportunity",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:08:31.414107-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "CNBC Halftime Report Final Trades: Micron Technology, Cloudfare, Meta Platforms, JPMorgan Equity Premium Income ETF",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:08:31.627904-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Shares of crypto-related companies are trading lower as expectations for further Fed rate hikes and tighter financial conditions weigh on digital assets, with Bitcoin falling below $50,000. Renewed crypto winter concerns, including fears that advances in AI and quantum computing could threaten cryptographic security, are adding to selling pressure.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:08:31.785030-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Shares of crypto-related companies are trading lower as expectations for further Fed rate hikes and tighter financial conditions weigh on digital assets, with Bitcoin falling below $50,000. Renewed crypto winter concerns, including fears that advances in AI and quantum computing could threaten cryptographic security, are adding to selling pressure.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:08:36.875221-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Adobe Stock Slumps Despite AI Revenue Surge: Michael Burry Sees an Opportunity",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:08:38.336616-05:00",
+    "symbols": [
+      "BTDR"
+    ],
+    "headline": "Shares of crypto-related companies are trading lower as expectations for further Fed rate hikes and tighter financial conditions weigh on digital assets, with Bitcoin falling below $50,000. Renewed crypto winter concerns, including fears that advances in AI and quantum computing could threaten cryptographic security, are adding to selling pressure.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T13:08:42.651674-05:00",
+    "symbols": [
+      "SBET"
+    ],
+    "headline": "Shares of crypto-related companies are trading lower as expectations for further Fed rate hikes and tighter financial conditions weigh on digital assets, with Bitcoin falling below $50,000. Renewed crypto winter concerns, including fears that advances in AI and quantum computing could threaten cryptographic security, are adding to selling pressure.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

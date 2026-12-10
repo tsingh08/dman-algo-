@@ -1,245 +1,5 @@
 [
   {
-    "ts": "2026-12-09T17:32:20.541099-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "NVIDIA Files Quarterly Report with New Disclosures on Governance and Controls",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T17:32:20.786090-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX CFO Discusses AI Infrastructure Growth and Data Center Expansion",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T17:32:20.999607-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "UnitedHealthcare Grants Prior Authorization for ReWalk 7 Robotic Exoskeleton",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T17:32:21.192089-05:00",
-    "symbols": [
-      "MARA"
-    ],
-    "headline": "Long Ridge Energy LLC Announces Third Quarter 2026 Investor Call",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T17:33:20.276193-05:00",
-    "symbols": [
-      "NRGV"
-    ],
-    "headline": "Energy Vault Secures Australian Grid Approval for 1 GWh Stoney Creek BESS",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T17:33:20.279993-05:00",
-    "symbols": [
-      "DJT"
-    ],
-    "headline": "Trump Media Faces Financial Pressure Amid Bitcoin Treasury Decline",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T17:33:20.506566-05:00",
-    "symbols": [
-      "GT"
-    ],
-    "headline": "TC Debica S.A. Enters Loan Agreement with Goodyear S.A.",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T17:33:20.510620-05:00",
-    "symbols": [
-      "GT"
-    ],
-    "headline": "Goodyear Launches Cargo Marathon 3 Tire in Latin America",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T17:33:20.709338-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Lockheed Martin Faces Continued Delays in F-35 Software Upgrades",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T17:33:20.917902-05:00",
-    "symbols": [
-      "BULL"
-    ],
-    "headline": "Webull CEO Anquan Wang Purchases 200,000 Shares of Company Stock",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T17:33:21.116282-05:00",
-    "symbols": [
-      "RXT"
-    ],
-    "headline": "Bronstein, Gewirtz & Grossman, LLC Announces Investigation into Rackspace Technology, Inc.",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T17:33:21.319348-05:00",
-    "symbols": [
-      "STUB"
-    ],
-    "headline": "Insider Trade Reported for StubHub Holdings, Inc.",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T17:33:21.518441-05:00",
-    "symbols": [
-      "GTM"
-    ],
-    "headline": "ZoomInfo Technologies Launches Plugin for Google Cloud's Gemini Agent",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T18:03:20.283344-05:00",
-    "symbols": [
-      "ELF"
-    ],
-    "headline": "Insider Stock Sale by e.l.f. Brand President",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-09T19:02:20.267710-05:00",
-    "symbols": [
-      "RTX"
-    ],
-    "headline": "RTX's Next Generation Distributed Aperture System Faces Development Delays",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T19:02:20.462145-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Qualcomm Incorporated Supports STEM Next AI Literacy Pilot Project",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-09T19:03:20.256132-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Deutsche Bank Maintains Buy Rating and Raises Mastercard Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T19:04:20.280424-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Reduces Stake in Nextdc",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T20:02:20.326013-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Lockheed Martin Completes End-of-Mission Operations for Mars Odyssey Spacecraft",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-09T20:03:20.054770-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan CEO Jamie Dimon Discusses Infrastructure Protection with President-Elect Trump",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:25:37.395952-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Why Is CoreWeave Stock Falling Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:25:37.398741-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "&#39;We Will Not Back Down&#39;: Gavin Newsom Slams Trump&#39;s California Coastal Funding Freeze \u2014 Adam Schiff Says Musk&#39;s SpaceX, Big Oil Could Benefit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:25:37.401360-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Elon Musk Warns AI Debt Crisis Is \u2018Already Here\u2019 as Neoclouds Struggle to Fund Data Center Buildout: \u2018If Even Meta, Who Has Niagara Falls\u2026\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T09:25:37.403878-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "\u2018Game of High-Stakes Poker\u2019: Dan Ives Says SpaceX Could Get Tesla at a Lower Price",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-10T09:25:37.406541-05:00",
     "symbols": [
       "SPCX"
@@ -4998,5 +4758,245 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T11:12:58.725626-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T11:12:58.942341-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T11:12:59.118268-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:12:59.504563-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Adds Seven Connectors For Its Muse Tool Aimed At Small Businesses",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:12:59.691118-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:13:01.079232-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "JP Morgan Maintains Overweight on Broadcom, Raises Price Target to $600",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:13:02.686452-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "Rivian Stock Rises as Needham Reaffirms Buy Rating",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T11:13:03.432580-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Eli Lilly Short Interest Climbs For Third Straight Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:13:06.700585-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:13:06.824799-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T11:13:07.644117-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "European Commission Approves SLB's Acquisition of Kelvion",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:13:08.157236-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:13:08.487586-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Jefferies Maintains Buy on Oracle, Lowers Price Target to $225",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:13:08.745657-05:00",
+    "symbols": [
+      "FDX"
+    ],
+    "headline": "JP Morgan Maintains Overweight on FedEx, Raises Price Target to $404",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T11:13:08.897996-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "President Trump Says &#39;Building on our success in Washington, Memphis, New Orleans, and other places, I&#39;ll be asking Republicans and Democrats in Congress to fully fund a Federal Public Safety Task Force for 25 major American cities&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T11:13:08.901157-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T11:13:09.061545-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T11:13:09.219880-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:13:09.649503-05:00",
+    "symbols": [
+      "BULL"
+    ],
+    "headline": "Webull CEO Anquan Wang Purchases 200,000 Shares of Company Stock",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:13:10.545728-05:00",
+    "symbols": [
+      "GT"
+    ],
+    "headline": "Goodyear Launches Cargo Marathon 3 Tire in Latin America",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:13:10.555904-05:00",
+    "symbols": [
+      "GT"
+    ],
+    "headline": "TC Debica S.A. Enters Loan Agreement with Goodyear S.A.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:13:12.267901-05:00",
+    "symbols": [
+      "NRGV"
+    ],
+    "headline": "Jefferies Initiates Coverage On Energy Vault Hldgs with Hold Rating, Announces Price Target of $3.33",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:13:12.701510-05:00",
+    "symbols": [
+      "RXT"
+    ],
+    "headline": "Bronstein, Gewirtz & Grossman, LLC Announces Investigation into Rackspace Technology, Inc.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T11:13:13.234224-05:00",
+    "symbols": [
+      "STUB"
+    ],
+    "headline": "Insider Trade Reported for StubHub Holdings, Inc.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

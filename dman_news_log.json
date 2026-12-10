@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-10T11:23:45.060638-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "What&#39;s Going On With NVIDIA Stock Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:23:45.063723-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Micron Technology Stock Is Falling Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:23:45.179788-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "Micron Technology Stock Is Falling Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T11:23:45.183153-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "Sandisk Stock Is Falling Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T11:23:45.351284-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "TSMC&#39;s November Sales Show Strong Annual Growth, Sequential Weakness",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:23:45.354661-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Stock Market: Will S&amp;P 500 Open Up or Down Today?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-10T11:23:45.505185-05:00",
     "symbols": [
       "MRVL"
@@ -4995,6 +4935,66 @@
       "SKYD"
     ],
     "headline": "SEALSQ, Matthews International, XPeng And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T14:37:50.602026-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Truist Securities Maintains Buy on Broadcom, Lowers Price Target to $490",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T14:37:51.191324-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "AMD Stock Is Falling Thursday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T14:37:51.195416-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "What&#39;s Going On With NVIDIA Stock Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T14:37:58.927039-05:00",
+    "symbols": [
+      "SMR"
+    ],
+    "headline": "UBS Maintains Sell on NuScale Power, Lowers Price Target to $2.8",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-10T14:38:02.293293-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "UBS Maintains Neutral on Adobe, Lowers Price Target to $220",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T14:38:17.135157-05:00",
+    "symbols": [
+      "SKYD"
+    ],
+    "headline": "Skydance And James Cameron\u2019s Lightstorm Announce Film And Television Partnership",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

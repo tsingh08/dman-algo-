@@ -31957,7 +31957,7 @@ class TestSyncConflictKeepsBothSides(unittest.TestCase):
     def test_the_keyed_row_files_are_the_algos_files(self):
         import dman_state_merge as sm
         self.assertEqual(set(sm.KEYED_ROW_FILES),
-                         {a.DIP_BASKET_FILE, a.DMAN_PLAY_LOG_FILE})
+                         {a.DIP_BASKET_FILE, a.DMAN_PLAY_LOG_FILE, a.PUTSPREAD_FILE})
 
     def test_basket_rows_appended_on_both_sides_are_both_kept(self):
         # 2026-12-10: two appends at the list end overlap as lines, and the
@@ -32669,13 +32669,21 @@ class TestCoreHold(unittest.TestCase):
             self.assertTrue(a._is_core_hold("googl"))
             self.assertFalse(a._is_core_hold("META"))
 
+    # 2026-12-10: these sites call _hands_off(), which is _is_core_hold() OR a
+    # live put-spread sleeve leg.
     def test_adopter_and_orphan_alarm_skip_core_holds(self):
-        self.assertIn("_is_core_hold(sym)", inspect.getsource(a.adopt_orphan_positions))
-        self.assertIn("_is_core_hold(sym)", inspect.getsource(a._check_stop_coverage))
+        self.assertIn("_hands_off(sym)", inspect.getsource(a.adopt_orphan_positions))
+        self.assertIn("_hands_off(sym)", inspect.getsource(a._check_stop_coverage))
+        self.assertIn("_is_core_hold(", inspect.getsource(a._hands_off))
 
     def test_heat_and_enter_slots_skip_core_holds(self):
-        self.assertIn("_is_core_hold(_sym)", inspect.getsource(a._scan_portfolio_heat))
-        self.assertIn("_is_core_hold(t)", inspect.getsource(a._tg_cmd_enter))
+        self.assertIn("_hands_off(_sym)", inspect.getsource(a._scan_portfolio_heat))
+        self.assertIn("_hands_off(t)", inspect.getsource(a._tg_cmd_enter))
+
+    def test_a_core_hold_is_hands_off(self):
+        with patch.object(a, "_is_core_hold", return_value=True), \
+             patch.object(a, "_putspread_load", return_value=[]):
+            self.assertTrue(a._hands_off("AVGO"))
 
 
 class TestLiveSignalSyncOneRowPerTickerDay(unittest.TestCase):
@@ -34209,6 +34217,170 @@ class TestDmanAutoBasketExit(unittest.TestCase):
             a._dip_basket_ratchet_stop(row, {})
         self.assertAlmostEqual(cl.replace_order_by_id.call_args.args[1].stop_price,
                                round(101.0 * 0.95, 2))
+
+
+class TestPutSpreadSleeve(unittest.TestCase):
+    """Operator decision 2026-12-10: SPY put credit spreads, ~2% OTM, $2 wide,
+    ~30 DTE, only while SPY is above its 200-day; 50% take-profit; bought back
+    on expiry day; max loss 8% of equity. The model said roughly SPY's return
+    with a smaller drawdown -- the rails below are the point."""
+
+    NOW = datetime(2026, 12, 14, 11, 0, tzinfo=a.ET)
+    EXP = date(2027, 1, 13)
+    S, L = "SPY270113P00710000", "SPY270113P00708000"
+
+    def setUp(self):
+        fd, self.path = tempfile.mkstemp(suffix=".json"); os.close(fd)
+        io.open(self.path, "w", encoding="utf-8").write("[]")
+        self.cl = MagicMock()
+        acct = SimpleNamespace(equity="2108", options_buying_power="1800")
+        self.cl.get_account.return_value = acct
+        self.cl.submit_order.return_value = SimpleNamespace(id="ord1")
+        items = []
+        for exp in (self.EXP, date(2027, 1, 22)):
+            for k in range(700, 726):
+                items.append(SimpleNamespace(
+                    symbol=f"SPY{exp:%y%m%d}P{k * 1000:08d}", strike_price=k,
+                    expiration_date=exp))
+        self.cl.get_option_contracts.return_value = SimpleNamespace(option_contracts=items)
+        self.snaps = {self.S: {"bid": 9.20, "ask": 9.30, "mid": 9.25},
+                      self.L: {"bid": 8.70, "ask": 8.78, "mid": 8.74}}
+
+    def tearDown(self):
+        os.unlink(self.path)
+
+    def _rows(self, rows=None):
+        if rows is not None:
+            io.open(self.path, "w", encoding="utf-8").write(json.dumps(rows))
+        return json.load(io.open(self.path, encoding="utf-8"))
+
+    def _run(self, now=None, trend=(True, "up"), macro=(True, 5), live=724.75):
+        with patch.object(a, "PUTSPREAD_FILE", self.path), \
+             patch.object(a, "flag", side_effect=lambda n, d: d), \
+             patch.object(a, "get_alpaca_client", return_value=self.cl), \
+             patch.object(a, "is_market_open", return_value=True), \
+             patch.object(a, "is_halted", return_value=False), \
+             patch.object(a, "check_macro_safe", return_value=macro), \
+             patch.object(a, "_putspread_trend_ok", return_value=trend), \
+             patch.object(a, "get_live_price", return_value=live), \
+             patch.object(a, "_get_option_snapshot", side_effect=lambda s: self.snaps.get(s)), \
+             patch.object(a, "record_daily_pnl") as rd, \
+             patch.object(a, "record_monthly_pnl"), \
+             patch.object(a, "_close_pnl_acct_pct", side_effect=lambda x: x / 21.08), \
+             patch.object(a, "send_telegram") as tg, \
+             contextlib.redirect_stdout(io.StringIO()):
+            out = a.run_put_spread_sleeve(now=now or self.NOW)
+        return out, tg, rd
+
+    def _open_row(self, **kw):
+        r = {"order_id": "ord1", "status": "open", "setup": a.PUTSPREAD_SETUP,
+             "submitted": "2026-12-14", "expiry": self.EXP.isoformat(),
+             "short_k": 710.0, "long_k": 708.0, "short_occ": self.S, "long_occ": self.L,
+             "qty": 1, "credit": 0.50}
+        r.update(kw)
+        return r
+
+    # --- entry ---------------------------------------------------------------
+    def test_below_the_200_day_nothing_is_sold(self):
+        out, _tg, _rd = self._run(trend=(False, "SPY below 200d"))
+        self.cl.submit_order.assert_not_called()
+        self.assertIn("below", out["skip"])
+
+    def test_it_sells_the_2pct_otm_2_wide_spread_as_one_credit_order(self):
+        out, _tg, _rd = self._run()
+        req = self.cl.submit_order.call_args.args[0]
+        self.assertEqual(req.order_class, a.OrderClass.MLEG)
+        self.assertAlmostEqual(float(req.limit_price), -0.51)        # credit = negative
+        self.assertEqual(int(req.qty), 1)                            # 8% of 2108 / $149
+        legs = {l.symbol: str(getattr(l.position_intent, "value", l.position_intent)) for l in req.legs}
+        self.assertEqual(legs, {self.S: "sell_to_open", self.L: "buy_to_open"})
+        row = self._rows()[0]
+        self.assertEqual((row["status"], row["short_k"], row["long_k"]), ("pending", 710.0, 708.0))
+
+    def test_never_into_a_macro_blackout(self):
+        out, _tg, _rd = self._run(macro=(False, 0))
+        self.cl.submit_order.assert_not_called()
+
+    def test_never_into_the_opening_auction(self):
+        self._run(now=datetime(2026, 12, 14, 9, 45, tzinfo=a.ET))
+        self.cl.submit_order.assert_not_called()
+
+    def test_a_set_bigger_than_the_cap_is_not_sold(self):
+        self.cl.get_account.return_value = SimpleNamespace(equity="1000", options_buying_power="900")
+        out, _tg, _rd = self._run()
+        self.cl.submit_order.assert_not_called()
+        self.assertIn("max loss", out["skip"])
+
+    def test_a_thin_credit_is_not_sold(self):
+        self.snaps[self.L] = {"bid": 9.10, "ask": 9.20, "mid": 9.15}   # credit 0.10 < 15% of $2
+        out, _tg, _rd = self._run()
+        self.cl.submit_order.assert_not_called()
+
+    def test_only_one_spread_at_a_time(self):
+        self._rows([self._open_row()])
+        self.cl.get_open_position.return_value = SimpleNamespace(qty="1")
+        self.snaps = {self.S: {"bid": 1.0, "ask": 1.1, "mid": 1.05},
+                      self.L: {"bid": 0.6, "ask": 0.7, "mid": 0.65}}       # mid 0.40: hold
+        out, _tg, _rd = self._run()
+        self.cl.submit_order.assert_not_called()
+
+    # --- management ----------------------------------------------------------
+    def test_a_pending_fill_opens_with_the_real_credit(self):
+        self._rows([self._open_row(status="pending", credit=None)])
+        self.cl.get_order_by_id.return_value = SimpleNamespace(
+            status="filled", filled_avg_price=-0.52, submitted_at=None)
+        out, tg, _rd = self._run(trend=(False, "x"))
+        row = self._rows()[0]
+        self.assertEqual((row["status"], row["credit"]), ("open", 0.52))
+        self.assertIn("OPEN", tg.call_args.args[0])
+
+    def test_take_profit_buys_back_at_half_the_credit(self):
+        self._rows([self._open_row()])
+        self.cl.get_open_position.return_value = SimpleNamespace(qty="1")
+        self.snaps = {self.S: {"bid": 0.60, "ask": 0.64, "mid": 0.62},
+                      self.L: {"bid": 0.36, "ask": 0.40, "mid": 0.38}}      # mid 0.24 <= 0.25
+        self._run(trend=(False, "x"))
+        req = self.cl.submit_order.call_args.args[0]
+        self.assertAlmostEqual(float(req.limit_price), 0.24)            # debit = positive
+        legs = {l.symbol: str(getattr(l.position_intent, "value", l.position_intent)) for l in req.legs}
+        self.assertEqual(legs, {self.S: "buy_to_close", self.L: "sell_to_close"})
+        self.assertIn("take-profit", self._rows()[0]["close_reason"])
+
+    def test_on_expiry_day_it_is_bought_back_not_held_into_settlement(self):
+        self._rows([self._open_row()])
+        self.cl.get_open_position.return_value = SimpleNamespace(qty="1")
+        self.snaps = {self.S: {"bid": 0.01, "ask": 0.03, "mid": 0.02},
+                      self.L: {"bid": 0.0, "ask": 0.01, "mid": 0.01}}
+        self._run(now=datetime(2027, 1, 13, 15, 5, tzinfo=a.ET), trend=(False, "x"))
+        self.assertEqual(self._rows()[0]["close_reason"], "expiry day")
+        self.cl.submit_order.assert_called_once()
+
+    def test_a_filled_buy_back_books_the_pnl(self):
+        self._rows([self._open_row(close_order_id="c1", close_reason="50% take-profit")])
+        self.cl.get_order_by_id.return_value = SimpleNamespace(
+            status="filled", filled_avg_price=0.25, submitted_at=None)
+        out, tg, rd = self._run(trend=(False, "x"))
+        row = self._rows()[0]
+        self.assertEqual(row["status"], "closed")
+        self.assertAlmostEqual(row["pnl_usd"], 25.0)
+        rd.assert_called_once()
+        self.assertIn("+$25.00", tg.call_args.args[0])
+
+    # --- the rest of the algo leaves the legs alone ------------------------
+    def test_its_legs_are_hands_off_while_live(self):
+        self._rows([self._open_row()])
+        with patch.object(a, "PUTSPREAD_FILE", self.path), \
+             patch.object(a, "flag", side_effect=lambda n, d: d):
+            self.assertTrue(a._hands_off(self.S))
+            self.assertTrue(a._hands_off(self.L))
+            self.assertFalse(a._hands_off("SPY270113P00700000"))
+            self.assertFalse(a._hands_off("NVDA"))
+
+    def test_wiring(self):
+        import dman_daemon
+        self.assertIn(a.PUTSPREAD_FILE, dman_daemon.STATE_FILES)
+        self.assertIn("putspread", a.TOGGLEABLE_FLAGS)
+        self.assertIn("run_put_spread_sleeve", inspect.getsource(dman_daemon.scan_loop))
 
 
 class TestSessionShiftHhmm(unittest.TestCase):

@@ -501,6 +501,7 @@ jobs:
             dman_day_start_equity.json
             dman_scan_log.json dman_universe_cache.json
             dman_stocktwits_seen.json dman_smallcap_watchlist.json dman_play_log.json
+            dman_put_spreads.json
             dman_telegram_state.json dman_halt.json dman_probation.json dman_alerts_dedup.json
             dman_earnings_pending.json dman_rate_limit_events.json
             dman_sec_cik_map.json dman_options_feed_state.json

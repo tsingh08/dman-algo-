@@ -43,6 +43,7 @@ TIMESTAMP_DICT_FILES = {"dman_last_alerts.json", "dman_alerts_dedup.json"}
 KEYED_ROW_FILES = {
     "dman_dip_basket.json": ("order_id",),
     "dman_play_log.json":   ("ticker", "posted"),
+    "dman_put_spreads.json": ("order_id",),
 }
 _STATUS_RANK = {"pending": 0, "open": 1, "expired": 2, "closed": 2}
 

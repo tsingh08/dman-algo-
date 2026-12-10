@@ -182,6 +182,8 @@ STATE_FILES = [
     # auto-exec). Left out, the first write would wedge `git pull --rebase`
     # for the session exactly as the four files above did on 2026-10-22.
     "dman_stocktwits_seen.json", "dman_play_log.json",
+    # SPY put-spread sleeve ledger, written by scan_loop (2026-12-10).
+    "dman_put_spreads.json",
 ]
 
 EARNINGS_LOOP_TRIGGER_HHMM = 1445   # 2:45 PM ET — ~45 min buffer before the 4 PM close
@@ -1162,6 +1164,14 @@ def scan_loop() -> None:
                         algo.run_dip_basket_manage()
                     except Exception as _dbexc:
                         log(f"dip basket error: {_dbexc}")
+                    # SPY put-spread sleeve (2026-12-10): settle, take profit,
+                    # expiry-day buy-back, then maybe one entry. In-session only.
+                    try:
+                        _ps = algo.run_put_spread_sleeve()
+                        if _ps.get("opened") or _ps.get("closed"):
+                            git_sync()
+                    except Exception as _psexc:
+                        log(f"put spread sleeve error: {_psexc}")
                     # A manual close blocked by a PENDING_CANCEL outside hours
                     # has to be retried once the broker releases the shares,
                     # or the position ends up with neither a stop nor a sell.

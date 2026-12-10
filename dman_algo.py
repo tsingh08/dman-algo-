@@ -3143,6 +3143,10 @@ TOGGLEABLE_FLAGS = {
                 "buy @ProfessorDman1 calls that pass the play rule (10% of "
                 "equity, 20% stop, trail from +5%, held overnight, out at the "
                 "next session's close). Max 2/day, 2 open."),
+    "putspread":("ENABLE_PUT_SPREAD_SLEEVE",
+                 "sell one SPY put credit spread (~2% OTM, $2 wide, ~30 days) "
+                 "only while SPY is above its 200-day; max loss 8% of equity; "
+                 "buy back at 50% profit or on expiry day."),
     "strangle":("ENABLE_STRANGLE_AUTO_EXEC",
                 "event strangles on SPY/QQQ: advisory + automatic order. OFF "
                 "sends neither (bought event vol lost every year studied)."),
@@ -5467,7 +5471,7 @@ def _tg_cmd_enter(parts: list, *, plan: Optional[dict] = None) -> Optional[str]:
     # Core holds are long-term capital, not trading slots, and a spread's
     # legs are one position, not two (2026-11-10).
     _held_slots = {((_parse_occ_symbol(t) or {}).get("underlying") or t).upper()
-                   for t in (_held | _working) if not _is_core_hold(t)}
+                   for t in (_held | _working) if not _hands_off(t)}
     if len(_held_slots) >= MAX_POSITIONS:
         send_telegram(f"\u26d4 {_L} {_tk} refused — {len(_held_slots)} of "
                       f"{MAX_POSITIONS} slots committed.")
@@ -25335,7 +25339,7 @@ def _check_stop_coverage() -> Optional[dict]:
             _log_swallowed("_check_stop_coverage", _swallowed)
         _orphans = [sym for sym in _alp_positions
                     if sym not in _tracked_tickers and sym not in _tracked_occ
-                    and not _is_core_hold(sym)]
+                    and not _hands_off(sym)]
         # The alarm says "NO STOP COVERAGE", so a position the broker is
         # already protecting with a working sell stop is not what it is for.
         # 2026-11-03: the scanner bought GDYN + STGW as breakout zones at 9:43
@@ -25446,7 +25450,7 @@ def _check_stop_coverage() -> Optional[dict]:
             # 2026-11-10 it sent "NO LIVE STOP PROTECTION: AVGO, GOOGL, META,
             # TSM" every cooldown -- a standing false alarm on the one alert
             # that must never be ignored.
-            and not _is_core_hold(sym)
+            and not _hands_off(sym)
         ]
         if _unprotected:
             # Auto-restore attempt (added 2026-08-15) BEFORE building the
@@ -27069,6 +27073,361 @@ def _run_dip_basket_manage_locked(notify: bool = True) -> dict:
           + (f", {len(out['due'])} DUE at the next open ({', '.join(out['due'])})"
              if out["due"] else ""))
     return out
+
+
+# ── SPY put credit-spread sleeve (operator decision 2026-12-10) ────────────
+# "focus on fundamental/technical chart trading and do options". The one
+# options structure with a positive long-run case in [[options-study]]:
+# selling a defined-risk SPY put spread ~2% OTM, ~30 DTE, taking profit at 50%
+# of the credit, opened ONLY while SPY trades above its 200-day average (the
+# chart filter). 1993-2026 model, realistic costs, f=10% max loss: 3-12% CAGR
+# (middle 8%) / -34..-52% maxDD vs SPY 10.6% / -55% -- roughly SPY's return
+# with a smaller drawdown, NOT a proven edge, and cost/IV-calibration
+# sensitive. Losses cluster in crashes (2002/2008/2022). Never sells into a
+# macro blackout. Its legs are hands-off for every other path (adoption, stop
+# coverage, heat, slots) via _is_putspread_leg(); its realized P&L is booked
+# into the daily/monthly loss ledgers like any other close.
+ENABLE_PUT_SPREAD_SLEEVE  = True
+PUTSPREAD_FILE            = "dman_put_spreads.json"
+PUTSPREAD_UNDERLYING      = "SPY"
+PUTSPREAD_SETUP           = "SPY Put Spread"
+PUTSPREAD_ORDER_PREFIX    = "putspread-"
+PUTSPREAD_SMA_DAYS        = 200
+PUTSPREAD_OTM_PCT         = 2.0      # short strike at or below spot * (1 - 2%)
+PUTSPREAD_WIDTH           = 2.0      # $ between strikes (max loss ~$150/set)
+PUTSPREAD_DTE_MIN         = 21
+PUTSPREAD_DTE_TARGET      = 30
+PUTSPREAD_DTE_MAX         = 45
+PUTSPREAD_MAX_LOSS_PCT    = 0.08     # of equity, all sets together
+PUTSPREAD_MAX_OPEN        = 1
+PUTSPREAD_TP_PCT          = 50.0     # buy back once the spread is worth <= 50% of the credit
+PUTSPREAD_MIN_CREDIT_PCT  = 15.0     # skip when the credit is under 15% of the width
+PUTSPREAD_ENTRY_START_HHMM = 1000    # never into the opening auction (11-10 NVDA lesson)
+PUTSPREAD_ENTRY_END_HHMM  = 1500
+PUTSPREAD_EXPIRY_CLOSE_HHMM = 1500   # on expiry day: buy it back, never hold into settlement
+PUTSPREAD_ORDER_TTL_MIN   = 15       # an unfilled DAY limit is cancelled and repriced after this
+PUTSPREAD_MAX_ATTEMPTS_PER_DAY = 3
+_PUTSPREAD_LOCK = threading.RLock()
+
+
+def _putspread_load() -> list:
+    try:
+        with open(PUTSPREAD_FILE) as _f:
+            _rows = json.load(_f)
+        return _rows if isinstance(_rows, list) else []
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
+
+
+def _putspread_save(rows: list) -> None:
+    _write_json_atomic(PUTSPREAD_FILE, rows, indent=1)
+
+
+def _is_putspread_leg(symbol: Optional[str]) -> bool:
+    """True for an OCC symbol that is a leg of a live (pending/open) sleeve
+    spread. Every other path treats these like a core hold: never adopted,
+    never stopped, not an orphan, not a trading slot, not portfolio heat."""
+    _s = str(symbol or "").upper()
+    if not _s or not _parse_occ_symbol(_s):
+        return False
+    try:
+        return any(_s in (str(r.get("short_occ", "")).upper(), str(r.get("long_occ", "")).upper())
+                   for r in _putspread_load() if r.get("status") in ("pending", "open"))
+    except Exception:
+        return False
+
+
+def _hands_off(symbol: Optional[str]) -> bool:
+    """A holding no trading path may manage: core holds and sleeve legs."""
+    return _is_core_hold(str(symbol or "")) or _is_putspread_leg(symbol)
+
+
+def _putspread_trend_ok() -> tuple[bool, str]:
+    """(SPY above its 200-day average, reason). Fails CLOSED: no data, no sale."""
+    try:
+        _df = fetch_df(PUTSPREAD_UNDERLYING, 320)
+        if _df is None or len(_df) < PUTSPREAD_SMA_DAYS:
+            return False, "no SPY history"
+        _sma = float(_df["Close"].tail(PUTSPREAD_SMA_DAYS).mean())
+        _px = get_live_price(PUTSPREAD_UNDERLYING) or float(_df["Close"].iloc[-1])
+        if _px > _sma:
+            return True, f"SPY {_px:.2f} > 200d {_sma:.2f}"
+        return False, f"SPY {_px:.2f} below 200d {_sma:.2f}"
+    except Exception as exc:
+        _log_swallowed("put spread trend", exc)
+        return False, "trend check failed"
+
+
+def _putspread_pick(client, spot: float, today: date) -> Optional[dict]:
+    """The short/long put pair: expiry nearest PUTSPREAD_DTE_TARGET inside the
+    DTE window, short = highest strike <= spot*(1-OTM), long = short - width."""
+    from alpaca.trading.requests import GetOptionContractsRequest
+    from alpaca.trading.enums import ContractType
+    raw = client.get_option_contracts(GetOptionContractsRequest(
+        underlying_symbols=[PUTSPREAD_UNDERLYING], type=ContractType.PUT,
+        expiration_date_gte=today + timedelta(days=PUTSPREAD_DTE_MIN),
+        expiration_date_lte=today + timedelta(days=PUTSPREAD_DTE_MAX),
+        strike_price_gte=str(round(spot * 0.90, 2)),
+        strike_price_lte=str(round(spot, 2)),
+        limit=1000))
+    items = getattr(raw, "option_contracts", None) or (raw if isinstance(raw, list) else [])
+    chain: dict = {}
+    for i in items:
+        _e = i.expiration_date
+        _e = _e if isinstance(_e, date) else date.fromisoformat(str(_e))
+        chain.setdefault(_e, {})[round(float(i.strike_price), 2)] = str(i.symbol)
+    if not chain:
+        return None
+    exp = min(chain, key=lambda e: abs((e - today).days - PUTSPREAD_DTE_TARGET))
+    strikes = chain[exp]
+    _cap = spot * (1 - PUTSPREAD_OTM_PCT / 100.0)
+    shorts = sorted(k for k in strikes if k <= _cap)
+    for sk in reversed(shorts):
+        lk = round(sk - PUTSPREAD_WIDTH, 2)
+        if lk in strikes:
+            return {"expiry": exp, "short_k": sk, "long_k": lk,
+                    "short_occ": strikes[sk], "long_occ": strikes[lk]}
+    return None
+
+
+def _putspread_quote(short_occ: str, long_occ: str) -> Optional[dict]:
+    """Spread value per share: mid, natural (to close = short ask - long bid)."""
+    _s, _l = _get_option_snapshot(short_occ), _get_option_snapshot(long_occ)
+    if not _s or not _l:
+        return None
+    return {"mid": round(_s["mid"] - _l["mid"], 2),
+            "open_natural": round(_s["bid"] - _l["ask"], 2),     # credit if sold now
+            "close_natural": round(_s["ask"] - _l["bid"], 2)}    # debit to buy back now
+
+
+def _putspread_submit(client, short_occ: str, long_occ: str, qty: int,
+                      limit: float, opening: bool, coid: Optional[str] = None):
+    """One atomic MLEG order. Opening is a credit (negative limit), closing a
+    debit (positive limit) -- the library's own sign convention."""
+    from alpaca.trading.requests import OptionLegRequest
+    from alpaca.trading.enums import PositionIntent
+    legs = [
+        OptionLegRequest(symbol=short_occ, ratio_qty=1,
+                         side=OrderSide.SELL if opening else OrderSide.BUY,
+                         position_intent=(PositionIntent.SELL_TO_OPEN if opening
+                                          else PositionIntent.BUY_TO_CLOSE)),
+        OptionLegRequest(symbol=long_occ, ratio_qty=1,
+                         side=OrderSide.BUY if opening else OrderSide.SELL,
+                         position_intent=(PositionIntent.BUY_TO_OPEN if opening
+                                          else PositionIntent.SELL_TO_CLOSE)),
+    ]
+    _req: dict = dict(qty=qty, order_class=OrderClass.MLEG, time_in_force=TimeInForce.DAY,
+                      limit_price=round(-abs(limit) if opening else abs(limit), 2), legs=legs)
+    if coid:
+        _req["client_order_id"] = coid[:48]
+    return client.submit_order(LimitOrderRequest(**_req))
+
+
+def _putspread_order_state(client, oid: str) -> tuple[str, float, Optional[datetime]]:
+    """(status, |filled avg price|, submitted_at) for an order id."""
+    _o = client.get_order_by_id(oid)
+    _st = str(getattr(_o.status, "value", _o.status)).lower()
+    _px = abs(float(getattr(_o, "filled_avg_price", 0) or 0))
+    return _st, _px, getattr(_o, "submitted_at", None)
+
+
+def _putspread_stale(submitted_at: Optional[datetime], now: datetime) -> bool:
+    if submitted_at is None:
+        return False
+    from datetime import timezone as _tz
+    try:
+        _sub = submitted_at if submitted_at.tzinfo else submitted_at.replace(tzinfo=_tz.utc)
+        return (now - _sub).total_seconds() >= PUTSPREAD_ORDER_TTL_MIN * 60
+    except Exception:
+        return False
+
+
+def _putspread_book_close(r: dict, debit: float, reason: str, today: date) -> None:
+    _qty = int(r.get("qty") or 1)
+    _pnl = round((float(r.get("credit") or 0) - debit) * 100 * _qty, 2)
+    r.update(status="closed", closed_on=today.isoformat(), close_debit=round(debit, 2),
+             pnl_usd=_pnl, exit_reason=reason)
+    try:
+        _pct = _close_pnl_acct_pct(_pnl)
+        _key = f"putspread:{r.get('order_id')}"
+        record_daily_pnl(_pct, key=_key)
+        record_monthly_pnl(_pct, key=_key)
+    except Exception as exc:
+        _log_swallowed("put spread pnl booking", exc)
+    _n = sum(1 for x in _putspread_load() if x.get("status") == "closed") + 1
+    send_telegram(
+        f"\U0001f3c1 <b>{PUTSPREAD_SETUP} closed</b> {r.get('short_k')}/{r.get('long_k')}P "
+        f"{r.get('expiry')}" + chr(10)
+        + f"credit ${float(r.get('credit') or 0):.2f} → bought back ${debit:.2f} · "
+          f"<b>{'+' if _pnl >= 0 else '-'}${abs(_pnl):,.2f}</b> ({reason})" + chr(10)
+        + f"Sleeve record: {_n} closed.")
+
+
+def run_put_spread_sleeve(now: Optional[datetime] = None) -> dict:
+    """One pass: settle orders, take profit, close on expiry day, then maybe
+    open. Idempotent; safe every scan. Returns a summary dict."""
+    out: dict = {"opened": None, "closed": [], "open": [], "skip": ""}
+    if not flag("ENABLE_PUT_SPREAD_SLEEVE", ENABLE_PUT_SPREAD_SLEEVE):
+        out["skip"] = "flag off"
+        return out
+    _now = now or datetime.now(ET)
+    _today = _now.date()
+    _hm = _now.hour * 100 + _now.minute
+    _client = get_alpaca_client()
+    if _client is None:
+        out["skip"] = "no broker"
+        return out
+    with _PUTSPREAD_LOCK:
+        _rows = _putspread_load()
+        _dirty = False
+        _mkt = is_market_open()
+        for r in _rows:
+            _st = r.get("status")
+            try:
+                if _st == "pending":
+                    _ost, _px, _sub = _putspread_order_state(_client, r["order_id"])
+                    if _ost == "filled":
+                        r.update(status="open", credit=round(_px, 2), opened_on=_today.isoformat())
+                        _dirty = True
+                        _ml = (PUTSPREAD_WIDTH - _px) * 100 * int(r.get("qty") or 1)
+                        send_telegram(
+                            f"\U0001f4c9 <b>{PUTSPREAD_SETUP} OPEN</b> sold "
+                            f"{r['short_k']}/{r['long_k']}P {r['expiry']} ×{r.get('qty', 1)}" + chr(10)
+                            + f"credit ${_px:.2f} (${_px * 100 * int(r.get('qty') or 1):,.0f}) · "
+                              f"max loss ${_ml:,.0f}" + chr(10)
+                            + f"Take profit at ${_px * (1 - PUTSPREAD_TP_PCT / 100):.2f}; "
+                              f"bought back on expiry day otherwise." + chr(10)
+                            + "Model: ≈ SPY return, smaller drawdown; unproven live. "
+                              "/flags putspread off to stop new ones.")
+                    elif _ost in ("canceled", "cancelled", "expired", "rejected"):
+                        r["status"] = "expired"
+                        _dirty = True
+                    elif _mkt and _putspread_stale(_sub, _now):
+                        _client.cancel_order_by_id(r["order_id"])   # next pass sees "canceled"
+                    continue
+                if _st != "open":
+                    continue
+                # A working buy-back order: settle it, or reprice it when stale.
+                if r.get("close_order_id"):
+                    _ost, _px, _sub = _putspread_order_state(_client, r["close_order_id"])
+                    if _ost == "filled":
+                        _putspread_book_close(r, _px, r.get("close_reason", "closed"), _today)
+                        _dirty = True
+                        out["closed"].append(r["short_occ"])
+                        continue
+                    if _ost in ("canceled", "cancelled", "expired", "rejected"):
+                        r.pop("close_order_id", None)
+                        _dirty = True
+                    else:
+                        if _mkt and _putspread_stale(_sub, _now):
+                            _client.cancel_order_by_id(r["close_order_id"])
+                        out["open"].append(r["short_occ"])
+                        continue
+                # Gone at the broker (closed by hand, assigned): settle it.
+                _held = 0
+                for _leg in (r["short_occ"], r["long_occ"]):
+                    try:
+                        _held += abs(int(float(_client.get_open_position(_leg).qty)))
+                    except Exception as _exc:
+                        if not ("40410000" in str(_exc) or "position does not exist" in str(_exc)
+                                or "not found" in str(_exc).lower()):
+                            raise
+                if _held == 0:
+                    _putspread_book_close(r, float(r.get("credit") or 0), "flat at the broker "
+                                          "(closed outside the sleeve; P&L not measured)", _today)
+                    _dirty = True
+                    continue
+                out["open"].append(r["short_occ"])
+                if not _mkt:
+                    continue
+                _q = _putspread_quote(r["short_occ"], r["long_occ"])
+                if not _q:
+                    continue
+                _exp = date.fromisoformat(str(r["expiry"]))
+                _reason, _limit = None, None
+                if _today >= _exp and _hm >= _session_shift_hhmm(PUTSPREAD_EXPIRY_CLOSE_HHMM, _today):
+                    # Never hold into settlement: a pin or an after-hours move
+                    # can leave one leg exercised and the account holding SPY.
+                    _reason, _limit = "expiry day", max(_q["close_natural"], 0.01)
+                elif _q["mid"] <= float(r.get("credit") or 0) * (1 - PUTSPREAD_TP_PCT / 100.0):
+                    _reason, _limit = f"{PUTSPREAD_TP_PCT:.0f}% take-profit", max(_q["mid"], 0.01)
+                if _reason:
+                    _o = _putspread_submit(_client, r["short_occ"], r["long_occ"],
+                                           int(r.get("qty") or 1), _limit, opening=False)
+                    r.update(close_order_id=str(_o.id), close_reason=_reason)
+                    _dirty = True
+            except Exception as exc:
+                _log_swallowed(f"put spread manage {r.get('short_occ')}", exc)
+        if _dirty:
+            _putspread_save(_rows)
+
+        # ---- entry ------------------------------------------------------
+        _live = [r for r in _rows if r.get("status") in ("pending", "open")]
+        _tries = sum(1 for r in _rows if str(r.get("submitted", "")) == _today.isoformat())
+        if not _mkt:
+            out["skip"] = "market closed"
+        elif not (PUTSPREAD_ENTRY_START_HHMM <= _hm
+                  < _session_shift_hhmm(PUTSPREAD_ENTRY_END_HHMM, _today)):
+            out["skip"] = "outside entry window"
+        elif len(_live) >= PUTSPREAD_MAX_OPEN:
+            out["skip"] = "one already live"
+        elif _tries >= PUTSPREAD_MAX_ATTEMPTS_PER_DAY:
+            out["skip"] = "attempts used today"
+        elif is_halted():
+            out["skip"] = "halted"
+        elif not check_macro_safe()[0]:
+            out["skip"] = "macro blackout"
+        else:
+            _ok, _why = _putspread_trend_ok()
+            if not _ok:
+                out["skip"] = _why
+            else:
+                out.update(_putspread_open(_client, _rows, _today, _now))
+    print(f"  \U0001f4c9 put-spread sleeve: {len(out['open'])} open"
+          + (f", opened {out['opened']}" if out.get("opened") else "")
+          + (f", closed {len(out['closed'])}" if out["closed"] else "")
+          + (f" ({out['skip']})" if out.get("skip") else ""))
+    return out
+
+
+def _putspread_open(client, rows: list, today: date, now: datetime) -> dict:
+    """Pick, price, size and submit one spread. Writes the pending row first
+    thing after the broker accepts it."""
+    try:
+        _spot = get_live_price(PUTSPREAD_UNDERLYING)
+        if not _spot:
+            return {"skip": "no SPY price"}
+        _pick = _putspread_pick(client, float(_spot), today)
+        if not _pick:
+            return {"skip": "no strike pair"}
+        _q = _putspread_quote(_pick["short_occ"], _pick["long_occ"])
+        if not _q:
+            return {"skip": "no option quotes"}
+        _credit = round(_q["mid"], 2)
+        if _credit < PUTSPREAD_WIDTH * PUTSPREAD_MIN_CREDIT_PCT / 100.0:
+            return {"skip": f"credit ${_credit:.2f} under {PUTSPREAD_MIN_CREDIT_PCT:.0f}% of width"}
+        _acct = client.get_account()
+        _equity = _float_strict(_acct.equity)
+        _per = (PUTSPREAD_WIDTH - _credit) * 100
+        _qty = int((_equity * PUTSPREAD_MAX_LOSS_PCT) // _per) if _per > 0 else 0
+        if _qty < 1:
+            return {"skip": f"max loss ${_per:,.0f}/set over {PUTSPREAD_MAX_LOSS_PCT:.0%} of equity"}
+        _obp = float(getattr(_acct, "options_buying_power", 0) or 0)
+        if _obp and _obp < _per * _qty:
+            return {"skip": f"options buying power ${_obp:,.0f} < ${_per * _qty:,.0f}"}
+        _o = _putspread_submit(client, _pick["short_occ"], _pick["long_occ"], _qty, _credit,
+                               opening=True,
+                               coid=f"{PUTSPREAD_ORDER_PREFIX}{now:%Y%m%d%H%M}")
+        rows.append({"order_id": str(_o.id), "status": "pending", "setup": PUTSPREAD_SETUP,
+                     "submitted": today.isoformat(), "expiry": _pick["expiry"].isoformat(),
+                     "short_k": _pick["short_k"], "long_k": _pick["long_k"],
+                     "short_occ": _pick["short_occ"], "long_occ": _pick["long_occ"],
+                     "qty": _qty, "limit_credit": _credit, "spot": round(float(_spot), 2)})
+        _putspread_save(rows)
+        return {"opened": f"{_pick['short_k']}/{_pick['long_k']}P {_pick['expiry']} x{_qty} @ {_credit:.2f}"}
+    except Exception as exc:
+        _log_swallowed("put spread open", exc)
+        return {"skip": f"open failed: {str(exc)[:80]}"}
 
 
 def run_dip_shadow(notify: bool = True) -> dict:
@@ -28917,8 +29276,9 @@ def _scan_portfolio_heat(eff_account, total_risk_pct):
                             continue
                         # Long-term core holds carry no stop by design; the
                         # flat 2% fallback would charge 4 of them 8% > the
-                        # 6% limit and freeze every trading entry.
-                        if _is_core_hold(_sym):
+                        # 6% limit and freeze every trading entry. The put
+                        # spread sleeve has its own 8% cap, outside heat.
+                        if _hands_off(_sym):
                             continue
                         total_risk_pct += _position_heat_pct(
                             _hp, _stop_pxs.get(_sym), eff_account)
@@ -31478,7 +31838,7 @@ def run_position_reconciliation(notify: bool = True) -> dict:
             continue
         # The operator's core sleeve is untracked ON PURPOSE (never managed,
         # never stopped). Without this the daily report listed all of it.
-        if _is_core_hold(_sym):
+        if _hands_off(_sym):
             continue
         out["issues"].append(f"{_sym}: held at the broker but NOT tracked — no exit "
                              f"management, no P&L recording, no PDT counting")
@@ -31699,8 +32059,8 @@ def adopt_orphan_positions() -> int:
         if sym in tracked:
             adopted += _reconcile_tracked_quantity(p, sym)
             continue
-        if _is_core_hold(sym):
-            continue          # operator's long-term holding: never managed
+        if _hands_off(sym):
+            continue          # core hold or put-spread sleeve leg: never managed here
         _occ = _parse_occ_symbol(sym)
         if _occ:
             _n = _adopt_single_leg_option(p, _occ, pt)

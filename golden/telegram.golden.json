@@ -110,6 +110,11 @@
     ],
     [
      "flag",
+     "('ENABLE_DMAN_AUTO', True)",
+     "[]"
+    ],
+    [
+     "flag",
      "('ENABLE_STRANGLE_AUTO_EXEC', True)",
      "[]"
     ],
@@ -197,6 +202,11 @@
     [
      "flag",
      "('ENABLE_DIP_AUTO', True)",
+     "[]"
+    ],
+    [
+     "flag",
+     "('ENABLE_DMAN_AUTO', True)",
      "[]"
     ],
     [
@@ -318,7 +328,7 @@
    "calls": [
     [
      "send_telegram",
-     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, dipauto, english, market, mspread, options, quiet, rvol, setupkill, shadow, shares, smallcap, s",
+     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, dipauto, dmanauto, english, market, mspread, options, quiet, rvol, setupkill, shadow, shares, s",
      "[]"
     ]
    ],
@@ -329,7 +339,7 @@
    "calls": [
     [
      "send_telegram",
-     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, dipauto, english, market, mspread, options, quiet, rvol, setupkill, shadow, shares, smallcap, s",
+     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, dipauto, dmanauto, english, market, mspread, options, quiet, rvol, setupkill, shadow, shares, s",
      "[]"
     ]
    ],

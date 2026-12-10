@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-09-30T15:55:11.659449-04:00",
-  "ticker": "VT",
-  "price": 158.04,
-  "rvol": 1.52,
-  "drift_pct": 0.64,
-  "range_ratio": 0.42,
-  "near_high": 0.973
- },
- {
   "ts": "2026-10-01T12:50:22.631117-04:00",
   "ticker": "PBUS",
   "price": 76.43,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.83,
   "range_ratio": 0.48,
   "near_high": 0.983
+ },
+ {
+  "ts": "2026-12-10T13:18:53.760285-05:00",
+  "ticker": "EGG",
+  "price": 11.97,
+  "rvol": 3.17,
+  "drift_pct": 0.25,
+  "range_ratio": 0.48,
+  "near_high": 0.989
  }
 ]

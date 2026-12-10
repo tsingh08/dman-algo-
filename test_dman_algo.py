@@ -34160,5 +34160,16 @@ class TestDmanCallLoopWiring(unittest.TestCase):
         self.assertIn("dman_call_loop", inspect.getsource(d.main))
         self.assertEqual(a.DMAN_PLAY_LOG_FILE, "dman_play_log.json")
 
+    def test_the_play_card_describes_what_auto_will_do(self):
+        t = datetime(2026, 12, 11, 15, 0, tzinfo=_dt_timezone.utc)
+        with patch.object(a, "flag", side_effect=lambda n, d: True):
+            on = a._dman_play_card("GOVX", "$GOVX break", t, 4.0)
+        with patch.object(a, "flag", side_effect=lambda n, d: False):
+            off = a._dman_play_card("GOVX", "$GOVX break", t, 4.0)
+        self.assertIn("held overnight", on)
+        self.assertIn("4.12", on)                          # the chase cap
+        self.assertNotIn("out by close", on)
+        self.assertIn("out by close", off)
+
     def test_the_flag_is_switchable_from_the_phone(self):
         self.assertIn("ENABLE_DMAN_AUTO", [v[0] for v in a.TOGGLEABLE_FLAGS.values()])

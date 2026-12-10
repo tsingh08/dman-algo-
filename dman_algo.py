@@ -7595,6 +7595,17 @@ def _dman_play_card(ticker: str, body: str, posted_utc: datetime, price: float) 
     stop = price * (1 - DMAN_PLAY_STOP_PCT / 100)
     tgt = price * (1 + DMAN_PLAY_TARGET_PCT / 100)
     shares = max(1, int(DMAN_PLAY_NOTIONAL // price))
+    if flag("ENABLE_DMAN_AUTO", ENABLE_DMAN_AUTO):
+        _auto_px = price * (1 + DMAN_AUTO_CHASE_MAX_PCT / 100.0)
+        return (f"🎯 <b>DMan PLAY — {ticker}</b> ${price:.2f} ({when} post {t_et:%I:%M %p} ET)\n"
+                f"\"{body[:120]}\"\n"
+                f"auto-exec: buys {DMAN_AUTO_EQUITY_PCT:.0%} of equity, limit ≤ ${_auto_px:.2f}, "
+                f"{DMAN_AUTO_START_HHMM // 100}:{DMAN_AUTO_START_HHMM % 100:02d}-"
+                f"{DMAN_AUTO_CUTOFF_HHMM // 100}:{DMAN_AUTO_CUTOFF_HHMM % 100:02d} ET · "
+                f"stop −{DMAN_PLAY_STOP_PCT:.0f}% · trail {DMAN_AUTO_TRAIL_PCT:.0f}% from "
+                f"+{DMAN_AUTO_TRAIL_ARM_PCT:.0f}%, {DMAN_AUTO_TIGHT_TRAIL_PCT:.0f}% from "
+                f"+{DMAN_AUTO_TIGHT_AT_PCT:.0f}% · held overnight, out 15:50 next session\n"
+                f"Unproven rule (study: overnight holds lose more). /flags dmanauto off to stop.")
     return (f"🎯 <b>DMan PLAY — {ticker}</b> ${price:.2f} ({when} post {t_et:%I:%M %p} ET)\n"
             f"\"{body[:120]}\"\n"
             f"Plan: buy ≤ ${price * 1.03:.2f} after 9:30 · stop ${stop:.2f} (−{DMAN_PLAY_STOP_PCT:.0f}%) · "

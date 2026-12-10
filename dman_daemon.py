@@ -1856,7 +1856,6 @@ def news_data_stream_loop() -> None:
             headline = (getattr(n, "headline", "") or "").strip()
             symbols  = getattr(n, "symbols", None) or []
             source   = (getattr(n, "source", "") or "").strip()
-            url      = (getattr(n, "url", "") or "").strip()
             if news_id is None or not headline or not symbols:
                 return
             if _already_seen(news_id):
@@ -2138,7 +2137,8 @@ def earnings_loop() -> None:
             hhmm = now.hour * 100 + now.minute
             today_str = now.date().isoformat()
             if (getattr(algo, "ENABLE_EARNINGS_SPREADS", False) and market_hours()
-                    and hhmm >= EARNINGS_LOOP_TRIGGER_HHMM
+                    and hhmm >= algo._session_shift_hhmm(EARNINGS_LOOP_TRIGGER_HHMM,
+                                                         now.date())
                     and last_run_date != today_str):
                 last_run_date = today_str
                 algo.run_earnings_spread_scan()
@@ -2196,7 +2196,6 @@ def _dispatch_successor_session(run_until: str) -> bool:
     # Handing over into a weekend or a holiday would dispatch a run whose
     # only job is to log "skipped" -- harmless, but it would also cancel
     # nothing and tell us nothing, so don't.
-    from datetime import date as _d
     if datetime.now(algo.ET).weekday() >= 5 or algo._et_today() in algo._MARKET_HOLIDAYS:
         return False
     try:
@@ -2415,7 +2414,6 @@ def main() -> None:
     cloud     = bool(run_until)
 
     if cloud:
-        from datetime import date as _date
         if algo._et_today() in algo._MARKET_HOLIDAYS:      # ET date, not the runner's UTC one
             log("NYSE holiday — cloud daemon session skipped")
             return

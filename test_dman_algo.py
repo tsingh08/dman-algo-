@@ -30413,7 +30413,10 @@ class TestSharesWereTheOneThingAPhoneCouldNotOpen(unittest.TestCase):
              patch.object(a, "is_halted", return_value=halted), \
              patch.object(a, "check_macro_safe", return_value=macro), \
              patch.object(a, "fetch_df", return_value=df), \
-             patch.object(a, "_fetch_massive_earnings", return_value=list(earnings)), \
+             patch.object(a, "_et_today", return_value=date(2026, 10, 20)), \
+             patch.object(a, "_extract_earnings_dates_status",
+                          return_value=(([date.fromisoformat(e["date"]) for e in earnings], True)
+                                        if earnings is not None else ([], False))), \
              patch.object(a, "send_telegram") as tg, \
              patch.object(a, "_log_swallowed"), \
              contextlib.redirect_stdout(io.StringIO()):
@@ -30489,6 +30492,19 @@ class TestSharesWereTheOneThingAPhoneCouldNotOpen(unittest.TestCase):
             ["/enter", "NVDA"], earnings=[{"date": "2026-10-22"}])
         cl.submit_order.assert_not_called()
         self.assertIn("reports 2026-10-22", msg)
+
+    def test_earnings_outside_the_hold_window_do_not_refuse(self):
+        cl, rows, msg = self._run(
+            ["/enter", "NVDA"], earnings=[{"date": "2026-11-20"}])
+        cl.submit_order.assert_called_once()
+
+    def test_it_refuses_when_no_earnings_source_answered(self):
+        """2026-12-10: this used Massive alone, which returns [] on ANY
+        failure, so an outage read as "no earnings" and the entry went in.
+        Now the same fail-closed source chain as check_earnings_safe()."""
+        cl, rows, msg = self._run(["/enter", "NVDA"], earnings=None)
+        cl.submit_order.assert_not_called()
+        self.assertIn("no earnings source answered", msg)
 
     def test_it_refuses_when_one_share_is_over_budget(self):
         cl, rows, msg = self._run(["/enter", "SNDK"], last=1300.0)
@@ -34223,7 +34239,7 @@ class TestDmanEnterPlan(unittest.TestCase):
              patch.object(a, "is_halted", return_value=False), \
              patch.object(a, "check_macro_safe", return_value=(True, 5)), \
              patch.object(a, "get_alpaca_client", return_value=cl), \
-             patch.object(a, "_fetch_massive_earnings", return_value=[]), \
+             patch.object(a, "_extract_earnings_dates_status", return_value=([], True)), \
              patch.object(a, "fetch_df", side_effect=AssertionError("live px given")), \
              patch.object(a, "send_telegram") as tg:
             st = a._tg_cmd_enter(parts or ["/enter", "GOVX", "20", "4.12"], plan=plan)

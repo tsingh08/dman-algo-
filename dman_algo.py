@@ -5490,17 +5490,27 @@ def _tg_cmd_enter(parts: list, *, plan: Optional[dict] = None) -> Optional[str]:
     # Earnings inside the hold window is the one gate the algo already applies
     # to every automatic entry, and the earnings-spread record (-63%/trade over
     # four live trades, three of them near-total losses) is why.
+    # Same source chain and the same fail-CLOSED rule as check_earnings_safe().
+    # _fetch_massive_earnings() alone returns [] on ANY failure, so this check
+    # used to read a Massive outage as "no earnings" and pass the entry -- the
+    # conflation that once made EARNINGS_BLACKOUT a no-op for months.
+    _ed = _et_today()
     try:
-        _ed = _et_today()
-        _earn = _fetch_massive_earnings(
-            _tk, _ed, _ed + timedelta(days=_hold + 2)) or []
-        if _earn:
-            _when = sorted(str(e.get("date"))[:10] for e in _earn)[0]
+        _dates, _verified = _extract_earnings_dates_status(_tk)
+    except Exception as _exc:
+        _log_swallowed("enter earnings check", _exc)
+        _dates, _verified = [], False
+    if not _verified:
+        send_telegram(f"⛔ {_L} {_tk} refused — no earnings source answered, "
+                      f"so a report inside the hold cannot be ruled out. A stop "
+                      f"does not cap an earnings gap.")
+        return
+    _inside = sorted(d for d in _dates if _ed <= d <= _ed + timedelta(days=_hold + 2))
+    if _inside:   # (body indented one level deeper than usual; valid Python)
+            _when = _inside[0].isoformat()
             send_telegram(f"\u26d4 {_L} {_tk} refused — reports {_when}, inside "
                           f"the {_hold}-session hold.")
             return
-    except Exception as _exc:
-        _log_swallowed("enter earnings check", _exc)
 
     _limit = round(_limit_in if _limit_in else _last * (1 + MANUAL_ENTRY_LIMIT_BUFFER_PCT / 100.0), 2)
     _stop = round(_limit * (1 - _clamped / 100.0), 2)
@@ -27010,7 +27020,9 @@ def _run_dip_basket_manage_locked(notify: bool = True) -> dict:
                     try:
                         _client.get_open_position(_tk)
                         from types import SimpleNamespace as _NS
-                        _pos = _NS(ticker=_tk, setup=str(_r.get("setup") or DIP_BASKET_SETUP))
+                        # Only .ticker/.setup are read by the close.
+                        _pos = cast("OpenPosition", _NS(
+                            ticker=_tk, setup=str(_r.get("setup") or DIP_BASKET_SETUP)))
                     except Exception as _exc:
                         if not ("40410000" in str(_exc)
                                 or "position does not exist" in str(_exc)):

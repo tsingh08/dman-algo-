@@ -1,365 +1,5 @@
 [
   {
-    "ts": "2026-12-10T11:02:20.251753-05:00",
-    "symbols": [
-      "RTX"
-    ],
-    "headline": "Raytheon Completes $53 Million Expansion of Andover Radar Facility",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:02:39.921109-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "Major indices are trading lower after the Federal Reserve raised interest rates at its final policy meeting of the year and signaled further monetary tightening in 2027, fueling concerns over elevated borrowing costs and a prolonged restrictive monetary policy outlook.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:02:39.944018-05:00",
-    "symbols": [
-      "VNDA"
-    ],
-    "headline": "Vanda Pharmaceuticals Rejected Unsolicited Acquisition Proposal From Bausch Health; Board Determined Proposal Substantially Undervalues Company",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:02:39.951329-05:00",
-    "symbols": [
-      "VRA"
-    ],
-    "headline": "Vera Bradley shares are trading higher after the company reported better-than-expected Q3 financial results and raised its FY27 sales guidance.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:02:39.962594-05:00",
-    "symbols": [
-      "NXL"
-    ],
-    "headline": "Nexalin Technology shares are trading higher after the company submitted an amended FDA-feedback protocol for its pivotal HALO Clarity insomnia trial and expanded its agreement with Curavit.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:02:40.162736-05:00",
-    "symbols": [
-      "UNG"
-    ],
-    "headline": "USA Natural Gas Storage -23B Vs -27B Est.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:02:40.328621-05:00",
-    "symbols": [
-      "NEO"
-    ],
-    "headline": "JP Morgan Initiates Coverage On NeoGenomics with Overweight Rating, Announces Price Target of $25",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:03:20.042538-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Adjusts Adobe Price Target to $180",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:03:20.051068-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Brilliant Integrates Hiring Intelligence with Oracle Fusion Cloud Recruiting",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:03:20.063191-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "Wedbush Maintains AppLovin Price Target at $600.00",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:03:20.068749-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase to Construct New London Headquarters in Canary Wharf",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:03:20.073549-05:00",
-    "symbols": [
-      "FDX"
-    ],
-    "headline": "BofA Securities Adjusts Price Target on FedEx to $368 From $359",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:03:20.076351-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Analysts Adjust Price Targets for Adobe Following Fiscal Q4 Results",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T11:12:58.725626-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T11:12:58.942341-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T11:12:59.118268-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:12:59.504563-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Adds Seven Connectors For Its Muse Tool Aimed At Small Businesses",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:12:59.691118-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:13:01.079232-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "JP Morgan Maintains Overweight on Broadcom, Raises Price Target to $600",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:13:02.686452-05:00",
-    "symbols": [
-      "RIVN"
-    ],
-    "headline": "Rivian Stock Rises as Needham Reaffirms Buy Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T11:13:03.432580-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Eli Lilly Short Interest Climbs For Third Straight Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:13:06.700585-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:13:06.824799-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T11:13:07.644117-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "European Commission Approves SLB's Acquisition of Kelvion",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:13:08.157236-05:00",
-    "symbols": [
-      "NEM"
-    ],
-    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:13:08.487586-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Jefferies Maintains Buy on Oracle, Lowers Price Target to $225",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:13:08.745657-05:00",
-    "symbols": [
-      "FDX"
-    ],
-    "headline": "JP Morgan Maintains Overweight on FedEx, Raises Price Target to $404",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T11:13:08.897996-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "President Trump Says &#39;Building on our success in Washington, Memphis, New Orleans, and other places, I&#39;ll be asking Republicans and Democrats in Congress to fully fund a Federal Public Safety Task Force for 25 major American cities&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T11:13:08.901157-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T11:13:09.061545-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T11:13:09.219880-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "11 Of 11 Sectors Fall In Thursday Trading As Defensives Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:13:09.649503-05:00",
-    "symbols": [
-      "BULL"
-    ],
-    "headline": "Webull CEO Anquan Wang Purchases 200,000 Shares of Company Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:13:10.545728-05:00",
-    "symbols": [
-      "GT"
-    ],
-    "headline": "Goodyear Launches Cargo Marathon 3 Tire in Latin America",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:13:10.555904-05:00",
-    "symbols": [
-      "GT"
-    ],
-    "headline": "TC Debica S.A. Enters Loan Agreement with Goodyear S.A.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:13:12.267901-05:00",
-    "symbols": [
-      "NRGV"
-    ],
-    "headline": "Jefferies Initiates Coverage On Energy Vault Hldgs with Hold Rating, Announces Price Target of $3.33",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T11:13:12.701510-05:00",
-    "symbols": [
-      "RXT"
-    ],
-    "headline": "Bronstein, Gewirtz & Grossman, LLC Announces Investigation into Rackspace Technology, Inc.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-10T11:13:13.234224-05:00",
     "symbols": [
       "STUB"
@@ -4995,6 +4635,366 @@
       "KTTA"
     ],
     "headline": "12 Health Care Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T13:52:02.067068-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX Projects Community Investment of $164 Billion",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:52:02.675444-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "ChatGPT, Google Dominate Apple\u2019s Most Downloaded Apps List for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:52:03.251857-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "&#39;Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal&#39;- WSJ",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:52:03.255156-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower after the Fed\u2019s rate hike and a hawkish 2027 outlook, pressuring sentiment toward capital-intensive AI investments. Reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges fuel concerns about future AI-driven chip demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:52:03.461382-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower after the Fed\u2019s rate hike and a hawkish 2027 outlook, pressuring sentiment toward capital-intensive AI investments. Reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges fuel concerns about future AI-driven chip demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:52:03.712101-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "ChatGPT, Google Dominate Apple\u2019s Most Downloaded Apps List for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:52:03.991730-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "ChatGPT, Google Dominate Apple\u2019s Most Downloaded Apps List for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:52:04.236282-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "ChatGPT, Google Dominate Apple\u2019s Most Downloaded Apps List for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:52:04.612266-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "ChatGPT, Google Dominate Apple\u2019s Most Downloaded Apps List for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:52:05.665243-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower after the Fed\u2019s rate hike and a hawkish 2027 outlook, pressuring sentiment toward capital-intensive AI investments. Reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges fuel concerns about future AI-driven chip demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:52:05.853734-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Rep. John McGuire Adds To Micron Technology Position Again, Buying Up To $15,000 Of MU",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:52:06.212987-05:00",
+    "symbols": [
+      "SKHY"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower after the Fed\u2019s rate hike and a hawkish 2027 outlook, pressuring sentiment toward capital-intensive AI investments. Reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges fuel concerns about future AI-driven chip demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:52:06.375887-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower after the Fed\u2019s rate hike and a hawkish 2027 outlook, pressuring sentiment toward capital-intensive AI investments. Reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges fuel concerns about future AI-driven chip demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T13:52:06.540356-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower after the Fed\u2019s rate hike and a hawkish 2027 outlook, pressuring sentiment toward capital-intensive AI investments. Reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges fuel concerns about future AI-driven chip demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:52:06.722317-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower after the Fed\u2019s rate hike and a hawkish 2027 outlook, pressuring sentiment toward capital-intensive AI investments. Reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges fuel concerns about future AI-driven chip demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:52:06.895751-05:00",
+    "symbols": [
+      "ON"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower after the Fed\u2019s rate hike and a hawkish 2027 outlook, pressuring sentiment toward capital-intensive AI investments. Reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges fuel concerns about future AI-driven chip demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:52:07.225161-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Robinhood Stock Tumbles as Fed Hikes Weigh on Crypto Assets",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:52:07.852695-05:00",
+    "symbols": [
+      "ENPH"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower after the Fed\u2019s rate hike and a hawkish 2027 outlook, pressuring sentiment toward capital-intensive AI investments. Reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges fuel concerns about future AI-driven chip demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T13:52:08.017982-05:00",
+    "symbols": [
+      "FSLR"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower after the Fed\u2019s rate hike and a hawkish 2027 outlook, pressuring sentiment toward capital-intensive AI investments. Reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges fuel concerns about future AI-driven chip demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T13:52:08.670896-05:00",
+    "symbols": [
+      "BIIB"
+    ],
+    "headline": "JP Morgan Maintains Overweight on Biogen, Raises Price Target to $375",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T13:52:09.315319-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "ChatGPT, Google Dominate Apple\u2019s Most Downloaded Apps List for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T13:52:09.866379-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "GameStop Fully Liquidates Bitcoin Treasury Position",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:52:10.428789-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower after the Fed\u2019s rate hike and a hawkish 2027 outlook, pressuring sentiment toward capital-intensive AI investments. Reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges fuel concerns about future AI-driven chip demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:52:12.553879-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "What&#39;s Going On With Alibaba Stock Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-10T13:52:12.881524-05:00",
+    "symbols": [
+      "IONQ"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading lower after the Fed\u2019s rate hike and a hawkish 2027 outlook, pressuring sentiment toward capital-intensive AI investments. Reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges fuel concerns about future AI-driven chip demand.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-10T13:52:13.208263-05:00",
+    "symbols": [
+      "CEG"
+    ],
+    "headline": "Citigroup Maintains Neutral on Constellation Energy, Lowers Price Target to $292",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:52:13.858208-05:00",
+    "symbols": [
+      "RTX"
+    ],
+    "headline": "Raytheon Completes $53 Million Expansion of Andover Radar Facility",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:52:14.173586-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "Caterpillar Stock Falls As Nscale Pauses Construction at AI Data Center Project",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T13:52:14.505536-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Adjusts Adobe Price Target to $180",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:52:14.852393-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Chevron Announces Refreshed Delo\u00ae Heavy-Duty Engine Oil Lineup",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:52:15.014646-05:00",
+    "symbols": [
+      "OXY"
+    ],
+    "headline": "TD Cowen Initiates Coverage On Occidental Petroleum with Hold Rating, Announces Price Target of $61",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:52:16.030467-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "TD Cowen Maintains Buy on Oracle, Lowers Price Target to $180",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:52:23.553925-05:00",
+    "symbols": [
+      "VNDA"
+    ],
+    "headline": "Vanda Pharmaceuticals Rejected Unsolicited Acquisition Proposal From Bausch Health; Board Determined Proposal Substantially Undervalues Company",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T13:52:24.051048-05:00",
+    "symbols": [
+      "VRA"
+    ],
+    "headline": "Vera Bradley shares are trading higher after the company reported better-than-expected Q3 financial results and raised its FY27 sales guidance.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T13:52:26.058439-05:00",
+    "symbols": [
+      "NXL"
+    ],
+    "headline": "Nexalin Technology shares are trading higher after the company submitted an amended FDA-feedback protocol for its pivotal HALO Clarity insomnia trial and expanded its agreement with Curavit.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T13:52:26.714377-05:00",
+    "symbols": [
+      "UNG"
+    ],
+    "headline": "USA Natural Gas Storage -23B Vs -27B Est.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

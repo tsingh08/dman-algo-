@@ -1,135 +1,5 @@
 [
   {
-    "ts": "2026-12-10T09:37:35.939855-05:00",
-    "symbols": [
-      "MC"
-    ],
-    "headline": "Moelis & Company LLC Serving as Co-Lead Financial Advisor for Troon Transaction",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:35.944125-05:00",
-    "symbols": [
-      "MC"
-    ],
-    "headline": "Moelis & Company LLC Acts as Financial Advisor to American Ocean Minerals Corporation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:36.164704-05:00",
-    "symbols": [
-      "NTRS"
-    ],
-    "headline": "Northern Trust Increases Prime Lending Rate to 7.25%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:36.169212-05:00",
-    "symbols": [
-      "NTRS"
-    ],
-    "headline": "Northern Trust Asset Management Releases 2027 Market Outlook",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:36.384320-05:00",
-    "symbols": [
-      "HCA"
-    ],
-    "headline": "Michael Burry's Scion Asset Management Divests HCA Healthcare Stake",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T09:37:36.388819-05:00",
-    "symbols": [
-      "HCA"
-    ],
-    "headline": "Legislative Finance Committee Report Highlights Medicaid Administrative Spending and Risk Exposure",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T09:37:36.861790-05:00",
-    "symbols": [
-      "NGNE"
-    ],
-    "headline": "International Rett Syndrome Foundation Launches Precompetitive Consortium for Drug Development",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:37.080202-05:00",
-    "symbols": [
-      "AMPL"
-    ],
-    "headline": "BTIG Maintains Buy on Amplitude, Raises Price Target to $24",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:37.084732-05:00",
-    "symbols": [
-      "AMPL"
-    ],
-    "headline": "Shares of enterprise software companies are trading lower after the Federal Reserve raised interest rates at its final policy meeting of the year and signaled further monetary tightening in 2027. Sector weakness may be related to investor concerns about AI\u2019s impact on the industry ahead of Adobe\u2019s Q4 earnings, due after the market closes.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:37.299460-05:00",
-    "symbols": [
-      "CMRC"
-    ],
-    "headline": "Big Ass Fans Launches New Composable E-commerce Experience on BigCommerce",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:37.514537-05:00",
-    "symbols": [
-      "VCTR"
-    ],
-    "headline": "Victory Capital Reports November 2026 AUM of $350.4 Billion, Total Client Assets of $354.1 Billion",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:37.730153-05:00",
-    "symbols": [
-      "AKR"
-    ],
-    "headline": "JP Morgan Maintains Neutral on Acadia Realty Trust, Raises Price Target to $22",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T09:37:37.948774-05:00",
-    "symbols": [
-      "NMIH"
-    ],
-    "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on NMI Holdings, Lowers Price Target to $45",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-10T09:37:38.176434-05:00",
     "symbols": [
       "OR"
@@ -4998,5 +4868,135 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:27:27.148994-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Live On CNBC, Stephanie Link Announces Bought More Broadcom",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T12:27:28.727288-05:00",
+    "symbols": [
+      "NIO"
+    ],
+    "headline": "NIO Stock Pops: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:27:33.514174-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Shares of banking companies are trading lower after the Fed raised interest rates by 25 basis points and signaled the possibility of further hikes in 2027. Persistent inflation pressures are reinforcing expectations of tighter monetary policy, raising concerns over elevated borrowing costs, weaker loan demand, and potential pressure on credit quality.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T12:27:33.683979-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Upgrades Clorox to Neutral",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T12:27:33.687200-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "The Goldman Sachs Group, Inc. Discloses Change in Voting Rights in Gerresheimer AG",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T12:27:36.605470-05:00",
+    "symbols": [
+      "BBD"
+    ],
+    "headline": "Shares of banking companies are trading lower after the Fed raised interest rates by 25 basis points and signaled the possibility of further hikes in 2027. Persistent inflation pressures are reinforcing expectations of tighter monetary policy, raising concerns over elevated borrowing costs, weaker loan demand, and potential pressure on credit quality.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:27:38.801742-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "Gold Down Over 1%; Ciena Shares Tumble After Q4 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:27:39.462349-05:00",
+    "symbols": [
+      "LYG"
+    ],
+    "headline": "Shares of banking companies are trading lower after the Fed raised interest rates by 25 basis points and signaled the possibility of further hikes in 2027. Persistent inflation pressures are reinforcing expectations of tighter monetary policy, raising concerns over elevated borrowing costs, weaker loan demand, and potential pressure on credit quality.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:27:42.437127-05:00",
+    "symbols": [
+      "FEIM"
+    ],
+    "headline": "Gold Down Over 1%; Ciena Shares Tumble After Q4 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:27:42.551321-05:00",
+    "symbols": [
+      "MATW"
+    ],
+    "headline": "Gold Down Over 1%; Ciena Shares Tumble After Q4 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:27:42.812034-05:00",
+    "symbols": [
+      "NMRA"
+    ],
+    "headline": "NMRA stock has given up its prior gain. Neumora Therapeutics shares were trading higher. The company announced a $30 million private placement financing and will cut its workforce by about 66%.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:27:43.939482-05:00",
+    "symbols": [
+      "WQEY"
+    ],
+    "headline": "Gold Down Over 1%; Ciena Shares Tumble After Q4 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T12:27:46.398117-05:00",
+    "symbols": [
+      "LEE"
+    ],
+    "headline": "Lee Enterprises Q4 EPS $0.12 Up From $(1.06) YoY, Sales $122.958M Down From $139.105M YoY",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

@@ -178,6 +178,10 @@ STATE_FILES = [
     # Written by the scanner's ORB step, marked "entered" by _dip_auto_enter()
     # from scan_loop -- the same two-writer shape as the four above.
     "dman_dip_candidates.json",
+    # Written by dman_call_loop() from 2026-12-09 (StockTwits poll + DMan
+    # auto-exec). Left out, the first write would wedge `git pull --rebase`
+    # for the session exactly as the four files above did on 2026-10-22.
+    "dman_stocktwits_seen.json", "dman_play_log.json",
 ]
 
 EARNINGS_LOOP_TRIGGER_HHMM = 1445   # 2:45 PM ET — ~45 min buffer before the 4 PM close
@@ -1197,6 +1201,55 @@ def scan_loop() -> None:
         except Exception as exc:
             log(f"scan loop error: {exc}")
             time.sleep(30)
+
+
+DMAN_LOOP_START_HHMM = 700     # pre-market posts still get alerted and queued
+DMAN_LOOP_END_HHMM   = 1605    # last exit/expiry pass just after the close
+
+
+def _dman_auto_rows_live() -> bool:
+    try:
+        return any(r.get("setup") == algo.DMAN_AUTO_SETUP
+                   and r.get("status") in ("pending", "open")
+                   for r in algo._dip_basket_load())
+    except Exception:
+        return False
+
+
+def dman_call_loop() -> None:
+    """
+    @ProfessorDman1 calls, polled every DMAN_AUTO_POLL_S from this always-on
+    process. Added 2026-12-09: dman_stocktwits.yml is cron "*/10" but GitHub
+    delivered it 1-2 times a DAY (12-09: once, at 20:23 ET), and each run
+    reads only the last 6h / 30 posts -- so in-session calls were seen hours
+    late or never (12-08 ABTS 07:38 and RETO 09:44 were never evaluated).
+
+    Each pass: run_stocktwits_monitor() (grade, alert, log, watchlist), then
+    in session _dman_auto_enter() (operator decision 2026-12-09, see
+    ENABLE_DMAN_AUTO) and, while a DMan auto row is live, the basket manager
+    -- the 10-minute scan loop alone cannot be relied on to land inside the
+    15:50-16:00 exit window. Both are idempotent and lock-serialised.
+    """
+    log(f"DMan call loop started (StockTwits every {algo.DMAN_AUTO_POLL_S}s, "
+        f"{DMAN_LOOP_START_HHMM:04d}-{DMAN_LOOP_END_HHMM:04d} ET; auto-exec "
+        f"{'ON' if algo.flag('ENABLE_DMAN_AUTO', algo.ENABLE_DMAN_AUTO) else 'OFF'})")
+    while not _shutdown_event.is_set():
+        try:
+            now = datetime.now(algo.ET)
+            t = now.hour * 100 + now.minute
+            if (now.weekday() < 5 and now.date() not in algo._MARKET_HOLIDAYS
+                    and DMAN_LOOP_START_HHMM <= t < DMAN_LOOP_END_HHMM):
+                algo.run_stocktwits_monitor()
+                if market_hours():
+                    _sent = algo._dman_auto_enter()
+                    if _sent or _dman_auto_rows_live():
+                        algo.run_dip_basket_manage()
+                    if _sent:
+                        log(f"DMan auto submitted {_sent} - syncing state now")
+                        git_sync()
+        except Exception as exc:
+            log(f"DMan call loop error: {exc}")
+        _shutdown_event.wait(algo.DMAN_AUTO_POLL_S)
 
 
 def stream_loop() -> None:
@@ -2409,6 +2462,7 @@ def main() -> None:
         threading.Thread(target=stream_loop,   daemon=True, name="stream"),
         threading.Thread(target=scan_loop,     daemon=True, name="scan"),
         threading.Thread(target=earnings_loop, daemon=True, name="earnings"),
+        threading.Thread(target=dman_call_loop, daemon=True, name="dman-calls"),
     ]
     if ENABLE_REALTIME_EQUITY_STREAM:
         threads.append(threading.Thread(target=market_data_stream_loop,

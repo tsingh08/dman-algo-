@@ -9649,24 +9649,38 @@ class TestAdoptOrphanPositions(unittest.TestCase):
         o.filled_at = datetime.now(_tz.utc) - timedelta(days=days_ago)
         return o
 
-    def test_tagged_dman_fill_today_is_day_only_when_a_day_trade_is_left(self):
+    # Reversed 2026-12-09 (operator: "dont sell same day"): a tagged DMan
+    # fill is no longer flattened at the close, whatever the PDT budget.
+    def test_tagged_dman_fill_today_is_not_flattened_at_the_close(self):
         with patch.object(a, "_get_pdt_status", return_value={"remaining": 2}):
             self._run([self._remote("GOVX", "49", "4.01")],
                       [self._buy_fill("GOVX", "manual-dman-GOVX-202612070150")])
-        self.assertTrue(self._pt().positions[0].day_only)
+        self.assertFalse(self._pt().positions[0].day_only)
         self.assertEqual(self._pt().positions[0].setup, a.ADOPTED_SETUP)
 
-    def test_tagged_dman_fill_today_rides_when_no_day_trade_is_left(self):
-        with patch.object(a, "_get_pdt_status", return_value={"remaining": 0}):
-            self._run([self._remote("GOVX", "49", "4.01")],
-                      [self._buy_fill("GOVX", "manual-dman-GOVX-202612070150")])
-        self.assertFalse(self._pt().positions[0].day_only)
-
-    def test_tagged_dman_fill_from_a_prior_day_needs_no_day_trade(self):
+    def test_tagged_dman_fill_from_a_prior_day_is_not_flattened_either(self):
         with patch.object(a, "_get_pdt_status", side_effect=AssertionError("not needed")):
             self._run([self._remote("GOVX", "49", "4.01")],
                       [self._buy_fill("GOVX", "manual-dman-GOVX-x", days_ago=3)])
-        self.assertTrue(self._pt().positions[0].day_only)
+        self.assertFalse(self._pt().positions[0].day_only)
+
+    def test_a_dman_auto_basket_fill_is_adopted_under_its_own_label_quietly(self):
+        import tempfile as _tf
+        fd, path = _tf.mkstemp(suffix=".json"); os.close(fd)
+        io.open(path, "w", encoding="utf-8").write(json.dumps(
+            [{"ticker": "GOVX", "status": "pending", "setup": a.DMAN_AUTO_SETUP}]))
+        try:
+            with patch.object(a, "DIP_BASKET_FILE", path), \
+                 patch.object(a, "_bzone_entry_on_record", return_value=False):
+                self._run([self._remote("GOVX", "49", "4.01")],
+                          [self._stop_order("GOVX", "3.21")])
+        finally:
+            os.unlink(path)
+        pos = self._pt().positions[0]
+        self.assertEqual(pos.setup, f"{a.DMAN_AUTO_SETUP} (adopted)")
+        self.assertFalse(pos.day_only)
+        self.assertTrue(a._dip_basket_manages("GOVX", pos.setup))
+        a.send_telegram.assert_not_called()        # the entry + fill TGs already said it
 
     def test_untagged_fill_keeps_the_never_flatten_rule(self):
         with patch.object(a, "_get_pdt_status", return_value={"remaining": 3}):
@@ -29916,7 +29930,7 @@ class TestAGapFillDoesNotInheritTheLimitsStop(unittest.TestCase):
         sw.assert_called_once()
 
     def test_the_fill_path_calls_it(self):
-        src = inspect.getsource(a.run_dip_basket_manage)
+        src = inspect.getsource(a._run_dip_basket_manage_locked)
         self.assertIn("_dip_basket_reprice_stop(_r, out)", src)
         self.assertIn('_r["fill_px"]', src)
 
@@ -30802,10 +30816,20 @@ class TestAdoptionMustNotEraseTheExperiment(unittest.TestCase):
 
     def test_adoption_consults_it_and_zones_still_win(self):
         src = inspect.getsource(a.adopt_orphan_positions)
-        self.assertIn("_dip_basket_entry_on_record(sym)", src)
+        # 2026-12-09: the basket row's own setup (dip or DMan auto) is the label.
+        self.assertIn("_dip_basket_row_setup(sym)", src)
         # BZONE first: a zone that also appears in the basket is still a zone.
-        self.assertLess(src.index("BZONE_SETUP"),
-                        src.index("_dip_basket_entry_on_record"))
+        self.assertIn("None if _was_bzone else _dip_basket_row_setup(sym)", src)
+
+    def test_a_legacy_basket_row_reads_as_a_dip_entry(self):
+        fd, path = tempfile.mkstemp(suffix=".json"); os.close(fd)
+        io.open(path, "w", encoding="utf-8").write(json.dumps([{"ticker": "NVDA"}]))
+        try:
+            with patch.object(a, "DIP_BASKET_FILE", path):
+                self.assertEqual(a._dip_basket_row_setup("NVDA"), a.DIP_BASKET_SETUP)
+                self.assertIsNone(a._dip_basket_row_setup("AMD"))
+        finally:
+            os.unlink(path)
 
     def test_the_label_is_not_the_adopted_one(self):
         self.assertNotIn(a.ADOPTED_SETUP, a.DIP_BASKET_SETUP)
@@ -31057,7 +31081,7 @@ class TestABasketStopHadToBeMovedByHand(unittest.TestCase):
         sw.assert_called_once()
 
     def test_the_manager_ratchets_every_open_row_before_the_horizon(self):
-        src = inspect.getsource(a.run_dip_basket_manage)
+        src = inspect.getsource(a._run_dip_basket_manage_locked)
         self.assertIn("_dip_basket_ratchet_stop(_r, out)", src)
         # and it must run BEFORE the "still holding" continue, or it never runs
         i = src.index("_dip_basket_ratchet_stop(_r, out)")
@@ -33835,3 +33859,306 @@ class TestPendingHealthShortDefaultsSitBelowEntry(unittest.TestCase):
     def test_explicit_targets_still_win_over_defaults(self):
         h = self._one(9.4, target1=9.5, target2=8.5)
         self.assertEqual(h["emoji"], "🚀")
+
+
+class TestDmanAutoExec(unittest.TestCase):
+    """Operator decision 2026-12-09: "do the plays", "dont sell same day",
+    "monitor everything closely". Play-rule calls posted today are bought
+    through /enter (every /enter refusal still applies) with a 20% stop, a
+    trail armed at +5%, and an exit at the close of the NEXT session."""
+
+    NOW = datetime(2026, 12, 11, 10, 15, tzinfo=a.ET)     # Friday, in session
+
+    def setUp(self):
+        fd, self.log = tempfile.mkstemp(suffix=".json"); os.close(fd)
+        fd, self.basket = tempfile.mkstemp(suffix=".json"); os.close(fd)
+        io.open(self.basket, "w", encoding="utf-8").write("[]")
+        self.asset = MagicMock(); self.asset.tradable = True
+        self.client = MagicMock(); self.client.get_asset.return_value = self.asset
+
+    def tearDown(self):
+        for p in (self.log, self.basket):
+            os.unlink(p)
+
+    def _row(self, tk="GOVX", ref=4.0, posted="2026-12-11T14:50:00+00:00", **kw):
+        r = {"ticker": tk, "posted": posted, "ref_price": ref, "body": f"${tk} break"}
+        r.update(kw)
+        return r
+
+    def _run(self, rows, live=4.05, pdt=3, enter="submitted", basket=None, now=None):
+        io.open(self.log, "w", encoding="utf-8").write(json.dumps(rows))
+        if basket is not None:
+            io.open(self.basket, "w", encoding="utf-8").write(json.dumps(basket))
+        with patch.object(a, "DMAN_PLAY_LOG_FILE", self.log), \
+             patch.object(a, "DIP_BASKET_FILE", self.basket), \
+             patch.object(a, "is_market_open", return_value=True), \
+             patch.object(a, "flag", side_effect=lambda n, d: d), \
+             patch.object(a, "_get_pdt_status", return_value={"remaining": pdt}), \
+             patch.object(a, "_alpaca_client_or_raise", return_value=self.client), \
+             patch.object(a, "get_live_price", return_value=live), \
+             patch.object(a, "_tg_cmd_enter", return_value=enter) as ent, \
+             patch.object(a, "send_telegram") as tg, \
+             contextlib.redirect_stdout(io.StringIO()):
+            done = a._dman_auto_enter(now=now or self.NOW)
+        return done, json.load(io.open(self.log, encoding="utf-8")), ent, tg
+
+    def test_a_fresh_call_is_bought_with_the_overnight_exit_plan(self):
+        done, log, ent, _tg = self._run([self._row()])
+        self.assertEqual(done, ["GOVX"])
+        self.assertEqual(log[0]["auto"], "submitted")
+        parts = ent.call_args.args[0]
+        plan = ent.call_args.kwargs["plan"]
+        self.assertEqual(parts[:3], ["/enter", "GOVX", "20"])
+        self.assertLessEqual(float(parts[3]), 4.0 * 1.03 + 1e-9)    # never above the chase cap
+        self.assertEqual(plan["stop_band"], (20.0, 20.0))
+        self.assertTrue(plan["coid"].startswith(a.DMAN_AUTO_ORDER_PREFIX))
+        row = plan["row"]
+        self.assertEqual(row["setup"], a.DMAN_AUTO_SETUP)
+        self.assertEqual((row["hold_sessions"], row["exit_hhmm"]), (1, 1550))
+        self.assertEqual(row["trail_arm_pct"], 5.0)
+
+    def test_a_call_that_already_ran_is_not_chased(self):
+        done, log, ent, tg = self._run([self._row(ref=4.0)], live=4.30)
+        self.assertEqual(done, [])
+        ent.assert_not_called()
+        self.assertIn("not chasing", log[0]["auto"])
+        self.assertIn("GOVX", tg.call_args.args[0])
+
+    def test_yesterdays_call_is_never_entered(self):
+        done, log, ent, _tg = self._run([self._row(posted="2026-12-10T15:00:00+00:00")])
+        ent.assert_not_called()
+        self.assertNotIn("auto", log[0])
+
+    def test_no_day_trade_left_means_no_entry(self):
+        done, log, ent, _tg = self._run([self._row()], pdt=0)
+        ent.assert_not_called()
+        self.assertIn("PDT", log[0]["auto"])
+
+    def test_the_daily_cap_holds(self):
+        rows = [self._row(tk=t) for t in ("AAA", "BBB", "CCC")]
+        done, log, ent, _tg = self._run(rows)
+        self.assertEqual(len(done), a.DMAN_AUTO_MAX_PER_DAY)
+        self.assertIn("cap", log[2]["auto"])
+
+    def test_a_row_is_handled_once(self):
+        _d, log, _e, _t = self._run([self._row()])
+        done, log2, ent, _tg = self._run(log)          # second pass, same file
+        ent.assert_not_called()
+        self.assertEqual(done, [])
+
+    def test_the_realised_record_pauses_auto_at_the_kill_bar(self):
+        lost = [{"ticker": f"L{i}", "setup": a.DMAN_AUTO_SETUP, "status": "closed",
+                 "pnl_pct": -15.0} for i in range(3)]          # -45% summed
+        done, log, ent, _tg = self._run([self._row()], basket=lost)
+        ent.assert_not_called()
+        self.assertIn("paused", log[0]["auto"])
+
+    def test_untradable_names_are_skipped(self):
+        self.asset.tradable = False
+        done, log, ent, _tg = self._run([self._row()])
+        ent.assert_not_called()
+        self.assertIn("not tradable", log[0]["auto"])
+
+    def test_outside_the_window_nothing_happens(self):
+        done, log, ent, _tg = self._run(
+            [self._row()], now=datetime(2026, 12, 11, 15, 40, tzinfo=a.ET))
+        ent.assert_not_called()
+        self.assertNotIn("auto", log[0])
+
+    def test_a_refusal_inside_enter_is_recorded_not_retried(self):
+        done, log, _e, _tg = self._run([self._row()], enter=None)
+        self.assertEqual(done, [])
+        self.assertEqual(log[0]["auto"], "refused")
+
+
+class TestDmanAutoBasketExit(unittest.TestCase):
+    """The per-row exit a DMan auto row carries: never the entry day, out at
+    15:50 on the next session, at once if that window was missed; an unfilled
+    entry dies the same day; the trail waits for +5% and tightens at +15%."""
+
+    ROW = {"ticker": "GOVX", "order_id": "o1", "submitted": "2026-12-10",
+           "entry_date": "2026-12-10", "status": "open", "setup": "DMan Call",
+           "hold_sessions": 1, "exit_hhmm": 1550, "expire_hhmm": 1550,
+           "stop_pct": 0.20, "trail_pct": 5.0, "trail_arm_pct": 5.0,
+           "tight_at_pct": 15.0, "tight_trail_pct": 3.0, "fill_px": 4.0}
+
+    def _run(self, row, today, hhmm, client=None, positions=None):
+        fd, path = tempfile.mkstemp(suffix=".json"); os.close(fd)
+        io.open(path, "w", encoding="utf-8").write(json.dumps([row]))
+        cl = client or MagicMock()
+        tracker = MagicMock()
+        tracker.positions = positions if positions is not None else [SimpleNamespace(ticker="GOVX")]
+        fake_now = datetime(today.year, today.month, today.day, hhmm // 100, hhmm % 100,
+                            tzinfo=a.ET)
+
+        class _DT(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return fake_now
+        with patch.object(a, "DIP_BASKET_FILE", path), \
+             patch.object(a, "datetime", _DT), \
+             patch.object(a, "get_alpaca_client", return_value=cl), \
+             patch.object(a, "PositionTracker", return_value=tracker), \
+             patch.object(a, "_et_today", return_value=today), \
+             patch.object(a, "is_market_open", return_value=True), \
+             patch.object(a, "_dip_auto_enter", return_value=[]), \
+             patch.object(a, "_dip_basket_ratchet_stop") as ratchet, \
+             patch.object(a, "_close_position_at_market",
+                          return_value=("submitted", "x")) as closer, \
+             patch.object(a, "send_telegram") as tg, \
+             contextlib.redirect_stdout(io.StringIO()):
+            a.run_dip_basket_manage(notify=True)
+        final = json.load(io.open(path, encoding="utf-8"))
+        os.unlink(path)
+        return final[0], closer, ratchet, tg, cl
+
+    def test_not_sold_on_the_entry_day(self):
+        row, closer, ratchet, _tg, _c = self._run(dict(self.ROW), date(2026, 12, 10), 1555)
+        closer.assert_not_called()
+        ratchet.assert_called_once()
+        self.assertEqual(row["status"], "open")
+
+    def test_held_through_the_next_session_until_1550(self):
+        row, closer, _r, _tg, _c = self._run(dict(self.ROW), date(2026, 12, 11), 1430)
+        closer.assert_not_called()
+
+    def test_sold_at_1550_on_the_next_session(self):
+        row, closer, _r, tg, _c = self._run(dict(self.ROW), date(2026, 12, 11), 1551)
+        closer.assert_called_once()
+        self.assertEqual(row["status"], "closed")
+        self.assertIn("DMan auto exit", tg.call_args.args[0])
+
+    def test_a_missed_exit_window_sells_at_the_next_chance(self):
+        row, closer, _r, _tg, _c = self._run(dict(self.ROW), date(2026, 12, 14), 940)
+        closer.assert_called_once()
+
+    def test_a_stop_out_records_the_realised_pnl(self):
+        cl = MagicMock()
+        cl.get_open_position.side_effect = Exception("position does not exist")
+        sell = MagicMock(); sell.side = "sell"; sell.filled_avg_price = 3.2
+        sell.filled_at = datetime(2026, 12, 10, 18, 0)
+        cl.get_orders.return_value = [sell]
+        row, _cl, _r, tg, _c = self._run(dict(self.ROW), date(2026, 12, 10), 1300, client=cl)
+        self.assertEqual(row["status"], "closed")
+        self.assertAlmostEqual(row["pnl_pct"], -20.0)
+        self.assertIn("-20.0%", tg.call_args.args[0])
+
+    def test_an_unfilled_entry_dies_the_same_day(self):
+        pend = dict(self.ROW, status="pending", entry_date=None)
+        cl = MagicMock()
+        o = MagicMock(); o.status = "accepted"
+        cl.get_order_by_id.return_value = o
+        row, _cl, _r, _tg, cl = self._run(pend, date(2026, 12, 10), 1551, client=cl)
+        cl.cancel_order_by_id.assert_called_once_with("o1")
+        self.assertEqual(row["status"], "expired")
+
+    def test_an_unfilled_entry_rests_before_the_expiry(self):
+        pend = dict(self.ROW, status="pending", entry_date=None)
+        cl = MagicMock()
+        o = MagicMock(); o.status = "accepted"
+        cl.get_order_by_id.return_value = o
+        row, _cl, _r, _tg, cl = self._run(pend, date(2026, 12, 10), 1100, client=cl)
+        cl.cancel_order_by_id.assert_not_called()
+        self.assertEqual(row["status"], "pending")
+
+    # --- the trail -----------------------------------------------------------
+    def _ratchet(self, peak_live, cur_stop=3.2):
+        o = MagicMock(); o.side = "sell"; o.stop_price = cur_stop; o.id = "s1"
+        cl = MagicMock(); cl.get_orders.return_value = [o]
+        df = a.pd.DataFrame({"High": [3.9, 4.1]},
+                            index=a.pd.to_datetime(["2026-12-09", "2026-12-10"]))
+        row = dict(self.ROW)
+        with patch.object(a, "fetch_df", return_value=df), \
+             patch.object(a, "get_live_price", return_value=peak_live), \
+             patch.object(a, "_alpaca_client_or_raise", return_value=cl), \
+             contextlib.redirect_stdout(io.StringIO()):
+            a._dip_basket_ratchet_stop(row, {})
+        return cl
+
+    def test_the_trail_waits_for_plus_five(self):
+        cl = self._ratchet(4.15)                       # +3.75%: not armed
+        cl.replace_order_by_id.assert_not_called()
+
+    def test_the_trail_arms_at_plus_five(self):
+        cl = self._ratchet(4.40)                       # +10%: 5% under 4.40 = 4.18
+        self.assertAlmostEqual(cl.replace_order_by_id.call_args.args[1].stop_price, 4.18)
+
+    def test_the_trail_tightens_at_plus_fifteen(self):
+        cl = self._ratchet(5.00)                       # +25%: 3% under 5.00 = 4.85
+        self.assertAlmostEqual(cl.replace_order_by_id.call_args.args[1].stop_price, 4.85)
+
+    def test_a_dip_basket_row_trails_exactly_as_before(self):
+        o = MagicMock(); o.side = "sell"; o.stop_price = 90.0; o.id = "s1"
+        cl = MagicMock(); cl.get_orders.return_value = [o]
+        df = a.pd.DataFrame({"High": [99.0, 101.0]},
+                            index=a.pd.to_datetime(["2026-10-16", "2026-10-19"]))
+        row = {"ticker": "NVDA", "fill_px": 100.0, "entry_date": "2026-10-19"}
+        with patch.object(a, "fetch_df", return_value=df), \
+             patch.object(a, "get_live_price", side_effect=AssertionError("dip rows use bars")), \
+             patch.object(a, "_alpaca_client_or_raise", return_value=cl), \
+             contextlib.redirect_stdout(io.StringIO()):
+            a._dip_basket_ratchet_stop(row, {})
+        self.assertAlmostEqual(cl.replace_order_by_id.call_args.args[1].stop_price,
+                               round(101.0 * 0.95, 2))
+
+
+class TestDmanEnterPlan(unittest.TestCase):
+    """/enter with a plan: the automatic caller's stop band, size, order tag
+    and row fields; without one it is the phone command, unchanged."""
+
+    def _run(self, plan=None, parts=None):
+        fd, path = tempfile.mkstemp(suffix=".json"); os.close(fd)
+        io.open(path, "w", encoding="utf-8").write("[]")
+        cl = MagicMock()
+        cl.get_all_positions.return_value = []
+        cl.get_orders.return_value = []
+        acct = MagicMock(); acct.equity = "2100"; acct.cash = "1500"
+        cl.get_account.return_value = acct
+        cl.submit_order.return_value = SimpleNamespace(id="ord1")
+        with patch.object(a, "DIP_BASKET_FILE", path), \
+             patch.object(a, "_resolve_ticker_alias", side_effect=lambda t: t.upper()), \
+             patch.object(a, "is_halted", return_value=False), \
+             patch.object(a, "check_macro_safe", return_value=(True, 5)), \
+             patch.object(a, "get_alpaca_client", return_value=cl), \
+             patch.object(a, "_fetch_massive_earnings", return_value=[]), \
+             patch.object(a, "fetch_df", side_effect=AssertionError("live px given")), \
+             patch.object(a, "send_telegram") as tg:
+            st = a._tg_cmd_enter(parts or ["/enter", "GOVX", "20", "4.12"], plan=plan)
+        rows = json.load(io.open(path, encoding="utf-8"))
+        os.unlink(path)
+        return st, cl, rows, tg
+
+    def test_the_auto_plan_keeps_a_20pct_stop_and_tags_the_order(self):
+        st, cl, rows, tg = self._run(plan={
+            "label": "DMan auto", "stop_band": (20.0, 20.0), "last_px": 4.05,
+            "hold_sessions": 1, "coid": "auto-dman-GOVX-1", "note": "n",
+            "row": {"setup": a.DMAN_AUTO_SETUP, "exit_hhmm": 1550}})
+        self.assertEqual(st, "submitted")
+        req = cl.submit_order.call_args.args[0]
+        self.assertAlmostEqual(float(req.stop_loss.stop_price), round(4.12 * 0.80, 2))
+        self.assertEqual(req.client_order_id, "auto-dman-GOVX-1")
+        self.assertEqual(int(req.qty), int(2100 * 0.10 // 4.12))
+        self.assertEqual(rows[0]["setup"], a.DMAN_AUTO_SETUP)
+        self.assertEqual(rows[0]["exit_hhmm"], 1550)
+        self.assertIn("DMan auto GOVX", tg.call_args.args[0])
+        self.assertIn("exits in 1 session.", tg.call_args.args[0])
+
+    def test_without_a_plan_the_phone_stop_band_still_clamps(self):
+        st, cl, rows, tg = self._run(plan={"last_px": 4.05})   # band defaults
+        req = cl.submit_order.call_args.args[0]
+        self.assertAlmostEqual(float(req.stop_loss.stop_price),
+                               round(4.12 * (1 - a.MANUAL_ENTRY_STOP_MAX_PCT / 100), 2))
+        self.assertIn("/enter GOVX", tg.call_args.args[0])
+        self.assertNotIn("setup", rows[0])
+
+
+class TestDmanCallLoopWiring(unittest.TestCase):
+    def test_the_daemon_runs_the_poll_and_persists_what_it_writes(self):
+        import dman_daemon as d
+        self.assertIn("dman_play_log.json", d.STATE_FILES)
+        self.assertIn("dman_stocktwits_seen.json", d.STATE_FILES)
+        self.assertIn("dman_call_loop", inspect.getsource(d.main))
+        self.assertEqual(a.DMAN_PLAY_LOG_FILE, "dman_play_log.json")
+
+    def test_the_flag_is_switchable_from_the_phone(self):
+        self.assertIn("ENABLE_DMAN_AUTO", [v[0] for v in a.TOGGLEABLE_FLAGS.values()])

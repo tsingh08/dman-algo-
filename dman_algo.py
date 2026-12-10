@@ -3124,6 +3124,10 @@ TOGGLEABLE_FLAGS = {
     "dipauto": ("ENABLE_DIP_AUTO",
                 "enter promoted dip-in-uptrend candidates at the open on their "
                 "own. Inert until the shadow's limit arm has 30 fills, mean > 0."),
+    "dmanauto":("ENABLE_DMAN_AUTO",
+                "buy @ProfessorDman1 calls that pass the play rule (10% of "
+                "equity, 20% stop, trail from +5%, held overnight, out at the "
+                "next session's close). Max 2/day, 2 open."),
     "strangle":("ENABLE_STRANGLE_AUTO_EXEC",
                 "event strangles on SPY/QQQ: advisory + automatic order. OFF "
                 "sends neither (bought event vol lost every year studied)."),
@@ -5354,8 +5358,14 @@ def _tg_cmd_spread(parts: list) -> None:
     send_telegram(chr(10).join(_lines))
 
 
-def _tg_cmd_enter(parts: list) -> None:
+def _tg_cmd_enter(parts: list, *, plan: Optional[dict] = None) -> Optional[str]:
     """Open a SHARE position from the phone -- /enter TICKER [stop%] [limit]
+
+    Returns "submitted" or "failed" (a broker error), None on any refusal.
+    `plan` is for automatic callers
+    (_dman_auto_enter): label, stop_band, last_px, equity_pct, hold_sessions,
+    coid, row (extra basket-row fields) and note. Without it this is exactly
+    the phone command.
 
     Options were already reachable from a phone (/options browses live
     contracts, /buy confirms one) and exits were (/close, /cancel). Shares
@@ -5379,23 +5389,29 @@ def _tg_cmd_enter(parts: list) -> None:
         cash, an existing position or working order, earnings inside the hold
         window, sub-$1 price, and a risk charge over MAX_TRADE_LOSS_PCT.
     """
+    _p = plan or {}
+    _L = _p.get("label", "/enter")
+    _smin, _smax = _p.get("stop_band", (MANUAL_ENTRY_STOP_MIN_PCT, MANUAL_ENTRY_STOP_MAX_PCT))
+    _hold = int(_p.get("hold_sessions", DIP_BASKET_HOLD_SESSIONS))
+    _eq_pct = float(_p.get("equity_pct", MANUAL_ENTRY_EQUITY_PCT))
+
     _raw = (parts[1].strip() if len(parts) > 1 else "")
     _tk = _resolve_ticker_alias(_raw)
     if _raw and not _tk:
-        send_telegram(f"❌ /enter: could not resolve {_raw!r} to a tradable "
+        send_telegram(f"❌ {_L}: could not resolve {_raw!r} to a tradable "
                       "symbol. Try the ticker.")
-        return
+        return None
     if not _tk:
         send_telegram("Usage: <code>/enter TICKER [stop%] [limit]</code>" + chr(10)
                       + f"Sizes at {MANUAL_ENTRY_EQUITY_PCT:.0%} of equity with a "
                         f"{MANUAL_ENTRY_STOP_DEFAULT_PCT:.0f}% stop by default.")
-        return
+        return None
     try:
         _stop_pct = float(parts[2]) if len(parts) > 2 else MANUAL_ENTRY_STOP_DEFAULT_PCT
     except ValueError:
         send_telegram(f"\u274c /enter: {parts[2]!r} is not a stop percent.")
         return
-    _clamped = min(max(_stop_pct, MANUAL_ENTRY_STOP_MIN_PCT), MANUAL_ENTRY_STOP_MAX_PCT)
+    _clamped = min(max(_stop_pct, _smin), _smax)
     try:
         _limit_in = float(parts[3]) if len(parts) > 3 else None
     except ValueError:
@@ -5426,11 +5442,11 @@ def _tg_cmd_enter(parts: list) -> None:
         send_telegram(f"\u274c /enter: broker read failed — {_exc}")
         return
     if _tk in _held:
-        send_telegram(f"\u26d4 /enter {_tk} refused — already held. "
+        send_telegram(f"\u26d4 {_L} {_tk} refused — already held. "
                       f"Use the app to add, or /close first.")
         return
     if _tk in _working:
-        send_telegram(f"\u26d4 /enter {_tk} refused — an order is already working. "
+        send_telegram(f"\u26d4 {_L} {_tk} refused — an order is already working. "
                       f"<code>/cancel {_tk}</code> first.")
         return
     # Core holds are long-term capital, not trading slots, and a spread's
@@ -5438,17 +5454,21 @@ def _tg_cmd_enter(parts: list) -> None:
     _held_slots = {((_parse_occ_symbol(t) or {}).get("underlying") or t).upper()
                    for t in (_held | _working) if not _is_core_hold(t)}
     if len(_held_slots) >= MAX_POSITIONS:
-        send_telegram(f"\u26d4 /enter {_tk} refused — {len(_held_slots)} of "
+        send_telegram(f"\u26d4 {_L} {_tk} refused — {len(_held_slots)} of "
                       f"{MAX_POSITIONS} slots committed.")
         return
 
-    try:
-        _df = cast(pd.DataFrame, fetch_df(_tk, 260))   # None: caught below
-        _last = float(_df["Close"].iloc[-1])
-    except Exception:
-        _last = 0.0
+    # An automatic caller passes the LIVE price it just judged: a small cap
+    # that ran from $0.90 to $1.40 today still has a sub-$1 last daily close.
+    _last = float(_p.get("last_px") or 0)
+    if _last <= 0:
+        try:
+            _df = cast(pd.DataFrame, fetch_df(_tk, 260))   # None: caught below
+            _last = float(_df["Close"].iloc[-1])
+        except Exception:
+            _last = 0.0
     if _last < 1.0:
-        send_telegram(f"\u26d4 /enter {_tk} refused — no usable price "
+        send_telegram(f"\u26d4 {_L} {_tk} refused — no usable price "
                       f"(got {_last}). Sub-$1 names are not sized here.")
         return
 
@@ -5458,62 +5478,70 @@ def _tg_cmd_enter(parts: list) -> None:
     try:
         _ed = _et_today()
         _earn = _fetch_massive_earnings(
-            _tk, _ed, _ed + timedelta(days=DIP_BASKET_HOLD_SESSIONS + 2)) or []
+            _tk, _ed, _ed + timedelta(days=_hold + 2)) or []
         if _earn:
             _when = sorted(str(e.get("date"))[:10] for e in _earn)[0]
-            send_telegram(f"\u26d4 /enter {_tk} refused — reports {_when}, inside "
-                          f"the {DIP_BASKET_HOLD_SESSIONS}-session hold.")
+            send_telegram(f"\u26d4 {_L} {_tk} refused — reports {_when}, inside "
+                          f"the {_hold}-session hold.")
             return
     except Exception as _exc:
         _log_swallowed("enter earnings check", _exc)
 
     _limit = round(_limit_in if _limit_in else _last * (1 + MANUAL_ENTRY_LIMIT_BUFFER_PCT / 100.0), 2)
     _stop = round(_limit * (1 - _clamped / 100.0), 2)
-    _qty = int((_equity * MANUAL_ENTRY_EQUITY_PCT) // _limit)
+    _qty = int((_equity * _eq_pct) // _limit)
     if _qty < 1:
-        send_telegram(f"\u26d4 /enter {_tk} refused — one share is ${_limit:,.2f} "
-                      f"against a ${_equity * MANUAL_ENTRY_EQUITY_PCT:,.0f} budget.")
+        send_telegram(f"\u26d4 {_L} {_tk} refused — one share is ${_limit:,.2f} "
+                      f"against a ${_equity * _eq_pct:,.0f} budget.")
         return
     _cost, _risk = _limit * _qty, (_limit - _stop) * _qty
     if _cost > _cash:
-        send_telegram(f"\u26d4 /enter {_tk} refused — ${_cost:,.2f} needed, "
+        send_telegram(f"\u26d4 {_L} {_tk} refused — ${_cost:,.2f} needed, "
                       f"${_cash:,.2f} cash.")
         return
     if _risk > _equity * MAX_TRADE_LOSS_PCT:
-        send_telegram(f"\u26d4 /enter {_tk} refused — ${_risk:,.2f} at risk is over "
+        send_telegram(f"\u26d4 {_L} {_tk} refused — ${_risk:,.2f} at risk is over "
                       f"the {MAX_TRADE_LOSS_PCT:.0%} single-trade ceiling.")
         return
 
     try:
         from alpaca.trading.requests import LimitOrderRequest, StopLossRequest
         from alpaca.trading.enums import OrderSide, TimeInForce, OrderClass
-        _o = _client.submit_order(LimitOrderRequest(
-            symbol=_tk, qty=_qty, side=OrderSide.BUY, limit_price=_limit,
-            time_in_force=TimeInForce.GTC, order_class=OrderClass.OTO,
-            stop_loss=StopLossRequest(stop_price=_stop)))
+        _req: dict = dict(symbol=_tk, qty=_qty, side=OrderSide.BUY, limit_price=_limit,
+                          time_in_force=TimeInForce.GTC, order_class=OrderClass.OTO,
+                          stop_loss=StopLossRequest(stop_price=_stop))
+        if _p.get("coid"):
+            _req["client_order_id"] = str(_p["coid"])[:48]
+        _o = _client.submit_order(LimitOrderRequest(**_req))
     except Exception as _exc:
-        send_telegram(f"\u274c /enter {_tk} FAILED — {_exc}")
-        return
+        send_telegram(f"\u274c {_L} {_tk} FAILED — {_exc}")
+        return "failed"
 
     try:
-        _rows = _dip_basket_load()
-        _rows.append({"ticker": _tk, "order_id": str(_o.id),
-                      "submitted": _et_today().isoformat(), "entry_date": None,
-                      "status": "pending", "limit": str(_limit),
-                      "note": f"/enter {_clamped:.0f}% stop"})
-        _write_json_atomic(DIP_BASKET_FILE, _rows, indent=1)
+        with _DIP_BASKET_LOCK:
+            _rows = _dip_basket_load()
+            _row = {"ticker": _tk, "order_id": str(_o.id),
+                    "submitted": _et_today().isoformat(), "entry_date": None,
+                    "status": "pending", "limit": str(_limit),
+                    "note": f"{_L} {_clamped:.0f}% stop"}
+            _row.update(_p.get("row") or {})
+            _rows.append(_row)
+            _write_json_atomic(DIP_BASKET_FILE, _rows, indent=1)
     except Exception as _exc:
         _log_swallowed("enter basket register", _exc)
 
     send_telegram(
-        f"\U0001f4e5 <b>/enter {_tk}</b> — {_qty} share(s)" + chr(10)
+        f"\U0001f4e5 <b>{_L} {_tk}</b> — {_qty} share(s)" + chr(10)
         + f"limit ${_limit:,.2f} · stop ${_stop:,.2f} ({_clamped:.0f}%)" + chr(10)
         + f"cost ${_cost:,.2f} · risk ${_risk:,.2f} "
           f"({_risk / _equity * 100:.2f}% of equity)" + chr(10)
         + (f"stop clamped from {_stop_pct:.0f}% into the "
-           f"{MANUAL_ENTRY_STOP_MIN_PCT:.0f}-{MANUAL_ENTRY_STOP_MAX_PCT:.0f}% band"
+           f"{_smin:.0f}-{_smax:.0f}% band"
            + chr(10) if abs(_clamped - _stop_pct) > 1e-9 else "")
-        + f"GTC with the stop attached; exits in {DIP_BASKET_HOLD_SESSIONS} sessions.")
+        + (str(_p["note"]) + chr(10) if _p.get("note") else "")
+        + f"GTC with the stop attached; exits in {_hold} "
+        + ("session." if _hold == 1 else "sessions."))
+    return "submitted"
 
 
 def _tg_cmd_cancel(_arg):
@@ -7486,6 +7514,40 @@ DMAN_PLAY_STOP_PCT   = 20.0
 DMAN_PLAY_NOTIONAL   = 500.0     # -20% stop -> ~$100 max loss
 DMAN_PLAY_LOG_FILE   = "dman_play_log.json"
 
+# ── DMan play AUTO-EXECUTION (operator decision 2026-12-09) ──────────────────
+# "do the plays", "dont sell same day", "i need the algo to monitor everything
+# closely". Taken AGAINST the evidence summarised above, knowingly: hold-to-
+# close loses in every bucket, and holding past one night measured worse
+# (1 night +0.32%/call, 3 nights -0.35%). So the exit is the one that measured
+# least bad for an overnight hold: -20% stop, trail 5% once +5%, 3% once +15%,
+# and a time exit at the close of the NEXT session. Every number is per-row in
+# DIP_BASKET_FILE, which is the machinery that already owns time exits.
+#
+# Rails, each a refusal not a resize: /enter's own (halt, macro blackout,
+# MAX_POSITIONS, cash, already held/working, earnings in the hold, per-trade
+# risk ceiling), plus: only the play rule's calls, only posted today, only
+# 09:35-15:30, not after the price ran DMAN_AUTO_CHASE_MAX_PCT past the post,
+# at least one PDT day trade left (a same-day stop-out spends one), and the
+# realised record must not be at the setup kill switch's -40% hard bar.
+ENABLE_DMAN_AUTO          = True
+DMAN_AUTO_SETUP           = "DMan Call"
+DMAN_AUTO_ORDER_PREFIX    = "auto-dman-"
+DMAN_AUTO_EQUITY_PCT      = 0.10     # the operator's per-trade size (feedback 2026-10)
+DMAN_AUTO_HOLD_SESSIONS   = 1        # exit on the session AFTER the entry...
+DMAN_AUTO_EXIT_HHMM       = 1550     # ...at its close, never the entry day
+DMAN_AUTO_TRAIL_ARM_PCT   = 5.0      # the exit the 12-08 study ran
+DMAN_AUTO_TRAIL_PCT       = 5.0
+DMAN_AUTO_TIGHT_AT_PCT    = 15.0     # = TRAIL_TIGHTEN_GAIN_PCT
+DMAN_AUTO_TIGHT_TRAIL_PCT = 3.0      # = TRAIL_TIGHTEN_PCT
+DMAN_AUTO_START_HHMM      = 935      # skip the opening auction print
+DMAN_AUTO_CUTOFF_HHMM     = 1530
+DMAN_AUTO_ENTRY_EXPIRE_HHMM = 1550   # an unfilled entry dies the same day
+DMAN_AUTO_LIMIT_BUFFER_PCT = 2.0
+DMAN_AUTO_CHASE_MAX_PCT   = 3.0      # = the play card's "buy <= price x 1.03"
+DMAN_AUTO_MAX_PER_DAY     = 2
+DMAN_AUTO_MAX_OPEN        = 2
+DMAN_AUTO_POLL_S          = 120      # daemon StockTwits poll
+
 # ── Shadow reviewer ────────────────────────────────────────────────────────
 # A second opinion on every alerted signal and DMan play, recorded and NEVER
 # acted on. The point is evidence: after ~30 reviews, compare the trades it
@@ -7666,6 +7728,156 @@ def run_stocktwits_monitor() -> None:
     send_telegram("\n\n".join(_dman_play_card(_c["ticker"], _c["body"], _c["t"], _c["px"])
                                 for _c in _plays))
     print(f"  📡 Plays: {[c['ticker'] for c in _plays]}  |  added to watchlist: {_added}")
+
+
+def _dman_auto_record() -> tuple[int, float]:
+    """(closed auto rows with a realised P&L, their summed pnl_pct)."""
+    _x = [float(r["pnl_pct"]) for r in _dip_basket_load()
+          if r.get("setup") == DMAN_AUTO_SETUP and r.get("status") == "closed"
+          and r.get("pnl_pct") is not None]
+    return len(_x), sum(_x)
+
+
+def _dman_auto_enter(now: Optional[datetime] = None) -> list[str]:
+    """Buy today's play-rule DMan calls through /enter. Returns tickers submitted.
+
+    Reads DMAN_PLAY_LOG_FILE (written by run_stocktwits_monitor) and stamps
+    each of today's rows with an `auto` verdict BEFORE acting on it, so a
+    crash, a second daemon in a handover, or a re-run never buys one call
+    twice; the broker's "order already working" refusal in /enter backs that
+    up across processes. Rows from earlier days are never entered.
+    """
+    if not flag("ENABLE_DMAN_AUTO", ENABLE_DMAN_AUTO) or not is_market_open():
+        return []
+    _now = now or datetime.now(ET)
+    _hm = _now.hour * 100 + _now.minute
+    if not (DMAN_AUTO_START_HHMM <= _hm < DMAN_AUTO_CUTOFF_HHMM):
+        return []
+    try:
+        with open(DMAN_PLAY_LOG_FILE) as _f:
+            _log = json.load(_f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
+    if not isinstance(_log, list):
+        return []
+    _today = _now.date().isoformat()
+
+    def _posted_today(r: dict) -> bool:
+        try:
+            return (datetime.fromisoformat(str(r.get("posted", "")))
+                    .astimezone(ET).date().isoformat() == _today)
+        except Exception:
+            return False
+
+    _queued = [r for r in _log if isinstance(r, dict) and not r.get("auto")
+               and _posted_today(r)]
+    if not _queued:
+        return []
+
+    _basket = _dip_basket_load()
+    _open = {str(r.get("ticker", "")).upper() for r in _basket
+             if r.get("setup") == DMAN_AUTO_SETUP and r.get("status") in ("pending", "open")}
+    _entered = sum(1 for r in _log if isinstance(r, dict)
+                   and r.get("auto") == "submitted" and r.get("auto_date") == _today)
+    _n, _cum = _dman_auto_record()
+    _killed = _n >= SETUP_KILL_HARD_MIN_TRADES and _cum <= SETUP_KILL_CUM_HARD_PCT
+    try:
+        _pdt_left = int(_get_pdt_status().get("remaining", 0) or 0)
+    except Exception as _exc:
+        _log_swallowed("dman auto pdt", _exc)
+        _pdt_left = 0          # unknown budget: a same-day stop might be refused
+
+    _done: list[str] = []
+    _skips: list[str] = []
+    for r in _queued:
+        _tk = str(r.get("ticker", "")).upper()
+        _ref = float(r.get("ref_price") or 0)
+        _why = ""
+        if _killed:
+            _why = (f"auto paused: {_n} closed DMan trades at {_cum:+.1f}% cumulative "
+                    f"(bar {SETUP_KILL_CUM_HARD_PCT:.0f}%)")
+        elif any(str(x.get("ticker", "")).upper() == _tk and x.get("auto_date") == _today
+                 and x is not r for x in _log if isinstance(x, dict)):
+            _why = "already handled today"
+        elif _entered >= DMAN_AUTO_MAX_PER_DAY:
+            _why = f"{DMAN_AUTO_MAX_PER_DAY}/day cap reached"
+        elif len(_open) >= DMAN_AUTO_MAX_OPEN:
+            _why = f"{DMAN_AUTO_MAX_OPEN} DMan positions already open"
+        elif _tk in _open:
+            _why = "already open"
+        elif _pdt_left < 1:
+            _why = "no PDT day trade left (a same-day stop-out would need one)"
+        _live = None
+        if not _why:
+            try:
+                _asset = _alpaca_client_or_raise().get_asset(_tk)
+                if not getattr(_asset, "tradable", False):
+                    _why = "not tradable at Alpaca"
+            except Exception as _exc:
+                _why = f"asset lookup failed ({str(_exc)[:60]})"
+        if not _why:
+            _live = get_live_price(_tk)
+            if not _live or _live <= 0 or _ref <= 0:
+                _why = "no live price"
+            elif _live > _ref * (1 + DMAN_AUTO_CHASE_MAX_PCT / 100.0):
+                _why = (f"ran {(_live / _ref - 1) * 100:+.1f}% since the post "
+                        f"(${_ref:.2f} -> ${_live:.2f}); not chasing")
+            elif not (DMAN_PLAY_MIN_PX <= _live < DMAN_PLAY_MAX_PX):
+                _why = f"price ${_live:.2f} outside ${DMAN_PLAY_MIN_PX:.0f}-{DMAN_PLAY_MAX_PX:.0f}"
+        r["auto_date"] = _today
+        if _why:
+            r["auto"] = f"skipped: {_why}"
+            _skips.append(f"{_tk}: {_why}")
+            continue
+        _lv = cast(float, _live)
+        _limit = round(min(_lv * (1 + DMAN_AUTO_LIMIT_BUFFER_PCT / 100.0),
+                           _ref * (1 + DMAN_AUTO_CHASE_MAX_PCT / 100.0)), 2)
+        r["auto"] = "submitting"
+        try:
+            _write_json_atomic(DMAN_PLAY_LOG_FILE, _log, indent=1)
+        except Exception as _exc:
+            _log_swallowed("dman auto mark", _exc)
+            r["auto"] = "skipped: could not record the attempt"
+            continue
+        _status = _tg_cmd_enter(
+            ["/enter", _tk, f"{DMAN_PLAY_STOP_PCT:.0f}", f"{_limit:.2f}"],
+            plan={"label": "DMan auto", "stop_band": (DMAN_PLAY_STOP_PCT, DMAN_PLAY_STOP_PCT),
+                  "last_px": _lv, "equity_pct": DMAN_AUTO_EQUITY_PCT,
+                  "hold_sessions": DMAN_AUTO_HOLD_SESSIONS,
+                  "coid": f"{DMAN_AUTO_ORDER_PREFIX}{_tk}-{_now:%Y%m%d%H%M}",
+                  "row": {"setup": DMAN_AUTO_SETUP,
+                          "hold_sessions": DMAN_AUTO_HOLD_SESSIONS,
+                          "exit_hhmm": DMAN_AUTO_EXIT_HHMM,
+                          "expire_hhmm": DMAN_AUTO_ENTRY_EXPIRE_HHMM,
+                          "stop_pct": DMAN_PLAY_STOP_PCT / 100.0,
+                          "trail_pct": DMAN_AUTO_TRAIL_PCT,
+                          "trail_arm_pct": DMAN_AUTO_TRAIL_ARM_PCT,
+                          "tight_at_pct": DMAN_AUTO_TIGHT_AT_PCT,
+                          "tight_trail_pct": DMAN_AUTO_TIGHT_TRAIL_PCT,
+                          "post": str(r.get("body", ""))[:120]},
+                  "note": (f"DMan call {r.get('posted', '')[11:16]}Z at ${_ref:.2f}. "
+                           f"Held overnight; trail 5% from +5%, 3% from +15%; "
+                           f"out at the next session's close.")})
+        _status = _status or "refused"      # /enter already said why, on Telegram
+        r["auto"] = _status
+        print(f"  🤖 DMan auto {_tk}: {_status} (limit {_limit:.2f}, live {_lv:.2f}, post {_ref:.2f})")
+        if _status == "submitted":
+            _entered += 1
+            _open.add(_tk)
+            _pdt_left -= 1          # reserve it: the stop could fire today
+            _done.append(_tk)
+    try:
+        _write_json_atomic(DMAN_PLAY_LOG_FILE, _log, indent=1)
+    except Exception as _exc:
+        _log_swallowed("dman auto write", _exc)
+    for _s in _skips:
+        print(f"  🤖 DMan auto skipped {_s}")
+    if _skips:
+        # "auto-exec" is a quiet-mode keep word: a skipped call is a decision
+        # the operator would otherwise have to reconstruct from the log.
+        send_telegram("🤖 <b>DMan auto-exec skipped</b>" + chr(10)
+                      + chr(10).join(html.escape(s) for s in _skips))
+    return _done
 
 
 _MASSIVE_NEWS_CACHE: dict[tuple, tuple[float, dict]] = {}
@@ -26192,13 +26404,33 @@ def _dip_basket_load() -> list:
         return []
 
 
+# The basket is read-modify-written by run_dip_basket_manage (daemon scan
+# thread AND the DMan poll thread) and appended to by /enter (Telegram thread).
+# Re-entrant: run_dip_basket_manage -> _dip_auto_enter -> /enter nests.
+_DIP_BASKET_LOCK = threading.RLock()
+
+
+def _dip_basket_row_setup(symbol: str) -> Optional[str]:
+    """The strategy a basket row says this symbol was opened as (latest row),
+    or None when the symbol has no row. Rows before 2026-12-09 have no
+    "setup" field and are dip-basket entries."""
+    _sym = str(symbol or "").upper().strip()
+    _hit = None
+    for r in _dip_basket_load():
+        if str(r.get("ticker", "")).upper() == _sym:
+            _hit = r
+    if _hit is None:
+        return None
+    return str(_hit.get("setup") or DIP_BASKET_SETUP)
+
+
 def _dip_basket_manages(ticker: str, setup: str = "") -> bool:
     """True when the dip basket, not generic stop progression, owns this stop.
 
     The setup label alone is not enough -- adoption rewrites it (see
     _is_no_stop_by_design) -- so a live basket row for the ticker counts too.
     """
-    if str(setup).startswith(DIP_BASKET_SETUP):
+    if str(setup).startswith(DIP_BASKET_SETUP) or str(setup).startswith(DMAN_AUTO_SETUP):
         return True
     _tk = str(ticker).upper()
     return bool(_tk) and any(
@@ -26491,7 +26723,25 @@ def _dip_basket_ratchet_stop(row: dict, out: dict) -> None:
         if not _since:
             return
         _peak = max(_since)
-        _want = round(_peak * (1 - DIP_BASKET_TRAIL_PCT / 100.0), 2)
+        # Per-row exit (DMan auto rows, 2026-12-09). A row without these
+        # fields is a dip-basket row and trails exactly as before.
+        _trail = float(row.get("trail_pct") or DIP_BASKET_TRAIL_PCT)
+        _arm = row.get("trail_arm_pct")
+        if _arm is not None:
+            # Daily bars lag inside the session; the live print is the peak
+            # a 2-minute trail actually has to answer to.
+            try:
+                _lv = get_live_price(_tk)
+                if _lv and _lv > 0:
+                    _peak = max(_peak, float(_lv))
+            except Exception as _exc:
+                _log_swallowed("basket live peak", _exc)
+            if _peak < _entry * (1 + float(_arm) / 100.0):
+                return          # not armed: the initial stop is the only floor
+            _tat, _tt = row.get("tight_at_pct"), row.get("tight_trail_pct")
+            if _tat is not None and _tt and _peak >= _entry * (1 + float(_tat) / 100.0):
+                _trail = float(_tt)
+        _want = round(_peak * (1 - _trail / 100.0), 2)
         if _want <= 0:
             return
         from alpaca.trading.requests import GetOrdersRequest, ReplaceOrderRequest
@@ -26508,7 +26758,7 @@ def _dip_basket_ratchet_stop(row: dict, out: dict) -> None:
             row["trail_stop"] = _want
             out.setdefault("ratcheted", []).append(_tk)
             print(f"  \u2934 {_tk} stop {_cur:.2f} -> {_want:.2f} "
-                  f"({DIP_BASKET_TRAIL_PCT:.0f}% under the {_peak:.2f} peak, "
+                  f"({_trail:.0f}% under the {_peak:.2f} peak, "
                   f"locking {(_want / _entry - 1) * 100:+.1f}%)")
             return
     except Exception as exc:
@@ -26530,7 +26780,11 @@ def _dip_basket_reprice_stop(row: dict, out: dict) -> None:
     _fill = float(row.get("fill_px") or 0)
     if _fill <= 0:
         return
-    _want = round(_fill * (1 - DIP_BASKET_STOP_PCT), 2)
+    # Per-row stop (DMan auto rows carry 0.20); the tolerance band scales with
+    # it, so a 20% stop is only reset when it sits tighter than ~16%.
+    _sp = float(row.get("stop_pct") or DIP_BASKET_STOP_PCT)
+    _min = _sp * (DIP_BASKET_STOP_MIN_PCT / DIP_BASKET_STOP_PCT)
+    _want = round(_fill * (1 - _sp), 2)
     try:
         from alpaca.trading.requests import GetOrdersRequest, ReplaceOrderRequest
         from alpaca.trading.enums import QueryOrderStatus
@@ -26542,17 +26796,61 @@ def _dip_basket_reprice_stop(row: dict, out: dict) -> None:
             _cur = float(getattr(_o, "stop_price", 0) or 0)
             if _cur <= 0:
                 continue
-            if _cur <= _fill * (1 - DIP_BASKET_STOP_MIN_PCT):
-                return          # already 6.5% or wider -- inside the band
+            if _cur <= _fill * (1 - _min):
+                return          # already 6.5% (scaled) or wider -- inside the band
             _client.replace_order_by_id(_o.id, ReplaceOrderRequest(stop_price=_want))
             row["stop_repriced"] = {"from": _cur, "to": _want, "fill": _fill}
             out.setdefault("repriced", []).append(row["ticker"])
             print(f"  \u21bb {row['ticker']} stop {_cur:.2f} -> {_want:.2f} "
-                  f"({DIP_BASKET_STOP_PCT:.0%} of the {_fill:.2f} fill, "
+                  f"({_sp:.0%} of the {_fill:.2f} fill, "
                   f"was {(1 - _cur / _fill):.1%})")
             return
     except Exception as exc:
         _log_swallowed("dip basket reprice", exc)
+
+
+def _basket_exit_pnl(client, row: dict) -> Optional[float]:
+    """Realised % of a closed row from its latest FILLED sell, or None."""
+    try:
+        _fill = float(row.get("fill_px") or 0)
+        if _fill <= 0:
+            return None
+        _best, _at = None, None
+        for _o in client.get_orders(filter=GetOrdersRequest(
+                status=QueryOrderStatus.CLOSED, symbols=[row["ticker"]], limit=20)):
+            if str(getattr(_o.side, "value", _o.side)).lower() != "sell":
+                continue
+            _fa = getattr(_o, "filled_at", None)
+            _px = float(getattr(_o, "filled_avg_price", 0) or 0)
+            if _fa is None or _px <= 0:
+                continue
+            if _at is None or _fa > _at:
+                _best, _at = _px, _fa
+        return None if _best is None else round((_best / _fill - 1) * 100, 2)
+    except Exception as _exc:
+        _log_swallowed("basket exit pnl", _exc)
+        return None
+
+
+def _basket_closed(row: dict, reason: str, client, notify: bool) -> None:
+    """Stamp a row closed. DMan auto rows also record the realised P&L (the
+    auto-pause reads it) and say so on Telegram: the operator asked for
+    every one of these to be watched closely."""
+    row["status"] = "closed"
+    row["exit_reason"] = reason
+    row["closed_on"] = _et_today().isoformat()
+    if row.get("setup") != DMAN_AUTO_SETUP:
+        return
+    _pnl = _basket_exit_pnl(client, row)
+    if _pnl is not None:
+        row["pnl_pct"] = _pnl
+    if notify:
+        _n, _cum = _dman_auto_record()
+        send_telegram(f"\U0001f3c1 <b>DMan auto exit</b> {row.get('ticker')} - {reason}"
+                      + chr(10) + (f"Result {_pnl:+.1f}% on the fill." if _pnl is not None
+                                   else "Result pending the sell fill.")
+                      + chr(10) + f"DMan auto record: {_n} closed, {_cum:+.1f}% summed "
+                      f"(auto pauses at {SETUP_KILL_CUM_HARD_PCT:.0f}%).")
 
 
 def run_dip_basket_manage(notify: bool = True) -> dict:
@@ -26560,8 +26858,14 @@ def run_dip_basket_manage(notify: bool = True) -> dict:
 
     Idempotent: every row carries a one-way status, persisted before the next
     pass can see it, so a repeated or late cron run re-reads the same answer
-    instead of submitting twice.
+    instead of submitting twice. Serialised: the daemon calls this from two
+    threads (the 10-minute scan and the 2-minute DMan poll).
     """
+    with _DIP_BASKET_LOCK:
+        return _run_dip_basket_manage_locked(notify)
+
+
+def _run_dip_basket_manage_locked(notify: bool = True) -> dict:
     out = {"expired": [], "closed": [], "open": [], "pending": [], "due": []}
     try:
         out["auto"] = _dip_auto_enter()
@@ -26576,6 +26880,15 @@ def run_dip_basket_manage(notify: bool = True) -> dict:
     try:
         for _r in _rows:
             _tk, _st = _r.get("ticker", ""), _r.get("status", "")
+            if (_st == "closed" and _r.get("setup") == DMAN_AUTO_SETUP
+                    and _r.get("pnl_pct") is None and _r.get("closed_on")
+                    and _sessions_between(date.fromisoformat(_r["closed_on"]), _today) <= 2):
+                # A market close fills a moment after it is sent, so the
+                # pass that sent it usually cannot price it yet.
+                _pl = _basket_exit_pnl(_client, _r)
+                if _pl is not None:
+                    _r["pnl_pct"] = _pl
+                continue
             if _st in ("closed", "expired") or not _tk:
                 continue
 
@@ -26600,8 +26913,15 @@ def run_dip_basket_manage(notify: bool = True) -> dict:
                     _dip_basket_reprice_stop(_r, out)
                 else:
                     _sub = _r.get("submitted", "")
-                    if (_sub and _sessions_between(date.fromisoformat(_sub), _today)
-                            >= DIP_BASKET_ENTRY_EXPIRY_SESSIONS):
+                    # A row with expire_hhmm (DMan auto) dies the SAME day: a
+                    # call is an intraday thesis, and a GTC limit left resting
+                    # fills at the next open into a tape it knew nothing about.
+                    _exp = _r.get("expire_hhmm")
+                    _now_et = datetime.now(ET)
+                    _late = bool(_exp) and (_now_et.hour * 100 + _now_et.minute
+                                            >= int(_exp))
+                    if (_sub and (_sessions_between(date.fromisoformat(_sub), _today)
+                                  >= DIP_BASKET_ENTRY_EXPIRY_SESSIONS or _late)):
                         try:
                             _client.cancel_order_by_id(_r["order_id"])
                             _r["status"] = "expired"
@@ -26616,7 +26936,13 @@ def run_dip_basket_manage(notify: bool = True) -> dict:
                 _ed = _r.get("entry_date", "")
                 _held = (_sessions_between(date.fromisoformat(_ed), _today)
                          if _ed else 0)
-                if _held < DIP_BASKET_HOLD_SESSIONS:
+                # Per-row horizon (DMan auto: 1 session, at 15:50). Overdue
+                # rows (the exit window was missed) go at the next chance.
+                _hold = int(_r.get("hold_sessions") or DIP_BASKET_HOLD_SESSIONS)
+                _xh = _r.get("exit_hhmm")
+                _hm = datetime.now(ET).hour * 100 + datetime.now(ET).minute
+                _due = _held > _hold or (_held == _hold and (not _xh or _hm >= int(_xh)))
+                if not _due:
                     # A stop that fires mid-hold left NVDA reading "holding
                     # 4/5" for two sessions after the broker sold it on
                     # 2026-10-22. Ask the BROKER, not the tracker: the tracker
@@ -26626,15 +26952,15 @@ def run_dip_basket_manage(notify: bool = True) -> dict:
                         _client.get_open_position(_tk)
                     except Exception as _exc:
                         if "40410000" in str(_exc) or "position does not exist" in str(_exc):
-                            _r["status"] = "closed"
-                            _r["exit_reason"] = f"stopped out in session {_held}"
+                            _basket_closed(_r, f"stopped out in session {_held}",
+                                           _client, notify)
                             out["closed"].append(_tk)
                             continue
                         _log_swallowed("dip basket position check", _exc)
                     # Before the horizon the only job is to keep the floor
                     # moving up behind the price.
                     _dip_basket_ratchet_stop(_r, out)
-                    out["open"].append(f"{_tk}({_held}/{DIP_BASKET_HOLD_SESSIONS})")
+                    out["open"].append(f"{_tk}({_held}/{_hold})")
                     continue
                 # A market order outside regular hours is rejected or
                 # queued to the next open, which would land the exit on
@@ -26647,16 +26973,21 @@ def run_dip_basket_manage(notify: bool = True) -> dict:
                              if p.ticker == _tk), None)
                 if _pos is None:
                     # Stopped out, or closed by hand. Either way it is over.
-                    _r["status"] = "closed"
-                    _r["exit_reason"] = "already flat"
+                    _basket_closed(_r, "already flat", _client, notify)
                     out["closed"].append(_tk)
                     continue
+                _is_dman = _r.get("setup") == DMAN_AUTO_SETUP
                 _status, _oid = _close_position_at_market(
-                    _pos, f"dip basket {DIP_BASKET_HOLD_SESSIONS}-session horizon")
+                    _pos, (f"DMan auto {_hold}-session hold" if _is_dman
+                           else f"dip basket {DIP_BASKET_HOLD_SESSIONS}-session horizon"))
                 if _status in ("submitted", "already_closed"):
+                    out["closed"].append(_tk)
+                    if _is_dman:
+                        _basket_closed(_r, f"{_hold}-session hold, market close {_status}",
+                                       _client, notify)
+                        continue
                     _r["status"] = "closed"
                     _r["exit_reason"] = _status
-                    out["closed"].append(_tk)
                     if notify:
                         send_telegram(
                             f"⏱ <b>Dip basket exit</b> {_tk}" + chr(10)
@@ -31364,25 +31695,20 @@ def adopt_orphan_positions() -> int:
             closed_orders = []
 
         risk = max(entry - stop, 0.01)
+        _basket_setup = None if _was_bzone else _dip_basket_row_setup(sym)
         _setup = (f"{BZONE_SETUP} (adopted)" if _was_bzone
-                  else f"{DIP_BASKET_SETUP} (adopted)" if _dip_basket_entry_on_record(sym)
+                  else f"{_basket_setup} (adopted)" if _basket_setup
                   else ADOPTED_SETUP)
         _entry_date = _orphan_entry_date(sym, closed_orders)
-        # Never auto-flatten an adopted position -- EXCEPT a tagged DMan-call
-        # fill (see DMAN_CALL_ORDER_PREFIX), and then only with a PDT day
-        # trade to spend when it was opened today: a forced 4th day trade
-        # under $25k is the worse outcome, so without one it rides as before.
+        # Never auto-flatten an adopted position. A tagged DMan-call fill (see
+        # DMAN_CALL_ORDER_PREFIX) was flattened at the close from f047ab02
+        # until the operator reversed it 2026-12-09: "dont sell same day". It
+        # now rides under its stop and the trail like any adopted position.
         _dman_call = (is_long and _setup == ADOPTED_SETUP
                       and _is_dman_call_fill(sym, closed_orders))
         _day_only, _dman_note = False, ""
         if _dman_call:
-            if _entry_date < _et_today().isoformat():
-                _day_only = True          # closing tomorrow is not a day trade
-            else:
-                _day_only = int(_get_pdt_status().get("remaining", 0) or 0) >= 1
-            _dman_note = ("DMan call: flattened at the close (same-session exit)"
-                          if _day_only else
-                          "DMan call: NO day trade left, so held overnight")
+            _dman_note = "DMan call: held overnight (no same-day sell, operator 2026-12-09)"
         pos = OpenPosition(
             ticker     = sym,
             bias       = "LONG" if is_long else "SHORT",
@@ -31403,8 +31729,9 @@ def adopt_orphan_positions() -> int:
             # entered" Telegram already went out, so this would be a second
             # (and misleading -- "missing from the tracker") message about the
             # same fill. Log-only for those; a genuinely foreign position
-            # still notifies.
-            if _was_bzone:
+            # still notifies. A DMan auto fill is the same case: its entry
+            # TG went out at submission and the fill stream reports the fill.
+            if _was_bzone or _basket_setup == DMAN_AUTO_SETUP:
                 continue
             send_telegram(
                 f"🩹 <b>Orphan position adopted</b> — {sym}\n"

@@ -19,7 +19,14 @@ on:
     # DELIVERED during that hour. Widened by one UTC hour so the EST coverage is
     # right; the extra EDT run lands after the close, where the job's own ET
     # gate no-ops it. Audited 2026-09-29.
-    - cron: '*/10 11-21 * * 1-5'
+    #
+    # 2026-12-09: narrowed to the pre-daemon hours (06:00-07:59 ET in EST).
+    # GitHub delivered this */10 cron 1-2 times a DAY, so in-session calls
+    # were seen hours late or never; dman_daemon.dman_call_loop() now polls
+    # every 2 minutes from 07:00 ET and is the in-session writer of
+    # dman_stocktwits_seen.json / dman_play_log.json. Two writers to those
+    # files would race the daemon's state sync.
+    - cron: '*/10 11-12 * * 1-5'
   workflow_dispatch:
 
 env:

@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-10-01T12:50:22.631135-04:00",
-  "ticker": "SPXX",
-  "price": 18.61,
-  "rvol": 1.91,
-  "drift_pct": 0.27,
-  "range_ratio": 0.44,
-  "near_high": 0.966
- },
- {
-  "ts": "2026-10-01T13:11:44.750852-04:00",
-  "ticker": "UCON",
-  "price": 23.7738,
-  "rvol": 1.92,
-  "drift_pct": 0.74,
-  "range_ratio": 0.56,
-  "near_high": 0.958
- },
- {
-  "ts": "2026-10-01T13:40:52.781644-04:00",
-  "ticker": "VPLS",
-  "price": 73.955,
-  "rvol": 2.16,
-  "drift_pct": 0.8,
-  "range_ratio": 0.48,
-  "near_high": 0.961
- },
- {
   "ts": "2026-10-01T13:40:52.781657-04:00",
   "ticker": "PBUS",
   "price": 76.645,
@@ -4498,5 +4471,32 @@
   "drift_pct": 0.1,
   "range_ratio": 0.24,
   "near_high": 0.968
+ },
+ {
+  "ts": "2026-12-11T09:39:26.744895-05:00",
+  "ticker": "SARO",
+  "price": 29.09,
+  "rvol": 1.52,
+  "drift_pct": 0.68,
+  "range_ratio": 0.46,
+  "near_high": 0.979
+ },
+ {
+  "ts": "2026-12-11T09:39:26.744904-05:00",
+  "ticker": "VNO",
+  "price": 36.13,
+  "rvol": 1.76,
+  "drift_pct": 0.39,
+  "range_ratio": 0.35,
+  "near_high": 0.986
+ },
+ {
+  "ts": "2026-12-11T09:39:26.744908-05:00",
+  "ticker": "WIW",
+  "price": 7.77,
+  "rvol": 1.57,
+  "drift_pct": 0.39,
+  "range_ratio": 0.23,
+  "near_high": 0.956
  }
 ]

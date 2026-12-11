@@ -1,165 +1,5 @@
 [
   {
-    "ts": "2026-12-11T09:48:07.913105-05:00",
-    "symbols": [
-      "ENPH"
-    ],
-    "headline": "Enphase Energy and WeaveGrid Announce Strategic Partnership for Virtual Power Plant Programs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:08.133328-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Moderna Executives Execute Stock Unit Conversions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:08.657048-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "HSBC Raises Eli Lilly Price Target to $1,100",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:09.585612-05:00",
-    "symbols": [
-      "DUOL"
-    ],
-    "headline": "Shares of consumer discretionary companies are trading lower as November CPI data showed inflation remained at 3.7%, raising concerns about household spending. The sector also faces pressure from the Fed\u2019s 25-basis-point rate hike and hawkish 2027 outlook.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:10.466181-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "Nasdaq 100 Melts Down as Wall of Worry Builds \u2014 Only These 6 Stocks Are Green",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:11.820286-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Nasdaq 100 Melts Down as Wall of Worry Builds \u2014 Only These 6 Stocks Are Green",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:12.269295-05:00",
-    "symbols": [
-      "ELF"
-    ],
-    "headline": "Shares of personal products companies are trading lower as persistent inflation and the Fed's hawkish outlook pressure consumer staples stocks. November CPI showed annual inflation remained at 3.7%, a day after the Fed raised rates by 25 basis points.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:12.486347-05:00",
-    "symbols": [
-      "VST"
-    ],
-    "headline": "Shares of uranium and nuclear-related companies are trading lower after the Fed\u2019s rate hikes and a hawkish 2027 outlook. Elevated borrowing costs could spike financing expenses for capital-intensive nuclear projects, potentially delaying development timelines and pressuring future investment.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:13.374081-05:00",
-    "symbols": [
-      "ONON"
-    ],
-    "headline": "Shares of consumer discretionary companies are trading lower as November CPI data showed inflation remained at 3.7%, raising concerns about household spending. The sector also faces pressure from the Fed\u2019s 25-basis-point rate hike and hawkish 2027 outlook.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:14.917382-05:00",
-    "symbols": [
-      "CEG"
-    ],
-    "headline": "Shares of uranium and nuclear-related companies are trading lower after the Fed\u2019s rate hikes and a hawkish 2027 outlook. Elevated borrowing costs could spike financing expenses for capital-intensive nuclear projects, potentially delaying development timelines and pressuring future investment.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:15.168333-05:00",
-    "symbols": [
-      "OKLO"
-    ],
-    "headline": "Shares of uranium and nuclear-related companies are trading lower after the Fed\u2019s rate hikes and a hawkish 2027 outlook. Elevated borrowing costs could spike financing expenses for capital-intensive nuclear projects, potentially delaying development timelines and pressuring future investment.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:48:15.398498-05:00",
-    "symbols": [
-      "SMR"
-    ],
-    "headline": "Shares of uranium and nuclear-related companies are trading lower after the Fed\u2019s rate hikes and a hawkish 2027 outlook. Elevated borrowing costs could spike financing expenses for capital-intensive nuclear projects, potentially delaying development timelines and pressuring future investment.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:48:15.630565-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "Shares of electrical equipment companies are trading lower amid a broader pullback in power producers and AI infrastructure stocks after the Fed hiked rates and signaled a hawkish outlook for 2027. Nscale\u2019s temporary pause in the construction of its AI data center campus contributes to concerns about waning power-generation demand as investors evaluate persistent inflationary pressures on new power infrastructure.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:16.358925-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "Nasdaq 100 Melts Down as Wall of Worry Builds \u2014 Only These 6 Stocks Are Green",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:48:16.584193-05:00",
-    "symbols": [
-      "ETN"
-    ],
-    "headline": "Shares of electrical equipment companies are trading lower amid a broader pullback in power producers and AI infrastructure stocks after the Fed hiked rates and signaled a hawkish outlook for 2027. Nscale\u2019s temporary pause in the construction of its AI data center campus contributes to concerns about waning power-generation demand as investors evaluate persistent inflationary pressures on new power infrastructure.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:18.896207-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "US Stocks Mixed; Costco Earnings Top Views",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-11T09:48:19.827010-05:00",
     "symbols": [
       "SPY"
@@ -4998,5 +4838,165 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T13:12:38.469150-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Broadcom Stock Hits Highest Level Since November as AI Boom Keeps Buyers Coming: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T13:12:38.533769-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "CNBC Halftime Report Final Trades: Meta Platforms, Spotify Technology, AbbVie, iShares Bitcoin Trush",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T13:12:38.868195-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Uber Stock Drops to New 52-Week Low: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T13:12:39.338022-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Broadcom Stock Hits Highest Level Since November as AI Boom Keeps Buyers Coming: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T13:12:39.528330-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Broadcom Stock Hits Highest Level Since November as AI Boom Keeps Buyers Coming: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T13:12:40.333117-05:00",
+    "symbols": [
+      "AFRM"
+    ],
+    "headline": "Why Is Affirm Stock Surging Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:12:40.549458-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna Executives Execute Stock Unit Conversions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T13:12:40.631798-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "CNBC Halftime Report Final Trades: Meta Platforms, Spotify Technology, AbbVie, iShares Bitcoin Trush",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T13:12:40.884366-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "CNBC Halftime Report Final Trades: Meta Platforms, Spotify Technology, AbbVie, iShares Bitcoin Trush",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T13:12:41.720371-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "TD Cowen Slashes Bitcoin Forecast by 35%, Revises ETH, MSTR Targets",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:12:42.004204-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Uber Stock Drops to New 52-Week Low: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T13:12:46.268988-05:00",
+    "symbols": [
+      "LCID"
+    ],
+    "headline": "Uber Stock Drops to New 52-Week Low: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T13:12:47.185134-05:00",
+    "symbols": [
+      "SBET"
+    ],
+    "headline": "TD Cowen Slashes Bitcoin Forecast by 35%, Revises ETH, MSTR Targets",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:12:49.298148-05:00",
+    "symbols": [
+      "ALGT"
+    ],
+    "headline": "United Airlines Stock Rallies as Oil Price Slump Lifts Airline Sector: What\u2019s Happening?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:12:49.302533-05:00",
+    "symbols": [
+      "ALGT"
+    ],
+    "headline": "Chiron Real Estate, Corcept Therapeutics, Allegiant Travel And Other Big Stocks Moving Higher On Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:12:49.306212-05:00",
+    "symbols": [
+      "ALGT"
+    ],
+    "headline": "Shares of airline companies are trading higher as energy prices retreat due to multiple catalysts including expectations for Fed monetary tightness going forward. Also, the Congressional debate over further Iran war funding and the election of Gadi Eisenkot as Israel's new PM may continue to remove the risk of further escalation from crude prices and provide a tailwind for the air travel sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

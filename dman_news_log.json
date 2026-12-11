@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-11T09:37:33.101542-05:00",
-    "symbols": [
-      "USB"
-    ],
-    "headline": "U.S. Bank Launches 'U.S. Bank Smartly\u00ae CD' Offering Higher Relationship Rates",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:33.291504-05:00",
-    "symbols": [
-      "NRXP"
-    ],
-    "headline": "CEO and Chairman Jonathan C. Javitt Increases Stake in NRx Pharmaceuticals",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:33.481354-05:00",
-    "symbols": [
-      "SLNH"
-    ],
-    "headline": "Soluna Holdings And Applied Digital Form JV At Project Dorothy 3 And Signs 10-Year Triple-Net Lease With Chronoscale For Its 52MW+ Critical IT Data Center Near Silverton, Texas; SLNH Issues Warrant To APLD To Purchase 7,644,444 Shares Of SLNH At An Exercise Price Of $0.74/Share",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-11T09:37:33.672192-05:00",
     "symbols": [
       "XHG"
@@ -4995,6 +4965,36 @@
       "DAL"
     ],
     "headline": "Low-Cost Airline Frontier Group Stock Hits 52-Week High - Here&#39;s Why",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:45:11.947629-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Live On CNBC, Josh Brown Announces He Will Buy More Netflix",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T12:45:15.806730-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "Live On CNBC, Kevin Simpson Announces Bought More Abbvie",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T12:45:42.327236-05:00",
+    "symbols": [
+      "LMND"
+    ],
+    "headline": "Keefe, Bruyette & Woods Upgrades Lemonade to Outperform",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

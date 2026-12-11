@@ -1,235 +1,5 @@
 [
   {
-    "ts": "2026-12-11T09:48:30.603271-05:00",
-    "symbols": [
-      "SABR"
-    ],
-    "headline": "Sabre Corporation Announces Election of Dave Hilfman to Board of Directors",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:31.262502-05:00",
-    "symbols": [
-      "STLN"
-    ],
-    "headline": "Starling Oncology Shares New Data on Starling Nexus Platform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:31.478486-05:00",
-    "symbols": [
-      "STUB"
-    ],
-    "headline": "Susquehanna Initiates Coverage On Stubhub Holdings with Positive Rating, Announces Price Target of $7",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:32.561560-05:00",
-    "symbols": [
-      "XHG"
-    ],
-    "headline": "US Stocks Mixed; Costco Earnings Top Views",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:32.997563-05:00",
-    "symbols": [
-      "XTLB"
-    ],
-    "headline": "US Stocks Mixed; Costco Earnings Top Views",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.195906-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "What&#39;s Going On With AMD Stock Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.200806-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Macquarie Maintains Outperform on SpaceX, Maintains $265 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.205407-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "China Using Academic Research to Boost Spy Capabilities? British Agency Flags Institute With &#39;Strong&#39; Beijing Ties Behind 260 Papers: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.209988-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.214866-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "AT&amp;T CEO Signals Openness to Elon Musk\u2019s Starlink as SpaceX Takes Aim at Wireless Giants \u2014 Says He Wants \u2018Multiple Satellite Constellations To Choose From\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.219223-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "What&#39;s Going On With NVIDIA Stock Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.224182-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Why Is Dell Technologies Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.229082-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Dow Tumbles Over 1,500 Points Following Inflation Data; Investor Sentiment Weakens Further, Fear &amp; Greed Index Moves To \u2018Extreme Fear\u2019 Zone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.233539-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Why Is Anthropic (ANT) Stock Trending Overnight?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.238080-05:00",
-    "symbols": [
-      "APLD"
-    ],
-    "headline": "Soluna Holdings And Applied Digital Form JV At Project Dorothy 3 And Signs 10-Year Triple-Net Lease With Chronoscale For Its 52MW+ Critical IT Data Center Near Silverton, Texas; SLNH Issues Warrant To APLD To Purchase 7,644,444 Shares Of SLNH At An Exercise Price Of $0.74/Share",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.242315-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "What&#39;s Going On With Apple Stock Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.246613-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Congresswoman Buys Magnificent 7 Stocks, Including Nvidia Before Jensen Huang\u2019s Resignation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.251529-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "What&#39;s Going On With AMD Stock Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.255913-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Bill Gates, Sam Altman and Several World Leaders&#39; Passport and Biometric Records Exposed in Security Flaws Across 6 Countries, Researcher Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.260195-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Bill Gates Says In The Next Year The Amount Of Cyber Attacks Will Be At A Heightened Level. There\u2019ll Be Something Happening Every Week - CNBC Interview",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.264748-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.269202-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "What&#39;s Going On With AMD Stock Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.274018-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "What&#39;s Going On With NVIDIA Stock Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-11T09:48:58.354385-05:00",
     "symbols": [
       "NVDA"
@@ -4995,6 +4765,236 @@
       "VALE"
     ],
     "headline": "Jefferies Names Vale as a Top Pick in Mining Sector",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:01.401519-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Microsoft Takes on OpenAI With AI That Costs 90% Less \u2014 Who Will Win the Coding Race?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T13:23:01.768826-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Microsoft Takes on OpenAI With AI That Costs 90% Less \u2014 Who Will Win the Coding Race?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T13:23:03.169430-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Robinhood Pulls In $9B as Crypto Trading Slumps, Prediction Markets Boom",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T13:23:06.997057-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "US Stocks Mixed; Costco Earnings Top Views",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T13:23:07.779924-05:00",
+    "symbols": [
+      "CSIQ"
+    ],
+    "headline": "Pomerantz Law Firm Investigates Securities Claims Against Canadian Solar Inc.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:07.838893-05:00",
+    "symbols": [
+      "DNUT"
+    ],
+    "headline": "Krispy Kreme Announces Return of Annual 'Day of the Dozens' Promotion",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:07.898646-05:00",
+    "symbols": [
+      "EVLV"
+    ],
+    "headline": "Evolv Technologies Exceeds 10,000 Screening Systems Deployed Globally",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:08.094508-05:00",
+    "symbols": [
+      "FRMI"
+    ],
+    "headline": "Fermi America Subsidiary Awarded Up to $50 Million for Texas Nuclear Project",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:08.229791-05:00",
+    "symbols": [
+      "GOGO"
+    ],
+    "headline": "Gogo Executive Files SEC Form 4",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:08.371428-05:00",
+    "symbols": [
+      "GT"
+    ],
+    "headline": "Goodyear Announces Technology and Product Leadership Changes",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:08.449965-05:00",
+    "symbols": [
+      "GTM"
+    ],
+    "headline": "ZoomInfo Technologies Acquires Lavender AI",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:08.596102-05:00",
+    "symbols": [
+      "HTZ"
+    ],
+    "headline": "Hertz Releases Holiday Travel Insights and New AI Planning Tools",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:08.600051-05:00",
+    "symbols": [
+      "HTZ"
+    ],
+    "headline": "Bilt Rewards Launches Direct Rental Car Bookings with Hertz",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:09.325741-05:00",
+    "symbols": [
+      "LVWR"
+    ],
+    "headline": "US Stocks Mixed; Costco Earnings Top Views",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:09.477540-05:00",
+    "symbols": [
+      "MBLY"
+    ],
+    "headline": "Shares of automobile and auto-related companies are trading higher as falling oil prices may suggest softening inflationary pressures spurred by conflict in the Persian Gulf region. This may ease expenses and supply chain bottlenecks that impacted profit margins.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T13:23:09.611094-05:00",
+    "symbols": [
+      "MLCO"
+    ],
+    "headline": "N\u00fcwa at City of Dreams Macau Named Forbes Travel Guide 2026 Hotel Icon",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:09.757490-05:00",
+    "symbols": [
+      "NRGV"
+    ],
+    "headline": "Energy Vault Announces New Project with 14-Year LTESA",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:10.274571-05:00",
+    "symbols": [
+      "SABR"
+    ],
+    "headline": "Sabre Corporation Announces Election of Dave Hilfman to Board of Directors",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:10.585982-05:00",
+    "symbols": [
+      "STLN"
+    ],
+    "headline": "Starling Oncology Shares New Data on Starling Nexus Platform",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:10.649480-05:00",
+    "symbols": [
+      "STUB"
+    ],
+    "headline": "Susquehanna Initiates Coverage On Stubhub Holdings with Positive Rating, Announces Price Target of $7",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:11.180641-05:00",
+    "symbols": [
+      "XHG"
+    ],
+    "headline": "US Stocks Mixed; Costco Earnings Top Views",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:11.398831-05:00",
+    "symbols": [
+      "XTLB"
+    ],
+    "headline": "US Stocks Mixed; Costco Earnings Top Views",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:23:13.826506-05:00",
+    "symbols": [
+      "CPS"
+    ],
+    "headline": "Shares of automobile and auto-related companies are trading higher as falling oil prices may suggest softening inflationary pressures spurred by conflict in the Persian Gulf region. This may ease expenses and supply chain bottlenecks that impacted profit margins.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

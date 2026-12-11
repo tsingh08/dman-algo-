@@ -1,345 +1,5 @@
 [
   {
-    "ts": "2026-12-11T09:30:25.282899-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "Shares of software companies are trading lower as a selloff in AI-aligned stocks gathers momentum amid renewed financing concerns surrounding AI infrastructure spending. Persistent inflation, highlighted by today\u2019s November CPI report, and expectations for further Fed rate hikes are adding to pressure on high-valuation growth stocks.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:30:25.291682-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "Shares of food and restaurant companies are trading lower as November CPI data showed food prices rose 0.5% month-over-month, including a 0.6% increase in food-at-home prices and a 0.3% rise in food-away-from-home prices, pointing to persistent food inflation. Sentiment was also weighed down by reports of PepsiCo\u2019s leadership shakeup and its decision to abandon plans to integrate its North American food and beverage supply chains.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:30:25.296426-05:00",
-    "symbols": [
-      "DKNG"
-    ],
-    "headline": "Shares of food and restaurant companies are trading lower as November CPI data showed food prices rose 0.5% month-over-month, including a 0.6% increase in food-at-home prices and a 0.3% rise in food-away-from-home prices, pointing to persistent food inflation. Sentiment was also weighed down by reports of PepsiCo\u2019s leadership shakeup and its decision to abandon plans to integrate its North American food and beverage supply chains.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:30:25.306008-05:00",
-    "symbols": [
-      "ACHR"
-    ],
-    "headline": "Archer Aviation Receives UAE Aviation Regulator Approval to Operate as Design Organization",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:30:25.315215-05:00",
-    "symbols": [
-      "SMR"
-    ],
-    "headline": "UBS Maintains Sell on NuScale Power, Lowers Price Target to $2.8",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:30:25.322229-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "Shares of aerospace and defense companies are trading lower amid concerns that a potential U.S. government shutdown could disrupt federal spending and delay contract activity. The sector is also facing pressure from the Fed\u2019s 25-basis-point rate hike and hawkish outlook for 2027.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:30:25.332093-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "Infleqtion and JPMorgan Chase Test Quantum Computing for Mortgage Pooling",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:30:25.341491-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "BofA Adjusts Price Target on Mastercard to $800",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:30:25.360561-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "UBS Maintains Neutral on Adobe, Lowers Price Target to $220",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:30:25.375840-05:00",
-    "symbols": [
-      "ABEV"
-    ],
-    "headline": "UBS Maintains Sell on Ambev, Lowers Price Target to $2.67",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:30:25.380947-05:00",
-    "symbols": [
-      "ABTS"
-    ],
-    "headline": "Shares of software companies are trading lower as a selloff in AI-aligned stocks gathers momentum amid renewed financing concerns surrounding AI infrastructure spending. Persistent inflation, highlighted by today\u2019s November CPI report, and expectations for further Fed rate hikes are adding to pressure on high-valuation growth stocks.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:32:20.073638-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Visa to Establish New Payments Data Centre in Paris",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:32:20.090481-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "Jefferies Analyst Adjusts Zscaler Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:32:20.095190-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Hunterbrook Investigation Identifies Potential Compliance Concerns in Servers Using AMD Chips",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:33:20.078425-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Considers Significant Reduction in Junior Banker Hiring",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:33:20.094858-05:00",
-    "symbols": [
-      "APLD"
-    ],
-    "headline": "Soluna and Applied Digital Close Dorothy 3 Joint Venture",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:33:20.162833-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "Morgan Stanley Adjusts Price Target on Exxon Mobil",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:33:20.208278-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "Jefferies and Truist Adjust Price Targets for Fortinet",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:33:20.245086-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nvidia-Linked Megaspeed Reported to Have Conducted Business with Shuwei Shao",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:33:20.265602-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Jefferies Adjusts Price Target on CrowdStrike Holdings to $300 From $240",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:34:20.088845-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Wells Fargo Adjusts Coinbase Global Price Target to $105 From $174",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:34:20.098030-05:00",
-    "symbols": [
-      "CEG"
-    ],
-    "headline": "Goldman Sachs Adjusts Price Target on Constellation Energy to $313 From $318",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:36:45.657966-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "How Amazon.com Stacks Up Against MercadoLibre And eBay, And The Rest Of The Broadline Retail Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:36:45.959307-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Wells Fargo Initiates Coverage On Tesla with Equal-Weight Rating, Announces Price Target of $345",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:36:52.139461-05:00",
-    "symbols": [
-      "DUOL"
-    ],
-    "headline": "Duolingo shares are trading higher after JP Morgan upgraded the stock from Neutral to Overweight and raised its price target from $155 to $200.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:36:53.819504-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "How Amazon.com Stacks Up Against MercadoLibre And eBay, And The Rest Of The Broadline Retail Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:36:54.063893-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Wells Fargo Initiates Coverage On Tesla with Equal-Weight Rating, Announces Price Target of $345",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:36:59.475469-05:00",
-    "symbols": [
-      "DUOL"
-    ],
-    "headline": "Duolingo shares are trading higher after JP Morgan upgraded the stock from Neutral to Overweight and raised its price target from $155 to $200.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:37:00.365074-05:00",
-    "symbols": [
-      "OXY"
-    ],
-    "headline": "Shares of oil and gas exploration and production companies are trading lower as energy prices sharply retreat amid multiple catalysts. Congressional opposition to further Iran war funding, the end of Netanyahu's term as Israeli PM, and IEA projections for lower 2026 and 2027 crude demand are pressuring oil prices and the sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:07.128656-05:00",
-    "symbols": [
-      "OXY"
-    ],
-    "headline": "Shares of oil and gas exploration and production companies are trading lower as energy prices sharply retreat amid multiple catalysts. Congressional opposition to further Iran war funding, the end of Netanyahu's term as Israeli PM, and IEA projections for lower 2026 and 2027 crude demand are pressuring oil prices and the sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:07.909722-05:00",
-    "symbols": [
-      "FMC"
-    ],
-    "headline": "Mizuho Maintains Outperform on FMC, Lowers Price Target to $8",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:37:09.169810-05:00",
-    "symbols": [
-      "MEI"
-    ],
-    "headline": "Baird Maintains Neutral on Methode Electronics, Lowers Price Target to $6",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:09.359349-05:00",
-    "symbols": [
-      "VNDA"
-    ],
-    "headline": "Vanda Pharmaceuticals Adopts Shareholder Rights Plan With 10% Trigger Following Unsolicited $7/Share Bausch Health Bid",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:09.554691-05:00",
-    "symbols": [
-      "BIRK"
-    ],
-    "headline": "Birkenstock Analysts Lower Their Forecasts Following Q4 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-11T09:37:09.558318-05:00",
     "symbols": [
       "BIRK"
@@ -4995,6 +4655,346 @@
       "NX"
     ],
     "headline": "Quanex Building Prods Q4 Adj. EPS $0.82 Beats $0.73 Estimate, Sales $512.517M Beat $498.003M Estimate",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T11:02:20.084163-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Economics Institute Releases Study on Brazilian Consumer Behavior During Black Friday",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T11:02:20.092232-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX Launches 'Cleared' Platform to Improve Flight Planning Around Launch Windows",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T11:02:20.096559-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Launches 'Edits Plus' Subscription for Video Editing App",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T11:02:20.100576-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Named a Leader in 2026 Gartner Magic Quadrant for CRM Customer Engagement Center",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T11:02:20.117117-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "OLEHENRIKSEN Skincare Launches on Amazon Beauty",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T11:03:20.312074-05:00",
+    "symbols": [
+      "RTX"
+    ],
+    "headline": "RTX Launches New Software Solution for Critical Communication",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T11:03:20.316531-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Identified as Potential Suitor for Auxmoney",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T11:03:20.321239-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "General Electric Insider Sold Shares Worth $3.5 Million",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T11:03:20.567114-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Jefferies Raises Price Target on Palo Alto Networks to $550",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T11:04:20.315347-05:00",
+    "symbols": [
+      "FCX"
+    ],
+    "headline": "UBS Adjusts Price Target on Freeport-McMoRan to $75 From $85",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T11:04:20.569021-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "JPMorgan Adjusts Caterpillar Price Target to $880 From $1,000",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T11:04:39.773816-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Bitcoin&#39;s &#39;Buy the Dip&#39; Crowd Has Gone Quiet\u2014That May Be Bullish",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T11:04:40.263138-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T11:04:40.567574-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Piper Sandler Maintains Overweight on Alphabet, Lowers Price Target to $342",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T11:04:40.869128-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T11:04:41.362342-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Piper Sandler Downgrades Netflix to Neutral, Lowers Price Target to $70",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T11:04:41.366882-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T11:04:46.537038-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T11:04:47.864808-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Bitcoin&#39;s &#39;Buy the Dip&#39; Crowd Has Gone Quiet\u2014That May Be Bullish",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T11:04:48.799428-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Jefferies and Truist Adjust Price Targets for Fortinet",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T11:04:49.020737-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Jefferies Analyst Adjusts Zscaler Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T11:04:49.668991-05:00",
+    "symbols": [
+      "ABNB"
+    ],
+    "headline": "Piper Sandler Upgrades Airbnb to Overweight, Raises Price Target to $215",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T11:04:51.663558-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "Shares of aerospace and defense companies are trading lower amid concerns that a potential U.S. government shutdown could disrupt federal spending and delay contract activity. The sector is also facing pressure from the Fed\u2019s 25-basis-point rate hike and hawkish outlook for 2027.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T11:04:52.105491-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T11:04:52.110430-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Short Interest Rises After Third-Quarter Earnings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T11:04:52.336683-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Considers Significant Reduction in Junior Banker Hiring",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T11:04:52.562609-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T11:04:52.999356-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T11:04:55.727502-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T11:04:55.732256-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Bitcoin&#39;s &#39;Buy the Dip&#39; Crowd Has Gone Quiet\u2014That May Be Bullish",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T11:04:55.954617-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T11:04:56.180006-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T11:04:59.884556-05:00",
+    "symbols": [
+      "FMC"
+    ],
+    "headline": "Mizuho Maintains Outperform on FMC, Lowers Price Target to $8",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T11:05:13.997216-05:00",
+    "symbols": [
+      "MEI"
+    ],
+    "headline": "Baird Maintains Neutral on Methode Electronics, Lowers Price Target to $6",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

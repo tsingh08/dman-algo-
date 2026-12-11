@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-11T09:30:25.161774-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "Shares of semiconductor and chip companies are trading lower after the Fed\u2019s rate hike and a hawkish 2027 outlook, pressuring sentiment toward capital-intensive AI investments. Reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges fuel concerns about future AI-driven chip demand.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:30:25.171035-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "Shares of semiconductor and chip companies are trading lower after the Fed\u2019s rate hike and a hawkish 2027 outlook, pressuring sentiment toward capital-intensive AI investments. Reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges fuel concerns about future AI-driven chip demand.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-11T09:30:25.176713-05:00",
     "symbols": [
       "QCOM"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T10:42:05.099003-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "Shares of server-related companies are trading lower amid possible sympathy with Dell Technologies after reports suggesting that that Nvidia is planning to rent out its chips to foreign AI cloud services providers, which may hurt the demand outlook for stocks that benefit from the current ecosystem for deploying AI chips.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T10:42:17.010416-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "BTIG Reiterates Buy on Costco Wholesale, Maintains $1275 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

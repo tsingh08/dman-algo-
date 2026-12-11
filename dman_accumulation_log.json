@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-01T13:40:52.781657-04:00",
-  "ticker": "PBUS",
-  "price": 76.645,
-  "rvol": 1.98,
-  "drift_pct": 0.87,
-  "range_ratio": 0.52,
-  "near_high": 0.982
- },
- {
   "ts": "2026-10-01T13:40:52.781661-04:00",
   "ticker": "POCT",
   "price": 47.969,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.39,
   "range_ratio": 0.23,
   "near_high": 0.956
+ },
+ {
+  "ts": "2026-12-11T10:09:24.016392-05:00",
+  "ticker": "BGX",
+  "price": 10.44,
+  "rvol": 1.98,
+  "drift_pct": 0.1,
+  "range_ratio": 0.24,
+  "near_high": 0.968
  }
 ]

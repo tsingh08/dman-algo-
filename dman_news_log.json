@@ -1,155 +1,5 @@
 [
   {
-    "ts": "2026-12-11T09:48:58.459411-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Snowflake Insider Sold Shares Worth $815,971",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.463921-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Snowflake Director Sold Shares Worth $880,680",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.468915-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "What&#39;s Going On With AMD Stock Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.472932-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.477214-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "\u2018Incredibly Strong Leader\u2019: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says \u2018There Is No Replacing Nvidia\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.481608-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Palantir CEO Alex Karp Calls Anthropic\u2019s Dario Amodei \u2018Absolute Titan\u2019, But Warns Against One AI Giant Ruling Them All",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.485887-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Palantir Technologies And Quicknode Team Up to Strengthen Trust in Digital Assets; Circle Contributes Stablecoin Issuer&#39;s Perspective As First Design Partner For Workflow Development",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.490171-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Nvidia-Linked Megaspeed Says Chinese Businessman&#39;s Activity Was &#39;Unrelated to the Company&#39;: Report Suggests Otherwise",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.495629-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Dow Tumbles Over 1,500 Points Following Inflation Data; Investor Sentiment Weakens Further, Fear &amp; Greed Index Moves To \u2018Extreme Fear\u2019 Zone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.500162-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.507318-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Why Is Micron Stock Surging Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.511701-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.518019-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "Why Is Micron Stock Surging Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.522472-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "What&#39;s Going On With Apple Stock Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.526923-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Congresswoman Buys Magnificent 7 Stocks, Including Nvidia Before Jensen Huang\u2019s Resignation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-11T09:48:58.532448-05:00",
     "symbols": [
       "HOOD"
@@ -4998,5 +4848,155 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:02:20.042478-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Economics Institute Releases Study on Brazilian Consumer Behavior",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:02:20.050051-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "GE Aerospace Board of Directors Declares Quarterly Dividend",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:02:20.056759-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Netflix Broadcasts Live Anthony Joshua vs. Tyson Fury Boxing Match",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:02:20.071761-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Humanitarian Organizations Call for World Food Programme to End Palantir Partnership",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:02:25.848275-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "What&#39;s Going On With AMD Stock Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:02:25.852112-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:02:25.855717-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "\u2018Incredibly Strong Leader\u2019: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says \u2018There Is No Replacing Nvidia\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:03:20.033652-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "AMD and Sabi Announce Collaboration for Brain-AI Interface",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:03:20.199908-05:00",
+    "symbols": [
+      "DKNG"
+    ],
+    "headline": "Boot Hill Casino and Resort Extends Sports Wagering Partnership with DraftKings",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T14:03:20.204324-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Barclays Adjusts Adobe Price Target to $215 From $255",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T14:03:20.208295-05:00",
+    "symbols": [
+      "OXY"
+    ],
+    "headline": "UBS Adjusts Price Target on Occidental Petroleum to $65 From $73",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:03:20.350694-05:00",
+    "symbols": [
+      "ISRG"
+    ],
+    "headline": "Allegheny Health Network Orders 24 da Vinci 5 Surgical Systems",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:03:20.354725-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "UBS Lowers Price Target on SLB to $66",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:03:20.358568-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Uber Drivers File Class Action Lawsuit Over Insurance Charges",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:04:20.123480-05:00",
+    "symbols": [
+      "HIMS"
+    ],
+    "headline": "J.P. Morgan Maintains Hold Rating and Lowers Price Target for Hims & Hers Health",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

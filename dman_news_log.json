@@ -1,185 +1,5 @@
 [
   {
-    "ts": "2026-12-11T11:04:52.105491-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T11:04:52.110430-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Short Interest Rises After Third-Quarter Earnings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T11:04:52.336683-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Considers Significant Reduction in Junior Banker Hiring",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T11:04:52.562609-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T11:04:52.999356-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T11:04:55.727502-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T11:04:55.732256-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Bitcoin&#39;s &#39;Buy the Dip&#39; Crowd Has Gone Quiet\u2014That May Be Bullish",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T11:04:55.954617-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T11:04:56.180006-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T11:04:59.884556-05:00",
-    "symbols": [
-      "FMC"
-    ],
-    "headline": "Mizuho Maintains Outperform on FMC, Lowers Price Target to $8",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T11:05:13.997216-05:00",
-    "symbols": [
-      "MEI"
-    ],
-    "headline": "Baird Maintains Neutral on Methode Electronics, Lowers Price Target to $6",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T11:15:52.381002-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Caterpillar Has $78 Billion in Orders: Why Is an Anthropic Data Center Suddenly a Problem?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T11:15:52.902846-05:00",
-    "symbols": [
-      "XBI"
-    ],
-    "headline": "Nvidia Can\u2019t Carry Wall Street Forever: What ETF Flows Reveal About the 2027 Market",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T11:15:53.807579-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Caterpillar Has $78 Billion in Orders: Why Is an Anthropic Data Center Suddenly a Problem?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T11:15:53.811878-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nvidia Can\u2019t Carry Wall Street Forever: What ETF Flows Reveal About the 2027 Market",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T11:15:54.946988-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "How Amazon.com Stacks Up Against MercadoLibre And eBay, And The Rest Of The Broadline Retail Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T11:15:55.225288-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Wells Fargo Initiates Coverage On Tesla with Equal-Weight Rating, Announces Price Target of $345",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T11:15:56.908547-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Nvidia Can\u2019t Carry Wall Street Forever: What ETF Flows Reveal About the 2027 Market",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-11T11:15:59.580949-05:00",
     "symbols": [
       "DUOL"
@@ -4995,6 +4815,186 @@
       "FNKO"
     ],
     "headline": "Chiron Real Estate, Corcept Therapeutics, Allegiant Travel And Other Big Stocks Moving Higher On Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T16:04:36.812363-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Piper Sandler Maintains Overweight on Alphabet, Lowers Price Target to $342",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T16:04:36.883820-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T16:04:37.069259-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Piper Sandler Downgrades Netflix to Neutral, Lowers Price Target to $70",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T16:04:37.073259-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T16:04:38.385285-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Eli Lilly Obtains FDA Approval For Foundayo; Foundayo Is Now Available For Adults With Type 2 Diabetes And Adults With Obesity Via LillyDirect, U.S. Retail Pharmacies And Telehealth Providers",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T16:04:38.799759-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T16:04:39.354862-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Bitcoin&#39;s &#39;Buy the Dip&#39; Crowd Has Gone Quiet\u2014That May Be Bullish",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T16:04:39.704734-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "OpenAI Brings In Former Uber Executive To Help Shape Its Public Image Ahead Of IPO",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T16:04:39.944349-05:00",
+    "symbols": [
+      "ABNB"
+    ],
+    "headline": "Piper Sandler Upgrades Airbnb to Overweight, Raises Price Target to $215",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T16:04:40.875792-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T16:04:40.879935-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Short Interest Rises After Third-Quarter Earnings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T16:04:40.942095-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Considers Significant Reduction in Junior Banker Hiring",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T16:04:41.070697-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T16:04:41.192529-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T16:04:41.975137-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T16:04:42.038984-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T16:04:42.461455-05:00",
+    "symbols": [
+      "FMC"
+    ],
+    "headline": "Mizuho Maintains Outperform on FMC, Lowers Price Target to $8",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T16:04:46.637804-05:00",
+    "symbols": [
+      "MEI"
+    ],
+    "headline": "Baird Maintains Neutral on Methode Electronics, Lowers Price Target to $6",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

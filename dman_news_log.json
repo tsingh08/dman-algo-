@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-11T09:48:05.495221-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Here&#39;s How Much $1,000 Invested In Micron Technology 20 Years Ago Would Be Worth Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:05.501543-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Nasdaq 100 Melts Down as Wall of Worry Builds \u2014 Only These 6 Stocks Are Green",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:05.775351-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Nasdaq 100 Melts Down as Wall of Worry Builds \u2014 Only These 6 Stocks Are Green",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-11T09:48:07.913105-05:00",
     "symbols": [
       "ENPH"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T13:02:20.193855-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "Morgan Stanley Maintains Bullish Rating and Raises Spotify Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T13:02:24.768467-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Rep. John McGuire Adds To Microsoft Position Again, Buying Up To $15,000 Of MSFT",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T13:02:24.799149-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Here&#39;s How Much $1,000 Invested In Micron Technology 20 Years Ago Would Be Worth Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

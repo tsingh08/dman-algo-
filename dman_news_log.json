@@ -1,115 +1,5 @@
 [
   {
-    "ts": "2026-12-10T15:24:17.787276-05:00",
-    "symbols": [
-      "ACIU"
-    ],
-    "headline": "AC Immune Licenses NLRP3 Inhibitor Portfolio To Kiniksa Pharmaceuticals Under Exclusive Global Agreement",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T15:24:17.946848-05:00",
-    "symbols": [
-      "RENT"
-    ],
-    "headline": "Rent the Runway Q3 EPS $(0.38) Up From $(3.54) YoY, Sales $94.100M Up From $87.600M YoY",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T15:24:18.425992-05:00",
-    "symbols": [
-      "FRNM"
-    ],
-    "headline": "Freenome Reports Positive Topline Results for Pancreatic and Liver Cancer Blood Tests, With 90.8% and 90.3% Sensitivity, Respectively",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T15:24:18.917058-05:00",
-    "symbols": [
-      "WQEY"
-    ],
-    "headline": "SEALSQ Lands Multi-Pronged Texas Instruments Agreement, Stock Trends Higher",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T15:24:18.920353-05:00",
-    "symbols": [
-      "WQEY"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T15:24:19.077602-05:00",
-    "symbols": [
-      "CRE"
-    ],
-    "headline": "Critical Elements Lithium's Rose Project Designated as EU Strategic Project",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T15:24:19.732080-05:00",
-    "symbols": [
-      "XPEV"
-    ],
-    "headline": "XPENG Establishes Hong Kong R&amp;D Center For Physical AI Research",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T15:24:19.735761-05:00",
-    "symbols": [
-      "XPEV"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T15:24:22.013885-05:00",
-    "symbols": [
-      "DEI"
-    ],
-    "headline": "Douglas Emmett Insider Purchases Shares Worth Approximately $1 Million",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T15:24:22.175852-05:00",
-    "symbols": [
-      "RETO"
-    ],
-    "headline": "CORRECTION: ReTo Eco-Solutions&#39; 1-For-8 Reverse Split Was Announced Oct. 29 And Took Effect Nov. 2; Dec. 3 Headline Repeated Earlier News",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T15:24:22.500577-05:00",
-    "symbols": [
-      "MITT"
-    ],
-    "headline": "Keefe, Bruyette & Woods Upgrades TPG Mortgage Investment Trust to Outperform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-10T15:34:53.719442-05:00",
     "symbols": [
       "SPCX"
@@ -4998,5 +4888,115 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T09:32:20.073638-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Visa to Establish New Payments Data Centre in Paris",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T09:32:20.090481-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Jefferies Analyst Adjusts Zscaler Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T09:32:20.095190-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Hunterbrook Investigation Identifies Potential Compliance Concerns in Servers Using AMD Chips",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T09:33:20.078425-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Considers Significant Reduction in Junior Banker Hiring",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T09:33:20.094858-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Soluna and Applied Digital Close Dorothy 3 Joint Venture",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T09:33:20.162833-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "Morgan Stanley Adjusts Price Target on Exxon Mobil",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T09:33:20.208278-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Jefferies and Truist Adjust Price Targets for Fortinet",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T09:33:20.245086-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia-Linked Megaspeed Reported to Have Conducted Business with Shuwei Shao",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T09:33:20.265602-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Jefferies Adjusts Price Target on CrowdStrike Holdings to $300 From $240",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T09:34:20.088845-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Wells Fargo Adjusts Coinbase Global Price Target to $105 From $174",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T09:34:20.098030-05:00",
+    "symbols": [
+      "CEG"
+    ],
+    "headline": "Goldman Sachs Adjusts Price Target on Constellation Energy to $313 From $318",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

@@ -1,295 +1,5 @@
 [
   {
-    "ts": "2026-12-11T10:31:31.712037-05:00",
-    "symbols": [
-      "LI"
-    ],
-    "headline": "Chiron Real Estate, Corcept Therapeutics, Allegiant Travel And Other Big Stocks Moving Higher On Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T10:31:31.716312-05:00",
-    "symbols": [
-      "LI"
-    ],
-    "headline": "Reported Earlier, &#39;China&#39;s Li Auto goes to Europe to take on Audi, BMW and Mercedes-Benz&#39; - Nikkei Asia",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T10:31:32.148483-05:00",
-    "symbols": [
-      "QSPC"
-    ],
-    "headline": "This Nordson Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T10:31:32.153173-05:00",
-    "symbols": [
-      "QSPC"
-    ],
-    "headline": "Cantor Fitzgerald Initiates Coverage On Quantum Space with Overweight Rating, Announces Price Target of $11",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T10:31:32.381544-05:00",
-    "symbols": [
-      "ALK"
-    ],
-    "headline": "Shares of airline companies are trading higher as energy prices retreat due to multiple catalysts including expectations for Fed monetary tightness going forward. Also, the Congressional debate over further Iran war funding and the election of Gadi Eisenkot as Israel's new PM may continue to remove the risk of further escalation from crude prices and provide a tailwind for the air travel sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T10:31:33.037283-05:00",
-    "symbols": [
-      "UAL"
-    ],
-    "headline": "Chiron Real Estate, Corcept Therapeutics, Allegiant Travel And Other Big Stocks Moving Higher On Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T10:31:33.041905-05:00",
-    "symbols": [
-      "UAL"
-    ],
-    "headline": "Shares of airline companies are trading higher as energy prices retreat due to multiple catalysts including expectations for Fed monetary tightness going forward. Also, the Congressional debate over further Iran war funding and the election of Gadi Eisenkot as Israel's new PM may continue to remove the risk of further escalation from crude prices and provide a tailwind for the air travel sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T10:31:33.266415-05:00",
-    "symbols": [
-      "MIST"
-    ],
-    "headline": "Milestone Pharma Says EU Marketing Authorization Decision For Etripamil Anticipated In Q1 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T10:31:33.271188-05:00",
-    "symbols": [
-      "MIST"
-    ],
-    "headline": "Milestone Pharma Says EMA&#39;s CHMP Adopts Positive Opinion For Etripamil Nasal Spray In Adults With Paroxysmal Supraventricular Tachycardia",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T10:42:05.099003-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Shares of server-related companies are trading lower amid possible sympathy with Dell Technologies after reports suggesting that that Nvidia is planning to rent out its chips to foreign AI cloud services providers, which may hurt the demand outlook for stocks that benefit from the current ecosystem for deploying AI chips.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T10:42:17.010416-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "BTIG Reiterates Buy on Costco Wholesale, Maintains $1275 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T10:53:11.598973-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Google Stock Falls as AI Safety Backlash Puts Weapons Policy Under Scrutiny",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T10:53:11.603477-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Alphabet Stock Falls as AI Safety Backlash Puts Weapons Policy Under Scrutiny",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T10:53:12.847229-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Google Stock Falls as AI Safety Backlash Puts Weapons Policy Under Scrutiny",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T10:53:12.852191-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Alphabet Stock Falls as AI Safety Backlash Puts Weapons Policy Under Scrutiny",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T10:53:13.334229-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Google Stock Falls as AI Safety Backlash Puts Weapons Policy Under Scrutiny",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T10:53:13.338712-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Alphabet Stock Falls as AI Safety Backlash Puts Weapons Policy Under Scrutiny",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T10:53:13.611133-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Google Stock Falls as AI Safety Backlash Puts Weapons Policy Under Scrutiny",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T10:53:13.615355-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Alphabet Stock Falls as AI Safety Backlash Puts Weapons Policy Under Scrutiny",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T10:53:15.463442-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "Applied Materials Announces Quarterly Cash Dividend",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T10:53:15.997249-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Barclays Maintains Buy Rating on SanDisk",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T10:53:16.002392-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "SanDisk Corporation Presents at Barclays 24th Annual Global Technology Conference",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T10:53:40.955422-05:00",
-    "symbols": [
-      "ARTV"
-    ],
-    "headline": "Artiva Strikes Pinnacle Merger Deal, Plans $240 Million Shareholder Payout",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T10:53:42.659158-05:00",
-    "symbols": [
-      "NX"
-    ],
-    "headline": "Why Stitch Fix Shares Are Trading Higher By Around 12%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T10:53:42.663712-05:00",
-    "symbols": [
-      "NX"
-    ],
-    "headline": "Quanex Building Products shares are trading higher after the company reported better-than-expected Q4 financial results.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T10:53:42.707607-05:00",
-    "symbols": [
-      "NX"
-    ],
-    "headline": "Quanex Building Prods Q4 Adj. EPS $0.82 Beats $0.73 Estimate, Sales $512.517M Beat $498.003M Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T11:02:20.084163-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Mastercard Economics Institute Releases Study on Brazilian Consumer Behavior During Black Friday",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T11:02:20.092232-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Launches 'Cleared' Platform to Improve Flight Planning Around Launch Windows",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T11:02:20.096559-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Launches 'Edits Plus' Subscription for Video Editing App",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-11T11:02:20.100576-05:00",
     "symbols": [
       "ORCL"
@@ -4995,6 +4705,296 @@
       "LTM"
     ],
     "headline": "Shares of airline companies are trading higher as energy prices retreat due to multiple catalysts including expectations for Fed monetary tightness going forward. Also, the Congressional debate over further Iran war funding and the election of Gadi Eisenkot as Israel's new PM may continue to remove the risk of further escalation from crude prices and provide a tailwind for the air travel sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:26.580087-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Why Is Nebius Stock Falling Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T15:33:27.021026-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Jim Cramer Isn&#39;t Ready to Ditch Boeing Stock Yet: &#39;Backlog is Gigantic&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T15:33:27.088119-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Jim Cramer Isn&#39;t Ready to Ditch Boeing Stock Yet: &#39;Backlog is Gigantic&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T15:33:28.991139-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "How Eli Lilly Stacks Up Against Johnson &amp; Johnson And Merck &amp; Co, And The Rest Of The Pharmaceuticals Sector",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T15:33:29.358508-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "Dan Ives Says GameStop&#39;s 600 Million-Share Offering Could Bring eBay to the Negotiating Table",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T15:33:31.783257-05:00",
+    "symbols": [
+      "OXY"
+    ],
+    "headline": "Occidental Petroleum Stock Falls as Oil Retreats on Iran Funding Fight, IEA Outlook",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:31.852106-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "Shares of oil and gas engineering and services companies are trading lower as energy prices sharply retreat amid multiple catalysts. Congressional opposition to further Iran war funding, the end of Netanyahu's term as Israeli PM, and IEA projections for lower 2026 and 2027 crude demand are pressuring the sector outlook for new projects, backlog growth and pricing power.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T15:33:33.336917-05:00",
+    "symbols": [
+      "JBLU"
+    ],
+    "headline": "Airline ETFs Take Off as Oil Prices Crash: Can JETS Sustain Its Rally in 2027?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:34.399425-05:00",
+    "symbols": [
+      "RIG"
+    ],
+    "headline": "Shares of oil and gas engineering and services companies are trading lower as energy prices sharply retreat amid multiple catalysts. Congressional opposition to further Iran war funding, the end of Netanyahu's term as Israeli PM, and IEA projections for lower 2026 and 2027 crude demand are pressuring the sector outlook for new projects, backlog growth and pricing power.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:34.965073-05:00",
+    "symbols": [
+      "WTI"
+    ],
+    "headline": "Shares of oil and gas exploration and production companies are trading lower as energy prices sharply retreat amid multiple catalysts. Congressional opposition to further Iran war funding, the end of Netanyahu's term as Israeli PM, and IEA projections for lower 2026 and 2027 crude demand are pressuring oil prices and the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:35.215021-05:00",
+    "symbols": [
+      "YSXT"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:35.219070-05:00",
+    "symbols": [
+      "YSXT"
+    ],
+    "headline": "Why Stitch Fix Shares Are Trading Higher By Around 12%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:35.868661-05:00",
+    "symbols": [
+      "CORT"
+    ],
+    "headline": "Corcept Stock Surges as FDA Extends PDUFA Date",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:35.872768-05:00",
+    "symbols": [
+      "CORT"
+    ],
+    "headline": "Chiron Real Estate, Corcept Therapeutics, Allegiant Travel And Other Big Stocks Moving Higher On Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:35.876410-05:00",
+    "symbols": [
+      "CORT"
+    ],
+    "headline": "Corcept Therapeutics shares are trading higher after the FDA extended the PDUFA target action date on the company's new drug application for relacorilant  for 90 days until March 17, 2027.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:35.879978-05:00",
+    "symbols": [
+      "CORT"
+    ],
+    "headline": "FDA Extends PDUFA Target Action Date For Corcept Therapeutics\u2019 NDA For Relacorilant To Treat Patients With Hypercortisolism By 90 Days, To March 17, 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:36.289652-05:00",
+    "symbols": [
+      "ULCC"
+    ],
+    "headline": "Airline ETFs Take Off as Oil Prices Crash: Can JETS Sustain Its Rally in 2027?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:36.508413-05:00",
+    "symbols": [
+      "LI"
+    ],
+    "headline": "Chiron Real Estate, Corcept Therapeutics, Allegiant Travel And Other Big Stocks Moving Higher On Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:36.512784-05:00",
+    "symbols": [
+      "LI"
+    ],
+    "headline": "Reported Earlier, &#39;China&#39;s Li Auto goes to Europe to take on Audi, BMW and Mercedes-Benz&#39; - Nikkei Asia",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:36.715258-05:00",
+    "symbols": [
+      "QSPC"
+    ],
+    "headline": "This Nordson Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:36.719529-05:00",
+    "symbols": [
+      "QSPC"
+    ],
+    "headline": "Cantor Fitzgerald Initiates Coverage On Quantum Space with Overweight Rating, Announces Price Target of $11",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:36.785905-05:00",
+    "symbols": [
+      "ALK"
+    ],
+    "headline": "Shares of airline companies are trading higher as energy prices retreat due to multiple catalysts including expectations for Fed monetary tightness going forward. Also, the Congressional debate over further Iran war funding and the election of Gadi Eisenkot as Israel's new PM may continue to remove the risk of further escalation from crude prices and provide a tailwind for the air travel sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T15:33:37.054990-05:00",
+    "symbols": [
+      "AAL"
+    ],
+    "headline": "Airline ETFs Take Off as Oil Prices Crash: Can JETS Sustain Its Rally in 2027?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:37.585394-05:00",
+    "symbols": [
+      "UAL"
+    ],
+    "headline": "Airline ETFs Take Off as Oil Prices Crash: Can JETS Sustain Its Rally in 2027?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T15:33:37.590458-05:00",
+    "symbols": [
+      "UAL"
+    ],
+    "headline": "Chiron Real Estate, Corcept Therapeutics, Allegiant Travel And Other Big Stocks Moving Higher On Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T15:33:37.594360-05:00",
+    "symbols": [
+      "UAL"
+    ],
+    "headline": "Shares of airline companies are trading higher as energy prices retreat due to multiple catalysts including expectations for Fed monetary tightness going forward. Also, the Congressional debate over further Iran war funding and the election of Gadi Eisenkot as Israel's new PM may continue to remove the risk of further escalation from crude prices and provide a tailwind for the air travel sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T15:33:37.654712-05:00",
+    "symbols": [
+      "MIST"
+    ],
+    "headline": "Milestone Pharma Says EU Marketing Authorization Decision For Etripamil Anticipated In Q1 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:37.658475-05:00",
+    "symbols": [
+      "MIST"
+    ],
+    "headline": "Milestone Pharma Says EMA&#39;s CHMP Adopts Positive Opinion For Etripamil Nasal Spray In Adults With Paroxysmal Supraventricular Tachycardia",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:33:37.927673-05:00",
+    "symbols": [
+      "DAL"
+    ],
+    "headline": "Airline ETFs Take Off as Oil Prices Crash: Can JETS Sustain Its Rally in 2027?",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

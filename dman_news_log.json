@@ -1,365 +1,5 @@
 [
   {
-    "ts": "2026-12-10T13:17:33.082962-05:00",
-    "symbols": [
-      "UROY"
-    ],
-    "headline": "Uranium Royalty shares are trading lower after Canaccord Genuity lowered its price target on the stock from $6 to $5.5.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:19:22.125396-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Nebius Stock Plummets as Nscale Pauses West Virginia Data Center",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T13:19:22.905821-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nebius Stock Plummets as Nscale Pauses West Virginia Data Center",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T13:19:26.346914-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Qualcomm Incorporated Supports STEM Next AI Literacy Pilot Project",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:19:27.140703-05:00",
-    "symbols": [
-      "AFRM"
-    ],
-    "headline": "Affirm Obtains FDIC Approval To Establish Affirm Bank; Expected To Begin Operations In Fiscal Year 2028",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:19:48.715711-05:00",
-    "symbols": [
-      "SES"
-    ],
-    "headline": "Scandinavian Enviro Systems Announces Update Following Plan Hearing at Gothenburg District Court",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:19:49.189690-05:00",
-    "symbols": [
-      "NWCL"
-    ],
-    "headline": "newcleo Consolidates French Projects at Nogent Site",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:17.413890-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Palantir Partners with Thinking Machines Lab to Advance Enterprise AI",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T13:30:17.569958-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Watching Super Micro Computer; Shares Move Lower, Morpheus Research Issues Report On Co",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-10T13:30:21.812251-05:00",
-    "symbols": [
-      "CELH"
-    ],
-    "headline": "Shares of beverage companies are trading lower as expectations of further rate hikes rattle investors, while investors continue to digest yesterday\u2019s reports of Pepsi\u2019s leadership shakeup, reversing plans to integrate the supply chains of its food and beverage units. The U.S. Bureau of Labor Statistics\u2019 November Consumer Price Index Summary showed food prices rose 0.5%, suggesting the sector may be facing new inflationary pressures.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:22.162840-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "ExxonMobil&#39;s Roraima Block Faces Uncertainty Amid Guyana-Venezuela Dispute",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T13:30:29.544841-05:00",
-    "symbols": [
-      "ABEV"
-    ],
-    "headline": "Shares of beverage companies are trading lower as expectations of further rate hikes rattle investors, while investors continue to digest yesterday\u2019s reports of Pepsi\u2019s leadership shakeup, reversing plans to integrate the supply chains of its food and beverage units. The U.S. Bureau of Labor Statistics\u2019 November Consumer Price Index Summary showed food prices rose 0.5%, suggesting the sector may be facing new inflationary pressures.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:31.003690-05:00",
-    "symbols": [
-      "FGL"
-    ],
-    "headline": "Shares of data center infrastructure-related companies are trading lower after the Fed\u2019s 25-basis-point rate hike and signals of further tightening in 2027. Additional pressure followed reports that Nscale is temporarily pausing construction of its West Virginia AI data-center campus due to financing challenges, raising concerns about AI infrastructure spending and related equipment demand.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:31.163027-05:00",
-    "symbols": [
-      "FRMI"
-    ],
-    "headline": "Fermi Subsidiary Awarded Up to $50 Million by Texas to Support Project Matador Advanced Nuclear Development",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:34.648821-05:00",
-    "symbols": [
-      "STLA"
-    ],
-    "headline": "Stellantis and Tofas Sign $727.1 Million Manufacturing Agreement",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-10T13:30:35.986865-05:00",
-    "symbols": [
-      "ICCM"
-    ],
-    "headline": "IceCure Medical shares are trading higher after the company reported new interim clinical results from the Phase III CRYSTAL-SIX randomized breast cancer trial showing complete technical success and no tumor recurrences.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:35.990111-05:00",
-    "symbols": [
-      "ICCM"
-    ],
-    "headline": "IceCure Medical Reports 100% Technical Success in Phase III Breast Cancer Trial of ProSense, With No Recurrences at Mean 7-Month Follow-Up",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:36.318843-05:00",
-    "symbols": [
-      "OLOX"
-    ],
-    "headline": "Olenox Industries shares are trading higher after the company announced it will acquire Natural Resources Worldwide.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:36.321665-05:00",
-    "symbols": [
-      "OLOX"
-    ],
-    "headline": "Olenox Industries Enters Into Non-Binding LOI To Acquire 100% Of Membership Interests Of Natural Resources Worldwide In Proposed Transaction Valued At ~$150M",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:36.632611-05:00",
-    "symbols": [
-      "PDC"
-    ],
-    "headline": "Perpetuals.com shares are trading higher after the company announced two additions to Kronos X.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:36.635508-05:00",
-    "symbols": [
-      "PDC"
-    ],
-    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:36.638311-05:00",
-    "symbols": [
-      "PDC"
-    ],
-    "headline": "Perpetuals.com Upgrades Kronos X With Post-Quantum Security And AI Assistant Connectivity For Regulated Trading Platform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:37.434279-05:00",
-    "symbols": [
-      "NMRA"
-    ],
-    "headline": "Neumora Therapeutics Raises $30M in Private Placement, Cuts Workforce by 66% to Focus on NLRP3 Pipeline",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:37.609543-05:00",
-    "symbols": [
-      "RANI"
-    ],
-    "headline": "Rani Therapeutics Prices $35M Registered Direct Offering Of Class A Shares At-The-Market",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:37.612503-05:00",
-    "symbols": [
-      "RANI"
-    ],
-    "headline": "Rani Therapeutics Licenses Innovent&#39;s Picankibart for Oral RaniPill Development Outside Greater China, Secures Options on Eight Additional Targets Worth Up to $1.44 Billion",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:37.615402-05:00",
-    "symbols": [
-      "RANI"
-    ],
-    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:37.778883-05:00",
-    "symbols": [
-      "ACIU"
-    ],
-    "headline": "AC Immune shares are trading higher after the company announced an exclusive global licensing agreement with Kiniksa Pharmaceuticals for its NLRP3 inflammasome inhibitor portfolio, including Phase 2-ready candidate KPL-630.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-10T13:30:37.932515-05:00",
-    "symbols": [
-      "RENT"
-    ],
-    "headline": "Rent the Runway shares are trading higher after the company reported a year-over-year increase in its Q3 financial results.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:38.090588-05:00",
-    "symbols": [
-      "YSXT"
-    ],
-    "headline": "Dow Tumbles 500 Points; US Inflation Rate Holds At 3.7%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:38.726579-05:00",
-    "symbols": [
-      "SDA"
-    ],
-    "headline": "SunCar Tech Gr Q3 Sales $149.929M Beat $139.519M Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:38.729595-05:00",
-    "symbols": [
-      "SDA"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:39.365539-05:00",
-    "symbols": [
-      "NXL"
-    ],
-    "headline": "Nexalin Technology Submits FDA-Informed Amended Protocol for Pivotal Insomnia Trial of HALO Clarity Device",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:39.369133-05:00",
-    "symbols": [
-      "NXL"
-    ],
-    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:39.684593-05:00",
-    "symbols": [
-      "XPEV"
-    ],
-    "headline": "XPeng shares are trading higher after the company announced the official establishment of its Hong Kong R&D Centre.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:39.841282-05:00",
-    "symbols": [
-      "NRXP"
-    ],
-    "headline": "NRx Pharmaceuticals to Host GeNeuro Science Day in Miami",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-10T13:30:40.330594-05:00",
-    "symbols": [
-      "DLTH"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-10T13:30:40.333692-05:00",
     "symbols": [
       "DLTH"
@@ -4995,6 +4635,366 @@
       "META"
     ],
     "headline": "Meta Implements Reach Limits for Unlabeled AI Content",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T17:32:20.085153-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "UnitedHealthcare Expands Ancillary Provider Agreement with CNSide Diagnostics",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T17:32:20.090241-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "New York State Murder Case Against Luigi Mangione to Proceed",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T17:32:20.169139-05:00",
+    "symbols": [
+      "FRMI"
+    ],
+    "headline": "Fermi America Subsidiary Awarded Up to $50 Million for Texas Nuclear Project",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T17:32:20.226310-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Marvell Technology Declares Quarterly Dividend",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T17:32:20.347688-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-10T17:33:20.142229-05:00",
+    "symbols": [
+      "JBLU"
+    ],
+    "headline": "Morgan Stanley Adjusts JetBlue Airways Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T17:33:20.258449-05:00",
+    "symbols": [
+      "NRGV"
+    ],
+    "headline": "Energy Vault Announces New Project with 14-Year LTESA",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T17:33:20.308111-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna Executives Execute Stock Unit Conversions",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T17:33:20.356695-05:00",
+    "symbols": [
+      "HTZ"
+    ],
+    "headline": "Bilt Rewards Launches Direct Rental Car Bookings with Hertz",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T17:33:20.364239-05:00",
+    "symbols": [
+      "HTZ"
+    ],
+    "headline": "Hertz Releases Holiday Travel Insights and New AI Planning Tools",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T17:33:20.419412-05:00",
+    "symbols": [
+      "SABR"
+    ],
+    "headline": "Sabre Corporation Announces Election of Dave Hilfman to Board of Directors",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T17:33:20.469165-05:00",
+    "symbols": [
+      "EVLV"
+    ],
+    "headline": "Evolv Technologies Exceeds 10,000 Screening Systems Deployed Globally",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T17:33:20.541065-05:00",
+    "symbols": [
+      "GT"
+    ],
+    "headline": "Goodyear Announces Technology and Product Leadership Changes",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T17:33:20.592266-05:00",
+    "symbols": [
+      "CSIQ"
+    ],
+    "headline": "Pomerantz Law Firm Investigates Securities Claims Against Canadian Solar Inc.",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T17:33:20.638808-05:00",
+    "symbols": [
+      "GTM"
+    ],
+    "headline": "ZoomInfo Technologies Acquires Lavender AI",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T17:33:20.688823-05:00",
+    "symbols": [
+      "STLN"
+    ],
+    "headline": "Starling Oncology Shares New Data on Starling Nexus Platform",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T17:33:20.736840-05:00",
+    "symbols": [
+      "GOGO"
+    ],
+    "headline": "Gogo Executive Files SEC Form 4",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T17:34:20.087426-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "SanDisk Corporation Presents at Barclays 24th Annual Global Technology Conference",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T17:34:20.159921-05:00",
+    "symbols": [
+      "DNUT"
+    ],
+    "headline": "Krispy Kreme Announces Return of Annual 'Day of the Dozens' Promotion",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T18:02:20.220244-05:00",
+    "symbols": [
+      "AFRM"
+    ],
+    "headline": "BofA Securities Adjusts Affirm Holdings Price Target to $103",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T18:02:20.276456-05:00",
+    "symbols": [
+      "MDB"
+    ],
+    "headline": "MongoDB Leverages Profound AI Platform to Track AI-Generated Recommendations",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T18:02:20.347855-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Rocket Lab to Launch Lockheed Martin Missile Defense Demonstration",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T18:03:20.173396-05:00",
+    "symbols": [
+      "AMC"
+    ],
+    "headline": "AMC Theatres Extends Partnership with Barco for Laser Projection Expansion",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T18:04:20.091170-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "GameStop Files to Sell 600 Million Class A Common Shares",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T19:02:20.156709-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Lockheed Martin Completes Guided Flight Test of Next-Generation Short-Range Interceptor",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T19:02:20.221454-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Expands Muse AI Agent to European Union",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T19:02:20.347078-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Downgrades Target Corporation to Sell",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T19:02:20.439439-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Palantir and Quicknode Collaborate to Unify Blockchain Records With Off-Chain Data",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T19:02:20.495109-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Qualcomm Discusses Automotive Strategy at Barclays Technology Conference",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T20:02:20.184235-05:00",
+    "symbols": [
+      "MLCO"
+    ],
+    "headline": "N\u00fcwa at City of Dreams Macau Named Forbes Travel Guide 2026 Hotel Icon",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T20:02:20.307172-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Lockheed Martin Demonstrates New Mission Operating System for Uncrewed Systems",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T20:02:20.433463-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Study Reports Increase in Microsoft 365 to Google Mail Switches During November Outage",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T20:02:20.523324-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Broadcom Reports October-Quarter Financial Results and Raises AI Revenue Guidance",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-10T20:02:20.641859-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Partners with Credit Card Association of the Philippines for Anti-Fraud Campaign",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-10T20:02:20.646940-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "CEO Jensen Huang Testifies Before House Intelligence Committee",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-10T20:02:20.719870-05:00",
+    "symbols": [
+      "POAS"
+    ],
+    "headline": "Phaos Technology CEO Gan Hong Loon Appointed Chairman and Executive Director of SIMPPLE LTD.",
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"

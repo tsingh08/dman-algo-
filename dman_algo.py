@@ -4519,6 +4519,7 @@ def _setup_live_record() -> dict:
     human decides; just don't quote its totals as money the account lost.
     """
     _rec: dict = {}
+    _seen: set[tuple[str, str]] = set()
     try:
         import csv as _csv
         with open(LIVE_OUTCOMES_FILE, newline="") as _f:
@@ -4526,6 +4527,21 @@ def _setup_live_record() -> dict:
                 _setup = (_row.get("setup") or "").strip()
                 if not _setup:
                     continue
+                # resolve_live_outcomes() dedups its own appends by
+                # (ticker, entry_date), but two resolvers racing in separate
+                # processes (or the state merge unioning their CSVs) can still
+                # land the same signal twice — 5 duplicate keys in the file as
+                # of 2026-12-11 (NTSK 12-03 and SMMT 12-02 among them). Count
+                # the first row only, so SETUP_KILL evidence keeps the writer's
+                # one-row-per-signal invariant. Rows missing either key field
+                # are counted as-is: the writer always populates both, and
+                # collapsing blanks would merge unrelated rows.
+                _key = ((_row.get("ticker") or "").strip(),
+                        (_row.get("entry_date") or "").strip())
+                if _key[0] and _key[1]:
+                    if _key in _seen:
+                        continue
+                    _seen.add(_key)
                 try:
                     _pnl = _float_strict(_row.get("pnl_pct"))
                 except (TypeError, ValueError):

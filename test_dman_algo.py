@@ -34475,3 +34475,61 @@ class TestDmanCallLoopWiring(unittest.TestCase):
 
     def test_the_flag_is_switchable_from_the_phone(self):
         self.assertIn("ENABLE_DMAN_AUTO", [v[0] for v in a.TOGGLEABLE_FLAGS.values()])
+
+
+class TestDuplicateOutcomeRowsCountOnce(unittest.TestCase):
+    """A signal resolved twice must not testify twice to the kill switch.
+
+    resolve_live_outcomes() dedups its own appends by (ticker, entry_date),
+    but two resolvers racing in separate processes (or the state merge
+    unioning their CSVs) can still land the same signal twice -- live
+    examples NTSK 2026-12-03 and SMMT 2026-12-02, both present twice in the
+    committed CSV on 2026-12-11 (5 duplicate keys in 174 rows overall).
+    _setup_live_record() counted raw rows, so each such race doubled one
+    trade's evidence in the SETUP_KILL record."""
+
+    ROWS = [
+        "ticker,setup,bias,entry_date,exit_date,entry,stop,target1,target2,pnl_pct",
+        "NTSK,Gap & Hold,LONG,2026-12-03,2026-12-08,37.03,33.05,52.01,61.0,-0.35",
+        "NTSK,Gap & Hold,LONG,2026-12-03,2026-12-08,37.03,33.05,52.01,61.0,0.05",
+        "AAPL,Gap & Hold,LONG,2026-12-03,2026-12-05,10,9,12,13,2.0",
+        "X1,Morning Runner,LONG,,,,,,,-1.0",
+        "X1,Morning Runner,LONG,,,,,,,-1.0",
+    ]
+
+    def setUp(self):
+        import tempfile, os
+        fd, self.path = tempfile.mkstemp(suffix=".csv")
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            f.write("\n".join(self.ROWS) + "\n")
+        self._patches = [
+            patch.object(a, "LIVE_OUTCOMES_FILE", self.path),
+            # keep the record offline: _spy_return_pct fetches bars for real dates
+            patch.object(a, "_spy_return_pct", return_value=None),
+        ]
+        for p in self._patches:
+            p.start()
+
+    def tearDown(self):
+        import os
+        for p in self._patches:
+            p.stop()
+        try:
+            os.unlink(self.path)
+        except OSError:
+            pass
+
+    def test_a_row_landed_twice_counts_once(self):
+        rec = a._setup_live_record()
+        self.assertEqual(rec["Gap & Hold"]["n"], 2)        # NTSK once + AAPL
+
+    def test_the_first_landed_row_is_the_one_kept(self):
+        """Mirrors the writer: once a key is logged, later copies are no-ops."""
+        rec = a._setup_live_record()
+        self.assertAlmostEqual(rec["Gap & Hold"]["cum_pct"], -0.35 + 2.0, places=4)
+
+    def test_rows_without_an_entry_date_are_not_collapsed(self):
+        """The writer always fills both key fields; blank-dated rows (as in
+        older fixtures) can be unrelated, so they must keep counting as-is."""
+        rec = a._setup_live_record()
+        self.assertEqual(rec["Morning Runner"]["n"], 2)

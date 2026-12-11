@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-12-11T11:02:20.100576-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Oracle Named a Leader in 2026 Gartner Magic Quadrant for CRM Customer Engagement Center",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T11:02:20.117117-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "OLEHENRIKSEN Skincare Launches on Amazon Beauty",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T11:03:20.312074-05:00",
-    "symbols": [
-      "RTX"
-    ],
-    "headline": "RTX Launches New Software Solution for Critical Communication",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T11:03:20.316531-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Identified as Potential Suitor for Auxmoney",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T11:03:20.321239-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "General Electric Insider Sold Shares Worth $3.5 Million",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T11:03:20.567114-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Jefferies Raises Price Target on Palo Alto Networks to $550",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T11:04:20.315347-05:00",
-    "symbols": [
-      "FCX"
-    ],
-    "headline": "UBS Adjusts Price Target on Freeport-McMoRan to $75 From $85",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T11:04:20.569021-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "JPMorgan Adjusts Caterpillar Price Target to $880 From $1,000",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T11:04:39.773816-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Bitcoin&#39;s &#39;Buy the Dip&#39; Crowd Has Gone Quiet\u2014That May Be Bullish",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T11:04:40.263138-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "9 Of 11 Sectors Rise Friday As Growth Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-11T11:04:40.567574-05:00",
     "symbols": [
       "GOOGL"
@@ -4995,6 +4895,106 @@
       "DAL"
     ],
     "headline": "Airline ETFs Take Off as Oil Prices Crash: Can JETS Sustain Its Rally in 2027?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:43:48.909272-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Google Stock Falls as AI Safety Backlash Puts Weapons Policy Under Scrutiny",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T15:43:49.655429-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Google Stock Falls as AI Safety Backlash Puts Weapons Policy Under Scrutiny",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T15:43:50.078015-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "Shares of server-related companies are trading lower amid possible sympathy with Dell Technologies after reports suggesting that that Nvidia is planning to rent out its chips to foreign AI cloud services providers, which may hurt the demand outlook for stocks that benefit from the current ecosystem for deploying AI chips.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T15:43:50.388679-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Barclays Maintains Buy Rating on SanDisk",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T15:43:53.551526-05:00",
+    "symbols": [
+      "RTX"
+    ],
+    "headline": "RTX Launches New Software Solution for Critical Communication",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T15:43:53.614232-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "Shares of aerospace companies are trading higher after the Senate advanced a short-term funding bill that would prevent a government shutdown, and as falling oil prices soften inflation concerns and fuel cost pressures.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T15:43:53.929469-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Economics Institute Releases Study on Brazilian Consumer Behavior During Black Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T15:43:54.440151-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "BTIG Reiterates Buy on Costco Wholesale, Maintains $1275 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T15:43:57.695060-05:00",
+    "symbols": [
+      "ARTV"
+    ],
+    "headline": "Artiva Strikes Pinnacle Merger Deal, Plans $240 Million Shareholder Payout",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T15:43:58.467958-05:00",
+    "symbols": [
+      "NX"
+    ],
+    "headline": "Why Stitch Fix Shares Are Trading Higher By Around 12%; Here Are 20 Stocks Moving Premarket",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

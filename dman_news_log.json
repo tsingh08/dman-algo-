@@ -1,255 +1,5 @@
 [
   {
-    "ts": "2026-12-11T09:37:27.065314-05:00",
-    "symbols": [
-      "RIO"
-    ],
-    "headline": "Jefferies Upgrades Rio Tinto to Buy, Announces $102 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:27.262520-05:00",
-    "symbols": [
-      "JILL"
-    ],
-    "headline": "TD Cowen Maintains Hold on J.Jill, Lowers Price Target to $13",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:37:27.270435-05:00",
-    "symbols": [
-      "JILL"
-    ],
-    "headline": "Shares of consumer discretionary companies are trading lower as November CPI data showed inflation remained at 3.7%, raising concerns about household spending. The sector also faces pressure from the Fed\u2019s 25-basis-point rate hike and hawkish 2027 outlook.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:37:27.274006-05:00",
-    "symbols": [
-      "JILL"
-    ],
-    "headline": "Telsey Advisory Group Maintains Market Perform on J.Jill, Lowers Price Target to $17",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:37:27.467572-05:00",
-    "symbols": [
-      "EMN"
-    ],
-    "headline": "Mizuho Maintains Outperform on Eastman Chemical, Lowers Price Target to $72",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:27.660064-05:00",
-    "symbols": [
-      "JLL"
-    ],
-    "headline": "Resonance Consultancy Acquires JLL's Global Tourism and Destination Consulting Division",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:27.850436-05:00",
-    "symbols": [
-      "BR"
-    ],
-    "headline": "Needham Raises Price Target for Broadridge Financial Solutions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:28.054407-05:00",
-    "symbols": [
-      "OPRT"
-    ],
-    "headline": "Oportun Financial Corporation Grants Equity Awards to Executives",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:28.246287-05:00",
-    "symbols": [
-      "BLLN"
-    ],
-    "headline": "12 Health Care Stocks Moving In Thursday&#39;s After-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:37:28.440135-05:00",
-    "symbols": [
-      "CROX"
-    ],
-    "headline": "Crocs Insider Sold Shares Worth $1,146,606",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:28.629187-05:00",
-    "symbols": [
-      "DOV"
-    ],
-    "headline": "doValue Identified as Potential Bidder for Banca Ifis NPL Division",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:28.834062-05:00",
-    "symbols": [
-      "LNC"
-    ],
-    "headline": "Shares of insurance companies are trading lower amid overall market weakness after the Fed hiked rates and signaled a hawkish path in 2027. Fitch\u2019s recent downgrade of its 2027 U.S. property and casualty insurance sector outlook and concerns about a looming government shutdown may weigh on the industry.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:29.024441-05:00",
-    "symbols": [
-      "TRI"
-    ],
-    "headline": "Trifast plc Announces Appointment of Non-Executive Chair Serena Lang to NCC Group plc Board",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:29.028163-05:00",
-    "symbols": [
-      "TRI"
-    ],
-    "headline": "Thomson Reuters Ventures Participates in $4.2 Million Seed Funding for Sunflower",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:29.220456-05:00",
-    "symbols": [
-      "AEG"
-    ],
-    "headline": "Shares of insurance companies are trading lower amid overall market weakness after the Fed hiked rates and signaled a hawkish path in 2027. Fitch\u2019s recent downgrade of its 2027 U.S. property and casualty insurance sector outlook and concerns about a looming government shutdown may weigh on the industry.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:29.409519-05:00",
-    "symbols": [
-      "BLDR"
-    ],
-    "headline": "Shares of homebuilders and housing-related companies are trading lower as expectations for further Fed rate hikes and higher mortgage rates weigh on housing affordability. Weakening demand, reflected in November existing-home sales falling to their lowest level in more than 16 years, is adding to concerns over the housing market outlook.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:29.605741-05:00",
-    "symbols": [
-      "FELE"
-    ],
-    "headline": "Franklin Electric Completes $170 Million Buyout of Challenge Pumps",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:37:29.796055-05:00",
-    "symbols": [
-      "UPS"
-    ],
-    "headline": "Wall Street&#39;s Most Accurate Analysts Give Their Take On 3 Industrials Stocks Delivering High-Dividend Yields",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:37:29.799714-05:00",
-    "symbols": [
-      "UPS"
-    ],
-    "headline": "Zohran Mamdani&#39;s Amazon Delivery Bill Nears Passage as Voting Set for Dec. 17 After Deal With NYC Council Speaker: Report (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:37:29.987970-05:00",
-    "symbols": [
-      "FUL"
-    ],
-    "headline": "Jefferies Initiates H.B. Fuller at Buy With $56 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:30.186143-05:00",
-    "symbols": [
-      "VRNS"
-    ],
-    "headline": "ISS Recommends Shareholders Vote 'FOR' the Proposed Acquisition of Varonis by Proofpoint",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:37:30.380567-05:00",
-    "symbols": [
-      "TGT"
-    ],
-    "headline": "Goldman Sachs Downgrades Target to Sell",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:37:30.574808-05:00",
-    "symbols": [
-      "TEM"
-    ],
-    "headline": "Tempus AI (TEM) Stock Is Trending Overnight: Here&#39;s Why",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:37:30.766988-05:00",
-    "symbols": [
-      "CRSR"
-    ],
-    "headline": "RH Posts Downbeat Q3 Results, Joins Planet Labs, GameStop And Other Big Stocks Moving Lower In Friday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:37:30.958932-05:00",
-    "symbols": [
-      "AGO"
-    ],
-    "headline": "Shares of insurance companies are trading lower amid overall market weakness after the Fed hiked rates and signaled a hawkish path in 2027. Fitch\u2019s recent downgrade of its 2027 U.S. property and casualty insurance sector outlook and concerns about a looming government shutdown may weigh on the industry.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-11T09:37:31.345929-05:00",
     "symbols": [
       "OUT"
@@ -4998,5 +4748,255 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T12:11:41.716288-05:00",
+    "symbols": [
+      "RIOT"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid renewed concerns over the financing of AI infrastructure projects. Nscale\u2019s construction pause at its West Virginia data-center campus, Nvidia\u2019s warnings about financing constraints among neocloud providers and CoreWeave\u2019s significant debt burden are raising concerns about higher borrowing costs, and the sustainability of AI infrastructure spending.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:11:43.120276-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Johnson &amp; Johnson Short Interest Rises As Recent Trend Turns Higher",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T12:11:45.757738-05:00",
+    "symbols": [
+      "MARA"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid renewed concerns over the financing of AI infrastructure projects. Nscale\u2019s construction pause at its West Virginia data-center campus, Nvidia\u2019s warnings about financing constraints among neocloud providers and CoreWeave\u2019s significant debt burden are raising concerns about higher borrowing costs, and the sustainability of AI infrastructure spending.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:11:45.970336-05:00",
+    "symbols": [
+      "CLSK"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid renewed concerns over the financing of AI infrastructure projects. Nscale\u2019s construction pause at its West Virginia data-center campus, Nvidia\u2019s warnings about financing constraints among neocloud providers and CoreWeave\u2019s significant debt burden are raising concerns about higher borrowing costs, and the sustainability of AI infrastructure spending.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:11:48.971793-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Lockheed Martin Demonstrates New Mission Operating System for Uncrewed Systems",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T12:11:48.976611-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Lockheed Martin Completes Guided Flight Test of Next-Generation Short-Range Interceptor",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T12:11:48.980875-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Lockheed Martin Announces Midcourse Kill Vehicle Demonstration",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T12:11:53.430437-05:00",
+    "symbols": [
+      "ABTS"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:11:56.618533-05:00",
+    "symbols": [
+      "HIVE"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid renewed concerns over the financing of AI infrastructure projects. Nscale\u2019s construction pause at its West Virginia data-center campus, Nvidia\u2019s warnings about financing constraints among neocloud providers and CoreWeave\u2019s significant debt burden are raising concerns about higher borrowing costs, and the sustainability of AI infrastructure spending.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:11:57.468372-05:00",
+    "symbols": [
+      "KEEL"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid renewed concerns over the financing of AI infrastructure projects. Nscale\u2019s construction pause at its West Virginia data-center campus, Nvidia\u2019s warnings about financing constraints among neocloud providers and CoreWeave\u2019s significant debt burden are raising concerns about higher borrowing costs, and the sustainability of AI infrastructure spending.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:11:58.959649-05:00",
+    "symbols": [
+      "LVWR"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:12:00.956372-05:00",
+    "symbols": [
+      "POAS"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T12:12:03.767040-05:00",
+    "symbols": [
+      "XLAB"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:12:04.457003-05:00",
+    "symbols": [
+      "YSXT"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:12:04.897647-05:00",
+    "symbols": [
+      "XTLB"
+    ],
+    "headline": "12 Health Care Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:12:05.120587-05:00",
+    "symbols": [
+      "SFIX"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:12:05.343283-05:00",
+    "symbols": [
+      "ARTV"
+    ],
+    "headline": "12 Health Care Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:12:05.564087-05:00",
+    "symbols": [
+      "GVH"
+    ],
+    "headline": "12 Industrials Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T12:12:05.779621-05:00",
+    "symbols": [
+      "TRNR"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:12:06.005079-05:00",
+    "symbols": [
+      "SDA"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:12:06.441404-05:00",
+    "symbols": [
+      "PASW"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T12:12:06.659656-05:00",
+    "symbols": [
+      "SLNHP"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:12:07.511328-05:00",
+    "symbols": [
+      "ULCC"
+    ],
+    "headline": "Crude Oil Falls Sharply; RH Posts Weak Q3 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:12:10.573080-05:00",
+    "symbols": [
+      "CIFR"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid renewed concerns over the financing of AI infrastructure projects. Nscale\u2019s construction pause at its West Virginia data-center campus, Nvidia\u2019s warnings about financing constraints among neocloud providers and CoreWeave\u2019s significant debt burden are raising concerns about higher borrowing costs, and the sustainability of AI infrastructure spending.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:12:11.945132-05:00",
+    "symbols": [
+      "MEI"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

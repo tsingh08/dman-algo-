@@ -1,575 +1,5 @@
 [
   {
-    "ts": "2026-12-11T09:48:58.532448-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Binance Launches Post-Quantum Security Hub To Share Preparations For Future Quantum Computing Threats",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.537285-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Robinhood Markets Says Funded Customers At The End Of November Were 28.8M; Total Platform Assets At The End Of November Were $362.9B; Net Deposits Were $9.0B In November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.542013-05:00",
-    "symbols": [
-      "AFRM"
-    ],
-    "headline": "Cloudflare To Rally Around 51%? Here Are 10 Top Analyst Forecasts For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.547305-05:00",
-    "symbols": [
-      "AFRM"
-    ],
-    "headline": "This Airbnb Analyst Turns Bullish; Here Are Top 5 Upgrades For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.552148-05:00",
-    "symbols": [
-      "AFRM"
-    ],
-    "headline": "RBC Capital Upgrades Affirm Holdings to Outperform, Raises Price Target to $96",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.557571-05:00",
-    "symbols": [
-      "RIVN"
-    ],
-    "headline": "Cantor Fitzgerald Reiterates Neutral on Rivian Automotive, Maintains $16 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.561927-05:00",
-    "symbols": [
-      "NIO"
-    ],
-    "headline": "SunCar (SDA) Stock Jumps 31% Overnight: What&#39;s Driving the Surge",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.567138-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "EMA Committee Recommends Approval of Moderna's Influenza Vaccine mFlusiva",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.576006-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Top 3 Tech And Telecom Stocks That May Fall Off A Cliff This Quarter",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.580468-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Cloudflare To Rally Around 51%? Here Are 10 Top Analyst Forecasts For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.585173-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "This Airbnb Analyst Turns Bullish; Here Are Top 5 Upgrades For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.589358-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Roblox shares are trading higher after JP Morgan upgraded its rating on the stock from Neutral to Overweight and raised its price target from $46 to $80. Also, Piper Sandler upgraded its rating from Neutral to Overweight and raised its price target from $52 to $86.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.593878-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Piper Sandler Upgrades Roblox to Overweight, Raises Price Target to $86",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.598862-05:00",
-    "symbols": [
-      "DUOL"
-    ],
-    "headline": "JP Morgan Upgrades Duolingo to Overweight, Raises Price Target to $200",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.603880-05:00",
-    "symbols": [
-      "GME"
-    ],
-    "headline": "Why Is GameStop Stock Sinking Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.608238-05:00",
-    "symbols": [
-      "GME"
-    ],
-    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 November Inflation Numbers \u2014 GME, COST, PL in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.612220-05:00",
-    "symbols": [
-      "GME"
-    ],
-    "headline": "RH Posts Downbeat Q3 Results, Joins Planet Labs, GameStop And Other Big Stocks Moving Lower In Friday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.617230-05:00",
-    "symbols": [
-      "GME"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.621890-05:00",
-    "symbols": [
-      "GME"
-    ],
-    "headline": "Needham Maintains Buy on GameStop, Raises Price Target to $35",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.626299-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "Shares of integrated oil and gas-related companies are trading lower as energy prices sharply retreat amid multiple catalysts. Congressional opposition to further Iran war funding, the end of Netanyahu's term as Israeli PM, and IEA projections for lower 2026 and 2027 crude demand are pressuring oil prices and the sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.630928-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "Jim Cramer Sees Sunshine For Nextpower, Clouds Ahead For Rocket Lab",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.635003-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "Rocket Lab Announces It Will Launch Lockheed Martin Missile Defense Demonstration Aboard HASTE Rocket In February; Terms Not Disclosed",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.639936-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "JPMorgan Upgrades AppLovin, Lifts Target to $525, Shares Rise",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.644691-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "AppLovin shares are trading higher after JP Morgan upgraded its rating on the stock from Neutral to Overweight and raised its price target from $400 to $525.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.649333-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "JP Morgan Upgrades AppLovin to Overweight, Raises Price Target to $525",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.654355-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Cloudflare To Rally Around 51%? Here Are 10 Top Analyst Forecasts For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.661809-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Cloudflare To Rally Around 51%? Here Are 10 Top Analyst Forecasts For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.666594-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "This Airbnb Analyst Turns Bullish; Here Are Top 5 Upgrades For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.671217-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Cloudflare shares are trading higher after Jefferies upgraded its rating on the stock from Hold to Buy and raised its price target from $315 to $500.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.675590-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Jefferies Upgrades Cloudflare to Buy, Raises Price Target to $500",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.681034-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Binance Launches Post-Quantum Security Hub To Share Preparations For Future Quantum Computing Threats",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.686068-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Binance Launches Post-Quantum Security Hub To Share Preparations For Future Quantum Computing Threats",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.690607-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out \u2018Worst-Case Scenario\u2019 Where BTC Crashes to $27,000",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.695113-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "How Tokenized STRC Topped NVDA as DeFi&#39;s Most Active Stock Token",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.700277-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "This Uber Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.704656-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "Wells Fargo Downgrades Uber Technologies to Equal-Weight, Lowers Price Target to $64",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.709062-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "Guggenheim Maintains Buy on Uber Technologies, Lowers Price Target to $110",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.716618-05:00",
-    "symbols": [
-      "MDB"
-    ],
-    "headline": "MongoDB Leverages Profound AI Platform to Track AI-Generated Recommendations",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.722059-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "Cloudflare To Rally Around 51%? Here Are 10 Top Analyst Forecasts For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.726918-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "This Airbnb Analyst Turns Bullish; Here Are Top 5 Upgrades For Friday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.731407-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "Airbnb shares are trading higher after JP Morgan upgraded its rating on the stock from Neutral to Overweight and raised its price target from $202 to $225.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.736087-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "JP Morgan Upgrades Airbnb to Overweight, Raises Price Target to $225",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.742615-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "Reported Earlier, &#39;MiniMax Says New AI Model Surprisingly Adept at Cryptography&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.747581-05:00",
-    "symbols": [
-      "BIDU"
-    ],
-    "headline": "Anthropic CEO Dario Amodei Doesn\u2019t Want to \u2018Wipe the CCP Off the Map\u2019 But Fears AI-Fueled Repression of Billions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T09:48:58.752388-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "Reported Earlier, &#39;MiniMax Says New AI Model Surprisingly Adept at Cryptography&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.758941-05:00",
-    "symbols": [
-      "SMR"
-    ],
-    "headline": "Wedbush Maintains Underperform on NuScale Power, Lowers Price Target to $2.5",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.767287-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Rocket Lab Announces It Will Launch Lockheed Martin Missile Defense Demonstration Aboard HASTE Rocket In February; Terms Not Disclosed",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.773028-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "GameStop, Costco, Caterpillar, RH and Planet Labs: Why These 5 Stocks Are on Investors&#39; Radar Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.780291-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Upgrades Roblox Corporation to Buy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.785366-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Advising Albemarle on Potential China Refinery Divestment",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.791802-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Adjusts Price Target on Vistra Corp.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.796360-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Adjusts Price Target on SLB",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.800613-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Adjusts Price Target on Baker Hughes",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.805315-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Innovator Capital Management, Subsidiary of Goldman Sachs, Announces Liquidation of ETFs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.809536-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Reported December 10, &#39;Fintech Company Plaid Plans Long-Awaited IPO Next Year&#39; - WSJ Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.813802-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Mastercard Partners with Credit Card Association of the Philippines for Anti-Fraud Campaign",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:48:58.819274-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Shares of integrated oil and gas-related companies are trading lower as energy prices sharply retreat amid multiple catalysts. Congressional opposition to further Iran war funding, the end of Netanyahu's term as Israeli PM, and IEA projections for lower 2026 and 2027 crude demand are pressuring oil prices and the sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-11T09:48:58.824172-05:00",
     "symbols": [
       "CVX"
@@ -4998,5 +4428,575 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T14:12:40.634255-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "OpenAI Introduces GPT-6.3 Astra",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:40.703183-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading higher as the sector rebounds from Thursday\u2019s broad sell-off.\u00a0A broader recovery in technology stocks and a sharp drop in oil prices are also supporting risk appetite, helping offset lingering concerns over AI infrastructure financing and further Fed rate hikes.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:12:41.472367-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading higher as the sector rebounds from Thursday\u2019s broad sell-off.\u00a0A broader recovery in technology stocks and a sharp drop in oil prices are also supporting risk appetite, helping offset lingering concerns over AI infrastructure financing and further Fed rate hikes.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:41.556718-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading higher as the sector rebounds from Thursday\u2019s broad sell-off.\u00a0A broader recovery in technology stocks and a sharp drop in oil prices are also supporting risk appetite, helping offset lingering concerns over AI infrastructure financing and further Fed rate hikes.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:41.650937-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading higher as the sector rebounds from Thursday\u2019s broad sell-off.\u00a0A broader recovery in technology stocks and a sharp drop in oil prices are also supporting risk appetite, helping offset lingering concerns over AI infrastructure financing and further Fed rate hikes.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:12:41.813856-05:00",
+    "symbols": [
+      "SKHY"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading higher as the sector rebounds from Thursday\u2019s broad sell-off.\u00a0A broader recovery in technology stocks and a sharp drop in oil prices are also supporting risk appetite, helping offset lingering concerns over AI infrastructure financing and further Fed rate hikes.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:41.818467-05:00",
+    "symbols": [
+      "SKHY"
+    ],
+    "headline": "Why Is Micron Stock Surging Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:42.005168-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading higher as the sector rebounds from Thursday\u2019s broad sell-off.\u00a0A broader recovery in technology stocks and a sharp drop in oil prices are also supporting risk appetite, helping offset lingering concerns over AI infrastructure financing and further Fed rate hikes.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:12:42.008942-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "What&#39;s Going On With Apple Stock Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:12:42.130807-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading higher as the sector rebounds from Thursday\u2019s broad sell-off.\u00a0A broader recovery in technology stocks and a sharp drop in oil prices are also supporting risk appetite, helping offset lingering concerns over AI infrastructure financing and further Fed rate hikes.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:42.206659-05:00",
+    "symbols": [
+      "ON"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading higher as the sector rebounds from Thursday\u2019s broad sell-off.\u00a0A broader recovery in technology stocks and a sharp drop in oil prices are also supporting risk appetite, helping offset lingering concerns over AI infrastructure financing and further Fed rate hikes.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:12:42.374148-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Binance Launches Post-Quantum Security Hub To Share Preparations For Future Quantum Computing Threats",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:12:42.437007-05:00",
+    "symbols": [
+      "AFRM"
+    ],
+    "headline": "Cloudflare To Rally Around 51%? Here Are 10 Top Analyst Forecasts For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:12:42.440986-05:00",
+    "symbols": [
+      "AFRM"
+    ],
+    "headline": "This Airbnb Analyst Turns Bullish; Here Are Top 5 Upgrades For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:12:42.444563-05:00",
+    "symbols": [
+      "AFRM"
+    ],
+    "headline": "RBC Capital Upgrades Affirm Holdings to Outperform, Raises Price Target to $96",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:12:42.514839-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "Cantor Fitzgerald Reiterates Neutral on Rivian Automotive, Maintains $16 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:12:42.639596-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "EMA Committee Recommends Approval of Moderna's Influenza Vaccine mFlusiva",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:42.845309-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Top 3 Tech And Telecom Stocks That May Fall Off A Cliff This Quarter",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:42.849111-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Cloudflare To Rally Around 51%? Here Are 10 Top Analyst Forecasts For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:42.852628-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "This Airbnb Analyst Turns Bullish; Here Are Top 5 Upgrades For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:42.856654-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Roblox shares are trading higher after JP Morgan upgraded its rating on the stock from Neutral to Overweight and raised its price target from $46 to $80. Also, Piper Sandler upgraded its rating from Neutral to Overweight and raised its price target from $52 to $86.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:42.860458-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Piper Sandler Upgrades Roblox to Overweight, Raises Price Target to $86",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.024334-05:00",
+    "symbols": [
+      "DUOL"
+    ],
+    "headline": "JP Morgan Upgrades Duolingo to Overweight, Raises Price Target to $200",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.115594-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "Why Is GameStop Stock Sinking Friday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.120134-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 November Inflation Numbers \u2014 GME, COST, PL in Focus (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.128046-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "RH Posts Downbeat Q3 Results, Joins Planet Labs, GameStop And Other Big Stocks Moving Lower In Friday\u2019s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.131958-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Friday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.135517-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "Needham Maintains Buy on GameStop, Raises Price Target to $35",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.224601-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "Shares of integrated oil and gas-related companies are trading lower as energy prices sharply retreat amid multiple catalysts. Congressional opposition to further Iran war funding, the end of Netanyahu's term as Israeli PM, and IEA projections for lower 2026 and 2027 crude demand are pressuring oil prices and the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.380774-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Jim Cramer Sees Sunshine For Nextpower, Clouds Ahead For Rocket Lab",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.446725-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "Shares of semiconductor and chip companies are trading higher as the sector rebounds from Thursday\u2019s broad sell-off.\u00a0A broader recovery in technology stocks and a sharp drop in oil prices are also supporting risk appetite, helping offset lingering concerns over AI infrastructure financing and further Fed rate hikes.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.509787-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "JPMorgan Upgrades AppLovin, Lifts Target to $525, Shares Rise",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:12:43.513964-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "AppLovin shares are trading higher after JP Morgan upgraded its rating on the stock from Neutral to Overweight and raised its price target from $400 to $525.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:12:43.517855-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "JP Morgan Upgrades AppLovin to Overweight, Raises Price Target to $525",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:12:43.653703-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Cloudflare To Rally Around 51%? Here Are 10 Top Analyst Forecasts For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.796788-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Cloudflare To Rally Around 51%? Here Are 10 Top Analyst Forecasts For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.800546-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "This Airbnb Analyst Turns Bullish; Here Are Top 5 Upgrades For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.804095-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Cloudflare shares are trading higher after Jefferies upgraded its rating on the stock from Hold to Buy and raised its price target from $315 to $500.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.807711-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Jefferies Upgrades Cloudflare to Buy, Raises Price Target to $500",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:43.895381-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Binance Launches Post-Quantum Security Hub To Share Preparations For Future Quantum Computing Threats",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:44.211523-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "This Uber Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:12:44.215663-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Wells Fargo Downgrades Uber Technologies to Equal-Weight, Lowers Price Target to $64",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:12:44.219418-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Guggenheim Maintains Buy on Uber Technologies, Lowers Price Target to $110",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:12:44.471168-05:00",
+    "symbols": [
+      "ABNB"
+    ],
+    "headline": "Cloudflare To Rally Around 51%? Here Are 10 Top Analyst Forecasts For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:12:44.475227-05:00",
+    "symbols": [
+      "ABNB"
+    ],
+    "headline": "This Airbnb Analyst Turns Bullish; Here Are Top 5 Upgrades For Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:12:44.540445-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "Reported Earlier, &#39;MiniMax Says New AI Model Surprisingly Adept at Cryptography&#39; - Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-11T14:12:44.600342-05:00",
+    "symbols": [
+      "BIDU"
+    ],
+    "headline": "Anthropic CEO Dario Amodei Doesn\u2019t Want to \u2018Wipe the CCP Off the Map\u2019 But Fears AI-Fueled Repression of Billions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:12:44.808445-05:00",
+    "symbols": [
+      "IONQ"
+    ],
+    "headline": "Reported Earlier, &#39;MiniMax Says New AI Model Surprisingly Adept at Cryptography&#39; - Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T14:12:44.994180-05:00",
+    "symbols": [
+      "SMR"
+    ],
+    "headline": "Wedbush Maintains Underperform on NuScale Power, Lowers Price Target to $2.5",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T14:12:45.285349-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "GameStop, Costco, Caterpillar, RH and Planet Labs: Why These 5 Stocks Are on Investors&#39; Radar Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T14:12:46.357599-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "&#39;Trump And Zelenskiy Are Speaking By Phone Right Now&#39; -FT Reporter",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T14:12:46.362180-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "OpenAI Introduces GPT-6.3 Astra",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T14:12:51.657268-05:00",
+    "symbols": [
+      "RPGL"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:12:51.661316-05:00",
+    "symbols": [
+      "RPGL"
+    ],
+    "headline": "Republic Power Board Approves Strategic Plan To Expand Existing Enterprise Resource Planning Business Into AI-Enabled Products And Services",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:12:52.080976-05:00",
+    "symbols": [
+      "ALK"
+    ],
+    "headline": "Alaska Air Stock Soars as Energy Prices Retreat Amid Fed Tightening",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-11T14:12:52.943198-05:00",
+    "symbols": [
+      "LAKE"
+    ],
+    "headline": "Lakeland Industries Reports Fiscal Third Quarter 2027 Financial Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T14:12:53.351561-05:00",
+    "symbols": [
+      "ALMS"
+    ],
+    "headline": "12 Health Care Stocks Moving In Friday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-01T12:50:22.631130-04:00",
-  "ticker": "POCT",
-  "price": 47.87,
-  "rvol": 6.47,
-  "drift_pct": 0.19,
-  "range_ratio": 0.57,
-  "near_high": 1.0
- },
- {
   "ts": "2026-10-01T12:50:22.631135-04:00",
   "ticker": "SPXX",
   "price": 18.61,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.67,
   "range_ratio": 0.48,
   "near_high": 0.985
+ },
+ {
+  "ts": "2026-12-11T09:27:10.453955-05:00",
+  "ticker": "BGX",
+  "price": 10.44,
+  "rvol": 1.98,
+  "drift_pct": 0.1,
+  "range_ratio": 0.24,
+  "near_high": 0.968
  }
 ]

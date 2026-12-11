@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-11T09:37:26.486171-05:00",
-    "symbols": [
-      "TDG"
-    ],
-    "headline": "William Blair Maintains Buy Rating on TransDigm Group",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T09:37:26.870781-05:00",
-    "symbols": [
-      "PRU"
-    ],
-    "headline": "Shares of insurance companies are trading lower amid overall market weakness after the Fed hiked rates and signaled a hawkish path in 2027. Fitch\u2019s recent downgrade of its 2027 U.S. property and casualty insurance sector outlook and concerns about a looming government shutdown may weigh on the industry.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-11T09:37:27.065314-05:00",
     "symbols": [
       "RIO"
@@ -4998,5 +4978,25 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-11T12:11:36.209924-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid renewed concerns over the financing of AI infrastructure projects. Nscale\u2019s construction pause at its West Virginia data-center campus, Nvidia\u2019s warnings about financing constraints among neocloud providers and CoreWeave\u2019s significant debt burden are raising concerns about higher borrowing costs, and the sustainability of AI infrastructure spending.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-11T12:11:36.484265-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Shares of AI cloud services providers are trading lower amid renewed concerns over the financing of AI infrastructure projects. Nscale\u2019s construction pause at its West Virginia data-center campus, Nvidia\u2019s warnings about financing constraints among neocloud providers and CoreWeave\u2019s significant debt burden are raising concerns about higher borrowing costs, and the sustainability of AI infrastructure spending.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

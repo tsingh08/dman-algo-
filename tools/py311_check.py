@@ -52,11 +52,45 @@ def violations(path: str) -> list:
     return out
 
 
+# 3. "too many statically nested blocks": CPython <= 3.11 allows 20 per
+#    function, and EVERY item of a `with a, b, c:` is its own block (as are
+#    for/while/try). 3.12+ raised the limit, so a 22-patch `with` in a test ran
+#    on 3.14 and failed CI on 3.11 (2026-12-12, e97abcd6). Flagged from 20 up.
+MAX_BLOCKS_311 = 20
+
+
+def nested_block_violations(path: str) -> list:
+    import ast
+    out = []
+    tree = ast.parse(io.open(path, encoding="utf-8").read())
+
+    def walk(node, depth):
+        for ch in ast.iter_child_nodes(node):
+            if isinstance(ch, (ast.FunctionDef, ast.AsyncFunctionDef, ast.Lambda, ast.ClassDef)):
+                walk(ch, 0)                 # a new code object starts at zero
+                continue
+            d = depth
+            if isinstance(ch, (ast.With, ast.AsyncWith)):
+                d += len(ch.items)
+            elif isinstance(ch, (ast.For, ast.AsyncFor, ast.While)):
+                d += 1
+            elif isinstance(ch, ast.Try) or type(ch).__name__ == "TryStar":
+                d += 2 if ch.finalbody else 1
+            if d >= MAX_BLOCKS_311 and d > depth:
+                out.append((ch.lineno, f"{d} nested blocks (3.11 limit {MAX_BLOCKS_311})"))
+            walk(ch, d)
+    walk(tree, 0)
+    return out
+
+
 if __name__ == "__main__":
     bad = 0
     for f in sys.argv[1:]:
         for ln, line in violations(f):
             bad += 1
             print(f"{f}:{ln}: {line}")
-    print(f"{bad} Python-3.11-incompatible f-string(s)")
+        for ln, why in nested_block_violations(f):
+            bad += 1
+            print(f"{f}:{ln}: {why}")
+    print(f"{bad} Python-3.11-incompatible construct(s)")
     sys.exit(1 if bad else 0)

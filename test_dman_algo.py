@@ -34782,29 +34782,32 @@ class TestKilledSetupTakesThePltrSpreadOnly(unittest.TestCase):
             self.assertFalse(ok(self._sig()))
 
     def _submit(self, sig, spread_ok=True):
-        with patch.object(a, "_options_eligible", return_value=(True, False)), \
-             patch.object(a, "_options_route", return_value=(True, False)), \
-             patch.object(a, "_submit_path_options_attempt") as single, \
-             patch.object(a, "_submit_path_shares") as shares, \
-             patch.object(a, "_try_momentum_call_spread", return_value=spread_ok) as spread, \
-             patch.object(a, "_mark_signal_not_taken") as not_taken, \
-             patch.object(a, "_disabled_setups_alert"), \
-             patch.object(a, "_setup_kill_announced", return_value=True), \
-             patch.object(a, "ALPACA_API_KEY", "test-key"), \
-             patch.object(a, "get_alpaca_client", return_value=None), \
-             patch.object(a, "is_market_open", return_value=True), \
-             patch.object(a, "is_halted", return_value=False), \
-             patch.object(a, "WinRateTracker") as MockWRT, \
-             patch.object(a, "get_todays_loss", return_value=0.0), \
-             patch.object(a, "get_this_month_loss", return_value=0.0), \
-             patch.object(a, "PositionTracker") as MockPT, \
-             patch.object(a, "validate_entry_price", return_value=(True, sig.entry)), \
-             patch.object(a, "_fetch_global_context", return_value={
-                 "risk_mult": 1.0, "tone": "NEUTRAL", "score": 0, "summary": ""}), \
-             patch.object(a, "_get_pdt_status", return_value={
-                 "used": 0, "remaining": 3, "swing_mode": False, "equity": 30_000.0}), \
-             patch.object(a, "send_telegram", return_value=True), \
-             contextlib.redirect_stdout(io.StringIO()):
+        # ExitStack, not one `with`: Python 3.11 (CI) allows 20 nested blocks.
+        with contextlib.ExitStack() as st:
+            P = lambda *a_, **k: st.enter_context(patch.object(a, *a_, **k))
+            P("_options_eligible", return_value=(True, False))
+            P("_options_route", return_value=(True, False))
+            single = P("_submit_path_options_attempt")
+            shares = P("_submit_path_shares")
+            spread = P("_try_momentum_call_spread", return_value=spread_ok)
+            not_taken = P("_mark_signal_not_taken")
+            P("_disabled_setups_alert")
+            P("_setup_kill_announced", return_value=True)
+            P("ALPACA_API_KEY", "test-key")
+            P("get_alpaca_client", return_value=None)
+            P("is_market_open", return_value=True)
+            P("is_halted", return_value=False)
+            MockWRT = P("WinRateTracker")
+            P("get_todays_loss", return_value=0.0)
+            P("get_this_month_loss", return_value=0.0)
+            MockPT = P("PositionTracker")
+            P("validate_entry_price", return_value=(True, sig.entry))
+            P("_fetch_global_context", return_value={
+                "risk_mult": 1.0, "tone": "NEUTRAL", "score": 0, "summary": ""})
+            P("_get_pdt_status", return_value={
+                "used": 0, "remaining": 3, "swing_mode": False, "equity": 30_000.0})
+            P("send_telegram", return_value=True)
+            st.enter_context(contextlib.redirect_stdout(io.StringIO()))
             MockWRT.return_value.rolling_stats.return_value = {
                 "consec_losses": 0, "win_rate": 0.6, "avg_win_r": 2.0, "avg_loss_r": 1.0,
                 "total": 10, "wins": 6, "losses": 4, "consec_wins": 0}

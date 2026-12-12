@@ -35458,6 +35458,30 @@ def _killed_setup_spread_ok(sig) -> bool:
         return False
 
 
+# Share trades must offer at least 3:1 (operator 2026-12-12: "i want 3 to 1
+# potential of gains on a trade"). Checked at the order, on the live
+# re-anchored entry/stop/target1 (target1 is the bracket's take-profit).
+# Deliberately NOT applied to the PLTR-pattern ATM call spread: the operator
+# kept that as it is -- it pays ~1.5:1 at most and earns by winning often
+# (14/17 in the 2026-12-12 replay). Nor to MIN_RR, which gates signal
+# GENERATION and so also feeds the spread.
+SHARE_MIN_REWARD_RISK = 3.0
+
+
+def _share_reward_risk_ok(sig) -> tuple[bool, float]:
+    """(target1 reward >= SHARE_MIN_REWARD_RISK x stop risk, the ratio)."""
+    try:
+        _e, _s, _t = float(sig.entry), float(sig.stop), float(sig.target1)
+        _risk = (_e - _s) if sig.bias == "LONG" else (_s - _e)
+        _rew = (_t - _e) if sig.bias == "LONG" else (_e - _t)
+        if _risk <= 0:
+            return False, 0.0
+        _rr = _rew / _risk
+        return _rr >= SHARE_MIN_REWARD_RISK - 1e-9, _rr
+    except Exception:
+        return False, 0.0          # cannot measure it -> do not take it
+
+
 def _momentum_spread_record() -> tuple[int, float]:
     """(closed LIVE momentum spreads, their average pnl_pct). (0, 0.0) if unreadable."""
     try:
@@ -36403,6 +36427,18 @@ def _submit_signals_to_alpaca(signals: list[ProSignal], size_mult: float = 1.0) 
             print(f"  ⏭️  {sig.ticker:<8} no option fit the budget and even 1 share exceeds "
                   f"the risk budget — skipping")
             continue
+
+        # 3:1 or no share trade (operator 2026-12-12). Measured on the prices
+        # actually being sent: the bracket's take-profit is target1, so that is
+        # the reward; the stop is the risk.
+        if not oid:
+            _rr_ok, _rr_now = _share_reward_risk_ok(sig)
+            if not _rr_ok:
+                print(f"  📐 {sig.ticker:<8} shares skipped — reward:risk {_rr_now:.2f}:1 "
+                      f"< {SHARE_MIN_REWARD_RISK:.0f}:1")
+                _mark_signal_not_taken(sig.ticker, f"reward:risk {_rr_now:.2f}:1 under "
+                                                   f"{SHARE_MIN_REWARD_RISK:.0f}:1")
+                continue
 
         _skip_shares, _naked_open, _submit_err, oid = _submit_path_shares(_naked_open, _options_only_overnight, _options_was_attempted, _submit_err, _use_options, _use_puts, oid, sig)
         if _skip_shares:

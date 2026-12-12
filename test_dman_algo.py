@@ -34831,3 +34831,31 @@ class TestKilledSetupTakesThePltrSpreadOnly(unittest.TestCase):
         spread, single, shares, not_taken = self._submit(self._sig(entry=40.0))
         spread.assert_not_called(); single.assert_not_called(); shares.assert_not_called()
         self.assertTrue(any("setup disabled" in c.args[1] for c in not_taken.call_args_list))
+
+
+class TestSharesNeedThreeToOne(unittest.TestCase):
+    """Operator 2026-12-12: "i want 3 to 1 potential of gains on a trade" --
+    for shares; the PLTR-pattern ATM call spread is kept as it is."""
+
+    def _sig(self, entry=10.0, stop=9.0, t1=13.0, bias="LONG"):
+        return a.ProSignal(ticker="TEST", bias=bias, setup="Day 2 Continuation", entry=entry,
+                           stop=stop, target1=t1, target2=t1 + 2, rr=0, rsi=50.0, rvol=2.0,
+                           reason="t", confluence_score=100, shares=5, cost=entry * 5)
+
+    def test_the_ratio(self):
+        ok = a._share_reward_risk_ok
+        self.assertEqual(ok(self._sig())[0], True)                       # exactly 3:1
+        self.assertEqual(ok(self._sig(t1=12.9))[0], False)               # 2.9:1
+        self.assertAlmostEqual(ok(self._sig(t1=12.0))[1], 2.0)
+        self.assertEqual(ok(self._sig(entry=10, stop=11, t1=7, bias="SHORT"))[0], True)
+        self.assertEqual(ok(self._sig(stop=10.0))[0], False)             # no risk = unmeasurable
+
+    def test_the_spread_constant_is_untouched(self):
+        self.assertEqual(a.MIN_RR, 2.0)                                  # signal generation
+        self.assertNotIn("_share_reward_risk_ok", inspect.getsource(a._try_momentum_call_spread))
+
+    def test_the_gate_sits_after_the_spread_and_before_the_share_path(self):
+        src = inspect.getsource(a._submit_signals_to_alpaca)
+        g = src.index("_share_reward_risk_ok(sig)")
+        self.assertLess(src.rindex("_try_momentum_call_spread("), g)
+        self.assertLess(g, src.index("_submit_path_shares("))

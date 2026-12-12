@@ -28788,7 +28788,10 @@ def _finalize_and_alert_signals(signals: list["ProSignal"], regime: dict,
         # relabelled so it cannot be mistaken for an instruction: no entry, no
         # stop, no green arrow.
         if _off:
-            _alert_batch.append(_retired_signal_alert(sig))
+            _alert_batch.append(_retired_signal_alert(sig) + (
+                "\n🪜 Shares stay off, but this can still trade as the PLTR-pattern "
+                "ATM call spread (watch for the order message)."
+                if _killed_setup_spread_ok(sig) else ""))
         elif sig.ticker in smallcap_extra:
             fl_m, sh_pct, insider_pct, post_rs = smallcap_extra[sig.ticker]
             _alert_batch.append(format_smallcap_telegram(sig, fl_m, sh_pct, insider_pct, post_rs))
@@ -35424,6 +35427,37 @@ def _options_route(sig) -> tuple[bool, bool]:
     return _calls, _puts
 
 
+# The PLTR standard (operator 2026-12-12: "replicate the palantir call ... I
+# want that standard always"). PLTR came from Gap & Hold, which the kill switch
+# disabled on its SHARE record. Replayed 2026-12-12 on real hourly option bars,
+# all 46 live LONG score-95+ $100+ signals (tools/spread_replay_study.py with
+# the live exit: +50% of debit or 70% of max gain, cut under half the debit
+# after day 1): 18 fit a spread; ex one data artifact (AMD 11-11 at a 0.91
+# debit on a $10-wide ATM spread) 17 trades, 14 wins, mean +44.7% of debit
+# (se 15.4), median +55.9%, ~+$1,800 -- the SAME signals as shares 0.0%.
+# Hourly closes, $0.05/leg slip: optimistic fills, small n, one AMD/ARM
+# cluster (09-18..22). So a disabled setup's LONG signal may trade as this
+# spread ONLY; its shares and single calls stay disabled, the spread path
+# keeps its own MOMENTUM_SPREAD_REVIEW_N self-off, MAX_OPEN 1, and every
+# other gate (regime, macro, halt, watchlist, budget) still applies.
+ENABLE_KILLED_SETUP_SPREADS = True
+
+
+def _killed_setup_spread_ok(sig) -> bool:
+    """True when a kill-switched setup's signal may still take the
+    PLTR-pattern call spread (see ENABLE_KILLED_SETUP_SPREADS)."""
+    try:
+        return bool(
+            flag("ENABLE_KILLED_SETUP_SPREADS", ENABLE_KILLED_SETUP_SPREADS)
+            and flag("ENABLE_MOMENTUM_SPREADS", ENABLE_MOMENTUM_SPREADS)
+            and sig.bias == "LONG"
+            and not _setup_retired(sig.setup)
+            and float(getattr(sig, "entry", 0) or 0) >= MOMENTUM_SPREAD_MIN_PRICE
+            and (getattr(sig, "confluence_score", 0) or 0) >= MOMENTUM_SPREAD_MIN_SCORE)
+    except Exception:
+        return False
+
+
 def _momentum_spread_record() -> tuple[int, float]:
     """(closed LIVE momentum spreads, their average pnl_pct). (0, 0.0) if unreadable."""
     try:
@@ -36102,7 +36136,11 @@ def _submit_signals_to_alpaca(signals: list[ProSignal], size_mult: float = 1.0) 
         # for -78.3% with probation active. Past a sample that one-sided the
         # question is about the setup, not the signal.
         _kill, _kill_why = _setup_is_disabled(sig.setup)
-        if _kill:
+        _spread_only = _kill and _killed_setup_spread_ok(sig)
+        if _spread_only:
+            print(f"  🪜 {sig.ticker:<8} {sig.setup} disabled for shares ({_kill_why}) "
+                  f"— PLTR-pattern call spread only")
+        elif _kill:
             print(f"  🛑 {sig.ticker:<8} {sig.setup} DISABLED — {_kill_why}")
             # Set-deduped (see _setup_kill_announced). The 24h cooldown re-sent
             # Low Float Catalyst 11-19, killed since Oct ("catalyst" = keep-word).
@@ -36329,6 +36367,17 @@ def _submit_signals_to_alpaca(signals: list[ProSignal], size_mult: float = 1.0) 
         oid: str | None = None
         _submit_err: str | None = None
         _options_was_attempted = _use_options or _use_puts
+
+        # A setup disabled on its SHARE record reaches this point only for the
+        # PLTR-pattern spread: never a single call, never shares.
+        if _spread_only:
+            if _calls_route and _try_momentum_call_spread(sig, _risk_off_mult):
+                already_tracked.add(sig.ticker)
+                pt._load()
+            else:
+                _mark_signal_not_taken(sig.ticker, f"setup disabled: {_kill_why}; "
+                                                   f"no PLTR-pattern spread placed")
+            continue
 
         _skip_options_attempt, _opt_contract, _use_options, _use_puts, oid = _submit_path_options_attempt(_opt_contract, _risk_off_mult, _use_options, _use_puts, cur, oid, sig)
         if _skip_options_attempt:

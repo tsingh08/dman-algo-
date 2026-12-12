@@ -20248,12 +20248,18 @@ class TestSubmitLoopRoutesToSpreads(unittest.TestCase):
 
     def test_spread_is_tried_only_after_a_call_did_not_fit(self):
         src = inspect.getsource(a._submit_signals_to_alpaca)
-        i = src.index("_try_momentum_call_spread(")
+        # The normal route (the last call site): only after a single call
+        # did not fit, and before shares.
+        i = src.rindex("_try_momentum_call_spread(")
         pre = src[max(0, i - 400):i]
         self.assertIn("_calls_route and not _use_options and not oid", pre)
         self.assertIn("MOMENTUM_SPREAD_MIN_PRICE", pre)
         self.assertLess(src.index("_submit_path_options_attempt("), i)
         self.assertLess(i, src.index("_submit_path_shares("))
+        # The kill-switched route (2026-12-12): spread only, BEFORE any
+        # single-call or share path can see the signal.
+        k = src.index("if _spread_only:\n            if _calls_route and _try_momentum_call_spread(")
+        self.assertLess(k, src.index("_submit_path_options_attempt("))
 
 
 class TestTelegramFixes20260921(unittest.TestCase):
@@ -24753,7 +24759,7 @@ class TestRetiredSetupSendsNoTradeShapedAlert(unittest.TestCase):
         """Order matters: the guard must come BEFORE the smallcap/normal
         formatters, or the trade-shaped message is built anyway."""
         src = inspect.getsource(a)
-        i = src.index("_alert_batch.append(_retired_signal_alert(sig))")
+        i = src.index("_alert_batch.append(_retired_signal_alert(sig)")
         j = src.index("_alert_batch.append(format_smallcap_telegram(")
         self.assertLess(i, j, "retired guard must precede the smallcap formatter")
 
@@ -26521,7 +26527,7 @@ class TestADisabledSetupIsAnnounced(unittest.TestCase):
         'no order placed' instead of the most informative reason available."""
         src = inspect.getsource(a._submit_signals_to_alpaca)
         i = src.index("_setup_is_disabled(sig.setup)")
-        blk = src[i:i + 900]
+        blk = src[i:i + 1400]
         self.assertIn("_mark_signal_not_taken", blk)
         self.assertIn("setup disabled", blk)
 
@@ -34741,3 +34747,84 @@ class TestWeeklyJournal(unittest.TestCase):
             self.assertFalse(a._maybe_send_weekly_journal(tc, 2000.0, today=date(2026, 12, 11)))
         self.assertEqual(tg.call_count, 1)
         self.assertIn("Weekly Trade Journal", tg.call_args.args[0])
+
+
+class TestKilledSetupTakesThePltrSpreadOnly(unittest.TestCase):
+    """Operator 2026-12-12: "replicate the palantir call ... that standard
+    always". PLTR came from Gap & Hold, kill-switched on its SHARE record; its
+    signals may still trade as the ATM call spread -- never as shares or a
+    single call."""
+
+    def setUp(self):
+        for _p in (patch.object(a, "check_macro_safe", return_value=(True, 0)),
+                   patch.object(a, "_MAJOR_MACRO_EVENT_DATES", ()),
+                   patch.object(a, "_setup_is_disabled", return_value=(True, "7W/28L")),
+                   patch.object(a, "_ticker_bench_reason", return_value=""),
+                   patch.object(a, "flag", side_effect=lambda n, d: d)):
+            _p.start(); self.addCleanup(_p.stop)
+
+    def _sig(self, entry=200.0, score=100, setup="Gap & Hold", bias="LONG"):
+        return a.ProSignal(
+            ticker="PLTR", bias=bias, setup=setup, entry=entry, stop=entry * 0.97,
+            target1=entry * 1.06, target2=entry * 1.12, rr=2.0, rsi=60.0, rvol=2.0,
+            reason="test", confluence_score=score, shares=1, cost=entry)
+
+    def test_eligibility(self):
+        ok = a._killed_setup_spread_ok
+        self.assertTrue(ok(self._sig()))
+        self.assertFalse(ok(self._sig(entry=40.0)))                      # under $100
+        self.assertFalse(ok(self._sig(score=90)))                        # under 95
+        self.assertFalse(ok(self._sig(bias="SHORT")))
+        self.assertFalse(ok(self._sig(setup="Low Float Catalyst")))      # retired
+        with patch.object(a, "ENABLE_KILLED_SETUP_SPREADS", False):
+            self.assertFalse(ok(self._sig()))
+        with patch.object(a, "ENABLE_MOMENTUM_SPREADS", False):
+            self.assertFalse(ok(self._sig()))
+
+    def _submit(self, sig, spread_ok=True):
+        with patch.object(a, "_options_eligible", return_value=(True, False)), \
+             patch.object(a, "_options_route", return_value=(True, False)), \
+             patch.object(a, "_submit_path_options_attempt") as single, \
+             patch.object(a, "_submit_path_shares") as shares, \
+             patch.object(a, "_try_momentum_call_spread", return_value=spread_ok) as spread, \
+             patch.object(a, "_mark_signal_not_taken") as not_taken, \
+             patch.object(a, "_disabled_setups_alert"), \
+             patch.object(a, "_setup_kill_announced", return_value=True), \
+             patch.object(a, "ALPACA_API_KEY", "test-key"), \
+             patch.object(a, "get_alpaca_client", return_value=None), \
+             patch.object(a, "is_market_open", return_value=True), \
+             patch.object(a, "is_halted", return_value=False), \
+             patch.object(a, "WinRateTracker") as MockWRT, \
+             patch.object(a, "get_todays_loss", return_value=0.0), \
+             patch.object(a, "get_this_month_loss", return_value=0.0), \
+             patch.object(a, "PositionTracker") as MockPT, \
+             patch.object(a, "validate_entry_price", return_value=(True, sig.entry)), \
+             patch.object(a, "_fetch_global_context", return_value={
+                 "risk_mult": 1.0, "tone": "NEUTRAL", "score": 0, "summary": ""}), \
+             patch.object(a, "_get_pdt_status", return_value={
+                 "used": 0, "remaining": 3, "swing_mode": False, "equity": 30_000.0}), \
+             patch.object(a, "send_telegram", return_value=True), \
+             contextlib.redirect_stdout(io.StringIO()):
+            MockWRT.return_value.rolling_stats.return_value = {
+                "consec_losses": 0, "win_rate": 0.6, "avg_win_r": 2.0, "avg_loss_r": 1.0,
+                "total": 10, "wins": 6, "losses": 4, "consec_wins": 0}
+            MockPT.return_value.positions = []
+            a._submit_signals_to_alpaca([sig])
+        return spread, single, shares, not_taken
+
+    def test_a_killed_setup_signal_goes_to_the_spread_and_nothing_else(self):
+        spread, single, shares, _nt = self._submit(self._sig())
+        spread.assert_called_once()
+        single.assert_not_called()
+        shares.assert_not_called()
+
+    def test_no_spread_fit_means_no_trade_at_all(self):
+        spread, single, shares, not_taken = self._submit(self._sig(), spread_ok=False)
+        spread.assert_called_once()
+        single.assert_not_called(); shares.assert_not_called()
+        self.assertTrue(any("no PLTR-pattern spread" in c.args[1] for c in not_taken.call_args_list))
+
+    def test_an_ineligible_killed_signal_is_still_refused_outright(self):
+        spread, single, shares, not_taken = self._submit(self._sig(entry=40.0))
+        spread.assert_not_called(); single.assert_not_called(); shares.assert_not_called()
+        self.assertTrue(any("setup disabled" in c.args[1] for c in not_taken.call_args_list))

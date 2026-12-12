@@ -6,6 +6,12 @@ the 2y point-in-time backtest): mean +17.7% of debit (se 20.4), median -2.2%,
 -72%: its +102% was the manual exit. Optimistic fills (hourly closes, $0.05/leg).
 Re-run at the MOMENTUM_SPREAD_REVIEW_N verdict.
 
+Result 2026-12-12, LIVE exit (+50% of debit or 70% of max gain), all 46 live
+LONG score>=95 $100+ signals in dman_live_outcomes.csv: 18 fit a spread; ex
+AMD 2026-11-11 (0.91 debit on a $10-wide ATM spread = bad bar, +506%) 17 trades,
+14 wins, mean +44.7% of debit (se 15.4), median +55.9%, ~+$1,800; the same
+signals as shares 0.0%. Gap & Hold 12 trades +49%. PLTR 10-08 replays +47%.
+
 Usage: py -3 tools/spread_replay_study.py signals.json out.json
 """
 import json, os, sys, time, datetime as dt
@@ -22,6 +28,7 @@ ET = ZoneInfo("America/New_York")
 K, S = os.getenv("APCA_API_KEY_ID") or os.getenv("ALPACA_API_KEY"), os.getenv("APCA_API_SECRET_KEY") or os.getenv("ALPACA_SECRET_KEY")
 tc = TradingClient(K, S, paper=False); oc = OptionHistoricalDataClient(K, S); sc = StockHistoricalDataClient(K, S)
 BUDGET, SLIP, TP, DECAY, MINW, STARTW = 400.0, 0.05, 0.70, 0.50, 0.005, 0.03
+TP_DEBIT = 0.50   # MOMENTUM_SPREAD_TAKE_PROFIT_DEBIT_PCT
 
 def contracts(tk, d0):
     out = []
@@ -84,7 +91,7 @@ def replay(sig):
             dte = (exp - t.date()).days
             if dte <= 1:
                 res = ("DTE", val - 2 * SLIP); break
-            if val - debit >= TP * maxg:
+            if val - debit >= min(TP * maxg, TP_DEBIT * debit):   # live rule since 10-30
                 res = ("TP", val - 2 * SLIP); break
             if t.date() > d0 and t.hour >= 15 and val < DECAY * debit:
                 res = ("DECAY", val - 2 * SLIP); break

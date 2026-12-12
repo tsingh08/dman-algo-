@@ -102,6 +102,7 @@ def _today_bar_ts() -> str:
 
 _flags_isolation = None
 _wl_isolation = None
+_journal_isolation = None
 _halt_isolation = None
 _probation_isolation = None
 _outcomes_isolation = None
@@ -128,6 +129,12 @@ def setUpModule():
     global _wl_isolation
     _wl_isolation = patch.object(a, "ENABLE_WATCHLIST_ONLY_AUTO", False)
     _wl_isolation.start()
+    # The weekly journal rides the EOD summary on the week's last session, so
+    # without this every EOD-summary test would send one extra message when
+    # the suite happens to run on a Friday. TestWeeklyJournal covers it.
+    global _journal_isolation
+    _journal_isolation = patch.object(a, "ENABLE_WEEKLY_JOURNAL", False)
+    _journal_isolation.start()
     # The daily-loss stop latches to a file once tripped, which is right in
     # production and poisonous in a suite: one test simulating a losing day
     # would halt every test that ran after it. Here the guards see the
@@ -218,6 +225,8 @@ def tearDownModule():
         _flags_isolation.stop()
     if _wl_isolation is not None:
         _wl_isolation.stop()
+    if _journal_isolation is not None:
+        _journal_isolation.stop()
 
 def _options_on(tc):
     """The buy-side options paths are OFF by default since 2026-10-25. Tests of
@@ -1843,6 +1852,16 @@ class TestPnlEntriesAreMergeSafe(unittest.TestCase):
         self.assertEqual(len(entries), 1)
         self.assertEqual(entries[0]["key"], "oid-123|4.2")
         self.assertAlmostEqual(entries[0]["pnl_pct"], -1.0, places=4)
+
+    def test_the_same_close_key_is_booked_once(self):
+        # The fill sync and the basket manager can both see one DMan close.
+        self._write(self._daily_tmp.name, {"entries": []})
+        a.record_daily_pnl(-0.7, key="sell-1|1.0898")
+        a.record_daily_pnl(-0.7, key="sell-1|1.0898")
+        a.record_daily_pnl(-0.2, key="sell-2|1.0898")
+        with open(self._daily_tmp.name) as f:
+            entries = json.load(f)["entries"]
+        self.assertEqual([e["key"] for e in entries], ["sell-1|1.0898", "sell-2|1.0898"])
 
     def test_record_daily_pnl_without_key_writes_no_key_field(self):
         # Manual --mode record has no order id; its entries must keep the
@@ -33976,17 +33995,22 @@ class TestDmanAutoExec(unittest.TestCase):
         return r
 
     def _run(self, rows, live=4.05, pdt=3, enter="submitted", basket=None, now=None,
-             macro=(True, 5)):
+             macro=(True, 5), spread_pct=0.5):
         io.open(self.log, "w", encoding="utf-8").write(json.dumps(rows))
         if basket is not None:
             io.open(self.basket, "w", encoding="utf-8").write(json.dumps(basket))
+        _h = (live or 0) * spread_pct / 200.0
+        quote = (None if live is None else
+                 {"mid": live, "bid": live - _h, "ask": live + _h, "bid_size": 1, "ask_size": 1})
         with patch.object(a, "DMAN_PLAY_LOG_FILE", self.log), \
              patch.object(a, "DIP_BASKET_FILE", self.basket), \
              patch.object(a, "is_market_open", return_value=True), \
              patch.object(a, "flag", side_effect=lambda n, d: d), \
              patch.object(a, "_get_pdt_status", return_value={"remaining": pdt}), \
              patch.object(a, "_alpaca_client_or_raise", return_value=self.client), \
-             patch.object(a, "get_live_price", return_value=live), \
+             patch.object(a, "get_live_quote", return_value=quote), \
+             patch.object(a, "get_live_price", side_effect=AssertionError(
+                 "DMan auto needs a real two-sided quote, not a fallback price")), \
              patch.object(a, "_tg_cmd_enter", return_value=enter) as ent, \
              patch.object(a, "check_macro_safe", return_value=macro), \
              patch.object(a, "send_telegram") as tg, \
@@ -34059,6 +34083,23 @@ class TestDmanAutoExec(unittest.TestCase):
         done, log, ent, _tg = self._run([self._row()])
         ent.assert_not_called()
         self.assertIn("not tradable", log[0]["auto"])
+
+    def test_a_wide_spread_is_not_entered(self):
+        # Liquidity first: a 3% spread makes the 20% stop ~23% and puts a 5%
+        # trail inside the market's own noise.
+        done, log, ent, tg = self._run([self._row()], spread_pct=3.0)
+        ent.assert_not_called()
+        self.assertIn("spread 3.0%", log[0]["auto"])
+        self.assertIn("GOVX", tg.call_args.args[0])
+
+    def test_a_tight_spread_still_enters(self):
+        done, _log, ent, _tg = self._run([self._row()], spread_pct=1.9)
+        self.assertEqual(done, ["GOVX"])
+
+    def test_no_two_sided_quote_means_no_entry(self):
+        done, log, ent, _tg = self._run([self._row()], live=None)
+        ent.assert_not_called()
+        self.assertIn("no live two-sided quote", log[0]["auto"])
 
     def test_outside_the_window_nothing_happens(self):
         done, log, ent, _tg = self._run(
@@ -34153,6 +34194,61 @@ class TestDmanAutoBasketExit(unittest.TestCase):
         self.assertAlmostEqual(row["pnl_pct"], -20.0)
         self.assertIn("-20.0%", tg.call_args.args[0])
 
+    def _stopped_client(self, px=3.2, stop=3.4, at=datetime(2026, 12, 10, 18, 0, tzinfo=_dt_timezone.utc)):
+        cl = MagicMock()
+        cl.get_open_position.side_effect = Exception("position does not exist")
+        sell = SimpleNamespace(side="sell", filled_avg_price=px, filled_at=at, id="sell-1",
+                               filled_qty="50", stop_price=stop)
+        cl.get_orders.return_value = [sell]
+        return cl
+
+    def _booked_run(self, positions, client, ledger=()):
+        with patch.object(a, "_load_pnl_entries", return_value=list(ledger)), \
+             patch.object(a, "record_daily_pnl") as rd, \
+             patch.object(a, "record_monthly_pnl") as rm, \
+             patch.object(a, "_record_day_trade") as dt, \
+             patch.object(a, "_close_pnl_acct_pct", side_effect=lambda usd: usd / 21.0):
+            row, _cl, _r, tg, _c = self._run(dict(self.ROW), date(2026, 12, 10), 1300,
+                                             client=client, positions=positions)
+        return row, rd, rm, dt, tg
+
+    def test_an_untracked_stop_out_is_booked_once_in_every_ledger(self):
+        # ABTS 12-10 round-tripped before adoption: the monthly breaker and the
+        # PDT budget never saw it.
+        row, rd, rm, dt, tg = self._booked_run([], self._stopped_client())
+        self.assertEqual(row["pnl_usd"], -40.0)                       # (3.2-4.0) x 50
+        rd.assert_called_once()
+        self.assertEqual(rd.call_args.kwargs["key"], "sell-1|4.0")    # the fill sync's key
+        self.assertAlmostEqual(rd.call_args.args[0], -40.0 / 21.0)
+        self.assertEqual(rm.call_args.kwargs["key"], "sell-1|4.0")
+        dt.assert_called_once_with("GOVX", "2026-12-10", "2026-12-10")
+        self.assertEqual(row["booked"], "sell-1|4.0")
+        self.assertAlmostEqual(row["stop_slippage_pct"], round((3.2 / 3.4 - 1) * 100, 2))
+        msg = tg.call_args.args[0]
+        self.assertIn("1 closed", msg)                                # counts itself
+        self.assertIn("slippage", msg)
+
+    def test_a_close_the_fill_sync_already_booked_is_not_booked_again(self):
+        # Same sell order, the tracker's entry price differing in the 4th decimal.
+        row, rd, rm, _dt, _tg = self._booked_run(
+            [], self._stopped_client(),
+            ledger=[{"ts": "2026-12-10T13:00:00-05:00", "pnl_pct": -1.9, "key": "sell-1|4.0001"}])
+        rd.assert_not_called(); rm.assert_not_called()
+        self.assertEqual(row["booked"], "sell-1|4.0")
+
+    def test_a_tracked_close_is_left_to_the_fill_sync(self):
+        row, rd, rm, dt, _tg = self._booked_run([SimpleNamespace(ticker="GOVX")],
+                                                self._stopped_client())
+        rd.assert_not_called(); rm.assert_not_called(); dt.assert_not_called()
+        self.assertNotIn("booked", row)
+
+    def test_a_sell_from_an_earlier_trade_is_not_this_exit(self):
+        cl = self._stopped_client(at=datetime(2026, 11, 2, 18, 0, tzinfo=_dt_timezone.utc))
+        row, rd, _rm, _dt, tg = self._booked_run([], cl)
+        rd.assert_not_called()
+        self.assertIsNone(row.get("pnl_pct"))
+        self.assertIn("pending", tg.call_args.args[0])
+
     def test_an_unfilled_entry_dies_the_same_day(self):
         pend = dict(self.ROW, status="pending", entry_date=None)
         cl = MagicMock()
@@ -34190,18 +34286,37 @@ class TestDmanAutoBasketExit(unittest.TestCase):
 
 
     # --- the trail -----------------------------------------------------------
-    def _ratchet(self, peak_live, cur_stop=3.2):
+    def _ratchet(self, peak_live, cur_stop=3.2, highs=(3.9, 4.1),
+                 dates=("2026-12-09", "2026-12-10"), mid=None):
         o = MagicMock(); o.side = "sell"; o.stop_price = cur_stop; o.id = "s1"
         cl = MagicMock(); cl.get_orders.return_value = [o]
-        df = a.pd.DataFrame({"High": [3.9, 4.1]},
-                            index=a.pd.to_datetime(["2026-12-09", "2026-12-10"]))
+        df = a.pd.DataFrame({"High": list(highs)}, index=a.pd.to_datetime(list(dates)))
         row = dict(self.ROW)
+        q = (None if peak_live is None else
+             {"bid": peak_live, "ask": peak_live + 0.02,
+              "mid": mid if mid is not None else peak_live + 0.01})
         with patch.object(a, "fetch_df", return_value=df), \
-             patch.object(a, "get_live_price", return_value=peak_live), \
+             patch.object(a, "get_live_quote", return_value=q), \
+             patch.object(a, "get_live_price", side_effect=AssertionError("trail reads the bid")), \
              patch.object(a, "_alpaca_client_or_raise", return_value=cl), \
              contextlib.redirect_stdout(io.StringIO()):
             a._dip_basket_ratchet_stop(row, {})
         return cl
+
+    def test_an_entry_day_high_from_before_the_fill_does_not_arm(self):
+        # ABTS 12-10: the day's high predated the 15:22 fill, the trail
+        # armed at once and moved the stop to breakeven inside the spread.
+        cl = self._ratchet(4.05, highs=(3.9, 4.6))     # bar says +15%, bid says +1.25%
+        cl.replace_order_by_id.assert_not_called()
+
+    def test_a_wide_mid_does_not_arm_the_trail_the_bid_decides(self):
+        cl = self._ratchet(4.10, mid=4.30)             # mid +7.5%, bid +2.5%
+        cl.replace_order_by_id.assert_not_called()
+
+    def test_a_high_after_the_entry_day_still_counts(self):
+        cl = self._ratchet(4.10, highs=(4.1, 4.40),
+                           dates=("2026-12-10", "2026-12-11"))   # next session +10%
+        self.assertAlmostEqual(cl.replace_order_by_id.call_args.args[1].stop_price, 4.18)
 
     def test_the_trail_waits_for_plus_five(self):
         cl = self._ratchet(4.15)                       # +3.75%: not armed
@@ -34533,3 +34648,96 @@ class TestDuplicateOutcomeRowsCountOnce(unittest.TestCase):
         older fixtures) can be unrelated, so they must keep counting as-is."""
         rec = a._setup_live_record()
         self.assertEqual(rec["Morning Runner"]["n"], 2)
+
+
+class TestWeeklyJournal(unittest.TestCase):
+    """The journal is built from broker orders, so a trade the tracker never
+    saw (ABTS 12-10, round-tripped in 3 minutes) is still in it, with its
+    initial risk, R multiple and what the stop really cost."""
+
+    U = _dt_timezone.utc
+
+    def _o(self, sym, side, qty, px, filled, created=None, otype="limit", stop=None,
+           coid="", oid=None, status="filled"):
+        return SimpleNamespace(
+            id=oid or f"{sym}-{side}-{filled or created}", symbol=sym, side=side,
+            filled_qty=str(qty) if filled else "0", filled_avg_price=str(px) if filled else None,
+            filled_at=filled, created_at=created or filled, submitted_at=created or filled,
+            order_type=otype, stop_price=stop, client_order_id=coid, status=status)
+
+    def _abts(self):
+        t = lambda h, m, s=0: datetime(2026, 12, 10, h, m, s, tzinfo=self.U)
+        return [
+            self._o("ABTS", "buy", 190, 1.0898, t(20, 22, 5), created=t(20, 22, 0),
+                    coid="auto-dman-ABTS-202612101522"),
+            self._o("ABTS", "sell", 190, None, None, created=t(20, 22, 0), otype="stop",
+                    stop=0.88, status="replaced"),
+            self._o("ABTS", "sell", 190, 1.0109, t(20, 24, 59), created=t(20, 23, 30),
+                    otype="stop", stop=1.09),
+        ]
+
+    def _trips(self, orders):
+        with patch.object(a, "_hands_off", side_effect=lambda s: s in ("AVGO", "GOOGL")):
+            return a._journal_round_trips(orders)
+
+    def test_the_abts_round_trip_with_its_initial_risk_and_slippage(self):
+        (t,) = self._trips(self._abts())
+        self.assertEqual((t["symbol"], t["source"], t["exit_type"]), ("ABTS", "DMan auto", "stop"))
+        self.assertAlmostEqual(t["pnl"], round((1.0109 - 1.0898) * 190, 2))
+        self.assertAlmostEqual(t["risk"], round((1.0898 - 0.88) * 190, 2))   # the ORIGINAL stop
+        self.assertAlmostEqual(t["r"], round(t["pnl"] / t["risk"], 2))
+        self.assertAlmostEqual(t["stop_slip_pct"], round((1.0109 / 1.09 - 1) * 100, 2))
+
+    def test_core_holds_options_and_pre_window_sells_are_left_out(self):
+        d = datetime(2026, 12, 9, 15, 0, tzinfo=self.U)
+        extra = [self._o("AVGO", "buy", 1, 400, d), self._o("AVGO", "sell", 1, 410, d + timedelta(hours=1)),
+                 self._o("NVDA270115C00195000", "sell", 1, 2.0, d),
+                 self._o("MSFT", "sell", 2, 500, d)]                    # opened before the window
+        trips = self._trips(extra + self._abts())
+        self.assertEqual([t["symbol"] for t in trips], ["ABTS"])
+
+    def test_a_scaled_exit_is_one_trade(self):
+        d = datetime(2026, 12, 9, 15, 0, tzinfo=self.U)
+        o = [self._o("GOVX", "buy", 10, 4.0, d),
+             self._o("GOVX", "sell", 5, 4.4, d + timedelta(minutes=30)),
+             self._o("GOVX", "sell", 5, 4.2, d + timedelta(minutes=60))]
+        (t,) = self._trips(o)
+        self.assertAlmostEqual(t["pnl"], 3.0)
+        self.assertEqual(t["source"], "algo/other")
+
+    def test_stats_streak_drawdown_and_expectancy(self):
+        s = a._journal_stats([{"pnl": p} for p in (10, -5, -5, -5, 20, -2)])
+        self.assertEqual((s["n"], s["wins"], s["losses"], s["worst_streak"]), (6, 2, 4, 3))
+        self.assertAlmostEqual(s["max_dd"], -15.0)
+        self.assertAlmostEqual(s["expectancy"], 13 / 6)
+        self.assertAlmostEqual(s["profit_factor"], 30 / 17)
+
+    def test_message_flags_slippage_small_samples_and_risk_over_budget(self):
+        trips = self._trips(self._abts())
+        msg = a._journal_message(trips, date(2026, 12, 7), equity=1000.0)   # budget $20
+        self.assertIn("ABTS", msg)
+        self.assertIn("stop slipped", msg)
+        self.assertIn("risk $40 > 2% budget", msg)
+        self.assertIn("too few trades", msg)
+
+    def test_an_empty_week_says_so(self):
+        msg = a._journal_message([], date(2026, 12, 7), equity=2000.0)
+        self.assertIn("no setup, no trade", msg)
+
+    def test_last_session_of_the_week(self):
+        self.assertTrue(a._last_session_of_week(date(2026, 12, 11)))      # Friday
+        self.assertFalse(a._last_session_of_week(date(2026, 12, 10)))     # Thursday
+        self.assertTrue(a._last_session_of_week(date(2026, 12, 24)))      # Fri 12-25 closed
+
+    def test_sent_once_per_week_and_only_on_the_last_session(self):
+        tc = MagicMock(); tc.get_orders.return_value = self._abts()
+        sent: set = set()
+        with patch.object(a, "_is_duplicate_alert", side_effect=lambda k, *_: k in sent), \
+             patch.object(a, "_save_last_alert", side_effect=sent.add), \
+             patch.object(a, "_hands_off", return_value=False), \
+             patch.object(a, "send_telegram") as tg:
+            self.assertFalse(a._maybe_send_weekly_journal(tc, 2000.0, today=date(2026, 12, 10)))
+            self.assertTrue(a._maybe_send_weekly_journal(tc, 2000.0, today=date(2026, 12, 11)))
+            self.assertFalse(a._maybe_send_weekly_journal(tc, 2000.0, today=date(2026, 12, 11)))
+        self.assertEqual(tg.call_count, 1)
+        self.assertIn("Weekly Trade Journal", tg.call_args.args[0])

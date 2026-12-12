@@ -7592,6 +7592,10 @@ DMAN_AUTO_CHASE_MAX_PCT   = 3.0      # = the play card's "buy <= price x 1.03"
 DMAN_AUTO_MAX_PER_DAY     = 2
 DMAN_AUTO_MAX_OPEN        = 2
 DMAN_AUTO_POLL_S          = 120      # daemon StockTwits poll
+# Liquidity first (2026-12-12): no entry when the quoted spread is wider than
+# this share of the mid. A 5% trail inside a 3% spread is a coin flip, and a
+# stop on a thin book sells far past its trigger (ABTS 12-10: -7.3%).
+DMAN_AUTO_MAX_SPREAD_PCT  = 2.0
 
 # ── Shadow reviewer ────────────────────────────────────────────────────────
 # A second opinion on every alerted signal and DMan play, recorded and NEVER
@@ -7786,9 +7790,16 @@ def run_stocktwits_monitor() -> None:
     print(f"  📡 Plays: {[c['ticker'] for c in _plays]}  |  added to watchlist: {_added}")
 
 
-def _dman_auto_record() -> tuple[int, float]:
-    """(closed auto rows with a realised P&L, their summed pnl_pct)."""
-    _x = [float(r["pnl_pct"]) for r in _dip_basket_load()
+def _dman_auto_record(include: Optional[dict] = None) -> tuple[int, float]:
+    """(closed auto rows with a realised P&L, their summed pnl_pct).
+
+    `include` is a row closed in memory but not yet written: it replaces its
+    on-disk copy (same order_id), so it is counted once and as it is now."""
+    _rows = _dip_basket_load()
+    if include is not None:
+        _oid = include.get("order_id")
+        _rows = [r for r in _rows if not (_oid and r.get("order_id") == _oid)] + [include]
+    _x = [float(r["pnl_pct"]) for r in _rows
           if r.get("setup") == DMAN_AUTO_SETUP and r.get("status") == "closed"
           and r.get("pnl_pct") is not None]
     return len(_x), sum(_x)
@@ -7879,9 +7890,19 @@ def _dman_auto_enter(now: Optional[datetime] = None) -> list[str]:
             except Exception as _exc:
                 _why = f"asset lookup failed ({str(_exc)[:60]})"
         if not _why:
-            _live = get_live_price(_tk)
+            # A real two-sided quote or no trade. get_live_price() falls back
+            # to yfinance's last close, which says nothing about whether the
+            # stop and trail can be executed near their prices.
+            _q = get_live_quote(_tk)
+            _live = _q["mid"] if _q else None
+            _sprd = ((_q["ask"] - _q["bid"]) / _q["mid"] * 100.0
+                     if _q and _q.get("mid") else None)
             if not _live or _live <= 0 or _ref <= 0:
-                _why = "no live price"
+                _why = "no live two-sided quote"
+            elif _sprd is not None and _sprd > DMAN_AUTO_MAX_SPREAD_PCT:
+                _why = (f"spread {_sprd:.1f}% > {DMAN_AUTO_MAX_SPREAD_PCT:.1f}% "
+                        f"(bid {_q['bid']:.2f} / ask {_q['ask']:.2f}); the stop and "
+                        f"trail would execute well past their prices")
             elif _live > _ref * (1 + DMAN_AUTO_CHASE_MAX_PCT / 100.0):
                 _why = (f"ran {(_live / _ref - 1) * 100:+.1f}% since the post "
                         f"(${_ref:.2f} -> ${_live:.2f}); not chasing")
@@ -20744,6 +20765,13 @@ def _record_period_pnl(filepath: str, pnl_pct: float, max_age_days: int,
             )
         return
     entries = _load_pnl_entries(filepath)
+    # One close, one entry. _pnl_entry_merge_key() already collapses a key
+    # two checkouts both wrote; this is the same rule for two writers in ONE
+    # checkout -- the fill sync and the basket manager can both see a DMan
+    # auto close (2026-12-12), and booking it twice would halve the room the
+    # monthly breaker thinks is left.
+    if key and any(e.get("key") == key for e in entries):
+        return
     _entry: dict = {"ts": datetime.now(ET).isoformat(), "pnl_pct": round(pnl_pct, 4)}
     if key:
         _entry["key"] = key
@@ -26782,21 +26810,31 @@ def _dip_basket_ratchet_stop(row: dict, out: dict) -> None:
             return
         _idx = [str(x)[:10] for x in _df.index]
         _hi = [float(x) for x in _df["High"]]
-        _since = [_hi[i] for i in range(len(_idx)) if _idx[i] >= _ed]
-        if not _since:
+        _arm = row.get("trail_arm_pct")
+        # An armed (DMan auto) row skips the ENTRY day's daily bar: its High
+        # is the whole session's, including the part BEFORE the fill. ABTS
+        # 12-10 filled 1.0898 at 15:22 off a 1.065 post; two minutes later the
+        # trail read a "1.15 peak", armed (+5% = 1.144), moved the stop to
+        # 1.09 = breakeven, and the stop sold at 1.0109 (-7.2%). The entry
+        # session's peak comes from the live bid below, polled every 2 min.
+        _since = [_hi[i] for i in range(len(_idx))
+                  if (_idx[i] > _ed if _arm is not None else _idx[i] >= _ed)]
+        if not _since and _arm is None:
             return
-        _peak = max(_since)
+        _peak = max(_since) if _since else 0.0
         # Per-row exit (DMan auto rows, 2026-12-09). A row without these
         # fields is a dip-basket row and trails exactly as before.
         _trail = float(row.get("trail_pct") or DIP_BASKET_TRAIL_PCT)
-        _arm = row.get("trail_arm_pct")
         if _arm is not None:
-            # Daily bars lag inside the session; the live print is the peak
-            # a 2-minute trail actually has to answer to.
+            # Daily bars lag inside the session; the live quote is the peak
+            # a 2-minute trail actually has to answer to. The BID, not the
+            # mid: a long is worth what it can be sold for, and a wide
+            # market's mid can print +5% that nobody would pay.
             try:
-                _lv = get_live_price(_tk)
-                if _lv and _lv > 0:
-                    _peak = max(_peak, float(_lv))
+                _q = get_live_quote(_tk)
+                _lv = float(_q["bid"]) if _q and _q.get("bid") else 0.0
+                if _lv > 0:
+                    _peak = max(_peak, _lv)
             except Exception as _exc:
                 _log_swallowed("basket live peak", _exc)
             if _peak < _entry * (1 + float(_arm) / 100.0):
@@ -26872,13 +26910,15 @@ def _dip_basket_reprice_stop(row: dict, out: dict) -> None:
         _log_swallowed("dip basket reprice", exc)
 
 
-def _basket_exit_pnl(client, row: dict) -> Optional[float]:
-    """Realised % of a closed row from its latest FILLED sell, or None."""
+def _basket_exit_fill(client, row: dict) -> Optional[dict]:
+    """The latest FILLED sell for a closed row: {pct, px, qty, oid, at,
+    stop_px}, or None. stop_px is the order's stop trigger when the exit was
+    a stop, so the journal can say what the stop actually cost."""
     try:
         _fill = float(row.get("fill_px") or 0)
         if _fill <= 0:
             return None
-        _best, _at = None, None
+        _best = None
         for _o in client.get_orders(filter=GetOrdersRequest(
                 status=QueryOrderStatus.CLOSED, symbols=[row["ticker"]], limit=20)):
             if str(getattr(_o.side, "value", _o.side)).lower() != "sell":
@@ -26887,12 +26927,100 @@ def _basket_exit_pnl(client, row: dict) -> Optional[float]:
             _px = float(getattr(_o, "filled_avg_price", 0) or 0)
             if _fa is None or _px <= 0:
                 continue
-            if _at is None or _fa > _at:
-                _best, _at = _px, _fa
-        return None if _best is None else round((_best / _fill - 1) * 100, 2)
+            # A sell from an EARLIER trade in the same name is not this exit
+            # (a market close sent this pass has not filled yet).
+            _ed = str(row.get("entry_date") or "")
+            try:
+                _fd = (_fa.astimezone(ET) if _fa.tzinfo else _fa).date().isoformat()
+            except Exception:
+                _fd = ""
+            if _ed and _fd and _fd < _ed:
+                continue
+            if _best is None or _fa > _best["at"]:
+                _sp = getattr(_o, "stop_price", None)
+                try:
+                    _qty = float(getattr(_o, "filled_qty", 0) or 0)
+                except (TypeError, ValueError):
+                    _qty = 0.0
+                try:
+                    _spf = float(_sp) if _sp is not None else None
+                except (TypeError, ValueError):
+                    _spf = None
+                _best = {"px": _px, "at": _fa, "oid": str(getattr(_o, "id", "") or ""),
+                         "qty": _qty, "stop_px": _spf}
+        if _best is None:
+            return None
+        _best["pct"] = round((_best["px"] / _fill - 1) * 100, 2)
+        return _best
     except Exception as _exc:
         _log_swallowed("basket exit pnl", _exc)
         return None
+
+
+def _basket_exit_pnl(client, row: dict) -> Optional[float]:
+    """Realised % of a closed row from its latest FILLED sell, or None."""
+    _x = _basket_exit_fill(client, row)
+    return None if _x is None else _x["pct"]
+
+
+def _basket_book_close(row: dict, sell: dict) -> None:
+    """Put a basket close into the loss ledgers and the PDT ledger.
+
+    Found 2026-12-12: ABTS (DMan auto, 12-10) filled 15:22 and stopped out
+    15:24 -- before orphan adoption ever tracked it. sync_alpaca_fills() books
+    closes only for TRACKED positions, so the -$15 never reached the monthly
+    ledger (MONTHLY_LOSS_LIMIT reads only that) and the same-day round trip
+    never reached dman_day_trades.json: the PDT budget read one day trade
+    better than the account really had.
+
+    Skips a ticker the tracker still holds (the fill sync books that one),
+    and uses the fill sync's own key -- sell order id | entry -- so whichever
+    writer lands second is a no-op in _record_period_pnl().
+    """
+    if row.get("booked"):
+        return
+    _tk = str(row.get("ticker") or "")
+    _fill = float(row.get("fill_px") or 0)
+    _qty = float(sell.get("qty") or 0)
+    if not _tk or _fill <= 0 or _qty <= 0 or not sell.get("oid"):
+        return
+    try:
+        if any(str(p.ticker).upper() == _tk.upper() for p in PositionTracker().positions):
+            return
+    except Exception as _exc:
+        _log_swallowed("basket booking tracker", _exc)
+        return          # unknown: the fill sync may own it; never risk a double
+    _usd = round((float(sell["px"]) - _fill) * _qty, 2)
+    _key = f"{sell['oid']}|{round(_fill, 4)}"
+    try:
+        # The fill sync keys on ITS entry price (the tracker's), which can
+        # differ from this row's fill in the 4th decimal: match the sell id.
+        if any(str(e.get("key", "")).startswith(f"{sell['oid']}|")
+               for e in _load_pnl_entries(MONTHLY_PNL_FILE)):
+            row["booked"] = _key
+            return
+    except Exception as _exc:
+        _log_swallowed("basket booking ledger read", _exc)
+    try:
+        _pct = _close_pnl_acct_pct(_usd)
+        record_daily_pnl(_pct, key=_key)
+        record_monthly_pnl(_pct, key=_key)
+    except Exception as _exc:
+        _log_swallowed("basket pnl booking", _exc)
+        return
+    try:
+        _at = sell.get("at")
+        _cd = (_at.astimezone(ET).date().isoformat() if isinstance(_at, datetime)
+               else _et_today().isoformat())
+        _record_day_trade(_tk, str(row.get("entry_date") or ""), _cd)
+    except Exception as _exc:
+        _log_swallowed("basket day-trade booking", _exc)
+    row["booked"] = _key
+    row["pnl_usd"] = _usd
+    if sell.get("stop_px"):
+        # What the stop really cost: ABTS's 1.09 stop filled 1.0109 (-7.3%).
+        row["stop_slippage_pct"] = round((float(sell["px"]) / float(sell["stop_px"]) - 1) * 100, 2)
+    print(f"  \U0001f4d2 booked {_tk} close ${_usd:+.2f} ({_key})")
 
 
 def _basket_closed(row: dict, reason: str, client, notify: bool) -> None:
@@ -26902,16 +27030,26 @@ def _basket_closed(row: dict, reason: str, client, notify: bool) -> None:
     row["status"] = "closed"
     row["exit_reason"] = reason
     row["closed_on"] = _et_today().isoformat()
+    _sell = _basket_exit_fill(client, row)
+    if _sell is not None:
+        _basket_book_close(row, _sell)
     if row.get("setup") != DMAN_AUTO_SETUP:
         return
-    _pnl = _basket_exit_pnl(client, row)
+    _pnl = None if _sell is None else _sell["pct"]
     if _pnl is not None:
         row["pnl_pct"] = _pnl
     if notify:
-        _n, _cum = _dman_auto_record()
+        # This row is not on disk yet (the pass writes the file at the end),
+        # so count it here: the ABTS exit said "0 closed" about itself.
+        _n, _cum = _dman_auto_record(include=row)
+        _slip = row.get("stop_slippage_pct")
         send_telegram(f"\U0001f3c1 <b>DMan auto exit</b> {row.get('ticker')} - {reason}"
-                      + chr(10) + (f"Result {_pnl:+.1f}% on the fill." if _pnl is not None
+                      + chr(10) + (f"Result {_pnl:+.1f}% on the fill"
+                                   + (f" (${row['pnl_usd']:+.2f})" if row.get("pnl_usd") is not None else "")
+                                   + "." if _pnl is not None
                                    else "Result pending the sell fill.")
+                      + (chr(10) + f"Stop slippage {_slip:+.1f}% past the trigger."
+                         if _slip is not None and _slip < -0.5 else "")
                       + chr(10) + f"DMan auto record: {_n} closed, {_cum:+.1f}% summed "
                       f"(auto pauses at {SETUP_KILL_CUM_HARD_PCT:.0f}%).")
 
@@ -26948,9 +27086,10 @@ def _run_dip_basket_manage_locked(notify: bool = True) -> dict:
                     and _sessions_between(date.fromisoformat(_r["closed_on"]), _today) <= 2):
                 # A market close fills a moment after it is sent, so the
                 # pass that sent it usually cannot price it yet.
-                _pl = _basket_exit_pnl(_client, _r)
-                if _pl is not None:
-                    _r["pnl_pct"] = _pl
+                _sx = _basket_exit_fill(_client, _r)
+                if _sx is not None:
+                    _r["pnl_pct"] = _sx["pct"]
+                    _basket_book_close(_r, _sx)
                 continue
             if _st in ("closed", "expired") or not _tk:
                 continue
@@ -33116,6 +33255,214 @@ def _get_day_start_equity(current_equity: float, sleeve: Optional[dict] = None) 
     return current_equity
 
 
+# ── Trade journal (2026-12-12) ──────────────────────────────────────────────
+# "Review hundreds of trades: win rate, drawdowns, losing streaks" and "keep a
+# journal: entries, exits, risk, whether the rules held". Built from the
+# BROKER's orders, not the tracker: ABTS round-tripped before the tracker ever
+# saw it, and a journal that can miss a trade is not a journal. Equities only
+# (option/spread fills need their legs paired; the sleeve keeps its own
+# record). Sent once a week after the last session's EOD summary.
+ENABLE_WEEKLY_JOURNAL = True
+JOURNAL_LOOKBACK_DAYS = 90
+JOURNAL_RISK_BUDGET_PCT = 2.0     # = RISK_PER_TRADE; flagged when the initial risk exceeds it
+
+
+def _journal_source(coid: str) -> str:
+    _c = str(coid or "")
+    if _c.startswith(DMAN_AUTO_ORDER_PREFIX):
+        return "DMan auto"
+    if _c.startswith(DMAN_CALL_ORDER_PREFIX):
+        return "DMan manual"
+    return "algo/other"
+
+
+def _journal_round_trips(orders: list) -> list[dict]:
+    """Flat -> long -> flat round trips per symbol from filled equity orders.
+
+    `orders` are broker orders (any status). A trade's initial risk comes from
+    the EARLIEST sell stop created inside it (a replaced trail keeps its
+    original order with the original stop_price), so R is measured against
+    the stop the trade was opened with, not the one it ended with. Sells with
+    no open quantity (a position opened before the window) are ignored."""
+    def _f(x) -> float:
+        try:
+            return float(x) if x is not None else 0.0
+        except (TypeError, ValueError):
+            return 0.0
+
+    def _side(o) -> str:
+        return str(getattr(o.side, "value", o.side)).lower()
+
+    _eq = []
+    for _o in orders:
+        _sym = str(getattr(_o, "symbol", "") or "").upper()
+        if not _sym or "/" in _sym or _parse_occ_symbol(_sym) or _hands_off(_sym):
+            continue
+        _eq.append(_o)
+    _stops: dict[str, list] = {}
+    for _o in _eq:
+        if _side(_o) == "sell" and _f(getattr(_o, "stop_price", None)) > 0 \
+                and getattr(_o, "created_at", None) is not None:
+            _stops.setdefault(_o.symbol.upper(), []).append(_o)
+    _fills = sorted((o for o in _eq if _f(getattr(o, "filled_qty", 0)) > 0
+                     and _f(getattr(o, "filled_avg_price", 0)) > 0
+                     and getattr(o, "filled_at", None) is not None),
+                    key=lambda o: o.filled_at)
+    _open: dict[str, dict] = {}
+    _out: list[dict] = []
+    for _o in _fills:
+        _sym, _q, _px = _o.symbol.upper(), _f(_o.filled_qty), _f(_o.filled_avg_price)
+        _t = _open.get(_sym)
+        if _side(_o) == "buy":
+            if _t is None:
+                # The window for the initial stop opens at the buy's CREATION:
+                # an OTO stop leg is created with its parent, before the fill.
+                _t = _open[_sym] = {"symbol": _sym, "opened": _o.filled_at,
+                                    "started": getattr(_o, "created_at", None) or _o.filled_at,
+                                    "qty": 0.0,
+                                    "bought": 0.0, "cost": 0.0, "sold": 0.0, "proceeds": 0.0,
+                                    "source": _journal_source(getattr(_o, "client_order_id", ""))}
+            _t["qty"] += _q; _t["bought"] += _q; _t["cost"] += _q * _px
+            continue
+        if _t is None:
+            continue
+        _q = min(_q, _t["qty"])
+        _t["qty"] -= _q; _t["sold"] += _q; _t["proceeds"] += _q * _px
+        if _t["qty"] > 1e-9:
+            continue
+        del _open[_sym]
+        _entry = _t["cost"] / _t["bought"]
+        _exit = _t["proceeds"] / _t["sold"]
+        _pnl = round(_t["proceeds"] - _t["cost"] * (_t["sold"] / _t["bought"]), 2)
+        _ot = str(getattr(_o.order_type, "value", _o.order_type)).lower()
+        _sp = _f(getattr(_o, "stop_price", None))
+        _inside = [s for s in _stops.get(_sym, []) if _t["started"] <= s.created_at <= _o.filled_at]
+        _init = _f(min(_inside, key=lambda s: s.created_at).stop_price) if _inside else 0.0
+        _risk = round((_entry - _init) * _t["bought"], 2) if 0 < _init < _entry else None
+        _out.append({
+            "symbol": _sym, "source": _t["source"], "opened": _t["opened"],
+            "closed": _o.filled_at, "qty": _t["bought"], "entry": _entry, "exit": _exit,
+            "pnl": _pnl, "pct": round((_exit / _entry - 1) * 100, 2),
+            "exit_type": "stop" if "stop" in _ot else _ot,
+            "stop_slip_pct": (round((_px / _sp - 1) * 100, 2)
+                              if "stop" in _ot and _sp > 0 else None),
+            "risk": _risk, "r": (round(_pnl / _risk, 2) if _risk else None),
+        })
+    return _out
+
+
+def _journal_stats(trades: list[dict]) -> dict:
+    """Win rate, expectancy, profit factor, worst losing streak and max
+    drawdown of the cumulative trade P&L, in dollars."""
+    _p = [t["pnl"] for t in trades]
+    _w = [x for x in _p if x > 0]
+    _l = [x for x in _p if x <= 0]
+    _streak = _worst = 0
+    _cum = _peak = _dd = 0.0
+    for x in _p:
+        _streak = _streak + 1 if x <= 0 else 0
+        _worst = max(_worst, _streak)
+        _cum += x
+        _peak = max(_peak, _cum)
+        _dd = min(_dd, _cum - _peak)
+    _rs = [t["r"] for t in trades if t.get("r") is not None]
+    return {
+        "n": len(_p), "wins": len(_w), "losses": len(_l),
+        "win_rate": (len(_w) / len(_p) * 100) if _p else 0.0,
+        "net": round(sum(_p), 2),
+        "avg_win": (sum(_w) / len(_w)) if _w else 0.0,
+        "avg_loss": (sum(_l) / len(_l)) if _l else 0.0,
+        "expectancy": (sum(_p) / len(_p)) if _p else 0.0,
+        "profit_factor": (sum(_w) / -sum(_l)) if _l and sum(_l) < 0 else None,
+        "worst_streak": _worst, "max_dd": round(_dd, 2),
+        "avg_r": (sum(_rs) / len(_rs)) if _rs else None, "n_r": len(_rs),
+    }
+
+
+def _journal_message(trades: list[dict], week_start: date, equity: float) -> str:
+    _wk = [t for t in trades if t["closed"].astimezone(ET).date() >= week_start]
+    _s = _journal_stats(trades)
+    _budget = equity * JOURNAL_RISK_BUDGET_PCT / 100.0
+    _lines = [f"📒 <b>Weekly Trade Journal</b> — week of {week_start:%b %d}"]
+    if _wk:
+        for t in _wk:
+            _o, _c = t["opened"].astimezone(ET), t["closed"].astimezone(ET)
+            _bits = [f"{'🟢' if t['pnl'] > 0 else '🔴'} <b>{t['symbol']}</b> {t['source']}",
+                     f"{_o:%m-%d %H:%M}→{_c:%m-%d %H:%M}",
+                     f"{t['entry']:.2f}→{t['exit']:.2f}",
+                     f"<b>${t['pnl']:+.2f}</b> ({t['pct']:+.1f}%)"]
+            if t.get("r") is not None:
+                _bits.append(f"{t['r']:+.2f}R")
+            if t.get("stop_slip_pct") is not None and t["stop_slip_pct"] < -0.5:
+                _bits.append(f"stop slipped {t['stop_slip_pct']:+.1f}%")
+            if t.get("risk") and t["risk"] > _budget:
+                _bits.append(f"⚠️ risk ${t['risk']:.0f} > {JOURNAL_RISK_BUDGET_PCT:.0f}% budget")
+            _lines.append(" · ".join(_bits))
+    else:
+        _lines.append("No closed trades this week — no setup, no trade.")
+    if _s["n"]:
+        _pf = f"{_s['profit_factor']:.2f}" if _s["profit_factor"] is not None else "—"
+        _lines += [
+            "",
+            f"<b>Last {JOURNAL_LOOKBACK_DAYS} days</b> ({_s['n']} trades, equities, broker fills)",
+            f"Win rate {_s['win_rate']:.0f}% ({_s['wins']}W/{_s['losses']}L) · "
+            f"net <b>${_s['net']:+.2f}</b>",
+            f"Avg win ${_s['avg_win']:+.2f} · avg loss ${_s['avg_loss']:+.2f} · "
+            f"expectancy ${_s['expectancy']:+.2f}/trade · PF {_pf}",
+            f"Worst losing streak {_s['worst_streak']} · max drawdown ${_s['max_dd']:.2f}"
+            + (f" · avg {_s['avg_r']:+.2f}R over {_s['n_r']}" if _s["avg_r"] is not None else ""),
+        ]
+        _by: dict[str, list] = {}
+        for t in trades:
+            _by.setdefault(t["source"], []).append(t["pnl"])
+        _lines.append("By source: " + " · ".join(
+            f"{k} {len(v)} trades ${sum(v):+.2f}" for k, v in sorted(_by.items())))
+        if _s["n"] < 30:
+            _lines.append(f"n={_s['n']}: too few trades to call this an edge either way.")
+        elif _s["expectancy"] <= 0:
+            _lines.append("Expectancy ≤ 0 over a real sample: the rules are losing money, "
+                          "not the execution of them.")
+    return "\n".join(_lines)
+
+
+def _last_session_of_week(d: date) -> bool:
+    """True when the next trading session falls in a later ISO week."""
+    _n = d + timedelta(days=1)
+    while _n.weekday() >= 5 or _n in _MARKET_HOLIDAYS:
+        _n += timedelta(days=1)
+    return _n.isocalendar()[:2] != d.isocalendar()[:2]
+
+
+def _maybe_send_weekly_journal(tc, equity: float, today: Optional[date] = None) -> bool:
+    """Once per ISO week, after the week's last session. Returns True if sent."""
+    _d = today or datetime.now(ET).date()
+    if not _last_session_of_week(_d):
+        return False
+    _y, _w = _d.isocalendar()[:2]
+    _key = f"__WEEKLY_JOURNAL__:{_y}-W{_w:02d}"
+    if _is_duplicate_alert(_key, 7 * 24 * 60):
+        return False
+    from datetime import timezone as _tz
+    _since = datetime.now(_tz.utc) - timedelta(days=JOURNAL_LOOKBACK_DAYS)
+    from alpaca.common.enums import Sort
+    _by_id: dict = {}
+    _after = _since
+    for _ in range(10):                      # 500 per page; 10 pages is plenty
+        _page = list(tc.get_orders(filter=GetOrdersRequest(
+            status=QueryOrderStatus.ALL, after=_after, limit=500, direction=Sort.ASC)))
+        for _o in _page:
+            _by_id[str(getattr(_o, "id", id(_o)))] = _o   # page edges repeat an order
+        _subs = [o.submitted_at for o in _page if getattr(o, "submitted_at", None)]
+        if len(_page) < 500 or not _subs:
+            break
+        _after = max(_subs)
+    _orders = list(_by_id.values())
+    _ws = _d - timedelta(days=_d.weekday())
+    send_telegram(_journal_message(_journal_round_trips(_orders), _ws, equity))
+    _save_last_alert(_key)
+    return True
+
+
 class _SkipSummary(Exception):
     """Control flow only: send_account_pnl_telegram() skipping a duplicate EOD."""
 
@@ -33230,6 +33577,12 @@ def send_account_pnl_telegram(label: str = "EOD") -> None:
         if label == "EOD":
             _save_last_alert(_eod_key)
         print(f"  📊 P&L summary sent — equity ${equity:,.2f}  day {day_pl_pct:+.2f}%")
+        if label == "EOD" and flag("ENABLE_WEEKLY_JOURNAL", ENABLE_WEEKLY_JOURNAL):
+            try:
+                if _maybe_send_weekly_journal(tc, equity):
+                    print("  📒 weekly trade journal sent")
+            except Exception as _exc:
+                _log_swallowed("weekly journal", _exc)
     except _SkipSummary:
         pass
     except Exception as e:

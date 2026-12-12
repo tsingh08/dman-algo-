@@ -51,6 +51,9 @@
   "trail_stop": 1.09,
   "exit_reason": "stopped out in session 0",
   "closed_on": "2026-12-10",
-  "pnl_pct": -7.24
+  "pnl_pct": -7.24,
+  "booked": "backfill:ABTS-20261210|1.0898",
+  "pnl_usd": -14.99,
+  "stop_slippage_pct": -7.26
  }
 ]

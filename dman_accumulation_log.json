@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-01T15:54:50.624165-04:00",
-  "ticker": "POCT",
-  "price": 48.01,
-  "rvol": 8.26,
-  "drift_pct": 0.48,
-  "range_ratio": 0.57,
-  "near_high": 1.0
- },
- {
   "ts": "2026-10-01T15:54:50.624169-04:00",
   "ticker": "SMB",
   "price": 16.915,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.09,
   "range_ratio": 0.45,
   "near_high": 0.969
+ },
+ {
+  "ts": "2026-12-14T11:17:25.436628-05:00",
+  "ticker": "SCII",
+  "price": 10.3,
+  "rvol": 56.19,
+  "drift_pct": 0.29,
+  "range_ratio": 0.5,
+  "near_high": 1.0
  }
 ]

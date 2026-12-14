@@ -1,23 +1,5 @@
 [
  {
-  "ts": "2026-10-01T15:11:50.036922-04:00",
-  "ticker": "SPXX",
-  "price": 18.66,
-  "rvol": 2.01,
-  "drift_pct": 0.0,
-  "range_ratio": 0.44,
-  "near_high": 0.969
- },
- {
-  "ts": "2026-10-01T15:11:50.036925-04:00",
-  "ticker": "SPBO",
-  "price": 27.445,
-  "rvol": 1.57,
-  "drift_pct": 1.06,
-  "range_ratio": 0.55,
-  "near_high": 0.955
- },
- {
   "ts": "2026-10-01T15:11:50.036928-04:00",
   "ticker": "TSXU",
   "price": 63.25,
@@ -4498,5 +4480,23 @@
   "drift_pct": 0.0,
   "range_ratio": 0.0,
   "near_high": 1.0
+ },
+ {
+  "ts": "2026-12-14T09:26:57.047897-05:00",
+  "ticker": "LIND",
+  "price": 40.37,
+  "rvol": 1.6,
+  "drift_pct": 0.15,
+  "range_ratio": 0.02,
+  "near_high": 0.995
+ },
+ {
+  "ts": "2026-12-14T09:26:57.047917-05:00",
+  "ticker": "FER",
+  "price": 60.77,
+  "rvol": 2.72,
+  "drift_pct": 0.05,
+  "range_ratio": 0.57,
+  "near_high": 0.969
  }
 ]

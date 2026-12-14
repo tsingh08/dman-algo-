@@ -56736,7 +56736,13 @@
 "entry_max": 26.19,
 "ai_score": 2,
 "ai_v": 2,
-"ai_p": 0.2
+"ai_p": 0.2,
+"label_fill": 24.19,
+"label_exit_reason": "horizon",
+"label_pnl_pct": 1.74,
+"label_outcome": "WIN",
+"label_mfe_pct": 2.48,
+"label_mae_pct": -4.78
 },
 {
 "ts": "2026-12-09T09:37:14.619355-05:00",
@@ -56802,7 +56808,13 @@
 "entry_max": 252.9,
 "ai_score": 3,
 "ai_v": 2,
-"ai_p": 0.2
+"ai_p": 0.2,
+"label_fill": 251.34,
+"label_exit_reason": "horizon",
+"label_pnl_pct": 0.66,
+"label_outcome": "WIN",
+"label_mfe_pct": 1.1,
+"label_mae_pct": 0.0
 },
 {
 "ts": "2026-12-09T09:42:41.846867-05:00",
@@ -56865,7 +56877,13 @@
 "seen": 2,
 "last_ts": "2026-12-09T09:53:01.203000-05:00",
 "entry_min": 56.06,
-"entry_max": 56.06
+"entry_max": 56.06,
+"label_fill": 53.0,
+"label_exit_reason": "horizon",
+"label_pnl_pct": 1.89,
+"label_outcome": "WIN",
+"label_mfe_pct": 2.38,
+"label_mae_pct": -2.68
 },
 {
 "ts": "2026-12-09T09:53:02.309266-05:00",
@@ -56931,7 +56949,13 @@
 "entry_max": 440.31,
 "ai_score": 3,
 "ai_v": 2,
-"ai_p": 0.2
+"ai_p": 0.2,
+"label_fill": 454.0,
+"label_exit_reason": "stop",
+"label_pnl_pct": -1.69,
+"label_outcome": "LOSS",
+"label_mfe_pct": 1.54,
+"label_mae_pct": -2.86
 },
 {
 "ts": "2026-12-09T11:15:48.432053-05:00",
@@ -56997,7 +57021,13 @@
 "seen": 50,
 "last_ts": "2026-12-09T16:05:26.972448-05:00",
 "entry_min": 76.22,
-"entry_max": 77.81
+"entry_max": 77.81,
+"label_fill": 79.505,
+"label_exit_reason": "horizon",
+"label_pnl_pct": -0.75,
+"label_outcome": "LOSS",
+"label_mfe_pct": 7.97,
+"label_mae_pct": -4.95
 },
 {
 "ts": "2026-12-09T11:15:52.642122-05:00",
@@ -57063,7 +57093,13 @@
 "seen": 32,
 "last_ts": "2026-12-09T16:05:28.721731-05:00",
 "entry_min": 134.16,
-"entry_max": 136.95
+"entry_max": 136.95,
+"label_fill": 140.01,
+"label_exit_reason": "horizon",
+"label_pnl_pct": -2.99,
+"label_outcome": "LOSS",
+"label_mfe_pct": 5.42,
+"label_mae_pct": -4.08
 },
 {
 "ts": "2026-12-09T11:15:54.744797-05:00",
@@ -57129,7 +57165,13 @@
 "seen": 32,
 "last_ts": "2026-12-09T16:05:28.267910-05:00",
 "entry_min": 26.55,
-"entry_max": 26.93
+"entry_max": 26.93,
+"label_fill": 26.6,
+"label_exit_reason": "stop",
+"label_pnl_pct": -6.76,
+"label_outcome": "LOSS",
+"label_mfe_pct": 2.29,
+"label_mae_pct": -6.77
 },
 {
 "ts": "2026-12-10T09:26:06.199651-05:00",
@@ -57195,7 +57237,13 @@
 "seen": 5,
 "last_ts": "2026-12-10T09:39:05.793273-05:00",
 "entry_min": 80.38,
-"entry_max": 80.38
+"entry_max": 80.38,
+"label_fill": 80.235,
+"label_exit_reason": "horizon",
+"label_pnl_pct": -1.65,
+"label_outcome": "LOSS",
+"label_mfe_pct": 4.68,
+"label_mae_pct": -3.04
 },
 {
 "ts": "2026-12-10T09:30:31.617783-05:00",
@@ -57261,7 +57309,13 @@
 "seen": 8,
 "last_ts": "2026-12-10T09:39:06.089608-05:00",
 "entry_min": 26.38,
-"entry_max": 26.38
+"entry_max": 26.38,
+"label_fill": 25.13,
+"label_exit_reason": "horizon",
+"label_pnl_pct": 6.33,
+"label_outcome": "WIN",
+"label_mfe_pct": 8.28,
+"label_mae_pct": -1.31
 },
 {
 "ts": "2026-12-10T12:56:45.808438-05:00",
@@ -57327,7 +57381,13 @@
 "entry_max": 3.56,
 "ai_score": 2,
 "ai_v": 2,
-"ai_p": 0.15
+"ai_p": 0.15,
+"label_fill": 3.54,
+"label_exit_reason": "stop",
+"label_pnl_pct": -4.78,
+"label_outcome": "LOSS",
+"label_mfe_pct": 0.0,
+"label_mae_pct": -11.02
 },
 {
 "ts": "2026-12-10T12:56:49.075117-05:00",

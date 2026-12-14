@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-14T09:54:30.508150-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Netflix Makes $4 Billion World Cup Power Play, Outbids Amazon and Fox: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-14T09:54:30.724801-05:00",
     "symbols": [
       "PLTR"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T14:37:52.620634-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "&#39;Apple Delays Controversial Watch AI Listening Features Indefinitely&#39;- Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

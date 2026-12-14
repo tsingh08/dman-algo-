@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-14T09:44:03.011791-05:00",
-    "symbols": [
-      "PLGO"
-    ],
-    "headline": "Vanda Pharmaceuticals, Anthropic, Johnson Outdoors And Other Big Stocks Moving Lower In Monday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:03.210788-05:00",
-    "symbols": [
-      "BRSP"
-    ],
-    "headline": "BofA Securities Adjusts Price Target on BrightSpire Capital",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:03.407289-05:00",
-    "symbols": [
-      "EG"
-    ],
-    "headline": "Morgan Stanley Adjusts Price Target on Everest Group, Ltd.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:03.606784-05:00",
-    "symbols": [
-      "BKR"
-    ],
-    "headline": "Expro Goes Big on Deepwater With $3.5 Billion Baker Hughes Deal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:44:03.612098-05:00",
-    "symbols": [
-      "BKR"
-    ],
-    "headline": "Baker Hughes Values SSPS Business At Approximately 7x 2026 Expected EBITDA In $3.5B Sale To Expro",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:44:03.616590-05:00",
-    "symbols": [
-      "BKR"
-    ],
-    "headline": "Baker Hughes To Have Right To Nominate Up To Three Independent Directors To Expro&#39;s Seven-Member Board",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:44:03.621035-05:00",
-    "symbols": [
-      "BKR"
-    ],
-    "headline": "Baker Hughes To Retain Approximately 47% Stake In Combined Expro Following $3.5B SSPS Business Sale",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-14T09:44:03.882281-05:00",
     "symbols": [
       "MUX"
@@ -4995,6 +4925,76 @@
       "DJT"
     ],
     "headline": "&#39;Trump Media group\u2019s merger with nuclear fusion company approved&#39; -Financial Times Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T13:08:19.107330-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Stock Slides After Weekend Outages, Wells Fargo Target Cut",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T13:08:19.383635-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Alphabet Stock Moves Higher: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T13:08:19.659924-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "AWS Signs MOU With Singapore Economic Board On Proposal For 100 MW Of New Data Center Capacity",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T13:08:34.206907-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "DTE Energy Analyst Turns Bullish Ahead of Vantage Sale In 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T13:08:34.213951-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle shares are trading higher after reports suggesting that its compute partner OpenAI is in discussions to develop a complex in East Texas called Project Primrose that will comprise at least two data centers with a $4 billion investment planned for each one.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T13:08:40.760204-05:00",
+    "symbols": [
+      "TE"
+    ],
+    "headline": "T1 Energy Wants Tariff Relief to Fuel Its Texas Solar Ambitions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T13:08:40.765272-05:00",
+    "symbols": [
+      "TE"
+    ],
+    "headline": "T1 Energy Seeks Tariff Relief to Supercharge US Solar Manufacturing",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

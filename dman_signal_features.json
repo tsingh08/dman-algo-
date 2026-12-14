@@ -57453,7 +57453,13 @@
 "entry_max": 11.11,
 "ai_score": 3,
 "ai_v": 2,
-"ai_p": 0.22
+"ai_p": 0.22,
+"label_fill": 11.285,
+"label_exit_reason": "stop",
+"label_pnl_pct": -3.33,
+"label_outcome": "LOSS",
+"label_mfe_pct": 1.28,
+"label_mae_pct": -4.96
 },
 {
 "ts": "2026-12-11T12:56:24.347890-05:00",
@@ -57519,6 +57525,12 @@
 "seen": 40,
 "last_ts": "2026-12-11T16:04:50.620308-05:00",
 "entry_min": 12.78,
-"entry_max": 12.78
+"entry_max": 12.78,
+"label_fill": 3.57,
+"label_exit_reason": "stop",
+"label_pnl_pct": -35.76,
+"label_outcome": "LOSS",
+"label_mfe_pct": 0.84,
+"label_mae_pct": -51.82
 }
 ]

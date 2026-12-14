@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-14T09:44:14.096878-05:00",
-    "symbols": [
-      "WTW"
-    ],
-    "headline": "Morgan Stanley Adjusts Price Target on Willis Towers Watson Public to $360 From $350",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:14.309454-05:00",
-    "symbols": [
-      "BG"
-    ],
-    "headline": "Bunge's PurePro Receives Special Recognition at Fi Europe Innovation Awards",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:14.505785-05:00",
-    "symbols": [
-      "TRTX"
-    ],
-    "headline": "BofA Securities Upgrades TPG RE Finance Trust to Buy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:14.719605-05:00",
-    "symbols": [
-      "KRMN"
-    ],
-    "headline": "Oppenheimer Adjusts Karman Price Target to $50 From $40, Maintains Outperform Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:14.911291-05:00",
-    "symbols": [
-      "WULF"
-    ],
-    "headline": "TeraWulf Subsidiary Plans $5.25B Senior Secured Notes Offering To Fund Construction Of Anthropic-Leased Data Center Campus In Kentucky",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:14.915831-05:00",
-    "symbols": [
-      "WULF"
-    ],
-    "headline": "Keybanc Initiates Coverage On TeraWulf with Overweight Rating, Announces Price Target of $14",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:15.130038-05:00",
-    "symbols": [
-      "NAVN"
-    ],
-    "headline": "Bronstein, Gewirtz & Grossman, LLC Initiates Investigation into Navan, Inc.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:15.344793-05:00",
-    "symbols": [
-      "TENB"
-    ],
-    "headline": "Canaccord Genuity Adjusts Price Target on Tenable Holdings to $68 From $54, Keeps Buy Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-14T09:44:15.736202-05:00",
     "symbols": [
       "HTFL"
@@ -4995,6 +4915,86 @@
       "KEEL"
     ],
     "headline": "Shares of AI cloud services providers are trading lower as renewed concerns over AI infrastructure financing weigh on the sector. Nvidia\u2019s warnings about funding challenges among neocloud providers, Nscale\u2019s delayed $45 billion data-center project for Anthropic and CoreWeave\u2019s substantial debt burden are raising concerns about higher borrowing costs, project delays and the sustainability of AI infrastructure spending.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T13:53:09.634597-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Snowflake Stock Moves Higher Monday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T13:53:11.823127-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Snowflake Stock Moves Higher Monday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T13:53:17.792235-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Cloudflare Stock Moves Higher: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T13:53:18.005769-05:00",
+    "symbols": [
+      "DDOG"
+    ],
+    "headline": "Cloudflare Stock Moves Higher: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T13:53:18.010444-05:00",
+    "symbols": [
+      "DDOG"
+    ],
+    "headline": "Snowflake Stock Moves Higher Monday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T13:53:19.522311-05:00",
+    "symbols": [
+      "MDB"
+    ],
+    "headline": "Snowflake Stock Moves Higher Monday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T13:53:25.754613-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Snowflake Stock Moves Higher Monday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T13:53:38.676717-05:00",
+    "symbols": [
+      "TRTX"
+    ],
+    "headline": "BofA Securities Upgrades TPG RE Finance Trust to Buy",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-14T09:43:58.137430-05:00",
-    "symbols": [
-      "NXPI"
-    ],
-    "headline": "NXP Semiconductors Utilizes Rohde & Schwarz Radar Target Simulator for Neptune Radar Testing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:43:58.332899-05:00",
-    "symbols": [
-      "IRON"
-    ],
-    "headline": "Wedbush Reiterates Outperform on Disc Medicine, Maintains $110 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:43:58.366231-05:00",
-    "symbols": [
-      "IRON"
-    ],
-    "headline": "Reported Saturday, Disc Medicine Presents Updated Phase 2 RALLY-MF Data Of Selcodebart At ASH 2026: 54% Of Non-Transfused Anemia Of Myelofibrosis Patients Show Major Hematologic Response, Phase 3 Studies Planned By Mid-2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:43:58.578629-05:00",
-    "symbols": [
-      "DEC"
-    ],
-    "headline": "JCDecaux Monthly Declaration of Shares and Voting Rights",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-14T09:43:58.821470-05:00",
     "symbols": [
       "CIEN"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T12:21:33.408421-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Platforms shares are trading lower after Wells Fargo lowered its price target on the stock from $995 to $900.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T12:21:33.682026-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Google Introduces The New Gemini Agent In One Continuous Conversation, Starting In The U.S., Canada, Australia, And South Korea And Bringing New Agentic Capabilities To Gemini Live Globally Across 70+ Languages",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T12:21:34.172669-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Stifel Maintains Buy on Tesla, Lowers Price Target to $426",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-14T12:21:46.748652-05:00",
+    "symbols": [
+      "ISRG"
+    ],
+    "headline": "Intuitive Surgical shares are trading higher after Morgan Stanley initiated coverage on the stock with an Overweight rating and announced a $512 price target.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

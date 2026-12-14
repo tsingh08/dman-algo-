@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-14T09:38:41.710403-05:00",
-    "symbols": [
-      "BBT"
-    ],
-    "headline": "Capstone Holding Corp. Extends Credit Facility with Beacon Bank & Trust",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:38:41.935895-05:00",
-    "symbols": [
-      "MSAI"
-    ],
-    "headline": "MultiSensor AI Holdings shares are trading higher after the company announced a $1 million share repurchase program.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:38:41.940490-05:00",
-    "symbols": [
-      "MSAI"
-    ],
-    "headline": "MultiSensor AI Board Approves $1M Share Repurchase Program; Company Reports $20.4M In Cash And No Debt At Q3 End",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:38:42.188557-05:00",
-    "symbols": [
-      "FFAI"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Against Iran \u2014 RYTM, XPRO, VNDA in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:38:42.193071-05:00",
-    "symbols": [
-      "FFAI"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:38:42.197315-05:00",
-    "symbols": [
-      "FFAI"
-    ],
-    "headline": "Faraday Future To Exit Vehicle Manufacturing To Bet on Robotics",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:38:42.201303-05:00",
-    "symbols": [
-      "FFAI"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise as Trump Hints at Renewed US Offensive Against Iran \u2014 RYTM, XPRO, VNDA in Focus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:38:42.205363-05:00",
-    "symbols": [
-      "FFAI"
-    ],
-    "headline": "Faraday Future Intelligent Electric shares are trading higher after the company announced that it will sell its automotive business to focus on physical AI and robotics.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:38:42.460059-05:00",
-    "symbols": [
-      "YMAT"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-14T09:38:42.464512-05:00",
     "symbols": [
       "YMAT"
@@ -4998,5 +4908,95 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-14T11:37:22.656903-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Wells Fargo Maintains Overweight on SpaceX, Lowers Price Target to $240",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T11:37:22.660012-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Musk Wants Weekly Starship Flights but Are Spaceports Fit for Reusable Rockets?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T11:37:24.454451-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Wells Fargo Maintains Overweight on Meta Platforms, Lowers Price Target to $900",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T11:37:24.856103-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Wells Fargo Maintains Overweight on Alphabet, Raises Price Target to $375",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T11:37:25.153905-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Wells Fargo Maintains Overweight on Amazon.com, Raises Price Target to $360",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T11:37:25.379104-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "How Tesla Stacks Up Against Ferrari And General Motors, And The Rest Of The Automobiles Sector",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-14T11:37:39.576132-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "President Trump, At G20 Summit, Said Looking Forward To Working With China On Refineries, Hopes To Make Deal With Xi To Send Oil To China For Refining",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T11:37:39.578950-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "President Trump Says We\u2019re Going To Be Hopefully Making A Deal With President Xi, Where We Send Oil To China For Refinery For Refinement",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T11:37:50.703565-05:00",
+    "symbols": [
+      "COPR"
+    ],
+    "headline": "Shares of copper-related companies are trading lower after Wells Fargo cut its price forecast for the metal. Wells Fargo, on Southern Copper, expects weaker demand and a rise in supply, with anticipation of a recovery in Chilean output.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

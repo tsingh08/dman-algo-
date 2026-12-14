@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-14T09:54:30.724801-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Palantir Technologies Unveils Sovereign AI Tools at AIPCon 12",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T09:54:30.990823-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "NVIDIA May Need to Deliver Bad News Before Chip Stocks Can Rally Again",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:30.993721-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "What&#39;s Going On With AMD Stock Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:30.996372-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "What&#39;s Going On With Broadcom Stock Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:30.999010-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "&#39;Google&#39;s TPU v10 is in high demand by Taiwanese and American ASIC manufacturers&#39; - Commercial Times",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:31.210056-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "HSBC Adjusts Price Target on Applied Materials",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-14T09:54:31.481988-05:00",
     "symbols": [
       "MU"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T14:49:03.761694-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Punchbowl News Reporter Diego Areas Munhoz Posts On X &#34;The WH invited JENSEN HUANG for a G20 gathering in Mar-a-Lago, but Huang won&#39;t be there, according to a source familiar..&#34;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-14T14:49:05.293605-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Jefferies Maintains Buy on Netflix, Lowers Price Target to $80",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T14:49:06.197257-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "NVIDIA May Need to Deliver Bad News Before Chip Stocks Can Rally Again",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T14:49:06.202688-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "What&#39;s Going On With AMD Stock Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T14:49:10.944512-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "Jefferies Maintains Buy on AppLovin, Raises Price Target to $600",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T14:49:11.163831-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "CrowdStrike Stock Pulls Back After Sector&#39;s Major Breaches",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

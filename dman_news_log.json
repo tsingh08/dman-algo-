@@ -1,455 +1,5 @@
 [
   {
-    "ts": "2026-12-14T09:54:36.052186-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "5 Stocks In The Spotlight From Wall Street&#39;s Most Accurate Analysts Last Week",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:36.055980-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Microsoft Azure Outage Disrupts Cloud Services Across Multiple Regions, India\u2019s Largest Airline Scrambles To Restore Operations",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:36.059084-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Microsoft Azure Outage Disrupts Cloud Services Across Multiple Regions, India\u2019s Largest Airline Scrambles To Restore Operations (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:36.276571-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Meta, Cloudflare, Micron And More: CNBC\u2019s \u2018Final Trades\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:36.494273-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Bitcoin Set to Become AI\u2019s Money? Cathie Wood Calls the Crypto \u2018Ahead of Curve\u2019 in a Nod to Coinbase CEO\u2019s Optimism",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:36.706805-05:00",
-    "symbols": [
-      "MARA"
-    ],
-    "headline": "Keybanc Initiates Coverage On MARA Holdings with Underweight Rating, Announces Price Target of $3",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:54:36.927517-05:00",
-    "symbols": [
-      "CLSK"
-    ],
-    "headline": "Keybanc Initiates Coverage On Cleanspark with Sector Weight Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:54:37.141552-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "SunPower Completes Solar Installation at Fortinet Headquarters",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:54:37.366466-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "\u2018Crown Jewels of AI\u2019: Trump Trade Chief Defends Nvidia Chip Crackdown Despite Xi Jinping-Led China\u2019s Retaliation Threat",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:37.586654-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "IonQ Ranks No. 67 on 2026 Deloitte Technology Fast 500\u2122",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:37.589512-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "IonQ Signs Memorandum of Understanding with Azerbaijan Ministry of Economy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:37.592119-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "IonQ Executives Participate in U.S. Chamber of Commerce Meeting in Miami",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:37.819165-05:00",
-    "symbols": [
-      "ACHR"
-    ],
-    "headline": "Archer Aviation Enters Partnership Agreement With Korean Air To Build On Existing UAM Collaboration And Broadens Its Scope To Include Next-Generation Air Mobility Systems And Autonomous Aircraft",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-14T09:54:38.390193-05:00",
-    "symbols": [
-      "CEG"
-    ],
-    "headline": "Constellation Energy Participates in $45 Million Investment in DISA Uranium",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:38.611485-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "Citigroup Upgrades GE Vernova to Buy From Neutral",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:54:38.614276-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "Vietnam National Industry-Energy Group Signs Deal with GE Vernova International",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:54:38.904851-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Boeing&#39;s 777X Hits New Snag as GE Engine Seal Fix Fails Validation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:38.908322-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "SpaceX Turning Into Boeing One Day? Cathie Wood Reassures on Elon Musk\u2019s Worst Fear With \u2018True Talent Is Treasure\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:39.124143-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "GE Aerospace shares are trading lower after reports suggesting that the company is seeking another remedy to address an engine seal issue for the 777X aircraft, which could risk more production delays.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:54:39.127044-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "Boeing&#39;s 777X Hits New Snag as GE Engine Seal Fix Fails Validation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:54:39.130311-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "Reported Earlier, &#39;GE Pivots to New Boeing 777X Engine Seal Fix After Durability Test Failure&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:54:39.348339-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "Nscale Pauses Monarch Compute Campus Construction",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:54:39.572739-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs and Morgan Stanley Agree on 8,700 for the S&amp;P 500 in 2027. BofA Disagrees",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:39.785640-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Mastercard to Establish Cybersecurity Centre of Excellence in Azerbaijan",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:54:40.009791-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "ENEOS Holdings Subsidiary Receives Regulatory Approval for Acquisition of Chevron Singapore",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:54:40.442405-05:00",
-    "symbols": [
-      "NVO"
-    ],
-    "headline": "Novo Nordisk Provides Update on Share Repurchase Program",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-14T09:54:40.664481-05:00",
-    "symbols": [
-      "FCX"
-    ],
-    "headline": "Nvidia To $180? Here Are 10 Top Analyst Forecasts For Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:54:40.668001-05:00",
-    "symbols": [
-      "FCX"
-    ],
-    "headline": "Freeport-McMoRan shares are trading lower after Wells Fargo downgraded the stock from Overweight to Equal-Weight and lowered its price target from $79 to $50.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:54:40.670513-05:00",
-    "symbols": [
-      "FCX"
-    ],
-    "headline": "Wells Fargo Downgrades Freeport-McMoRan to Equal-Weight, Lowers Price Target to $50",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:54:40.897250-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Nvidia To $180? Here Are 10 Top Analyst Forecasts For Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:40.900354-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "This Costco Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:40.902865-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Costco Wins Big From Gas Customers and Doomsday Preppers: How Toilet Paper, Bottled Water Help Retailer",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:40.905360-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Mizuho Maintains Outperform on Costco Wholesale, Lowers Price Target to $1135",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:41.119337-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "What&#39;s Going On With Oracle Stock Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T09:54:41.122483-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Against Iran \u2014 RYTM, XPRO, VNDA in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T09:54:41.124993-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "How to Earn $500 a Month From Oracle Stock Ahead of Q2 Earnings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T09:54:41.127531-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "&#39;OpenAI plans new Texas data centers on land owned by billionaire fracking family&#39; - Semafor Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T09:54:41.130226-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise as Trump Hints at Renewed US Offensive Against Iran \u2014 RYTM, XPRO, VNDA in Focus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T09:54:41.348990-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Fed&#39;s Musalem Says On CNBC Lowering Inflation Is Best Thing Fed Can Do; Monetary Policy Is Intended To Tighten Financial Conditions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:41.351693-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Fed&#39;s Musalem Says On CNBC Economy Is Strong, Labor Market Balanced, Core Inflation Near 3.5% And Broad Based",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:41.354179-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Fed&#39;s Musalem Says On CNBC Dot Plot Is Useful For Policy And Communications But Could Be Improved",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:41.356768-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "St. Louis Fed&#39;s Musalem Says On CNBC Moving Inflation Goal Would Hurt Fed Credibility, Erode Purchasing Power",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:41.359284-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "St. Louis Fed President Alberto Musalem Says On CNBC Fed Is Committed To 2% Inflation Goal, Core Inflation Still Far From It",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:54:41.576761-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Against Iran \u2014 RYTM, XPRO, VNDA in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-14T09:54:41.579399-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Tom Sosnoff Says 20 Years of Stock Market Gains May Have &#39;Messed Everybody Up,&#39; Questions Whether Investors Have Forgotten How Markets Fall",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-14T09:54:41.581887-05:00",
     "symbols": [
       "QQQ"
@@ -4998,5 +4548,455 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:25:56.559408-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Netflix shares are trading lower after Jefferies lowered its price target on the stock from $85 to $80.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T15:25:58.616719-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T15:25:58.835416-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "What&#39;s Going on With Marvell Technology Stock on Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:25:59.051001-05:00",
+    "symbols": [
+      "ON"
+    ],
+    "headline": "onsemi Bluetooth SoC OM6629A Highlighted for CGM Application",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:25:59.271684-05:00",
+    "symbols": [
+      "RIOT"
+    ],
+    "headline": "This Anthropic Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T15:25:59.915367-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "AbbVie&#39;s Announces Phase 3 Results For RINVOQ In Biologic-Experienced HS Patients; RINVOQ Meets Primary And Secondary Endpoints",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:25:59.920090-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "Meta, Spotify, AbbVie and More on CNBC\u2019s \u2018Final Trades\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:00.624468-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Gilead Sciences And Merck Announce FDA Acceptance Of New Drug Application For Investigational Combination Of Once-Weekly Islatravir 2 Mg/Lenacapavir 300 Mg For Treatment Of HIV In Adults Who Are Virologically Suppressed",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T15:26:01.063806-05:00",
+    "symbols": [
+      "HIMS"
+    ],
+    "headline": "Barclays Downgrades Hims &amp; Hers Health to Equal-Weight, Lowers Price Target to $14",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:26:01.281354-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Roblox shares are trading higher after Wedbush raised it price target on the stock from $52 to $70.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:26:01.286327-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Wedbush Maintains Neutral on Roblox, Raises Price Target to $70",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:26:01.505833-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "Deutsche Bank Maintains Buy on Spotify Technology, Raises Price Target to $730",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:26:01.510918-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "Meta, Spotify, AbbVie and More on CNBC\u2019s \u2018Final Trades\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:26:01.944608-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Rocket Lab Wins $591M Viasat Contract To Build 160 Satellite Buses For Equatys Constellation; Additional Orders Could Add $1B",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:02.599732-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "5 Stocks In The Spotlight From Wall Street&#39;s Most Accurate Analysts Last Week",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:03.035568-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Meta, Cloudflare, Micron And More: CNBC\u2019s \u2018Final Trades\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:03.502275-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Bitcoin Set to Become AI\u2019s Money? Cathie Wood Calls the Crypto \u2018Ahead of Curve\u2019 in a Nod to Coinbase CEO\u2019s Optimism",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:03.931638-05:00",
+    "symbols": [
+      "MARA"
+    ],
+    "headline": "Keybanc Initiates Coverage On MARA Holdings with Underweight Rating, Announces Price Target of $3",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:04.148960-05:00",
+    "symbols": [
+      "CLSK"
+    ],
+    "headline": "Keybanc Initiates Coverage On Cleanspark with Sector Weight Rating",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:26:04.792431-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "SunPower Completes Solar Installation at Fortinet Headquarters",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:05.437064-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "Michael Burry Picks His Hong Kong Delivery War Winners",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T15:26:05.443564-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "\u2018Crown Jewels of AI\u2019: Trump Trade Chief Defends Nvidia Chip Crackdown Despite Xi Jinping-Led China\u2019s Retaliation Threat",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T15:26:05.658022-05:00",
+    "symbols": [
+      "JD"
+    ],
+    "headline": "Michael Burry Picks His Hong Kong Delivery War Winners",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:26:06.095691-05:00",
+    "symbols": [
+      "IONQ"
+    ],
+    "headline": "IonQ Ranks No. 67 on 2026 Deloitte Technology Fast 500\u2122",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:06.100911-05:00",
+    "symbols": [
+      "IONQ"
+    ],
+    "headline": "IonQ Signs Memorandum of Understanding with Azerbaijan Ministry of Economy",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:06.106008-05:00",
+    "symbols": [
+      "IONQ"
+    ],
+    "headline": "IonQ Executives Participate in U.S. Chamber of Commerce Meeting in Miami",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:06.329425-05:00",
+    "symbols": [
+      "ACHR"
+    ],
+    "headline": "Archer Aviation Enters Partnership Agreement With Korean Air To Build On Existing UAM Collaboration And Broadens Its Scope To Include Next-Generation Air Mobility Systems And Autonomous Aircraft",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T15:26:06.764702-05:00",
+    "symbols": [
+      "CEG"
+    ],
+    "headline": "Constellation Energy Participates in $45 Million Investment in DISA Uranium",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:07.232833-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "Citigroup Upgrades GE Vernova to Buy From Neutral",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:07.238356-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "Vietnam National Industry-Energy Group Signs Deal with GE Vernova International",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:07.456066-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Boeing&#39;s 777X Hits New Snag as GE Engine Seal Fix Fails Validation",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:07.461398-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "SpaceX Turning Into Boeing One Day? Cathie Wood Reassures on Elon Musk\u2019s Worst Fear With \u2018True Talent Is Treasure\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:07.899863-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "GE Aerospace shares are trading lower after reports suggesting that the company is seeking another remedy to address an engine seal issue for the 777X aircraft, which could risk more production delays.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:07.904814-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "Boeing&#39;s 777X Hits New Snag as GE Engine Seal Fix Fails Validation",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:07.910712-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "Reported Earlier, &#39;GE Pivots to New Boeing 777X Engine Seal Fix After Durability Test Failure&#39; - Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:09.043322-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard to Establish Cybersecurity Centre of Excellence in Azerbaijan",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:09.261285-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "ENEOS Holdings Subsidiary Receives Regulatory Approval for Acquisition of Chevron Singapore",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:10.146175-05:00",
+    "symbols": [
+      "NVO"
+    ],
+    "headline": "Novo Nordisk Provides Update on Share Repurchase Program",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-14T15:26:10.361815-05:00",
+    "symbols": [
+      "FCX"
+    ],
+    "headline": "Nvidia To $180? Here Are 10 Top Analyst Forecasts For Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:26:10.366838-05:00",
+    "symbols": [
+      "FCX"
+    ],
+    "headline": "Freeport-McMoRan shares are trading lower after Wells Fargo downgraded the stock from Overweight to Equal-Weight and lowered its price target from $79 to $50.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:26:10.371611-05:00",
+    "symbols": [
+      "FCX"
+    ],
+    "headline": "Wells Fargo Downgrades Freeport-McMoRan to Equal-Weight, Lowers Price Target to $50",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:26:10.808240-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Nvidia To $180? Here Are 10 Top Analyst Forecasts For Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:10.814229-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "This Costco Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:10.819311-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Costco Wins Big From Gas Customers and Doomsday Preppers: How Toilet Paper, Bottled Water Help Retailer",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:26:11.958386-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Against Iran \u2014 RYTM, XPRO, VNDA in Focus (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

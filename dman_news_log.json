@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-14T09:43:58.821470-05:00",
-    "symbols": [
-      "CIEN"
-    ],
-    "headline": "Rothschild & Co Redburn Adjusts Ciena Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:43:59.031613-05:00",
-    "symbols": [
-      "OR"
-    ],
-    "headline": "Deutsche Bank Research upgrades L'Or\u00e9al to 'Hold' and raises price target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-14T09:43:59.235483-05:00",
     "symbols": [
       "CF"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T12:21:51.249278-05:00",
+    "symbols": [
+      "LXEO"
+    ],
+    "headline": "Stifel Maintains Buy on Lexeo Therapeutics, Raises Price Target to $20",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T12:21:59.326709-05:00",
+    "symbols": [
+      "CRMD"
+    ],
+    "headline": "HC Wainwright &amp; Co. Reiterates Buy on Cormedix, Maintains $13 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

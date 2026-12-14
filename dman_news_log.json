@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-14T09:38:25.845261-05:00",
-    "symbols": [
-      "PL"
-    ],
-    "headline": "Planet Labs Renews And Expands Brazil Federal Police Contract, Supporting Nearly 800 Public Agencies Through Brasil MAIS Program",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:38:26.066336-05:00",
-    "symbols": [
-      "VTRS"
-    ],
-    "headline": "BofA Securities Adjusts Price Target on Viatris to $19 From $18",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:38:26.291627-05:00",
-    "symbols": [
-      "HPK"
-    ],
-    "headline": "HighPeak Energy Enters $200 Million Partnership with PT Energi Mega Persada",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:38:26.523244-05:00",
-    "symbols": [
-      "PLGO"
-    ],
-    "headline": "Vanda Pharmaceuticals, Anthropic, Johnson Outdoors And Other Big Stocks Moving Lower In Monday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:38:26.745119-05:00",
-    "symbols": [
-      "BRSP"
-    ],
-    "headline": "BofA Securities Adjusts Price Target on BrightSpire Capital",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:38:26.965936-05:00",
-    "symbols": [
-      "EG"
-    ],
-    "headline": "Morgan Stanley Adjusts Price Target on Everest Group, Ltd.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:38:27.192909-05:00",
-    "symbols": [
-      "BKR"
-    ],
-    "headline": "Expro Goes Big on Deepwater With $3.5 Billion Baker Hughes Deal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T09:38:27.197920-05:00",
-    "symbols": [
-      "BKR"
-    ],
-    "headline": "Baker Hughes Values SSPS Business At Approximately 7x 2026 Expected EBITDA In $3.5B Sale To Expro",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-14T09:38:27.202046-05:00",
     "symbols": [
       "BKR"
@@ -4998,5 +4918,85 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T11:02:19.830875-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Exascale Labs Announces $59 Million GPU Compute Agreements Utilizing NVIDIA Hardware",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T11:02:19.837426-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "PayRewards Announces Partnership with FrequentFan",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T11:02:19.840754-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Wells Fargo Analyst Adjusts SpaceX Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T11:02:20.084241-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Meta Integrates Adobe Tools into Muse AI Agent",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-14T11:02:20.087724-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Haven Expands Security Capabilities Across Microsoft 365 Ecosystem",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T11:03:19.860643-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Morgan Stanley Adjusts Price Target on Micron Technology to $1,080 From $1,200",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T11:03:20.078417-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Stephens Adjusts Price Target on Salesforce",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T11:04:19.832259-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Fund Leads ClickHouse's $500 Million Series E Funding Round",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

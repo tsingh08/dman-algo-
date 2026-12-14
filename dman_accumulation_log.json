@@ -1,23 +1,5 @@
 [
  {
-  "ts": "2026-10-01T15:54:50.624172-04:00",
-  "ticker": "VTEI",
-  "price": 95.58,
-  "rvol": 3.61,
-  "drift_pct": 0.24,
-  "range_ratio": 0.44,
-  "near_high": 0.951
- },
- {
-  "ts": "2026-10-01T15:54:50.624174-04:00",
-  "ticker": "PBUS",
-  "price": 76.73,
-  "rvol": 2.0,
-  "drift_pct": 0.76,
-  "range_ratio": 0.52,
-  "near_high": 0.983
- },
- {
   "ts": "2026-10-01T15:54:50.624177-04:00",
   "ticker": "TOPT",
   "price": 34.95,
@@ -4498,5 +4480,23 @@
   "drift_pct": 0.29,
   "range_ratio": 0.5,
   "near_high": 1.0
+ },
+ {
+  "ts": "2026-12-14T15:18:04.437643-05:00",
+  "ticker": "SCII",
+  "price": 10.3,
+  "rvol": 56.19,
+  "drift_pct": 0.29,
+  "range_ratio": 0.5,
+  "near_high": 1.0
+ },
+ {
+  "ts": "2026-12-14T15:18:04.437662-05:00",
+  "ticker": "SAAQ",
+  "price": 10.08,
+  "rvol": 1.82,
+  "drift_pct": 0.0,
+  "range_ratio": 0.6,
+  "near_high": 0.996
  }
 ]

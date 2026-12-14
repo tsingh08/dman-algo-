@@ -1,225 +1,5 @@
 [
   {
-    "ts": "2026-12-14T10:05:33.272121-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "Wells Fargo Securities Upgrades Biogen to Buy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T10:05:34.895394-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "Rocket Lab Sets Annual Launch Record With 100% Mission Success",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T10:05:35.553003-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Palo Alto Networks CEO Nikesh Arora Joins ClickHouse Board of Directors",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T10:05:37.543195-05:00",
-    "symbols": [
-      "JOBY"
-    ],
-    "headline": "Joby Aviation Completes First Flights Between Dubai International Airport and Marina Vertiports",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T10:05:37.983480-05:00",
-    "symbols": [
-      "NRG"
-    ],
-    "headline": "Citigroup Adjusts Price Target on NRG Energy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T10:05:38.631092-05:00",
-    "symbols": [
-      "RTX"
-    ],
-    "headline": "RTX's Collins Aerospace Secures $8.3 Million Netherlands Deal for MAPS Gen II System",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T10:05:39.085971-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "Truist Securities Adjusts Caterpillar Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T10:05:39.985363-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "UnitedHealth Group to Host 2026 Enterprise Summit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T10:05:41.319070-05:00",
-    "symbols": [
-      "FDX"
-    ],
-    "headline": "FedEx Signs Memorandum of Understanding with Vietnam Airlines",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T10:05:49.715341-05:00",
-    "symbols": [
-      "CRMD"
-    ],
-    "headline": "CorMedix Lands Major Medicare Advantage Deal to Expand DefenCath Access",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T10:05:50.388714-05:00",
-    "symbols": [
-      "ISOU"
-    ],
-    "headline": "IsoEnergy&#39;s Strategic Investee DISA Uranium Upsizes Oversubscribed Private Placement To Over $150M, Securing Additional $45M+ Commitments",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T10:16:21.784868-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Why Is Exascale Labs Stock Surging Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T10:16:24.290633-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "B of A Securities Maintains Buy on Micron Technology, Lowers Price Target to $950",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T10:16:25.929465-05:00",
-    "symbols": [
-      "NIO"
-    ],
-    "headline": "Nio Stock Pops: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T10:16:27.541714-05:00",
-    "symbols": [
-      "HIMS"
-    ],
-    "headline": "Hims & Hers Health shares are trading lower after Barclays downgraded the stock from Overweight to Equal-Weight and lowered its price target from $35 to $14.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T10:16:28.681152-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "B of A Securities Maintains Neutral on ARM Holdings, Lowers Price Target to $175",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-14T10:16:30.064801-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Michael Saylor&#39;s Strategy Buys 500 Bitcoin as MSTR Fights to Hold $60",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-14T10:16:37.633517-05:00",
-    "symbols": [
-      "KEEL"
-    ],
-    "headline": "D. Boral Capital Initiates Coverage On Keel Infrastructure with Buy Rating, Announces Price Target of $3",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T10:16:42.386860-05:00",
-    "symbols": [
-      "XLAB"
-    ],
-    "headline": "Why Is Exascale Labs Stock Surging Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T10:27:24.033899-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "Shares of AI cloud services providers are trading higher after reports suggesting that OpenAI is in discussions to develop a complex in East Texas called Project Primrose that will comprise at least two data centers with a $4 billion investment planned for each one. The expansion plan may be aiding investor sentiment in the sector following recent concerns over capex spending, policy barriers and hyperscaler finances.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T10:27:24.253824-05:00",
-    "symbols": [
-      "APLD"
-    ],
-    "headline": "Shares of AI cloud services providers are trading higher after reports suggesting that OpenAI is in discussions to develop a complex in East Texas called Project Primrose that will comprise at least two data centers with a $4 billion investment planned for each one. The expansion plan may be aiding investor sentiment in the sector following recent concerns over capex spending, policy barriers and hyperscaler finances.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T10:27:25.780268-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "TeraWulf Eyes $5.25 Billion Debt Raise to Power Construction of Anthropic-Leased Data Center Campus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-14T10:27:27.464439-05:00",
     "symbols": [
       "MU"
@@ -4998,5 +4778,225 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-14T15:48:10.180977-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "The Dollar Just Hit a 21-Month High \u2014 And 40% of S&amp;P 500 Revenue Is Overseas. Here Are the Stocks at Risk",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T15:48:10.730616-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Options Overpriced Earnings Again\u2014Calm Days Were Priced Like A Selloff",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-14T15:48:10.738205-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "The Dollar Just Hit a 21-Month High \u2014 And 40% of S&amp;P 500 Revenue Is Overseas. Here Are the Stocks at Risk",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-14T15:48:10.963737-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "B of A Securities Maintains Buy on Advanced Micro Devices, Lowers Price Target to $550",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T15:48:10.968862-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "NVIDIA Short Interest Climbs After Q3 Earnings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T15:48:12.430167-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Options Overpriced Earnings Again\u2014Calm Days Were Priced Like A Selloff",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T15:48:13.198507-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Options Overpriced Earnings Again\u2014Calm Days Were Priced Like A Selloff",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:48:13.205334-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "NVIDIA Short Interest Climbs After Q3 Earnings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:48:15.525455-05:00",
+    "symbols": [
+      "ENPH"
+    ],
+    "headline": "Enphase Energy Begins US Shipments of IQ System Controller 4",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:48:17.741505-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Rocket Lab Sets Annual Launch Record With 100% Mission Success",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:48:22.295286-05:00",
+    "symbols": [
+      "JOBY"
+    ],
+    "headline": "Joby Aviation Completes First Flights Between Dubai International Airport and Marina Vertiports",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:48:22.734099-05:00",
+    "symbols": [
+      "NRG"
+    ],
+    "headline": "Citigroup Adjusts Price Target on NRG Energy",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:48:26.307844-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "UnitedHealth Group to Host 2026 Enterprise Summit",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T15:48:27.394862-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Options Overpriced Earnings Again\u2014Calm Days Were Priced Like A Selloff",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:48:27.850971-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Options Overpriced Earnings Again\u2014Calm Days Were Priced Like A Selloff",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:48:28.072857-05:00",
+    "symbols": [
+      "FDX"
+    ],
+    "headline": "FedEx Signs Memorandum of Understanding with Vietnam Airlines",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:48:28.304051-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "The Dollar Just Hit a 21-Month High \u2014 And 40% of S&amp;P 500 Revenue Is Overseas. Here Are the Stocks at Risk",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:48:28.543282-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "The Dollar Just Hit a 21-Month High \u2014 And 40% of S&amp;P 500 Revenue Is Overseas. Here Are the Stocks at Risk",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T15:48:30.907268-05:00",
+    "symbols": [
+      "KEEL"
+    ],
+    "headline": "D. Boral Capital Initiates Coverage On Keel Infrastructure with Buy Rating, Announces Price Target of $3",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:48:36.895141-05:00",
+    "symbols": [
+      "XLAB"
+    ],
+    "headline": "Why Is Exascale Labs Stock Surging Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:48:39.583776-05:00",
+    "symbols": [
+      "CRMD"
+    ],
+    "headline": "CorMedix Lands Major Medicare Advantage Deal to Expand DefenCath Access",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T15:48:40.889920-05:00",
+    "symbols": [
+      "ISOU"
+    ],
+    "headline": "IsoEnergy&#39;s Strategic Investee DISA Uranium Upsizes Oversubscribed Private Placement To Over $150M, Securing Additional $45M+ Commitments",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-11T14:02:25.852112-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T14:02:25.855717-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "\u2018Incredibly Strong Leader\u2019: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says \u2018There Is No Replacing Nvidia\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-11T14:03:20.033652-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "AMD and Sabi Announce Collaboration for Brain-AI Interface",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-11T14:03:20.199908-05:00",
-    "symbols": [
-      "DKNG"
-    ],
-    "headline": "Boot Hill Casino and Resort Extends Sports Wagering Partnership with DraftKings",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T14:03:20.204324-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Barclays Adjusts Adobe Price Target to $215 From $255",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-11T14:03:20.208295-05:00",
-    "symbols": [
-      "OXY"
-    ],
-    "headline": "UBS Adjusts Price Target on Occidental Petroleum to $65 From $73",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-11T14:03:20.350694-05:00",
-    "symbols": [
-      "ISRG"
-    ],
-    "headline": "Allegheny Health Network Orders 24 da Vinci 5 Surgical Systems",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-11T14:03:20.354725-05:00",
     "symbols": [
       "SLB"
@@ -4996,6 +4926,76 @@
     ],
     "headline": "Citigroup Adjusts Price Target on NRG Energy",
     "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T09:38:37.007037-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Supreme Court Declines To Hear Apple, Masimo Patent Dispute That Led To Apple Watch Import Ban",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T09:38:37.270566-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Bitcoin&#39;s Quantum Panic May Already Be Over, eToro Founder Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T09:38:38.266037-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Bitcoin&#39;s Quantum Panic May Already Be Over, eToro Founder Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T09:38:39.515284-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "How Broadcom Stacks Up Against NVIDIA And Micron Technology, And The Rest Of The Semiconductors &amp; Semiconductor Equipment Sector",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T09:38:48.077032-05:00",
+    "symbols": [
+      "ISRG"
+    ],
+    "headline": "Morgan Stanley Initiates Coverage On Intuitive Surgical with Overweight Rating, Announces Price Target of $512",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T09:38:48.768383-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "TD Cowen Maintains Buy on Costco Wholesale, Raises Price Target to $1225",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T09:38:52.853700-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "&#39;Stellantis To Cut Production At Nine North American Plants To Address Market Conditions&#39; - Automaker",
+    "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
   }

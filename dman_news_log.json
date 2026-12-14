@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-14T09:44:00.529863-05:00",
-    "symbols": [
-      "QUIK"
-    ],
-    "headline": "QuickLogic Signs Mid-Six-Figure Customer Contract For Floating-Point Libraries Supporting Its eFPGA Hard IP On Advanced Intel 18A-P Process Technology From Intel Foundry.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:00.937814-05:00",
-    "symbols": [
-      "HAL"
-    ],
-    "headline": "Aquafortus Launches ABX\u2122 Mobile Desalination Unit with Backing from Halliburton",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:01.343820-05:00",
-    "symbols": [
-      "IMMR"
-    ],
-    "headline": "Immersion Extends Stock Repurchase Program Expiration Date By Two Years To December 29, 2028; $39.3M Available For Repurchases As Of October 31, 2026",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:01.348508-05:00",
-    "symbols": [
-      "IMMR"
-    ],
-    "headline": "Immersion Increases Quarterly Dividend From $0.075 To $0.10 Per Share, Payable On January 18, 2027.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:01.352985-05:00",
-    "symbols": [
-      "IMMR"
-    ],
-    "headline": "Immersion Q2 Adj. EPS $0.73 Beats $0.04 Estimate, Sales $667.785M Beat $3.371M Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:01.548779-05:00",
-    "symbols": [
-      "DELL"
-    ],
-    "headline": "JD Vance Urges Every Employer in US to Match $1,000 Trump Accounts for Workers\u2019 Children: \u2018Give These People Ownership\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:01.944465-05:00",
-    "symbols": [
-      "ERAS"
-    ],
-    "headline": "Erasca Appoints New Members to Board of Directors and Scientific Advisory Board",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:02.382266-05:00",
-    "symbols": [
-      "PL"
-    ],
-    "headline": "Planet Labs Renews And Expands Brazil Federal Police Contract, Supporting Nearly 800 Public Agencies Through Brasil MAIS Program",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T09:44:02.580652-05:00",
-    "symbols": [
-      "VTRS"
-    ],
-    "headline": "BofA Securities Adjusts Price Target on Viatris to $19 From $18",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-14T09:44:02.794195-05:00",
     "symbols": [
       "HPK"
@@ -4995,6 +4905,96 @@
       "PRM"
     ],
     "headline": "Dow Dips Over 400 Points; Lattice Semiconductor Shares Surge",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T12:54:45.213926-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Elon Musk, Tim Cook And Sam Altman Are Included In Guest List For G20 Dinner; Jensen Huang And Nvidia Management Did Not Make The List",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T12:54:46.012998-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Elon Musk, Tim Cook And Sam Altman Are Included In Guest List For G20 Dinner; Jensen Huang And Nvidia Management Did Not Make The List",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T12:54:46.285329-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Elon Musk, Tim Cook And Sam Altman Are Included In Guest List For G20 Dinner; Jensen Huang And Nvidia Management Did Not Make The List",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T12:54:46.552402-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Elon Musk, Tim Cook And Sam Altman Are Included In Guest List For G20 Dinner; Jensen Huang And Nvidia Management Did Not Make The List",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T12:54:46.555540-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Humanoid Robots Could Go Mainstream in 2027: 2 Robotics ETFs to Watch as Factory Automation Takes Off",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T12:54:47.874835-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Elon Musk, Tim Cook And Sam Altman Are Included In Guest List For G20 Dinner; Jensen Huang And Nvidia Management Did Not Make The List",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-14T12:55:01.223785-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "Shares of precious metals-related companies are trading lower as rising oil prices buoy dollar strength. Investors may worry the Fed will keep rates hawkish, with expectations of a hike in January 2027.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T12:55:03.456642-05:00",
+    "symbols": [
+      "BTQ"
+    ],
+    "headline": "BTQ Technologies shares are trading lower. The company announced the pricing of an offering of 15,748,031 shares and warrants to purchase up to 15,748,031 additional shares at a combined price of $1.905 per share and warrant.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T12:55:13.245749-05:00",
+    "symbols": [
+      "OPAL"
+    ],
+    "headline": "OPAL Fuels shares are trading higher after Form 4 filings showed its Director and Co-CEO bought company stock.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

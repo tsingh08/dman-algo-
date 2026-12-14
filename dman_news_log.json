@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-14T09:43:52.788561-05:00",
-    "symbols": [
-      "VSAT"
-    ],
-    "headline": "Rocket Lab Wins $591M Viasat Contract To Build 160 Satellite Buses For Equatys Constellation; Additional Orders Could Add $1B",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-14T09:43:52.999092-05:00",
     "symbols": [
       "BTGO"
@@ -4996,6 +4986,16 @@
     ],
     "headline": "&#39;Stellantis To Cut Production At Nine North American Plants To Address Market Conditions&#39; - Automaker",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T12:03:20.001369-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "Stellantis Announces North American Production Suspensions for Q1 2027",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
   }

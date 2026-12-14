@@ -3259,72 +3259,72 @@
 "ticker": "AAPL",
 "entry": 348.84,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": -2.72,
 "entry_lim": 347.5993,
-"pnl_lim_pct": null
+"pnl_lim_pct": -2.37
 },
 {
 "date": "2026-12-04",
 "ticker": "MSFT",
 "entry": 457.3,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": -3.58,
 "entry_lim": 452.25,
-"pnl_lim_pct": null
+"pnl_lim_pct": -2.51
 },
 {
 "date": "2026-12-04",
 "ticker": "AMZN",
 "entry": 255.83,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": -1.11,
 "entry_lim": 255.7926,
-"pnl_lim_pct": null
+"pnl_lim_pct": -1.1
 },
 {
 "date": "2026-12-04",
 "ticker": "TSLA",
 "entry": 370.805,
 "rsi2": 1.2,
-"pnl_pct": null,
+"pnl_pct": -0.73,
 "entry_lim": 370.805,
-"pnl_lim_pct": null
+"pnl_lim_pct": -0.73
 },
 {
 "date": "2026-12-04",
 "ticker": "PLTR",
 "entry": 176.21,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": 3.12,
 "entry_lim": 176.21,
-"pnl_lim_pct": null
+"pnl_lim_pct": 3.12
 },
 {
 "date": "2026-12-04",
 "ticker": "GME",
 "entry": 25.13,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": -18.34,
 "entry_lim": 25.13,
-"pnl_lim_pct": null
+"pnl_lim_pct": -18.34
 },
 {
 "date": "2026-12-04",
 "ticker": "ABNB",
 "entry": 180.92,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": 4.34,
 "entry_lim": 180.92,
-"pnl_lim_pct": null
+"pnl_lim_pct": 4.34
 },
 {
 "date": "2026-12-04",
 "ticker": "CVX",
 "entry": 213.685,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": -6.48,
 "entry_lim": 213.3715,
-"pnl_lim_pct": null
+"pnl_lim_pct": -6.35
 },
 {
 "date": "2026-12-07",
@@ -3684,6 +3684,150 @@
 "rsi2": 0.0,
 "pnl_pct": null,
 "entry_lim": 1069.44,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "XBI",
+"entry": 157.48,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 157.1116,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "AAPL",
+"entry": 339.725,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 339.725,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "SNOW",
+"entry": 267.0,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": null,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "PLTR",
+"entry": 179.0,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 179.0,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "MRNA",
+"entry": 231.282,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 231.282,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "GILD",
+"entry": 163.81,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 163.81,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "VRTX",
+"entry": 526.42,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 523.9869,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "SPOT",
+"entry": 637.38,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 637.1197,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "CRWD",
+"entry": 226.3,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 226.3,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "PANW",
+"entry": 427.59,
+"rsi2": 4.0,
+"pnl_pct": null,
+"entry_lim": 427.59,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "NET",
+"entry": 312.24,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": null,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "ZS",
+"entry": 253.502,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 253.502,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "LMT",
+"entry": 610.0,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 610.0,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "V",
+"entry": 429.51,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 429.51,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "MA",
+"entry": 661.14,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 661.14,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-11",
+"ticker": "COST",
+"entry": 1047.5,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 1047.5,
 "pnl_lim_pct": null
 }
 ]

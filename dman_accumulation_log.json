@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-10-01T15:11:50.036928-04:00",
-  "ticker": "TSXU",
-  "price": 63.25,
-  "rvol": 2.14,
-  "drift_pct": 1.35,
-  "range_ratio": 0.29,
-  "near_high": 0.973
- },
- {
-  "ts": "2026-10-01T15:11:50.036931-04:00",
-  "ticker": "SMB",
-  "price": 16.95,
-  "rvol": 2.51,
-  "drift_pct": 0.21,
-  "range_ratio": 0.52,
-  "near_high": 0.979
- },
- {
-  "ts": "2026-10-01T15:54:50.624154-04:00",
-  "ticker": "VPLS",
-  "price": 73.785,
-  "rvol": 2.33,
-  "drift_pct": 1.03,
-  "range_ratio": 0.48,
-  "near_high": 0.959
- },
- {
   "ts": "2026-10-01T15:54:50.624165-04:00",
   "ticker": "POCT",
   "price": 48.01,
@@ -4497,6 +4470,33 @@
   "rvol": 2.72,
   "drift_pct": 0.05,
   "range_ratio": 0.57,
+  "near_high": 0.969
+ },
+ {
+  "ts": "2026-12-14T09:40:32.905135-05:00",
+  "ticker": "BRVE",
+  "price": 27.615,
+  "rvol": 1.74,
+  "drift_pct": 0.52,
+  "range_ratio": 0.33,
+  "near_high": 0.96
+ },
+ {
+  "ts": "2026-12-14T09:40:32.905153-05:00",
+  "ticker": "SCII",
+  "price": 10.3,
+  "rvol": 56.19,
+  "drift_pct": 0.29,
+  "range_ratio": 0.5,
+  "near_high": 1.0
+ },
+ {
+  "ts": "2026-12-14T09:40:32.905156-05:00",
+  "ticker": "NHP",
+  "price": 15.815,
+  "rvol": 1.86,
+  "drift_pct": 0.09,
+  "range_ratio": 0.45,
   "near_high": 0.969
  }
 ]

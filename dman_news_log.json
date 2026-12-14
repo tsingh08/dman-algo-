@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-14T10:38:21.047784-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Stock of the Day: Is Microsoft About to Drop?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T10:38:29.514845-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "BitMine Buys 7,578 ETH, Rallies 4% as Tom Lee Sees Selloff \u2018Largely Behind Us\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-14T10:38:41.998959-05:00",
-    "symbols": [
-      "ICU"
-    ],
-    "headline": "SeaStar Medical Holding shares are trading higher after the company announced that the FDA has granted Breakthrough Device Designation for its Selective Cytopheretic Device therapy for pediatric sepsis.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T10:38:42.002019-05:00",
-    "symbols": [
-      "ICU"
-    ],
-    "headline": "SeaStar Medical&#39;s SCD Therapy Receives FDA Breakthrough Device Designation For Pediatric Sepsis Treatment",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-14T10:38:44.153997-05:00",
     "symbols": [
       "ORKA"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T16:32:20.111665-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Reports Fiscal Q2 2027 Financial Results",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T16:32:20.378556-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Delays Release of AI Features for Apple Watch",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T16:32:20.652112-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Amazon Warehouse Workers in Redlands Launch Unionization Campaign",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T16:32:20.656875-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Amazon and Santander Launch BNPL Partnership in Ireland",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

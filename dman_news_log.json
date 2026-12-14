@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-14T09:38:41.490323-05:00",
-    "symbols": [
-      "WAL"
-    ],
-    "headline": "Western Alliance Bancorporation Preferred Stock Ex-Dividend Date",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-14T09:38:41.710403-05:00",
     "symbols": [
       "BBT"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T11:32:19.837852-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "BofA Global Research Adjusts Arm Holdings Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

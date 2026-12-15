@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-15T10:25:23.702699-05:00",
-    "symbols": [
-      "ABSI"
-    ],
-    "headline": "Absci shares are trading lower after the company reported interim proof-of-concept Phase 2a data from its Phase 1/2a HEADLINE clinical trial of ABS-201.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T10:25:23.946587-05:00",
-    "symbols": [
-      "ABSI"
-    ],
-    "headline": "12 Health Care Stocks Moving In Tuesday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T10:25:23.950337-05:00",
-    "symbols": [
-      "ABSI"
-    ],
-    "headline": "Absci Reports Interim Proof-Of-Concept Phase 2a Data From Phase 1/2a HEADLINE Clinical Trial Of ABS-201, Demonstrating Placebo-Adjusted Hair Growth In Pattern Hair Loss",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T10:25:23.953890-05:00",
-    "symbols": [
-      "ABSI"
-    ],
-    "headline": "Absci To Present Interim Data From The Phase 1/2a HEADLINE Trial Of ABS-201 For Pattern Hair Loss On Tuesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-15T10:31:37.445039-05:00",
     "symbols": [
       "AMD"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T14:31:54.405973-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia Dips Below $120 as Polymarket\u2019s \u2018AI Bubble Burst\u2019 Odds Hit 86%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T14:31:55.014320-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "Nvidia Dips Below $120 as Polymarket\u2019s \u2018AI Bubble Burst\u2019 Odds Hit 86%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T14:31:56.482452-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Nvidia Dips Below $120 as Polymarket\u2019s \u2018AI Bubble Burst\u2019 Odds Hit 86%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T14:31:56.899333-05:00",
+    "symbols": [
+      "NRG"
+    ],
+    "headline": "Citigroup Maintains Buy on NRG Energy, Lowers Price Target to $149",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

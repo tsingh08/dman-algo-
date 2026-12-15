@@ -1,855 +1,5 @@
 [
   {
-    "ts": "2026-12-15T09:25:46.294393-05:00",
-    "symbols": [
-      "AMC"
-    ],
-    "headline": "What&#39;s Going On With Skydance Stock Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:46.380454-05:00",
-    "symbols": [
-      "ANNX"
-    ],
-    "headline": "HC Wainwright &amp; Co. Reiterates Buy on Annexon, Maintains $25 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:46.497415-05:00",
-    "symbols": [
-      "ASM"
-    ],
-    "headline": "UBS Downgrades ASM International to Neutral",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:46.609704-05:00",
-    "symbols": [
-      "AUR"
-    ],
-    "headline": "Goldman Sachs Maintains Neutral on Aurora Innovation, Lowers Price Target to $4",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:46.707056-05:00",
-    "symbols": [
-      "BRUN"
-    ],
-    "headline": "Boost Run Converts Two Take-Or-Pay Contracts Worth ~$469M From Backlog Into Revenue-Generating Production At Its Data Centers In Minnesota And Illinois",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:46.835014-05:00",
-    "symbols": [
-      "BSBR"
-    ],
-    "headline": "&#39;Santander Seeks Full Brazil Unit Control in Effort to Fix It&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:46.921973-05:00",
-    "symbols": [
-      "CAPR"
-    ],
-    "headline": "Caprock Mining Corp. Announces Proposed Private Placement",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:46.926573-05:00",
-    "symbols": [
-      "CAPR"
-    ],
-    "headline": "Capricor Therapeutics Announces CEO Transition and Workforce Reduction",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:47.068036-05:00",
-    "symbols": [
-      "COUR"
-    ],
-    "headline": "Coursera Platform Featured in 2026 Digital Talent Development Programme Review",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:47.171069-05:00",
-    "symbols": [
-      "DJT"
-    ],
-    "headline": "Trump Media Shareholders Approve TAE Technologies Merger",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:47.175706-05:00",
-    "symbols": [
-      "DJT"
-    ],
-    "headline": "Trump Media &amp; Technology Group Receives Shareholders&#39; Approval For The Proposed Merger With TAE Technologies; Merger Is Expected To Close No Later Than December 18, 2026",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:47.374095-05:00",
-    "symbols": [
-      "INDI"
-    ],
-    "headline": "indie Semiconductor Announces New Employee Inducement Grants",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:47.545331-05:00",
-    "symbols": [
-      "INTR"
-    ],
-    "headline": "Intrepid Metals Completes Acquisition of Corral Copper Land Package",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:47.643930-05:00",
-    "symbols": [
-      "JBLU"
-    ],
-    "headline": "Amazon&#39;s 364-Day Nvidia AI Chip Deal - What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:47.819883-05:00",
-    "symbols": [
-      "LAES"
-    ],
-    "headline": "SEALSQ Outlines Strategy To Secure AI Agents With Quantum-Resistant Semiconductors, Digital Identities And Cryptographic Authentication",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:48.028880-05:00",
-    "symbols": [
-      "LYG"
-    ],
-    "headline": "FCA Scraps Motor Finance Scheme",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:48.120096-05:00",
-    "symbols": [
-      "MEDS"
-    ],
-    "headline": "DataMeds AI Announces That The U.S. Patent And Trademark Office Has Registered Two Class 5 Trademarks For Forzet And Galectovid To Tollo Health",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:48.292364-05:00",
-    "symbols": [
-      "PONY"
-    ],
-    "headline": "Silver Pony Resources Corp. Announces Board Appointment, Stock Option Grant, and OTCQB Listing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:48.379168-05:00",
-    "symbols": [
-      "QS"
-    ],
-    "headline": "Goldman Sachs Maintains Sell on QuantumScape, Lowers Price Target to $2",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:25:48.464697-05:00",
-    "symbols": [
-      "RZLV"
-    ],
-    "headline": "Rezolve Ai Extends Debt Maturities, Cuts Annual Operating Costs By $42M, And Expects To Fund Operations Without Additional Capital Raise",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:48.554277-05:00",
-    "symbols": [
-      "SABR"
-    ],
-    "headline": "Breeze Airways Goes Live Through Sabre To Expand Reach In Corporate, Government, And Military Travel Markets",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:48.651465-05:00",
-    "symbols": [
-      "SANA"
-    ],
-    "headline": "BofA Adjusts Price Target on Sana Biotechnology to $7 From $6, Keeps Buy Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:48.769264-05:00",
-    "symbols": [
-      "SPCE"
-    ],
-    "headline": "Virgin Galactic and Abu Dhabi Investment Office to Explore Spaceflight Operations",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:48.857768-05:00",
-    "symbols": [
-      "STLA"
-    ],
-    "headline": "USTR Files Determination That Mexico\u2019s Practices Over Structural Excess Capacity In Manufacturing Sectors Are Actionable Under Section 301",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:48.947869-05:00",
-    "symbols": [
-      "TIGR"
-    ],
-    "headline": "Tiger Gold Corp. Completes 2026 Drill Program at Ceibal Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T09:25:49.042275-05:00",
-    "symbols": [
-      "TLRY"
-    ],
-    "headline": "Tilray Brands Unveils 2026 Canadian Cannabis Holiday Gift Guide",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:25:49.163307-05:00",
-    "symbols": [
-      "TROX"
-    ],
-    "headline": "Goldman Sachs Maintains Sell on Tronox Holdings, Lowers Price Target to $2.25",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:49.302743-05:00",
-    "symbols": [
-      "WIT"
-    ],
-    "headline": "Wipro Survey Finds 96% of Enterprises Expect Higher AI Spending in 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:49.437284-05:00",
-    "symbols": [
-      "WVE"
-    ],
-    "headline": "BofA Securities Adjusts Wave Life Sciences Price Target to $13 From $16, Maintains Buy Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:49.579745-05:00",
-    "symbols": [
-      "XNDU"
-    ],
-    "headline": "Rosenblatt Initiates Coverage On Xanadu Quantum with Buy Rating, Announces Price Target of $10",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:49.727293-05:00",
-    "symbols": [
-      "YSXT"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Monday&#39;s After-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:49.822006-05:00",
-    "symbols": [
-      "PPCB"
-    ],
-    "headline": "12 Health Care Stocks Moving In Tuesday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:49.826652-05:00",
-    "symbols": [
-      "PPCB"
-    ],
-    "headline": "Why Dave &amp; Buster&#39;s Shares Are Trading Higher By Around 15%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:49.831490-05:00",
-    "symbols": [
-      "PPCB"
-    ],
-    "headline": "Propanc Biopharma shares are trading higher after the company applied to the SEC to withdraw an S-1 Registration Statement filed in October 2026, effectively canceling a potential offering of securities.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:49.836152-05:00",
-    "symbols": [
-      "PPCB"
-    ],
-    "headline": "Reported December 14, Propanc Biopharma Applies To Withdraw S-1 Securities Registration Statement Filed In October 2026",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:49.922234-05:00",
-    "symbols": [
-      "PLAY"
-    ],
-    "headline": "UBS Maintains Neutral on Dave &amp; Buster&#39;s Enter, Lowers Price Target to $6.5",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T09:25:49.926902-05:00",
-    "symbols": [
-      "PLAY"
-    ],
-    "headline": "Dave &amp; Buster\u2019s Targets Further Cuts After Identifying $45 Million in Savings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T09:25:49.931416-05:00",
-    "symbols": [
-      "PLAY"
-    ],
-    "headline": "Why Dave &amp; Buster&#39;s Shares Are Trading Higher By Around 15%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T09:25:49.935954-05:00",
-    "symbols": [
-      "PLAY"
-    ],
-    "headline": "Dave & Buster's Entertainment shares are trading higher after the company reported better-than-expected Q3 sales results.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T09:25:49.940376-05:00",
-    "symbols": [
-      "PLAY"
-    ],
-    "headline": "Oracle, Heico And 3 Stocks To Watch Heading Into Tuesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T09:25:50.034654-05:00",
-    "symbols": [
-      "SMHI"
-    ],
-    "headline": "SEACOR Marine Holdings shares are trading higher after the company announced it will be acquired by Britoil.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T09:25:50.040604-05:00",
-    "symbols": [
-      "SMHI"
-    ],
-    "headline": "SEACOR Marine Announces $9.50/Share All-Cash Deal To Be Acquired By Britoil; Expects Close In 1H 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T09:25:50.179102-05:00",
-    "symbols": [
-      "ENRD"
-    ],
-    "headline": "12 Industrials Stocks Moving In Tuesday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:50.278127-05:00",
-    "symbols": [
-      "CMTG"
-    ],
-    "headline": "Claros Mortgage Trust, Inc. Announces Resolution of Three Risk Rated 5 Loans Totaling $619 Million",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:50.376084-05:00",
-    "symbols": [
-      "KOD"
-    ],
-    "headline": "Kodiak Sciences&#39; Keyzelody Meets Primary And Key Secondary Endpoints In First Phase 3 PEAK Cohort, Both Doses Show Significant Vision Gains",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:50.381437-05:00",
-    "symbols": [
-      "KOD"
-    ],
-    "headline": "12 Health Care Stocks Moving In Tuesday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:50.386205-05:00",
-    "symbols": [
-      "KOD"
-    ],
-    "headline": "Kodiak Sciences shares are trading higher after the company announced that it will report topline results from its PEAK Phase 3 study of Keyzelody/KSI-101 to treat patients with Macular Edema Secondary to Inflammation on December 15.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:50.390617-05:00",
-    "symbols": [
-      "KOD"
-    ],
-    "headline": "Kodiak Sciences To Report Topline Phase 3 PEAK Data For Keyzelody In Inflammation-Related Macular Edema December 15",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:50.501213-05:00",
-    "symbols": [
-      "KYTX"
-    ],
-    "headline": "Kyverna Therapeutics Receives FDA Acceptance For Biologics License Application Review For Miv-Cel/KYV-101 To Treat Stiff Person Syndrome; PDUFA Target Action Date Set For June 15, 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:50.636191-05:00",
-    "symbols": [
-      "RLAY"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Mulls Sending American Crude to China for Refinement\u2014 ORCL, NET, HEI in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:50.640867-05:00",
-    "symbols": [
-      "RLAY"
-    ],
-    "headline": "Citizens Maintains Market Outperform on Relay Therapeutics, Raises Price Target to $30",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:50.645236-05:00",
-    "symbols": [
-      "RLAY"
-    ],
-    "headline": "Relay Therapeutics Outlines Accelerated FDA Approval Path For Zovegalisib in Rare Vascular Conditions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:50.649556-05:00",
-    "symbols": [
-      "RLAY"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise as Trump Mulls Sending American Crude to China for Refinement \u2014 ORCL, NET, HEI in Focus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:50.653975-05:00",
-    "symbols": [
-      "RLAY"
-    ],
-    "headline": "Relay Therapeutics shares are trading higher after the company announced that data from its ongoing Phase 2 ReInspire trial of zovegalisib in vascular anomalies showed durable lesion reduction, with tolerability data supporting potential for chronic dosing. Also, an FDA meeting confirmed eligibility for a possible accelerated approval pathway.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:50.746766-05:00",
-    "symbols": [
-      "GENC"
-    ],
-    "headline": "Gencor Industries Q4 EPS $0.31 Beats $0.17 Estimate, Sales $28.033M Beat $26.300M Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:50.835932-05:00",
-    "symbols": [
-      "VERI"
-    ],
-    "headline": "Veritone Refinances $38.7M Convertible Notes, Extends Debt Maturity To December 2028; Targets Up To 25% Operating Expense Reduction",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:50.924370-05:00",
-    "symbols": [
-      "YTRA"
-    ],
-    "headline": "Yatra Online shares are trading higher after the company announced hat it has entered into a definitive share purchase agreement, through its subsidiaries, THCL Travel Holding Cyprus Limited and Asia Consolidated, to sell a controlling stake to Le Travenues Technology.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:50.929039-05:00",
-    "symbols": [
-      "YTRA"
-    ],
-    "headline": "Yatra, Through Its Subsidiaries, Sells Controlling Stake To ixigo At ~$117.4M",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:51.034849-05:00",
-    "symbols": [
-      "SHMD"
-    ],
-    "headline": "Cantor Fitzgerald Initiates Coverage on SCHMID Group N.V.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:51.136522-05:00",
-    "symbols": [
-      "KULR"
-    ],
-    "headline": "KULR Technology Receives Over $600K Purchase Order For NASA-Compliant Battery Cell Screening For Commercial Space Application",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T09:25:51.227317-05:00",
-    "symbols": [
-      "HUBC"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Tuesday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:51.232269-05:00",
-    "symbols": [
-      "HUBC"
-    ],
-    "headline": "Why Dave &amp; Buster&#39;s Shares Are Trading Higher By Around 15%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:51.236664-05:00",
-    "symbols": [
-      "HUBC"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Monday&#39;s After-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:51.335393-05:00",
-    "symbols": [
-      "OCUL"
-    ],
-    "headline": "Stifel Initiates Coverage On Ocular Therapeutix with Buy Rating, Announces Price Target of $31",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:51.480704-05:00",
-    "symbols": [
-      "TEX"
-    ],
-    "headline": "Why Dave &amp; Buster&#39;s Shares Are Trading Higher By Around 15%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:51.564547-05:00",
-    "symbols": [
-      "TRT"
-    ],
-    "headline": "Trio-Tech International Plans To Discontinue Operations At Tianjin, China, Facility In December",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:51.569098-05:00",
-    "symbols": [
-      "TRT"
-    ],
-    "headline": "Trio-Tech International Sees Q2 Adj EPS $0.09-$0.10 vs $0.07 Est; Sees Sales $23.000M-$24.000M vs $22.133M Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:51.663174-05:00",
-    "symbols": [
-      "ZDGE"
-    ],
-    "headline": "Dow Tumbles Almost 500 Points: Investor Sentiment Weakens, Greed Index In \u2018Extreme Fear\u2019 Zone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T09:25:51.759390-05:00",
-    "symbols": [
-      "ABVX"
-    ],
-    "headline": "Abivax Reports Q3 2026 Financial Results and Business Update",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:51.853151-05:00",
-    "symbols": [
-      "LIDR"
-    ],
-    "headline": "AEye\u2019s OPTIS Perception Solution Completes Qualification Testing With U.S. Tolling Provider",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:51.939088-05:00",
-    "symbols": [
-      "COMP"
-    ],
-    "headline": "Uniserve Deploys NVIDIA B300 Servers at Vancouver Data Centre",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:52.048823-05:00",
-    "symbols": [
-      "IE"
-    ],
-    "headline": "Ivanhoe Electric Confirms Discovery of Copper-Gold-Silver Mineralization at Gleeson Project",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:52.133252-05:00",
-    "symbols": [
-      "PHVS"
-    ],
-    "headline": "Stifel Initiates Coverage On Pharvaris with Buy Rating, Announces Price Target of $59",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:52.300658-05:00",
-    "symbols": [
-      "LYEL"
-    ],
-    "headline": "Lyell Immunopharma Announces Updated Interim Clinical Data From Its Ongoing Pivotal Pinacle Trial Evaluating RondeCel In 82 Patients; Ronde-Cel Achieved A 92% Overall Response Rate And 79% Complete Response Rate In Patients With R/R LBCL In The Ongoing 3l+ Pivotal PINACLE Trial",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:52.305638-05:00",
-    "symbols": [
-      "LYEL"
-    ],
-    "headline": "12 Health Care Stocks Moving In Monday&#39;s After-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:52.397375-05:00",
-    "symbols": [
-      "CABA"
-    ],
-    "headline": "Guggenheim Downgrades Cabaletta Bio to Neutral",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:52.402258-05:00",
-    "symbols": [
-      "CABA"
-    ],
-    "headline": "HC Wainwright &amp; Co. Maintains Buy on Cabaletta Bio, Lowers Price Target to $2.5",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:52.408098-05:00",
-    "symbols": [
-      "CABA"
-    ],
-    "headline": "William Blair Downgrades Cabaletta Bio to Market Perform",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:52.503002-05:00",
-    "symbols": [
-      "SMTC"
-    ],
-    "headline": "Semtech shares are trading higher after Piper Sandler initiated coverage on the stock with an Overweight rating and announced a $130 price target.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:52.507624-05:00",
-    "symbols": [
-      "SMTC"
-    ],
-    "headline": "Piper Sandler Initiates Coverage On Semtech with Overweight Rating, Announces Price Target of $130",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:52.620743-05:00",
-    "symbols": [
-      "GFUZ"
-    ],
-    "headline": "12 Industrials Stocks Moving In Monday&#39;s After-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:52.718597-05:00",
-    "symbols": [
-      "ULCC"
-    ],
-    "headline": "Shares of airline companies are trading lower as rising oil costs weigh on profit margins, as demonstrated by LATAM Airlines Group\u2019s Investor Day presentation, which cited a $2 billion impact for the full year from fuel prices. Reports suggest that Boeing\u2019s 777X program failed validation testing, and the company\u2019s layoffs may weigh on the broader sector outlook.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:52.808291-05:00",
-    "symbols": [
-      "IQMX"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Mulls Sending American Crude to China for Refinement\u2014 ORCL, NET, HEI in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:52.813092-05:00",
-    "symbols": [
-      "IQMX"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise as Trump Mulls Sending American Crude to China for Refinement \u2014 ORCL, NET, HEI in Focus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:52.817699-05:00",
-    "symbols": [
-      "IQMX"
-    ],
-    "headline": "IQM Quantum Computers Selected To Lead \u00a314M UK Government ProQure Consortium To Develop Superconducting Quantum Computing Testbed, Opens Edinburgh R&amp;D Hub",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-15T09:25:52.933699-05:00",
     "symbols": [
       "PFG"
@@ -4998,5 +4148,855 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:13:18.228119-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "8 Of 11 Sectors Fall Tuesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:13:18.231713-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "QUICK SPARK: Meta\u2019s Muse AI Has a 100,000-GPU Secret. Oracle Just Revealed It",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:13:18.496866-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "8 Of 11 Sectors Fall Tuesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:13:19.862024-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Palantir Expands Zeta Partnership To Help Businesses Train and Own Their AI Models",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:21.855793-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "8 Of 11 Sectors Fall Tuesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:22.120944-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "&#39;Case Study Links GLP-1 Weight-Loss Drug To Rare, Potentially Fatal Neurological Complication In 69-Year-Old Patient&#39; - NY Post",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:22.753171-05:00",
+    "symbols": [
+      "VRTX"
+    ],
+    "headline": "Morgan Stanley Maintains Overweight on Vertex Pharmaceuticals, Raises Price Target to $664",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:13:23.569167-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "8 Of 11 Sectors Fall Tuesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:30.115877-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "8 Of 11 Sectors Fall Tuesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:30.119712-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Mastercard Short Interest Rises For Third Straight Report After Q3 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:30.330757-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "8 Of 11 Sectors Fall Tuesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:30.334068-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Short Interest Rises For Third Straight Report After Q3 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:30.541072-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "What&#39;s Going On With Chevron Stock On Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:30.544730-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "8 Of 11 Sectors Fall Tuesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:30.964814-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "8 Of 11 Sectors Fall Tuesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:32.659513-05:00",
+    "symbols": [
+      "FDX"
+    ],
+    "headline": "FedEx Targets AI Integration in Over 50% of Operational Workflows by 2028",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:32.874582-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "8 Of 11 Sectors Fall Tuesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:32.878394-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Redbook Retail Sales Index For December 2026 Vs December 2025: 9.7% YoY",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:32.881705-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Redbook Retail Sales Index Up 9.8% YoY For Week Ended 12/12/26",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:32.884655-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Mulls Sending American Crude to China for Refinement\u2014 ORCL, NET, HEI in Focus (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:33.089750-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "8 Of 11 Sectors Fall Tuesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:13:33.092944-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Mulls Sending American Crude to China for Refinement\u2014 ORCL, NET, HEI in Focus (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:13:33.095890-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "&#39;OpenAI pitches new federal, global AI agencies&#39; - Axios Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:13:33.099088-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise as Trump Mulls Sending American Crude to China for Refinement \u2014 ORCL, NET, HEI in Focus",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:13:33.102307-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "\u2018This Is Not WallStreetBets\u2019: Chamath Palihapitiya, Trump\u2019s ex-AI Czar David Sacks Warn of AI Debt Crisis as SoftBank Credit Swaps Go \u2018Parabolic\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:13:33.308770-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "8 Of 11 Sectors Fall Tuesday As Defensives Lead",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:33.518814-05:00",
+    "symbols": [
+      "AMC"
+    ],
+    "headline": "What&#39;s Going On With Skydance Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:33.727499-05:00",
+    "symbols": [
+      "ANNX"
+    ],
+    "headline": "HC Wainwright &amp; Co. Reiterates Buy on Annexon, Maintains $25 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:33.932849-05:00",
+    "symbols": [
+      "ASM"
+    ],
+    "headline": "UBS Downgrades ASM International to Neutral",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:34.137104-05:00",
+    "symbols": [
+      "AUR"
+    ],
+    "headline": "Goldman Sachs Maintains Neutral on Aurora Innovation, Lowers Price Target to $4",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:34.347845-05:00",
+    "symbols": [
+      "BRUN"
+    ],
+    "headline": "Boost Run Converts Two Take-Or-Pay Contracts Worth ~$469M From Backlog Into Revenue-Generating Production At Its Data Centers In Minnesota And Illinois",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:34.557547-05:00",
+    "symbols": [
+      "BSBR"
+    ],
+    "headline": "&#39;Santander Seeks Full Brazil Unit Control in Effort to Fix It&#39; - Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:35.176552-05:00",
+    "symbols": [
+      "CAPR"
+    ],
+    "headline": "Caprock Mining Corp. Announces Proposed Private Placement",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:35.180236-05:00",
+    "symbols": [
+      "CAPR"
+    ],
+    "headline": "Capricor Therapeutics Announces CEO Transition and Workforce Reduction",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:35.395282-05:00",
+    "symbols": [
+      "COUR"
+    ],
+    "headline": "Coursera Platform Featured in 2026 Digital Talent Development Programme Review",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:35.604383-05:00",
+    "symbols": [
+      "DJT"
+    ],
+    "headline": "Trump Media Shareholders Approve TAE Technologies Merger",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:35.607869-05:00",
+    "symbols": [
+      "DJT"
+    ],
+    "headline": "Trump Media &amp; Technology Group Receives Shareholders&#39; Approval For The Proposed Merger With TAE Technologies; Merger Is Expected To Close No Later Than December 18, 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:35.817025-05:00",
+    "symbols": [
+      "INDI"
+    ],
+    "headline": "indie Semiconductor Announces New Employee Inducement Grants",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:36.227647-05:00",
+    "symbols": [
+      "INTR"
+    ],
+    "headline": "Intrepid Metals Completes Acquisition of Corral Copper Land Package",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:36.437606-05:00",
+    "symbols": [
+      "JBLU"
+    ],
+    "headline": "Amazon&#39;s 364-Day Nvidia AI Chip Deal - What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:36.646259-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "SEALSQ Outlines Strategy To Secure AI Agents With Quantum-Resistant Semiconductors, Digital Identities And Cryptographic Authentication",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:37.082310-05:00",
+    "symbols": [
+      "LYG"
+    ],
+    "headline": "FCA Scraps Motor Finance Scheme",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:37.290530-05:00",
+    "symbols": [
+      "MEDS"
+    ],
+    "headline": "DataMeds AI Announces That The U.S. Patent And Trademark Office Has Registered Two Class 5 Trademarks For Forzet And Galectovid To Tollo Health",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:37.701098-05:00",
+    "symbols": [
+      "PONY"
+    ],
+    "headline": "Silver Pony Resources Corp. Announces Board Appointment, Stock Option Grant, and OTCQB Listing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:37.912755-05:00",
+    "symbols": [
+      "QS"
+    ],
+    "headline": "Goldman Sachs Maintains Sell on QuantumScape, Lowers Price Target to $2",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:13:38.124128-05:00",
+    "symbols": [
+      "RZLV"
+    ],
+    "headline": "Rezolve Ai Extends Debt Maturities, Cuts Annual Operating Costs By $42M, And Expects To Fund Operations Without Additional Capital Raise",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:38.343087-05:00",
+    "symbols": [
+      "SABR"
+    ],
+    "headline": "Breeze Airways Goes Live Through Sabre To Expand Reach In Corporate, Government, And Military Travel Markets",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:38.551352-05:00",
+    "symbols": [
+      "SANA"
+    ],
+    "headline": "BofA Adjusts Price Target on Sana Biotechnology to $7 From $6, Keeps Buy Rating",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:38.986122-05:00",
+    "symbols": [
+      "SPCE"
+    ],
+    "headline": "Virgin Galactic and Abu Dhabi Investment Office to Explore Spaceflight Operations",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:39.192972-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "USTR Files Determination That Mexico\u2019s Practices Over Structural Excess Capacity In Manufacturing Sectors Are Actionable Under Section 301",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:39.404315-05:00",
+    "symbols": [
+      "TIGR"
+    ],
+    "headline": "Tiger Gold Corp. Completes 2026 Drill Program at Ceibal Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T11:13:39.614842-05:00",
+    "symbols": [
+      "TLRY"
+    ],
+    "headline": "Tilray Brands Unveils 2026 Canadian Cannabis Holiday Gift Guide",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:13:39.822260-05:00",
+    "symbols": [
+      "TROX"
+    ],
+    "headline": "Goldman Sachs Maintains Sell on Tronox Holdings, Lowers Price Target to $2.25",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:40.031708-05:00",
+    "symbols": [
+      "UNIT"
+    ],
+    "headline": "Barclays Maintains Equal-Weight on Uniti Group, Lowers Price Target to $10",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:40.241269-05:00",
+    "symbols": [
+      "WIT"
+    ],
+    "headline": "Wipro Survey Finds 96% of Enterprises Expect Higher AI Spending in 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:40.450055-05:00",
+    "symbols": [
+      "WVE"
+    ],
+    "headline": "BofA Securities Adjusts Wave Life Sciences Price Target to $13 From $16, Maintains Buy Rating",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:40.661873-05:00",
+    "symbols": [
+      "XNDU"
+    ],
+    "headline": "Rosenblatt Initiates Coverage On Xanadu Quantum with Buy Rating, Announces Price Target of $10",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:40.864241-05:00",
+    "symbols": [
+      "YSXT"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Monday&#39;s After-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:41.276061-05:00",
+    "symbols": [
+      "PPCB"
+    ],
+    "headline": "12 Health Care Stocks Moving In Tuesday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:41.279308-05:00",
+    "symbols": [
+      "PPCB"
+    ],
+    "headline": "Why Dave &amp; Buster&#39;s Shares Are Trading Higher By Around 15%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:41.282304-05:00",
+    "symbols": [
+      "PPCB"
+    ],
+    "headline": "Propanc Biopharma shares are trading higher after the company applied to the SEC to withdraw an S-1 Registration Statement filed in October 2026, effectively canceling a potential offering of securities.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:41.285773-05:00",
+    "symbols": [
+      "PPCB"
+    ],
+    "headline": "Reported December 14, Propanc Biopharma Applies To Withdraw S-1 Securities Registration Statement Filed In October 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:41.494757-05:00",
+    "symbols": [
+      "PLAY"
+    ],
+    "headline": "UBS Maintains Neutral on Dave &amp; Buster&#39;s Enter, Lowers Price Target to $6.5",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T11:13:41.498021-05:00",
+    "symbols": [
+      "PLAY"
+    ],
+    "headline": "Dave &amp; Buster\u2019s Targets Further Cuts After Identifying $45 Million in Savings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T11:13:41.500933-05:00",
+    "symbols": [
+      "PLAY"
+    ],
+    "headline": "Why Dave &amp; Buster&#39;s Shares Are Trading Higher By Around 15%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T11:13:41.503840-05:00",
+    "symbols": [
+      "PLAY"
+    ],
+    "headline": "Dave & Buster's Entertainment shares are trading higher after the company reported better-than-expected Q3 sales results.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T11:13:41.506742-05:00",
+    "symbols": [
+      "PLAY"
+    ],
+    "headline": "Oracle, Heico And 3 Stocks To Watch Heading Into Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T11:13:41.714876-05:00",
+    "symbols": [
+      "SMHI"
+    ],
+    "headline": "SEACOR Marine Holdings shares are trading higher after the company announced it will be acquired by Britoil.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T11:13:41.718686-05:00",
+    "symbols": [
+      "SMHI"
+    ],
+    "headline": "SEACOR Marine Announces $9.50/Share All-Cash Deal To Be Acquired By Britoil; Expects Close In 1H 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T11:13:42.126272-05:00",
+    "symbols": [
+      "RLAY"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Mulls Sending American Crude to China for Refinement\u2014 ORCL, NET, HEI in Focus (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:42.129489-05:00",
+    "symbols": [
+      "RLAY"
+    ],
+    "headline": "Citizens Maintains Market Outperform on Relay Therapeutics, Raises Price Target to $30",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:42.133071-05:00",
+    "symbols": [
+      "RLAY"
+    ],
+    "headline": "Relay Therapeutics Outlines Accelerated FDA Approval Path For Zovegalisib in Rare Vascular Conditions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:42.136013-05:00",
+    "symbols": [
+      "RLAY"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise as Trump Mulls Sending American Crude to China for Refinement \u2014 ORCL, NET, HEI in Focus",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:13:42.341806-05:00",
+    "symbols": [
+      "KOD"
+    ],
+    "headline": "Kodiak Sciences&#39; Keyzelody Meets Primary And Key Secondary Endpoints In First Phase 3 PEAK Cohort, Both Doses Show Significant Vision Gains",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:42.345338-05:00",
+    "symbols": [
+      "KOD"
+    ],
+    "headline": "12 Health Care Stocks Moving In Tuesday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:42.348534-05:00",
+    "symbols": [
+      "KOD"
+    ],
+    "headline": "Kodiak Sciences shares are trading higher after the company announced that it will report topline results from its PEAK Phase 3 study of Keyzelody/KSI-101 to treat patients with Macular Edema Secondary to Inflammation on December 15.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:42.554388-05:00",
+    "symbols": [
+      "YTRA"
+    ],
+    "headline": "Yatra Online shares are trading higher after the company announced hat it has entered into a definitive share purchase agreement, through its subsidiaries, THCL Travel Holding Cyprus Limited and Asia Consolidated, to sell a controlling stake to Le Travenues Technology.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:42.557994-05:00",
+    "symbols": [
+      "YTRA"
+    ],
+    "headline": "Yatra, Through Its Subsidiaries, Sells Controlling Stake To ixigo At ~$117.4M",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:42.760839-05:00",
+    "symbols": [
+      "SHMD"
+    ],
+    "headline": "Cantor Fitzgerald Initiates Coverage on SCHMID Group N.V.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:43.794286-05:00",
+    "symbols": [
+      "KULR"
+    ],
+    "headline": "KULR Technology Receives Over $600K Purchase Order For NASA-Compliant Battery Cell Screening For Commercial Space Application",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T11:13:44.001126-05:00",
+    "symbols": [
+      "OCUL"
+    ],
+    "headline": "Stifel Initiates Coverage On Ocular Therapeutix with Buy Rating, Announces Price Target of $31",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:44.203894-05:00",
+    "symbols": [
+      "GFUZ"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s After-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:44.407899-05:00",
+    "symbols": [
+      "HUBC"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Tuesday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:44.411453-05:00",
+    "symbols": [
+      "HUBC"
+    ],
+    "headline": "Why Dave &amp; Buster&#39;s Shares Are Trading Higher By Around 15%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:13:44.414742-05:00",
+    "symbols": [
+      "HUBC"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Monday&#39;s After-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

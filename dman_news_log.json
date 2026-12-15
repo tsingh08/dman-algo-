@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-12-15T10:57:06.476804-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Phillip Securities Downgrades Adobe to Reduce",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T11:02:19.830854-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple Begins Shipping Mac Mini Assembled in Houston",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T11:02:20.042592-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "Caterpillar Inc. Maintains Quarterly Dividend",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T11:02:20.046074-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft Recognizes KPI Partners as Fabric Featured Partner",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T11:02:20.049227-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "GE Aerospace Announces $350 Million Investment in New Ohio Manufacturing Facility",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T11:02:20.055675-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Open Secure AI Alliance Expands to Over 300 Members",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T11:02:20.059521-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "Wall Street Analysts Update Ratings and Price Targets for AbbVie",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T11:02:47.415631-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "AI\u2019s $232 Billion Bet Hinges On What Used Chips Are Worth",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T11:02:47.419591-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "EXCLUSIVE: Anthropic\u2019s 303 Million-Share Unlock Tests Scarcity Before Another 1 Billion Shares Arrive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T11:02:47.422539-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Amazon&#39;s 364-Day Nvidia AI Chip Deal - What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-15T11:02:47.426302-05:00",
     "symbols": [
       "SPCX"
@@ -4998,5 +4898,105 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T15:22:53.317227-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "What&#39;s Going On With Meta Platforms Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T15:22:54.338394-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Morgan Stanley Maintains Overweight on Gilead Sciences, Raises Price Target to $198",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T15:22:54.502820-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Roblox Partners with Coda for Robux Distribution in Southeast Asia",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T15:22:55.668146-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "GE Aerospace To Invest Nearly $350M In New Ohio Manufacturing Facility, Expected To Create 250 Jobs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T15:22:55.671428-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "&#39;GE Aerospace CEO Says Company Continues To Learn About GE9X Field Performance Amid Engine Issue&#39; - CNBC",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T15:22:55.674785-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "GE Aerospace CEO Says Company Is Working Closely With Boeing And Regulators On GE9X Redesign, Has High Confidence In Addressing Mid-Seal Issue: CNBC",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T15:22:55.724975-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "Caterpillar Inc. Maintains Quarterly Dividend",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T15:22:56.380400-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Phillip Securities Downgrades Adobe to Reduce",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T15:22:58.325778-05:00",
+    "symbols": [
+      "AIB"
+    ],
+    "headline": "AIB Data Centers shares are trading higher after the company secured key approvals and permits for its South Carolina campus, clearing the way for construction of its CLT1 data center project.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T15:22:59.205367-05:00",
+    "symbols": [
+      "LYEL"
+    ],
+    "headline": "Needham Reiterates Buy on Lyell Immunopharma, Maintains $49 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

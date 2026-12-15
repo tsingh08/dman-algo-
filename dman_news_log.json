@@ -1,255 +1,5 @@
 [
   {
-    "ts": "2026-12-14T14:03:20.061801-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Share Contributions From COO Gwynne Shotwell Deposited Into Trump Accounts",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T14:03:20.346057-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Micron Technology Officer Proposes Sale of Common Stock",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T14:03:20.560477-05:00",
-    "symbols": [
-      "MDB"
-    ],
-    "headline": "OpenEverest Releases Alpha of Version 2.0 with Modular Architecture",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T14:03:20.565799-05:00",
-    "symbols": [
-      "MDB"
-    ],
-    "headline": "Wells Fargo Maintains Bullish Rating on MongoDB",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T14:03:20.571029-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "UBS Adjusts Price Target on Mastercard to $800",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T14:03:20.843749-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "US Supreme Court Declines to Hear Apple-Masimo Patent Dispute",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T14:03:20.849140-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Oova Integrates Apple Health Data",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T14:03:21.079914-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Qualcomm CEO Cristiano Amon to Headline First CES Foundry Keynote",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T14:03:21.321250-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "BofA Securities Maintains Buy Rating on Applied Materials, Cuts Price Target to $370",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T14:03:21.326542-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Lockheed Martin to Begin Talks for Potential $24.3 Billion F-35 Contract with Saudi Arabia",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T14:03:21.332421-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Issues Sell Rating for Helmerich & Payne",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T14:03:21.557971-05:00",
-    "symbols": [
-      "DECK"
-    ],
-    "headline": "Goldman Sachs Adjusts Deckers Outdoor Price Target to $72 From $75",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T14:03:21.778948-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "BofA Securities Maintains Buy Rating on IonQ, Adjusts Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T14:04:20.070441-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "Jefferies Adjusts Price Target on Uber Technologies",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T14:04:39.701521-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Howard Lutnick Hearing \u2018Could Be the Straw that Broke the Camel\u2019s Back\u2019 for Nvidia Stock, Jensen Huang",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T14:04:39.973377-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Nvidia Lost $3 Trillion, But This S&amp;P 500 ETF Came Out Ahead: What Investors Should Know",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T14:04:39.978588-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Howard Lutnick Hearing \u2018Could Be the Straw that Broke the Camel\u2019s Back\u2019 for Nvidia Stock, Jensen Huang",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T14:04:40.248553-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nvidia Lost $3 Trillion, But This S&amp;P 500 ETF Came Out Ahead: What Investors Should Know",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-14T14:04:40.253735-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "IREN Stock Sinks to 52-Week Low: What&#39;s Driving the Weakness?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-14T14:04:40.258251-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Howard Lutnick Hearing \u2018Could Be the Straw that Broke the Camel\u2019s Back\u2019 for Nvidia Stock, Jensen Huang",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-14T14:04:40.757426-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Howard Lutnick Hearing \u2018Could Be the Straw that Broke the Camel\u2019s Back\u2019 for Nvidia Stock, Jensen Huang",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T14:04:41.035191-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Nvidia Lost $3 Trillion, But This S&amp;P 500 ETF Came Out Ahead: What Investors Should Know",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T14:04:41.040292-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Howard Lutnick Hearing \u2018Could Be the Straw that Broke the Camel\u2019s Back\u2019 for Nvidia Stock, Jensen Huang",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T14:04:41.321825-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Howard Lutnick Hearing \u2018Could Be the Straw that Broke the Camel\u2019s Back\u2019 for Nvidia Stock, Jensen Huang",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T14:04:42.429696-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Howard Lutnick Hearing \u2018Could Be the Straw that Broke the Camel\u2019s Back\u2019 for Nvidia Stock, Jensen Huang",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-14T14:04:46.934920-05:00",
     "symbols": [
       "CRWD"
@@ -4998,5 +4748,255 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T09:32:19.811488-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Vensure Employer Solutions Announces Strategic Collaboration with Microsoft",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T09:32:19.817454-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "SLB OneSubsea Awarded Sixth Consecutive Umbilical Contract by ExxonMobil Guyana Limited",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T09:32:19.823134-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "New Reverse-Engineered Broadcom Linux Driver 'BRCMAX' Released",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:32:19.959674-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "AbbVie Launches New BOTOX Cosmetic Campaign",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:32:19.968573-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Chevron Under Investigation by US Lawmakers Regarding Profit Increases",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:32:19.974489-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Visa's Tap to Phone Surpasses 1 Billion Transactions Globally",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:32:19.980129-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Palo Alto Networks Joins Akrites Community as General Member",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:32:19.985330-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Prava Payments Integrates Mastercard Agent Pay and Verifiable Intent",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:32:19.993220-05:00",
+    "symbols": [
+      "OXY"
+    ],
+    "headline": "Goldman Sachs Adjusts Occidental Petroleum Price Target to $65 From $75",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:32:20.677493-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "BofA Securities Maintains Buy Rating on Applied Materials, Cuts Price Target to $370",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:32:20.741706-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "UBS Adjusts Price Target on Mastercard to $800",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:33:19.959703-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Gilead Sciences Senior Vice President of Finance Robert Mecca to Depart",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:33:19.966588-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Zeta Global and Palantir Expand Partnership to Include Tealium's Data Infrastructure",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:33:19.972707-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Roblox Begins Testing Skippable Pre-Roll Video Ads on Mobile",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T09:33:20.128941-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "BofA Securities Adjusts Moderna Price Target to $254 From $260",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:33:20.135574-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX Granted Permission to Operate Starlink in Syria",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T09:33:20.254683-05:00",
+    "symbols": [
+      "VST"
+    ],
+    "headline": "Jefferies & Co Adjusts Vistra Price Target to $163 From $166",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T09:33:20.352173-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Zscaler Participates in Open Secure AI Alliance",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T09:33:20.358064-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "SLB to Supply 55 Kilometers of Umbilical Systems for Guyana Offshore Project",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:33:20.364272-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "CrowdStrike Receives AV-Comparatives Approved Business Product Award",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:33:20.370248-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "RBC Capital Markets Raises Cloudflare Price Target to $371",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:34:19.872869-05:00",
+    "symbols": [
+      "NRG"
+    ],
+    "headline": "Jefferies & Co. Adjusts NRG Energy Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:34:27.830211-05:00",
+    "symbols": [
+      "DECK"
+    ],
+    "headline": "Goldman Sachs Adjusts Deckers Outdoor Price Target to $72 From $75",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T09:34:27.845839-05:00",
+    "symbols": [
+      "IONQ"
+    ],
+    "headline": "BofA Securities Maintains Buy Rating on IonQ, Adjusts Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T09:34:27.861725-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Issues Sell Rating for Helmerich & Payne",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-15T09:25:46.007442-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Redbook Retail Sales Index Up 9.8% YoY For Week Ended 12/12/26",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:46.012307-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Mulls Sending American Crude to China for Refinement\u2014 ORCL, NET, HEI in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:46.017590-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Core PPI MoM For Nov Prior Revised From 0.3% To 0.0%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:46.022366-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "USA Core PPI (YoY) For November Prior Revised From 5.0% To 4.7%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:46.138915-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Mulls Sending American Crude to China for Refinement\u2014 ORCL, NET, HEI in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:46.143598-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "&#39;OpenAI pitches new federal, global AI agencies&#39; - Axios Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:46.148690-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise as Trump Mulls Sending American Crude to China for Refinement \u2014 ORCL, NET, HEI in Focus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:25:46.154869-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "\u2018This Is Not WallStreetBets\u2019: Chamath Palihapitiya, Trump\u2019s ex-AI Czar David Sacks Warn of AI Debt Crisis as SoftBank Credit Swaps Go \u2018Parabolic\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-15T09:25:46.294393-05:00",
     "symbols": [
       "AMC"
@@ -4998,5 +4918,85 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:03:19.826409-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Bank Co-Originates $90.3 Million Loan for Miami Office Campus",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:03:19.931151-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Japanese Haircare Brand &honey Launches New Product Set at Costco",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:03:19.934682-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Daiwa Securities Raises Costco Wholesale Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:03:19.937790-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Tampa General Hospital Amends Lawsuit Against Eli Lilly Over 340B Discounts",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:03:19.940843-05:00",
+    "symbols": [
+      "VRTX"
+    ],
+    "headline": "Morgan Stanley Adjusts Vertex Pharmaceuticals Price Target to $664",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:03:19.943963-05:00",
+    "symbols": [
+      "CEG"
+    ],
+    "headline": "Morgan Stanley Adjusts Constellation Energy Price Target to $400",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:03:19.996055-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Morgan Stanley Adjusts Price Target on Gilead Sciences to $198 From $183",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:03:19.999800-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Deutsche Bank Adjusts Robinhood Markets Price Target to $85 From $115",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

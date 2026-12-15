@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-15T09:41:58.804470-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Jefferies Maintains Buy on Netflix, Lowers Price Target to $80",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:41:58.825619-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Qualcomm Stock Slides As AI Boom Squeezes Smartphone Chip Demand: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:41:58.832944-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Wells Fargo Adjusts Eli Lilly Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:41:58.841621-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Jefferies Maintains Underperform on Roblox, Raises Price Target to $45",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:41:58.848628-05:00",
-    "symbols": [
-      "SPOT"
-    ],
-    "headline": "Jefferies Maintains Buy on Spotify Technology, Raises Price Target to $750",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:41:58.856943-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "Jefferies Maintains Buy on AppLovin, Raises Price Target to $600",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:41:58.863051-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike Stock Pulls Back After Sector&#39;s Major Breaches",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:41:58.884554-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Bitcoin Faces &#39;Death Cross&#39; in 3 Weeks\u2014And Even $60,000 May Not Stop It",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-15T09:41:58.891130-05:00",
     "symbols": [
       "UBER"
@@ -4998,5 +4918,85 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T13:48:50.840139-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nancy Pelosi Stock Picks Near Their End: Congresswoman Spends 21x Salary on New Investment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T13:48:51.096684-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Nancy Pelosi Stock Picks Near Their End: Congresswoman Spends 21x Salary on New Investment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T13:48:51.373890-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "How Micron Technology Stacks Up Against NVIDIA, Broadcom, And The Rest Of The Semiconductors &amp; Semiconductor Equipment Sector",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T13:48:52.510672-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Circle Races to Quantum-Proof USDC as Coinbase, Stripe Threaten Stablecoin Margins",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T13:48:53.391241-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Nancy Pelosi Stock Picks Near Their End: Congresswoman Spends 21x Salary on New Investment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T13:48:53.440091-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Circle Races to Quantum-Proof USDC as Coinbase, Stripe Threaten Stablecoin Margins",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T13:48:54.650379-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Stock Is Back in the AI Game: 4 ETFs Offer Exposure, But Are They Worth the Risk?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T13:48:56.685378-05:00",
+    "symbols": [
+      "SMHI"
+    ],
+    "headline": "B. Riley Securities Downgrades Seacor Marine Hldgs to Neutral, Lowers Price Target to $9.5",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

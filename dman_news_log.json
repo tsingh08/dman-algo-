@@ -1,255 +1,5 @@
 [
   {
-    "ts": "2026-12-14T10:38:44.153997-05:00",
-    "symbols": [
-      "ORKA"
-    ],
-    "headline": "BTIG Maintains Buy on Oruka Therapeutics, Raises Price Target to $179",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T10:49:39.072277-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Here&#39;s How Much $1,000 Invested In Visa 10 Years Ago Would Be Worth Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T10:49:41.363221-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "U.S. Patent Office Confirms Cyber Breach, Says Impact Was \u2018Very Limited\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T11:00:21.596185-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Stock Gains After Bill Ackman Calls It Most Differentiated Among AI, Space Giants",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T11:00:22.964306-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Why Is Anthropic Stock Gaining Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T11:00:22.967067-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Evercore ISI Group Maintains In-Line on NVIDIA, Lowers Price Target to $151",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T11:00:23.453871-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Why Is Anthropic Stock Gaining Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T11:00:46.770549-05:00",
-    "symbols": [
-      "BYSI"
-    ],
-    "headline": "Nasdaq Jumps 200 Points; Zedge Shares Gain After Q1 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T11:02:19.830875-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Exascale Labs Announces $59 Million GPU Compute Agreements Utilizing NVIDIA Hardware",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T11:02:19.837426-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "PayRewards Announces Partnership with FrequentFan",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T11:02:19.840754-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Wells Fargo Analyst Adjusts SpaceX Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T11:02:20.084241-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Meta Integrates Adobe Tools into Muse AI Agent",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-14T11:02:20.087724-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Haven Expands Security Capabilities Across Microsoft 365 Ecosystem",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T11:03:19.860643-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Morgan Stanley Adjusts Price Target on Micron Technology to $1,080 From $1,200",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T11:03:20.078417-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Stephens Adjusts Price Target on Salesforce",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T11:04:19.832259-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Fund Leads ClickHouse's $500 Million Series E Funding Round",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T11:15:18.435161-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Defensives Lead Sectors In Monday Trading As Cyclicals Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T11:15:18.940553-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Defensives Lead Sectors In Monday Trading As Cyclicals Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T11:15:20.068620-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Defensives Lead Sectors In Monday Trading As Cyclicals Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T11:15:20.507844-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Perimeter Group, Oruka Therapeutics, Lattice Semiconductor And Other Big Stocks Moving Higher On Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T11:15:21.015971-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Defensives Lead Sectors In Monday Trading As Cyclicals Trail",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T11:15:21.495879-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Susquehanna Maintains Positive on Micron Technology, Lowers Price Target to $1750",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T11:15:21.782761-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Susquehanna Maintains Positive on SanDisk, Lowers Price Target to $275",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T11:15:23.251122-05:00",
-    "symbols": [
-      "NIO"
-    ],
-    "headline": "Perimeter Group, Oruka Therapeutics, Lattice Semiconductor And Other Big Stocks Moving Higher On Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T11:15:23.917586-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "Wells Fargo Maintains Overweight on AbbVie, Raises Price Target to $345",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-14T11:15:23.920621-05:00",
     "symbols": [
       "ABBV"
@@ -4998,5 +4748,255 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T17:32:20.039396-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Stifel Maintains Buy Rating and $725 Price Target for AMD",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T17:32:20.295417-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Reportedly Planning Major MacBook Pro Update for 2027",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T17:32:20.299020-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Releases watchOS 27.3, iOS 27.3, and tvOS 27.3",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T17:32:20.302087-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Revises 2027 US Economic Growth Forecast and Recession Probability",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T17:32:20.508979-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Goldman Sachs Maintains Buy Rating on Robinhood, Adjusts Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T17:32:20.726211-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "Former ExxonMobil Upstream President Liam Mallon Joins MoreThan Capital Advisory Board",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T17:32:20.936516-05:00",
+    "symbols": [
+      "VRTX"
+    ],
+    "headline": "Vertex Pharmaceuticals to Present at J.P. Morgan 2027 Healthcare Conference",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T17:32:21.139324-05:00",
+    "symbols": [
+      "ISRG"
+    ],
+    "headline": "Stifel Analyst Maintains Bullish Rating on Intuitive Surgical",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T17:32:21.344218-05:00",
+    "symbols": [
+      "LCID"
+    ],
+    "headline": "Lucid Recalls 27,826 Air Sedans Over Airbag Deployment Risk",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-14T17:32:21.555713-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Salesforce Expands Internal AI Implementation and Executive Commentary",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T17:32:21.559100-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "NVIDIA CEO Jensen Huang to Attend G20 Summit Dinner",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T17:33:19.833621-05:00",
+    "symbols": [
+      "DJT"
+    ],
+    "headline": "Trump Media Shareholders Approve Merger with TAE Technologies",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T17:33:20.498658-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Cloudflare Launches 'Cloudflare Everywhere' for Private and On-Premises Clouds",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T17:33:20.502101-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Cloudflare Signs $8.6 Billion Compute Infrastructure Deal and Updates 2026 Outlook",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T18:02:20.053114-05:00",
+    "symbols": [
+      "NRG"
+    ],
+    "headline": "Direct Energy Hosts Annual Season of Giving Donation Drive",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T18:02:20.257388-05:00",
+    "symbols": [
+      "OKLO"
+    ],
+    "headline": "Oklo and Deep Isolation Discuss Nuclear Waste Management Integration",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T18:03:20.032398-05:00",
+    "symbols": [
+      "BIIB"
+    ],
+    "headline": "Wells Fargo Adjusts Price Target on Biogen to $365 From $310",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T18:03:20.239087-05:00",
+    "symbols": [
+      "NG"
+    ],
+    "headline": "NOVAGOLD Outlines Use of Proceeds from Underwriters' Option Exercise",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-14T19:02:20.084430-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Expands Charging Infrastructure in the Philippines",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T19:02:20.339132-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Global Head of M&A Shares Outlook on AI Infrastructure and Dealmaking",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T19:03:20.082893-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "UK CMA Orders Meta to Maintain WhatsApp Interoperability with Rival AI Agents",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T20:02:20.039201-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Costco Ranks Third in U.S. Gas Brand Market Share",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-14T20:02:20.300026-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Goldman Sachs Maintains Buy Rating on SpaceX",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T20:02:20.303422-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "EU Defense Commissioner Warns of Reliance on SpaceX Satellite Network",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-14T20:02:20.517302-05:00",
+    "symbols": [
+      "INEO"
+    ],
+    "headline": "INNEOVA Holdings Limited Regains Compliance with Nasdaq Minimum Bid Price Requirement",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

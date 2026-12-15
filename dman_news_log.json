@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-14T15:58:39.361717-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "Scotiabank Initiates Coverage On ExxonMobil Holdings with Sector Outperform Rating, Announces Price Target of $188",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T15:58:39.795762-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "B of A Securities Maintains Neutral on ARM Holdings, Lowers Price Target to $175",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-14T15:58:41.339034-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Michael Saylor&#39;s Strategy Buys 500 Bitcoin as MSTR Fights to Hold $60",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T15:58:49.387030-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Trump Says Elon Musk Will Attend Tonight\u2019s Dinner, While He Is Unsure Whether Nvidia CEO Jensen Huang Will Be Present",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T16:02:19.843811-05:00",
-    "symbols": [
-      "NVO"
-    ],
-    "headline": "Novo Nordisk Presents New Clinical Data for Denecimig at ASH Annual Meeting",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-14T16:05:19.205697-05:00",
-    "symbols": [
-      "YMAT"
-    ],
-    "headline": "J-Star Holding shares are trading higher. The company announced the initiation of a due diligence and financing review timeline for its planned Texas manufacturing facility acquisition.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T16:05:19.219287-05:00",
-    "symbols": [
-      "XLAB"
-    ],
-    "headline": "Exascale Labs Holdings shares are trading higher after the company announced two three-year compute service agreements with Fluxion AI with a combined total contract value of ~$59 million.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T16:05:19.230593-05:00",
-    "symbols": [
-      "BARK"
-    ],
-    "headline": "BARK shares are trading higher after the company announced a modified Dutch auction tender offer to purchase for cash up to $5 million of its common stock at a price of $9.50-$10.50 per share.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-14T16:05:19.235093-05:00",
     "symbols": [
       "BARK"
@@ -4998,5 +4918,85 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T10:25:15.724475-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Cloudflare, Relay Therapeutics, Oracle And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T10:25:22.585525-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Evercore ISI Group Maintains Outperform on Oracle, Lowers Price Target to $200",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T10:25:22.589918-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Cloudflare, Relay Therapeutics, Oracle And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T10:25:23.699049-05:00",
+    "symbols": [
+      "ABSI"
+    ],
+    "headline": "What&#39;s Going on With Absci Stock On Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T10:25:23.702699-05:00",
+    "symbols": [
+      "ABSI"
+    ],
+    "headline": "Absci shares are trading lower after the company reported interim proof-of-concept Phase 2a data from its Phase 1/2a HEADLINE clinical trial of ABS-201.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T10:25:23.946587-05:00",
+    "symbols": [
+      "ABSI"
+    ],
+    "headline": "12 Health Care Stocks Moving In Tuesday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T10:25:23.950337-05:00",
+    "symbols": [
+      "ABSI"
+    ],
+    "headline": "Absci Reports Interim Proof-Of-Concept Phase 2a Data From Phase 1/2a HEADLINE Clinical Trial Of ABS-201, Demonstrating Placebo-Adjusted Hair Growth In Pattern Hair Loss",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T10:25:23.953890-05:00",
+    "symbols": [
+      "ABSI"
+    ],
+    "headline": "Absci To Present Interim Data From The Phase 1/2a HEADLINE Trial Of ABS-201 For Pattern Hair Loss On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

@@ -1,115 +1,5 @@
 [
   {
-    "ts": "2026-12-15T09:41:58.910341-05:00",
-    "symbols": [
-      "JD"
-    ],
-    "headline": "Michael Burry Picks His Hong Kong Delivery War Winners",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:41:58.964752-05:00",
-    "symbols": [
-      "GTM"
-    ],
-    "headline": "Canaccord Genuity Maintains Hold on ZoomInfo Technologies, Lowers Price Target to $3",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:41:59.386647-05:00",
-    "symbols": [
-      "SPWH"
-    ],
-    "headline": "Nasdaq Surges 200 Points; US Producer Prices Decline In November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T09:50:27.772048-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Broadcom&#39;s Custom AI Chip Sales Soar 270%, but One Analyst Calls Its Business &#39;Terrible&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:50:28.102520-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Broadcom&#39;s Custom AI Chip Sales Soar 270%, but One Analyst Calls Its Business &#39;Terrible&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:50:28.207192-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Rep. John McGuire Buys Amazon.com Stock, Buying Up To $15,000 Of AMZN",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:50:28.873977-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Broadcom&#39;s Custom AI Chip Sales Soar 270%, but One Analyst Calls Its Business &#39;Terrible&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:50:29.539552-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Broadcom&#39;s Custom AI Chip Sales Soar 270%, but One Analyst Calls Its Business &#39;Terrible&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:50:29.664944-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "Here&#39;s How Much $1,000 Invested In AbbVie 10 Years Ago Would Be Worth Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:50:31.972703-05:00",
-    "symbols": [
-      "MDB"
-    ],
-    "headline": "Wells Fargo Maintains Bullish Rating on MongoDB",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:50:31.978152-05:00",
-    "symbols": [
-      "MDB"
-    ],
-    "headline": "OpenEverest Releases Alpha of Version 2.0 with Modular Architecture",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-15T09:50:33.580918-05:00",
     "symbols": [
       "V"
@@ -4998,5 +4888,115 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T14:02:19.814043-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Bernstein Names Broadcom Its Top Chip Pick",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:02:19.820093-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Chase Announces Q1 2027 Rewards Categories for Freedom Credit Cards",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:02:19.825042-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "Federal Judge Dismisses Medicare-Fraud Lawsuit Against UnitedHealth Group",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T14:02:19.828887-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Hyperquake Completes Experience Design for Microsoft Experience Center One",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T14:02:19.832043-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Amazon Expands Ultra-Fast Delivery Service to Over 300 Communities",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T14:02:19.835913-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "UK Regulator Finds Apple Effectively Executing App Store Commitments",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T14:02:19.839279-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Blackhawk Network Powers Uber's Gift Card Shop",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:02:23.491415-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Broadcom&#39;s Custom AI Chip Sales Soar 270%, but One Analyst Calls Its Business &#39;Terrible&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:02:23.499487-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Broadcom&#39;s Custom AI Chip Sales Soar 270%, but One Analyst Calls Its Business &#39;Terrible&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:02:23.505263-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "Here&#39;s How Much $1,000 Invested In AbbVie 10 Years Ago Would Be Worth Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:02:23.608894-05:00",
+    "symbols": [
+      "SPWH"
+    ],
+    "headline": "Nasdaq Surges 200 Points; US Producer Prices Decline In November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

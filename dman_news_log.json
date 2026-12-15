@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-14T15:48:13.198507-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Options Overpriced Earnings Again\u2014Calm Days Were Priced Like A Selloff",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T15:48:13.205334-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "NVIDIA Short Interest Climbs After Q3 Earnings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T15:48:15.525455-05:00",
-    "symbols": [
-      "ENPH"
-    ],
-    "headline": "Enphase Energy Begins US Shipments of IQ System Controller 4",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T15:48:17.741505-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "Rocket Lab Sets Annual Launch Record With 100% Mission Success",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T15:48:22.295286-05:00",
-    "symbols": [
-      "JOBY"
-    ],
-    "headline": "Joby Aviation Completes First Flights Between Dubai International Airport and Marina Vertiports",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T15:48:22.734099-05:00",
-    "symbols": [
-      "NRG"
-    ],
-    "headline": "Citigroup Adjusts Price Target on NRG Energy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T15:48:26.307844-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "UnitedHealth Group to Host 2026 Enterprise Summit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T15:48:27.394862-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Options Overpriced Earnings Again\u2014Calm Days Were Priced Like A Selloff",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-14T15:48:27.850971-05:00",
     "symbols": [
       "ADBE"
@@ -4998,5 +4918,85 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T10:01:00.702547-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla shares are trading higher after the EU approved the company's assisted driving technology on the European continent's roads, with rollout to begin once the approval is published.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T10:01:01.037081-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Options Overpriced Earnings Again\u2014Calm Days Were Priced Like A Selloff",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T10:01:01.473728-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Options Overpriced Earnings Again\u2014Calm Days Were Priced Like A Selloff",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T10:01:03.733108-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "Chevron Short Interest Climbs After Third-Quarter Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T10:01:07.651131-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Chevron Short Interest Climbs After Third-Quarter Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T10:01:10.837258-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "SEALSQ shares are trading higher after the company highlighted its strategy to protect the rapidly expanding ecosystem of Artificial Intelligence agents through hardware-embedded quantum-resistant security, trusted digital identities and secure autonomous transactions.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T10:01:11.621174-05:00",
+    "symbols": [
+      "RZLV"
+    ],
+    "headline": "Rezolve AI shares are trading higher after the company announced a 12-month extension of its Monroe Capital credit facility and $42 million in annualized cost savings.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T10:01:12.664928-05:00",
+    "symbols": [
+      "XNDU"
+    ],
+    "headline": "Xanadu Quantum Technologies shares are trading higher after Rosenblatt initiated its coverage on the stock with a Buy rating and announced a price target of $10.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

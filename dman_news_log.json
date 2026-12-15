@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-15T09:37:16.982199-05:00",
-    "symbols": [
-      "SNDX"
-    ],
-    "headline": "Kestra Medical Technologies, Gamehaus Holdings And Other Big Stocks Moving Lower In Tuesday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:37:17.191652-05:00",
-    "symbols": [
-      "IRD"
-    ],
-    "headline": "Opus Genetics Reports Inducement Grants under NASDAQ Listing Rule 5635(c)(4)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:37:17.400602-05:00",
-    "symbols": [
-      "ELVA"
-    ],
-    "headline": "Electrovaya shares are trading lower after the company reported Q4 financial results and issued FY27 sales guidance below estimates.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:37:17.403938-05:00",
-    "symbols": [
-      "ELVA"
-    ],
-    "headline": "Electrovaya Q4 EPS $0.22 Beats $0.01 Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-15T09:37:17.407257-05:00",
     "symbols": [
       "ELVA"
@@ -4998,5 +4958,45 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T12:36:31.375897-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Oracle Posts Q2 Beat, Revenue Growth Accelerates to 38%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T12:36:44.637241-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Posts Q2 Beat, Revenue Growth Accelerates to 38%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:36:53.829592-05:00",
+    "symbols": [
+      "PLAY"
+    ],
+    "headline": "Freedom Capital Markets Maintains Hold on Dave &amp; Buster&#39;s Enter, Lowers Price Target to $7",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T12:36:57.331629-05:00",
+    "symbols": [
+      "BB"
+    ],
+    "headline": "BlackBerry shares are trading higher after the company announced that the encryption inside its secure productivity app has been validated to FIPS 140-3.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

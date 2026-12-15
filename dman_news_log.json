@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-15T09:25:52.933699-05:00",
-    "symbols": [
-      "PFG"
-    ],
-    "headline": "&#39;Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage&#39; - CNBC",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T09:25:52.938994-05:00",
-    "symbols": [
-      "PFG"
-    ],
-    "headline": "Cyber Incidents Disrupt 401(k)s and Health Marketplaces As Cybersecurity ETFs Draw Cash Despite Five-Day Losses",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T09:25:53.042775-05:00",
-    "symbols": [
-      "KMTS"
-    ],
-    "headline": "Stifel Maintains Buy on Kestra Medical Techs, Raises Price Target to $33",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:25:53.047407-05:00",
-    "symbols": [
-      "KMTS"
-    ],
-    "headline": "Kestra Medical Technologies, Gamehaus Holdings And Other Big Stocks Moving Lower In Tuesday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:25:53.052325-05:00",
-    "symbols": [
-      "KMTS"
-    ],
-    "headline": "12 Health Care Stocks Moving In Tuesday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:25:53.056737-05:00",
-    "symbols": [
-      "KMTS"
-    ],
-    "headline": "Why Dave &amp; Buster&#39;s Shares Are Trading Higher By Around 15%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-15T09:25:53.061224-05:00",
     "symbols": [
       "KMTS"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:24:25.116160-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Platforms CEO Mark Zuckerberg Says Muse Is Now Available On Windows",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:24:25.894548-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Stock Jumps After EU Approves Driving Tech",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:24:48.477960-05:00",
+    "symbols": [
+      "TRT"
+    ],
+    "headline": "Trio-Tech International Plans To Discontinue Operations At Tianjin, China, Facility In December",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:24:48.481318-05:00",
+    "symbols": [
+      "TRT"
+    ],
+    "headline": "Trio-Tech International Sees Q2 Adj EPS $0.09-$0.10 vs $0.07 Est; Sees Sales $23.000M-$24.000M vs $22.133M Est",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:24:50.142677-05:00",
+    "symbols": [
+      "BB"
+    ],
+    "headline": "BlackBerry&#39;s Secure Productivity Apps Receive FIPS 140-3 Validation For Post-Quantum Cryptographic Module",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T11:24:51.217476-05:00",
+    "symbols": [
+      "SPWH"
+    ],
+    "headline": "Sportsman&#39;s Warehouse Stock Surges on Buyout Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

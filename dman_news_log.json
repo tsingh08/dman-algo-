@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-15T10:31:59.192984-05:00",
-    "symbols": [
-      "KOD"
-    ],
-    "headline": "Kodiak Sciences Unveils Pivotal Phase 3 Data For Novel Retina Therapy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T10:32:00.011924-05:00",
-    "symbols": [
-      "MANE"
-    ],
-    "headline": "What&#39;s Going on With Absci Stock On Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T10:32:00.015410-05:00",
-    "symbols": [
-      "MANE"
-    ],
-    "headline": "Cloudflare, Relay Therapeutics, Oracle And Other Big Stocks Moving Higher On Tuesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T10:32:19.847260-05:00",
-    "symbols": [
-      "NVO"
-    ],
-    "headline": "Novo Nordisk Receives ANVISA Approval for FREHEMGO in Brazil",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T10:43:15.283590-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft Stock Rises: What&#39;s Happening?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T10:43:19.230919-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Shares of crypto-related companies are trading lower as Bitcoin extends its selloff, trading below $45,000, fueling renewed concerns over a prolonged crypto winter. Expectations for tighter monetary conditions, weaker risk appetite, and concerns over potential AI and quantum computing threats to crypto security are adding to selling pressure.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T10:43:19.906415-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Morgan Stanley Maintains Overweight on Eli Lilly, Raises Price Target to $1795",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-15T10:43:20.114040-05:00",
     "symbols": [
       "BIIB"
@@ -4995,6 +4925,76 @@
       "IQMX"
     ],
     "headline": "IQM Quantum Computers Selected To Lead \u00a314M UK Government ProQure Consortium To Develop Superconducting Quantum Computing Testbed, Opens Edinburgh R&amp;D Hub",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T14:52:32.508865-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "How Advanced Micro Devices Stacks Up Against NVIDIA And Broadcom, And The Rest Of The Semiconductors &amp; Semiconductor Equipment Sector",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T14:52:33.787750-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "Why Is ExxonMobil Stock Falling Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T14:52:36.459108-05:00",
+    "symbols": [
+      "RZLV"
+    ],
+    "headline": "Cloudflare, Relay Therapeutics, Oracle And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T14:52:37.355881-05:00",
+    "symbols": [
+      "RLAY"
+    ],
+    "headline": "Cloudflare, Relay Therapeutics, Oracle And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:52:37.440884-05:00",
+    "symbols": [
+      "KOD"
+    ],
+    "headline": "Kodiak Sciences Unveils Pivotal Phase 3 Data For Novel Retina Therapy",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T14:52:37.933843-05:00",
+    "symbols": [
+      "MANE"
+    ],
+    "headline": "What&#39;s Going on With Absci Stock On Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T14:52:37.937045-05:00",
+    "symbols": [
+      "MANE"
+    ],
+    "headline": "Cloudflare, Relay Therapeutics, Oracle And Other Big Stocks Moving Higher On Tuesday",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

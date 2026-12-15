@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-01T15:54:50.624198-04:00",
-  "ticker": "BALT",
-  "price": 34.935,
-  "rvol": 2.22,
-  "drift_pct": 0.19,
-  "range_ratio": 0.4,
-  "near_high": 0.998
- },
- {
   "ts": "2026-10-01T15:54:50.624201-04:00",
   "ticker": "DFGP",
   "price": 52.085,
@@ -4498,5 +4489,14 @@
   "drift_pct": 1.13,
   "range_ratio": 0.59,
   "near_high": 0.976
+ },
+ {
+  "ts": "2026-12-15T13:07:47.094626-05:00",
+  "ticker": "TCX",
+  "price": 15.17,
+  "rvol": 2.73,
+  "drift_pct": 0.53,
+  "range_ratio": 0.59,
+  "near_high": 0.971
  }
 ]

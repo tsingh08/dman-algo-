@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-15T09:37:20.387344-05:00",
-    "symbols": [
-      "SRPT"
-    ],
-    "headline": "This Lennox International Analyst Turns Bullish; Here Are Top 5 Upgrades For Tuesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:37:20.390189-05:00",
-    "symbols": [
-      "SRPT"
-    ],
-    "headline": "Citigroup Upgrades Sarepta Therapeutics to Neutral, Raises Price Target to $15",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:37:20.402015-05:00",
-    "symbols": [
-      "SRPT"
-    ],
-    "headline": "Sarepta Therapeutics shares are trading lower after the company reported mixed Phase 1/2 results for SRP-1003 in DM1, with strong target knockdown but inconsistent splicing data. Also, Cantor Fitzgerald lowered its price target on the stock from $21 to $17.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:37:20.599912-05:00",
-    "symbols": [
-      "EIX"
-    ],
-    "headline": "Morgan Stanley Adjusts Price Target on Edison International to $63 From $69",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:37:20.808566-05:00",
-    "symbols": [
-      "EAT"
-    ],
-    "headline": "Brinker International Price Target Reduced by Analysts",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-15T09:37:21.007338-05:00",
     "symbols": [
       "CRMD"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T13:07:36.550377-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Google Introduces Lyria 4 In Google Flow Music",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T13:07:36.605810-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "CNBC Halftime Report Final Trades: Amazon, Hewlett Packard Enterprise, Tradeweb Markets, VanEck BDC Income ETF",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T13:07:39.367975-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Stock Rallies After Q2 Results: Here\u2019s Why Dan Ives Is Staying on the Sidelines",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T13:07:40.632781-05:00",
+    "symbols": [
+      "RZLV"
+    ],
+    "headline": "Rezolve AI Cuts Costs, Pushes Back Debt Deadlines",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T13:07:41.487810-05:00",
+    "symbols": [
+      "RLAY"
+    ],
+    "headline": "B of A Securities Maintains Buy on Relay Therapeutics, Raises Price Target to $30",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

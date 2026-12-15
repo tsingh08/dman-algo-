@@ -1,295 +1,5 @@
 [
   {
-    "ts": "2026-12-15T09:32:19.968573-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Chevron Under Investigation by US Lawmakers Regarding Profit Increases",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:32:19.974489-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Visa's Tap to Phone Surpasses 1 Billion Transactions Globally",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:32:19.980129-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Palo Alto Networks Joins Akrites Community as General Member",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:32:19.985330-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Prava Payments Integrates Mastercard Agent Pay and Verifiable Intent",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:32:19.993220-05:00",
-    "symbols": [
-      "OXY"
-    ],
-    "headline": "Goldman Sachs Adjusts Occidental Petroleum Price Target to $65 From $75",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:32:20.677493-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "BofA Securities Maintains Buy Rating on Applied Materials, Cuts Price Target to $370",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:32:20.741706-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "UBS Adjusts Price Target on Mastercard to $800",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:33:19.959703-05:00",
-    "symbols": [
-      "GILD"
-    ],
-    "headline": "Gilead Sciences Senior Vice President of Finance Robert Mecca to Depart",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:33:19.966588-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Zeta Global and Palantir Expand Partnership to Include Tealium's Data Infrastructure",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:33:19.972707-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Roblox Begins Testing Skippable Pre-Roll Video Ads on Mobile",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:33:20.128941-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "BofA Securities Adjusts Moderna Price Target to $254 From $260",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:33:20.135574-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Granted Permission to Operate Starlink in Syria",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:33:20.254683-05:00",
-    "symbols": [
-      "VST"
-    ],
-    "headline": "Jefferies & Co Adjusts Vistra Price Target to $163 From $166",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:33:20.352173-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "Zscaler Participates in Open Secure AI Alliance",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:33:20.358064-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "SLB to Supply 55 Kilometers of Umbilical Systems for Guyana Offshore Project",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:33:20.364272-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike Receives AV-Comparatives Approved Business Product Award",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:33:20.370248-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "RBC Capital Markets Raises Cloudflare Price Target to $371",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:34:19.872869-05:00",
-    "symbols": [
-      "NRG"
-    ],
-    "headline": "Jefferies & Co. Adjusts NRG Energy Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:34:27.830211-05:00",
-    "symbols": [
-      "DECK"
-    ],
-    "headline": "Goldman Sachs Adjusts Deckers Outdoor Price Target to $72 From $75",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:34:27.845839-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "BofA Securities Maintains Buy Rating on IonQ, Adjusts Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:34:27.861725-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Issues Sell Rating for Helmerich & Payne",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:37:00.353740-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "What Is Going on With AMD Stock on Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:37:02.201147-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Howard Lutnick Hearing \u2018Could Be the Straw that Broke the Camel\u2019s Back\u2019 for Nvidia Stock, Jensen Huang",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:37:02.915065-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "How Micron Technology Stacks Up Against NVIDIA, Broadcom, And The Rest Of The Semiconductors &amp; Semiconductor Equipment Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:37:06.074373-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "Viasat Deepens European Space Ties With New Satellite Connectivity Deal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:37:06.476336-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Howard Lutnick Hearing \u2018Could Be the Straw that Broke the Camel\u2019s Back\u2019 for Nvidia Stock, Jensen Huang",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:37:06.697340-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Howard Lutnick Hearing \u2018Could Be the Straw that Broke the Camel\u2019s Back\u2019 for Nvidia Stock, Jensen Huang",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:37:06.911318-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Piper Sandler Maintains Overweight on Cloudflare, Raises Price Target to $418",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:37:07.308391-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Circle Races to Quantum-Proof USDC as Coinbase, Stripe Threaten Stablecoin Margins",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-15T09:37:11.964980-05:00",
     "symbols": [
       "V"
@@ -4998,5 +4708,295 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:14:19.337526-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "&#39;Goodfire raises $200 million in bid to finally understand AI; The startup, now valued at $2.1 billion, is working with OpenAI and other frontier labs to make sense of the \u201cneurons\u201d in AI models&#39; - Semafor Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T12:14:19.340943-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Oracle Resold Microsoft\u2019s GPU Cluster at a 12% Premium. It Took Just 6.5 Hours to Find a Buyer.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T12:14:20.122195-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "&#39;Goodfire raises $200 million in bid to finally understand AI; The startup, now valued at $2.1 billion, is working with OpenAI and other frontier labs to make sense of the \u201cneurons\u201d in AI models&#39; - Semafor Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T12:14:20.125365-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Oracle Resold Microsoft\u2019s GPU Cluster at a 12% Premium. It Took Just 6.5 Hours to Find a Buyer.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T12:14:20.645315-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "&#39;Goodfire raises $200 million in bid to finally understand AI; The startup, now valued at $2.1 billion, is working with OpenAI and other frontier labs to make sense of the \u201cneurons\u201d in AI models&#39; - Semafor Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T12:14:20.905363-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Uber Stock Hits 52-Week Low Amid Tesla Cybercab Pricing Concerns",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:14:23.078259-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Why Is Marvell Technology Stock Surging Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:14:26.030949-05:00",
+    "symbols": [
+      "ANET"
+    ],
+    "headline": "Cisco Short Interest Rises For Second Report Since Earnings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:14:27.481044-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Uber Stock Hits 52-Week Low Amid Tesla Cybercab Pricing Concerns",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:14:28.318973-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "&#39;Goodfire raises $200 million in bid to finally understand AI; The startup, now valued at $2.1 billion, is working with OpenAI and other frontier labs to make sense of the \u201cneurons\u201d in AI models&#39; - Semafor Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T12:14:30.819055-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Live On CNBC, Joe Terranova Announces Sold JP Morgan Chase",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:14:33.390791-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Why Is Marvell Technology Stock Surging Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:14:33.394505-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Resold Microsoft\u2019s GPU Cluster at a 12% Premium. It Took Just 6.5 Hours to Find a Buyer.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:14:33.397454-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Crude Oil Down Over 2%; Oracle Shares Jump Following Strong Q2 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:14:37.567956-05:00",
+    "symbols": [
+      "IEP"
+    ],
+    "headline": "12 Industrials Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T12:14:42.669584-05:00",
+    "symbols": [
+      "YSXT"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T12:14:42.879999-05:00",
+    "symbols": [
+      "ATPC"
+    ],
+    "headline": "12 Health Care Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T12:14:43.085542-05:00",
+    "symbols": [
+      "PPCB"
+    ],
+    "headline": "12 Health Care Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T12:14:43.303951-05:00",
+    "symbols": [
+      "PLAY"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T12:14:43.719730-05:00",
+    "symbols": [
+      "AIB"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T12:14:43.931903-05:00",
+    "symbols": [
+      "RLAY"
+    ],
+    "headline": "Crude Oil Down Over 2%; Oracle Shares Jump Following Strong Q2 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:14:44.548023-05:00",
+    "symbols": [
+      "KYNB"
+    ],
+    "headline": "12 Health Care Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T12:14:45.568943-05:00",
+    "symbols": [
+      "KDK"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:14:45.777618-05:00",
+    "symbols": [
+      "RENT"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T12:14:47.211572-05:00",
+    "symbols": [
+      "UP"
+    ],
+    "headline": "12 Industrials Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T12:14:47.819418-05:00",
+    "symbols": [
+      "HUBC"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T12:14:48.440874-05:00",
+    "symbols": [
+      "ANT"
+    ],
+    "headline": "&#39;Goodfire raises $200 million in bid to finally understand AI; The startup, now valued at $2.1 billion, is working with OpenAI and other frontier labs to make sense of the \u201cneurons\u201d in AI models&#39; - Semafor Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:14:48.647045-05:00",
+    "symbols": [
+      "SPWH"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Tuesday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T12:14:48.650315-05:00",
+    "symbols": [
+      "SPWH"
+    ],
+    "headline": "Crude Oil Down Over 2%; Oracle Shares Jump Following Strong Q2 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

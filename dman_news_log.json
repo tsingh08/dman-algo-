@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-15T09:30:20.155327-05:00",
-    "symbols": [
-      "NEM"
-    ],
-    "headline": "Newmont Considers Water Treatment Plant at Idarado Mine",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:30:20.189689-05:00",
-    "symbols": [
-      "JBLU"
-    ],
-    "headline": "Shares of airline companies are trading lower as rising oil costs weigh on profit margins, as demonstrated by LATAM Airlines Group\u2019s Investor Day presentation, which cited a $2 billion impact for the full year from fuel prices. Reports suggest that Boeing\u2019s 777X program failed validation testing, and the company\u2019s layoffs may weigh on the broader sector outlook.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:30:20.195475-05:00",
-    "symbols": [
-      "KEEL"
-    ],
-    "headline": "Shares of AI cloud services providers are trading lower as renewed concerns over AI infrastructure financing weigh on the sector. Nvidia\u2019s warnings about funding challenges among neocloud providers, Nscale\u2019s delayed $45 billion data-center project for Anthropic and CoreWeave\u2019s substantial debt burden are raising concerns about higher borrowing costs, project delays and the sustainability of AI infrastructure spending.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:32:19.811488-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Vensure Employer Solutions Announces Strategic Collaboration with Microsoft",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:32:19.817454-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "SLB OneSubsea Awarded Sixth Consecutive Umbilical Contract by ExxonMobil Guyana Limited",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:32:19.823134-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "New Reverse-Engineered Broadcom Linux Driver 'BRCMAX' Released",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:32:19.959674-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "AbbVie Launches New BOTOX Cosmetic Campaign",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-15T09:32:19.968573-05:00",
     "symbols": [
       "CVX"
@@ -4995,6 +4925,76 @@
       "JBLU"
     ],
     "headline": "Five U.S. Senators Ask Airline CEOs To Answer Questions Regarding Refund Issues And Delayed Flights",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:03:20.191600-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "AIB Data Centers Advances CLT1 Project with Nebius as Colocation Partner",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:03:20.196915-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "New Street Research Initiates Coverage of Nebius Group with Buy Rating",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:03:47.506942-05:00",
+    "symbols": [
+      "GEVO"
+    ],
+    "headline": "Cloudflare, Relay Therapeutics, Oracle And Other Big Stocks Moving Higher On Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T12:03:47.719256-05:00",
+    "symbols": [
+      "SYM"
+    ],
+    "headline": "Symbotic Director Purchases $3.2 Million in Company Stock",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T12:03:47.928949-05:00",
+    "symbols": [
+      "TROO"
+    ],
+    "headline": "TROOPS Signs Definitive Agreement With Aither Group For $1B Annual Environmental Commodities Supply Commitment, Expects At Least $10M In Additional Annual Revenue",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T12:03:47.932434-05:00",
+    "symbols": [
+      "TROO"
+    ],
+    "headline": "TROOPS Signs Supply And Market-Making Agreement With Aither Group Carrying $1B Annual Minimum Supply Commitment Of Environmental Commodities; Expects At Least $10M In Additional Annual Revenue",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T12:03:48.141174-05:00",
+    "symbols": [
+      "DFDV"
+    ],
+    "headline": "DeFi Development Corp. Announces Ex-Dividend Date for Series C Preferred Stock",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

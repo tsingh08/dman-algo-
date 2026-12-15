@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-15T09:30:20.126011-05:00",
-    "symbols": [
-      "KWEB"
-    ],
-    "headline": "Michael Burry Is Hunting for Bargains in China: 2 ETFs that Could Ride the 2027 Rebound",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-15T09:30:20.155327-05:00",
     "symbols": [
       "NEM"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:57:46.994653-05:00",
+    "symbols": [
+      "JBLU"
+    ],
+    "headline": "Five U.S. Senators Ask Airline CEOs To Answer Questions Regarding Refund Issues And Delayed Flights",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

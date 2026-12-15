@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-15T09:25:53.154043-05:00",
-    "symbols": [
-      "LOT"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Monday&#39;s After-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:53.243668-05:00",
-    "symbols": [
-      "SKYD"
-    ],
-    "headline": "Jim Cramer Likes This Health Care Stock, Urges Trimming SentinelOne",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:25:53.248693-05:00",
-    "symbols": [
-      "SKYD"
-    ],
-    "headline": "What&#39;s Going On With Skydance Stock Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:30:19.979179-05:00",
-    "symbols": [
-      "APLD"
-    ],
-    "headline": "Shares of AI cloud services providers are trading lower as renewed concerns over AI infrastructure financing weigh on the sector. Nvidia\u2019s warnings about funding challenges among neocloud providers, Nscale\u2019s delayed $45 billion data-center project for Anthropic and CoreWeave\u2019s substantial debt burden are raising concerns about higher borrowing costs, project delays and the sustainability of AI infrastructure spending.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T09:30:20.025151-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Snowflake Stock Moves Higher Monday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:30:20.045298-05:00",
-    "symbols": [
-      "RIOT"
-    ],
-    "headline": "Shares of AI cloud services providers are trading lower as renewed concerns over AI infrastructure financing weigh on the sector. Nvidia\u2019s warnings about funding challenges among neocloud providers, Nscale\u2019s delayed $45 billion data-center project for Anthropic and CoreWeave\u2019s substantial debt burden are raising concerns about higher borrowing costs, project delays and the sustainability of AI infrastructure spending.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:30:20.073729-05:00",
-    "symbols": [
-      "DDOG"
-    ],
-    "headline": "Cloudflare Stock Moves Higher: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:30:20.079178-05:00",
-    "symbols": [
-      "DDOG"
-    ],
-    "headline": "Snowflake Stock Moves Higher Monday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-15T09:30:20.088505-05:00",
     "symbols": [
       "MARA"
@@ -4996,6 +4916,86 @@
     ],
     "headline": "SEALSQ Outlines Strategy for Securing AI Agent Ecosystems",
     "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T11:35:24.143382-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Micron, SK Hynix&#39;s Memory Shortage Windfall Could Turn to Oversupply by 2028",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:35:24.565129-05:00",
+    "symbols": [
+      "SKHY"
+    ],
+    "headline": "Micron, SK Hynix&#39;s Memory Shortage Windfall Could Turn to Oversupply by 2028",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:35:32.973846-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "How Visa Stacks Up Against Mastercard And PayPal, And The Rest Of The Financial Services Sector",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:35:35.710961-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Trump Says US Totally Rejects Any Global Attempt To Overregulate Artificial Intelligence",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:35:35.714181-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Trump Says US Wants To Determine Whether AI Guardrails Will Be Necessary",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:35:35.717068-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Trump Says He Will Discuss Potential AI Guardrails With China And Other Countries",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:35:35.719960-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Trump Says US Lacks Enough Refineries While China Has Great Ones",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T11:35:45.434279-05:00",
+    "symbols": [
+      "KOD"
+    ],
+    "headline": "Why Is Kodiak Sciences Stock Trading Higher Today?",
+    "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
   }

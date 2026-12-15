@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-01T15:54:50.624184-04:00",
-  "ticker": "SPBO",
-  "price": 27.455,
-  "rvol": 1.68,
-  "drift_pct": 1.03,
-  "range_ratio": 0.55,
-  "near_high": 0.955
- },
- {
   "ts": "2026-10-01T15:54:50.624187-04:00",
   "ticker": "SPXX",
   "price": 18.65,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.0,
   "range_ratio": 0.6,
   "near_high": 0.996
+ },
+ {
+  "ts": "2026-12-15T10:21:14.228830-05:00",
+  "ticker": "TCX",
+  "price": 15.26,
+  "rvol": 2.62,
+  "drift_pct": 1.13,
+  "range_ratio": 0.59,
+  "near_high": 0.976
  }
 ]

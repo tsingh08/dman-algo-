@@ -1,135 +1,5 @@
 [
   {
-    "ts": "2026-12-14T17:32:21.344218-05:00",
-    "symbols": [
-      "LCID"
-    ],
-    "headline": "Lucid Recalls 27,826 Air Sedans Over Airbag Deployment Risk",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-14T17:32:21.555713-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Salesforce Expands Internal AI Implementation and Executive Commentary",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T17:32:21.559100-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "NVIDIA CEO Jensen Huang to Attend G20 Summit Dinner",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T17:33:19.833621-05:00",
-    "symbols": [
-      "DJT"
-    ],
-    "headline": "Trump Media Shareholders Approve Merger with TAE Technologies",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T17:33:20.498658-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Cloudflare Launches 'Cloudflare Everywhere' for Private and On-Premises Clouds",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T17:33:20.502101-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Cloudflare Signs $8.6 Billion Compute Infrastructure Deal and Updates 2026 Outlook",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T18:02:20.053114-05:00",
-    "symbols": [
-      "NRG"
-    ],
-    "headline": "Direct Energy Hosts Annual Season of Giving Donation Drive",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T18:02:20.257388-05:00",
-    "symbols": [
-      "OKLO"
-    ],
-    "headline": "Oklo and Deep Isolation Discuss Nuclear Waste Management Integration",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-14T18:03:20.032398-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "Wells Fargo Adjusts Price Target on Biogen to $365 From $310",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T18:03:20.239087-05:00",
-    "symbols": [
-      "NG"
-    ],
-    "headline": "NOVAGOLD Outlines Use of Proceeds from Underwriters' Option Exercise",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-14T19:02:20.084430-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla Expands Charging Infrastructure in the Philippines",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T19:02:20.339132-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Global Head of M&A Shares Outlook on AI Infrastructure and Dealmaking",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-14T19:03:20.082893-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "UK CMA Orders Meta to Maintain WhatsApp Interoperability with Rival AI Agents",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-14T20:02:20.039201-05:00",
     "symbols": [
       "COST"
@@ -4995,6 +4865,136 @@
       "OCUL"
     ],
     "headline": "Ocular Therapeutix shares are trading higher after Stifel initiated its coverage on the stock with a Buy rating and announced a price target of $31.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T10:54:10.415913-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "What&#39;s Going On With Meta Platforms Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T10:54:10.673686-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "What&#39;s Going On With Meta Platforms Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T10:54:14.685799-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Morgan Stanley Maintains Overweight on Gilead Sciences, Raises Price Target to $198",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T10:54:14.902311-05:00",
+    "symbols": [
+      "VRTX"
+    ],
+    "headline": "Vertex Pharmaceuticals to Present at J.P. Morgan 2027 Healthcare Conference",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T10:54:15.317995-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Roblox Partners with Coda for Robux Distribution in Southeast Asia",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T10:54:20.324892-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "GE Aerospace To Invest Nearly $350M In New Ohio Manufacturing Facility, Expected To Create 250 Jobs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T10:54:20.328388-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "&#39;GE Aerospace CEO Says Company Continues To Learn About GE9X Field Performance Amid Engine Issue&#39; - CNBC",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T10:54:20.331436-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "GE Aerospace CEO Says Company Is Working Closely With Boeing And Regulators On GE9X Redesign, Has High Confidence In Addressing Mid-Seal Issue: CNBC",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T10:54:22.458766-05:00",
+    "symbols": [
+      "ISRG"
+    ],
+    "headline": "Stifel Analyst Maintains Bullish Rating on Intuitive Surgical",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T10:54:23.367870-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "What&#39;s Going On With Meta Platforms Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T10:54:27.489373-05:00",
+    "symbols": [
+      "LCID"
+    ],
+    "headline": "Lucid Recalls 27,826 Air Sedans Over Airbag Deployment Risk",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T10:54:28.109739-05:00",
+    "symbols": [
+      "NG"
+    ],
+    "headline": "NOVAGOLD Outlines Use of Proceeds from Underwriters' Option Exercise",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T10:54:32.041623-05:00",
+    "symbols": [
+      "AIB"
+    ],
+    "headline": "AIB Data Centers shares are trading higher after the company secured key approvals and permits for its South Carolina campus, clearing the way for construction of its CLT1 data center project.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

@@ -1,23 +1,5 @@
 [
  {
-  "ts": "2026-10-01T15:54:50.624177-04:00",
-  "ticker": "TOPT",
-  "price": 34.95,
-  "rvol": 1.79,
-  "drift_pct": 1.1,
-  "range_ratio": 0.32,
-  "near_high": 0.989
- },
- {
-  "ts": "2026-10-01T15:54:50.624180-04:00",
-  "ticker": "UCON",
-  "price": 23.765,
-  "rvol": 2.21,
-  "drift_pct": 0.77,
-  "range_ratio": 0.56,
-  "near_high": 0.957
- },
- {
   "ts": "2026-10-01T15:54:50.624184-04:00",
   "ticker": "SPBO",
   "price": 27.455,
@@ -4495,6 +4477,24 @@
   "ticker": "SAAQ",
   "price": 10.08,
   "rvol": 1.82,
+  "drift_pct": 0.0,
+  "range_ratio": 0.6,
+  "near_high": 0.996
+ },
+ {
+  "ts": "2026-12-15T09:39:12.529959-05:00",
+  "ticker": "DTK",
+  "price": 20.65,
+  "rvol": 2.47,
+  "drift_pct": 0.24,
+  "range_ratio": 0.25,
+  "near_high": 0.952
+ },
+ {
+  "ts": "2026-12-15T09:39:12.529979-05:00",
+  "ticker": "SAAQ",
+  "price": 10.08,
+  "rvol": 1.83,
   "drift_pct": 0.0,
   "range_ratio": 0.6,
   "near_high": 0.996

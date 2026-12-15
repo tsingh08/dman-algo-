@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-15T11:02:47.555190-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "\u2018Heavily Undervalued\u2019: Jo Bhakdi Says Micron Bears Are Missing the Biggest Part of the AI Boom",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T11:02:47.558368-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Ross Gerber Calls Micron Stock &#39;Opportunity of the Next Decade&#39;: Here\u2019s Why",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T11:02:47.561644-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "SanDisk Stock Has Plunged 71% From Its 2026 High \u2014 Why JPMorgan Warns NAND Will &#39;Crack First&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T11:02:47.564812-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "Micron Technology Stock Is Gaining Tuesday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-15T11:02:47.567719-05:00",
     "symbols": [
       "SKHY"
@@ -4996,6 +4956,46 @@
     ],
     "headline": "Lemonade shares are trading higher after President Shai Wininger bought 28,000 shares at an average price of $36.08 per share.",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T16:32:19.859088-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Declares Preferred Stock Dividends",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T16:32:19.906118-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Nearly 21 Million Viewers Watch Anthony Joshua vs. Tyson Fury on Netflix",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T16:33:19.842037-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "JonesTrading Initiates Coverage of Robinhood Markets With Buy Rating",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T16:33:19.889600-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "KLA Corporation Insider Executes Stock Sale",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
   }

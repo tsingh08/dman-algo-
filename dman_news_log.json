@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-15T09:25:53.061224-05:00",
-    "symbols": [
-      "KMTS"
-    ],
-    "headline": "BTIG Reiterates Buy on Kestra Medical Techs, Maintains $32 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-15T09:25:53.154043-05:00",
     "symbols": [
       "LOT"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T11:33:19.948788-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "SEALSQ Outlines Strategy for Securing AI Agent Ecosystems",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

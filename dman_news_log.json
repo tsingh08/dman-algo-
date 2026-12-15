@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-15T10:54:14.902311-05:00",
-    "symbols": [
-      "VRTX"
-    ],
-    "headline": "Vertex Pharmaceuticals to Present at J.P. Morgan 2027 Healthcare Conference",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T10:54:15.317995-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Roblox Partners with Coda for Robux Distribution in Southeast Asia",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-15T10:54:20.324892-05:00",
     "symbols": [
       "GE"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T15:02:19.803136-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Reports November 2026 Credit Card Charge-off Rate",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T15:02:19.819740-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Comments on Rising Debit Card Costs in the Netherlands",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

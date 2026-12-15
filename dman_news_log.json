@@ -1,165 +1,5 @@
 [
   {
-    "ts": "2026-12-15T09:50:33.580918-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "What&#39;s Going On With Visa Stock Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T09:56:21.881775-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "The Dollar Just Hit a 21-Month High \u2014 And 40% of S&amp;P 500 Revenue Is Overseas. Here Are the Stocks at Risk",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:56:39.835147-05:00",
-    "symbols": [
-      "ELVA"
-    ],
-    "headline": "Oppenheimer Maintains Outperform on Electrovaya, Lowers Price Target to $12",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:56:40.260095-05:00",
-    "symbols": [
-      "KMTS"
-    ],
-    "headline": "Wells Fargo Maintains Overweight on Kestra Medical Techs, Raises Price Target to $29",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T09:56:45.402664-05:00",
-    "symbols": [
-      "VOGX"
-    ],
-    "headline": "Oppenheimer Initiates Coverage On Vogenx with Outperform Rating, Announces Price Target of $35",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T09:56:46.424761-05:00",
-    "symbols": [
-      "AJG"
-    ],
-    "headline": "Piper Sandler Maintains Overweight on Arthur J. Gallagher, Raises Price Target to $317",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T10:01:00.702547-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla shares are trading higher after the EU approved the company's assisted driving technology on the European continent's roads, with rollout to begin once the approval is published.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T10:01:01.037081-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Options Overpriced Earnings Again\u2014Calm Days Were Priced Like A Selloff",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T10:01:01.473728-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Options Overpriced Earnings Again\u2014Calm Days Were Priced Like A Selloff",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T10:01:03.733108-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "Chevron Short Interest Climbs After Third-Quarter Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T10:01:07.651131-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Chevron Short Interest Climbs After Third-Quarter Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T10:01:10.837258-05:00",
-    "symbols": [
-      "LAES"
-    ],
-    "headline": "SEALSQ shares are trading higher after the company highlighted its strategy to protect the rapidly expanding ecosystem of Artificial Intelligence agents through hardware-embedded quantum-resistant security, trusted digital identities and secure autonomous transactions.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T10:01:11.621174-05:00",
-    "symbols": [
-      "RZLV"
-    ],
-    "headline": "Rezolve AI shares are trading higher after the company announced a 12-month extension of its Monroe Capital credit facility and $42 million in annualized cost savings.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T10:01:12.664928-05:00",
-    "symbols": [
-      "XNDU"
-    ],
-    "headline": "Xanadu Quantum Technologies shares are trading higher after Rosenblatt initiated its coverage on the stock with a Buy rating and announced a price target of $10.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T10:07:37.137903-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Options Overpriced Earnings Again\u2014Calm Days Were Priced Like A Selloff",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T10:07:37.148398-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Options Overpriced Earnings Again\u2014Calm Days Were Priced Like A Selloff",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-15T10:17:57.139622-05:00",
     "symbols": [
       "AAPL"
@@ -4998,5 +4838,165 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T14:03:19.849558-05:00",
+    "symbols": [
+      "ETN"
+    ],
+    "headline": "Wells Fargo Downgrades Eaton to Equal-Weight",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T14:03:19.858223-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Morgan Stanley Adjusts Price Target on Eli Lilly to $1,795 From $1,596",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:03:19.865408-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Lilly's Zepbound and Foundayo Now Available Through Hims & Hers",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:03:19.905038-05:00",
+    "symbols": [
+      "OXY"
+    ],
+    "headline": "Scotiabank Adjusts Occidental Petroleum Price Target to $62 From $65",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:03:19.914324-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Scotiabank Initiates Coverage on Chevron with Sector Perform Rating",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:03:19.936387-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "BTIG Maintains Hold Rating on Rocket Lab",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:03:19.940798-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Stifel Analyst Adjusts Rocket Lab Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:03:19.944822-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "Rothschild & Co Redburn Adjusts Price Target on SLB to $63 From $64",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:03:20.121478-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "GameStop Corp. Enters Amendment to Performance-Based Stock Option Award for CEO Ryan Cohen",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-15T14:04:19.913510-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Coinbase Global Launches 57 Stock Perpetual Futures in the US",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T14:04:23.690978-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "Chevron Short Interest Climbs After Third-Quarter Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T14:04:23.720849-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "What&#39;s Going On With Visa Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:04:23.726773-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Chevron Short Interest Climbs After Third-Quarter Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T14:04:23.754485-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "SEALSQ shares are trading higher after the company highlighted its strategy to protect the rapidly expanding ecosystem of Artificial Intelligence agents through hardware-embedded quantum-resistant security, trusted digital identities and secure autonomous transactions.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T14:04:23.761790-05:00",
+    "symbols": [
+      "RZLV"
+    ],
+    "headline": "Rezolve AI shares are trading higher after the company announced a 12-month extension of its Monroe Capital credit facility and $42 million in annualized cost savings.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-15T14:04:23.771560-05:00",
+    "symbols": [
+      "XNDU"
+    ],
+    "headline": "Xanadu Quantum Technologies shares are trading higher after Rosenblatt initiated its coverage on the stock with a Buy rating and announced a price target of $10.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

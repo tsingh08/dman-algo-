@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-15T10:54:20.324892-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "GE Aerospace To Invest Nearly $350M In New Ohio Manufacturing Facility, Expected To Create 250 Jobs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T10:54:20.328388-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "&#39;GE Aerospace CEO Says Company Continues To Learn About GE9X Field Performance Amid Engine Issue&#39; - CNBC",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-15T10:54:20.331436-05:00",
     "symbols": [
       "GE"
@@ -4998,5 +4978,25 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-15T15:12:34.712354-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "The Information Reported Nvidia CEO Jensen Huang Set To Appear At CES In January",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-15T15:12:39.445067-05:00",
+    "symbols": [
+      "XNDU"
+    ],
+    "headline": "Xanadu Quantum Stock Soars After Bullish Wall Street Call: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

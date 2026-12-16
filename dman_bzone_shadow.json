@@ -3338,5 +3338,45 @@
 "extension_pct": 17.7,
 "fresh_base": false,
 "weak_band": false
+},
+{
+"ticker": "ORKA",
+"date": "2026-12-16",
+"close": 121.75,
+"base_days": 83,
+"above_low_pct": 361.2,
+"extension_pct": 20.1,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "ALKS",
+"date": "2026-12-16",
+"close": 67.91,
+"base_days": 119,
+"above_low_pct": 149.7,
+"extension_pct": 34.8,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "LSCC",
+"date": "2026-12-16",
+"close": 170.5,
+"base_days": 135,
+"above_low_pct": 137.3,
+"extension_pct": 36.0,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "RLAY",
+"date": "2026-12-16",
+"close": 23.56,
+"base_days": 0,
+"above_low_pct": 220.5,
+"extension_pct": 26.8,
+"fresh_base": false,
+"weak_band": false
 }
 ]

@@ -16866,6 +16866,109 @@ def _pmb_gate_preflight() -> str:
     return "\n".join(_lines)
 
 
+# SPY 50-day vs 200-day SMA ("death cross" / "golden cross") line in the
+# briefing. INFORMATIONAL ONLY -- nothing trades off it. Study 2026-12-16 on
+# all 38 S&P 500 death crosses since 1950: 12-month median after a cross
+# +10.5% vs +10.7% from any day, so it carries no forward-return edge; a
+# 50/200 in/out rule since 1988 cut max drawdown -55% -> -34% but gave up
+# ~1%/yr of CAGR. The SPY 200d filter already gates the put-spread sleeve.
+DEATH_CROSS_WATCH_PCT = 3.0       # project the cross date once |50d-200d| gap is inside this
+DEATH_CROSS_RECENT_SESSIONS = 5   # call a cross "new" for this many sessions after it prints
+DEATH_CROSS_HORIZON = 60          # sessions to search for a flat-price projection
+
+
+def _death_cross_status(close, horizon: int = DEATH_CROSS_HORIZON) -> Optional[dict]:
+    """50d/200d SMA state of a daily close series.
+
+    Returns None with fewer than 201 closes. Otherwise: above (50d > 200d),
+    s50, s200, gap_pct, sessions_since (bars since the last flip, None if no
+    flip in the window), and flat_sessions -- how many future sessions until
+    the averages flip IF every future close equals the last one (None if not
+    within ``horizon``). Flat is the honest baseline: the 50d moves mostly
+    because old prices roll out of its window, which is why the projected
+    date barely moves for a +/-0.2%/day drift.
+    """
+    c = pd.Series(close).dropna().astype(float)
+    if len(c) < 201:
+        return None
+    s50 = c.rolling(50).mean()
+    s200 = c.rolling(200).mean()
+    valid = s200.notna()
+    above = (s50 > s200)[valid].tolist()
+    state = bool(above[-1])
+    sessions_since = None
+    for i in range(len(above) - 1, 0, -1):
+        if above[i] != above[i - 1]:
+            sessions_since = len(above) - 1 - i
+            break
+    vals = c.tolist()
+    last = vals[-1]
+    flat_sessions = None
+    for k in range(1, horizon + 1):
+        vals.append(last)
+        if (sum(vals[-50:]) / 50 > sum(vals[-200:]) / 200) != state:
+            flat_sessions = k
+            break
+    a50, a200 = float(s50.iloc[-1]), float(s200.iloc[-1])
+    return {"above": state, "s50": a50, "s200": a200,
+            "gap_pct": (a50 / a200 - 1) * 100,
+            "sessions_since": sessions_since, "flat_sessions": flat_sessions}
+
+
+def _nth_session_after(d, n: int):
+    """The n-th trading session after date d (weekends + _MARKET_HOLIDAYS skipped)."""
+    cur, left = d, n
+    while left > 0:
+        cur = cur + timedelta(days=1)
+        if cur.weekday() < 5 and cur not in _MARKET_HOLIDAYS:
+            left -= 1
+    return cur
+
+
+def _pmb_death_cross_section() -> str:
+    """Briefing block: SPY 50d/200d state and, near a flip, its projected date.
+    Empty string on any data failure -- never blocks the briefing."""
+    try:
+        df = fetch_df("SPY")
+        if df is None or "Close" not in df or len(df) < 201:
+            return ""
+        st = _death_cross_status(df["Close"])
+        if not st:
+            return ""
+        last_d = df.index[-1].date() if hasattr(df.index[-1], "date") else df.index[-1]
+        nums = f"50d {st['s50']:.2f} vs 200d {st['s200']:.2f} ({st['gap_pct']:+.2f}%)"
+        recent = (st["sessions_since"] is not None
+                  and st["sessions_since"] < DEATH_CROSS_RECENT_SESSIONS)
+        near = abs(st["gap_pct"]) <= DEATH_CROSS_WATCH_PCT
+        proj = ""
+        if near and st["flat_sessions"]:
+            _pd = _nth_session_after(last_d, st["flat_sessions"])
+            proj = (f"\n→ {'death' if st['above'] else 'golden'} cross projected "
+                    f"<b>{_pd.strftime('%a %b %d')}</b> if SPY holds flat "
+                    f"({st['flat_sessions']} session(s))")
+        if st["above"]:
+            if recent:
+                head = "🟢 <b>GOLDEN CROSS</b> printed — SPY 50d back above 200d"
+            elif near:
+                head = "⚠️ <b>Death-cross watch</b> — SPY 50d still above 200d"
+            else:
+                head = "✅ SPY 50d above 200d"
+        else:
+            if recent:
+                head = "📉 <b>DEATH CROSS</b> printed — SPY 50d below 200d"
+            else:
+                head = "📉 SPY 50d below 200d"
+        ctx = ""
+        if recent or (near and st["above"]):
+            ctx = ("\nHistory (38 S&amp;P crosses since 1950): 12m median +10.5% vs "
+                   "+10.7% any day — lagging, not a sell signal. Info only; "
+                   "the SPY 200d filter already gates the put sleeve.")
+        return f"\n\n📐 <b>50/200 CROSS</b>\n{head}\n{nums}{proj}{ctx}"
+    except Exception as _dc_exc:
+        print(f"  ⚠️  Death-cross line failed (non-fatal): {_dc_exc}")
+        return ""
+
+
 def run_premarket_briefing() -> None:
     """
     Daily 9:10 AM ET pre-market briefing.
@@ -17166,6 +17269,7 @@ def run_premarket_briefing() -> None:
         + f"📊 <b>MARKET REGIME</b>\n{regime_line}\n{regime_line2}"
         f"{warnings_section}"
         f"{macro_env_section}"
+        f"{_pmb_death_cross_section()}"
         f"{_global_ctx_section}\n\n"
         f"📅 <b>MACRO CALENDAR</b>\n{macro_line}\n\n"
         f"🌡 <b>SEASONAL FILTER</b>\n{seasonal_line}"
@@ -19413,7 +19517,8 @@ def expire_momentum_offers() -> None:
 # ═══════════════════════════════════════════════════════════════════════════
 
 # FOMC decision dates — update annually from federalreserve.gov/monetarypolicy/fomccalendars.htm
-# 2027/2028 are estimated; verify and replace each December.
+# 2027 dates are the Fed's published schedule (Nov/Dec 2027 still tentative,
+# see below); add 2028 when the Fed publishes it.
 _FOMC_DATES: set[date] = {
     # Agency-verified 2026-10-16 against federalreserve.gov/monetarypolicy/fomccalendars.htm
     # by tools/macro_calendar_check.py, which exists because these
@@ -19439,7 +19544,11 @@ _FOMC_DATES: set[date] = {
     # same reason until the Fed's page settles (the schedule is tentative).
     date(2027, 11, 17), date(2027, 12,  8)
 }
-_FOMC_LAST_CONFIRMED_YEAR = 2026  # raise this after verifying new dates
+# 2027: raised 2026-12-16. The 2027 dates above are the Fed's published
+# schedule and tools/macro_calendar_check.py diffs them against
+# federalreserve.gov every weekend (all matched 2026-12-13). Left at 2026,
+# every gate call from 2027-01-01 printed an "estimated" nag to stderr.
+_FOMC_LAST_CONFIRMED_YEAR = 2027  # raise this after verifying new dates
 
 # NYSE market holidays — algo skips scans and omits these days when computing
 # "blackout lifts" dates. Update each December from nyse.com/markets/hours-calendars.

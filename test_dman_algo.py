@@ -2478,6 +2478,72 @@ class TestAiScoreSignalFailureIsNotAZero(unittest.TestCase):
             self.assertEqual(mock_requests.post.call_count, 1)
 
 
+class TestDeathCrossBriefingLine(unittest.TestCase):
+    """SPY 50d/200d line in the pre-market briefing (informational only)."""
+
+    @staticmethod
+    def _df(closes, end=date(2026, 12, 15)):
+        idx = a.pd.bdate_range(end=a.pd.Timestamp(end), periods=len(closes))
+        return a.pd.DataFrame({"Close": closes}, index=idx)
+
+    def test_too_short_series_gives_nothing(self):
+        self.assertIsNone(a._death_cross_status([100.0] * 200))
+
+    def test_rising_then_sliding_projects_a_death_cross(self):
+        closes = [100.0 + i * 0.5 for i in range(220)] + [210.0 - i * 1.5 for i in range(40)]
+        st = a._death_cross_status(closes)
+        self.assertTrue(st["above"])
+        self.assertIsNotNone(st["flat_sessions"])
+        # flat projection really flips on that session and not before
+        k = st["flat_sessions"]
+        ext = closes + [closes[-1]] * k
+        self.assertLess(sum(ext[-50:]) / 50, sum(ext[-200:]) / 200)
+        ext1 = closes + [closes[-1]] * (k - 1)
+        self.assertGreater(sum(ext1[-50:]) / 50, sum(ext1[-200:]) / 200)
+
+    def test_flip_is_counted_in_sessions_since(self):
+        closes = [200.0 - i * 0.5 for i in range(240)]          # steady decline
+        st = a._death_cross_status(closes)
+        self.assertFalse(st["above"])
+        self.assertIsNone(st["sessions_since"])                   # never above in the window
+
+    def test_nth_session_skips_weekend_and_christmas(self):
+        # Fri 2026-12-18 -> sessions Mon 21, Tue 22, Wed 23, Thu 24, (25 closed), Mon 28
+        self.assertEqual(a._nth_session_after(date(2026, 12, 18), 5), date(2026, 12, 28))
+
+    def test_section_watch_text_and_date(self):
+        closes = [100.0 + i * 0.5 for i in range(220)] + [210.0 - i * 1.5 for i in range(40)]
+        df = self._df(closes)
+        st = a._death_cross_status(closes)
+        # gap is ~8.2% here, so widen the watch window to exercise the projection
+        with patch.object(a, "fetch_df", return_value=df), \
+             patch.object(a, "DEATH_CROSS_WATCH_PCT", 10.0):
+            out = a._pmb_death_cross_section()
+        self.assertIn("50/200 CROSS", out)
+        self.assertIn("Death-cross watch", out)
+        self.assertIn(a._nth_session_after(date(2026, 12, 15), st["flat_sessions"])
+                      .strftime("%a %b %d"), out)
+        self.assertIn("not a sell signal", out)
+        # outside the window: no projection, no history blurb
+        with patch.object(a, "fetch_df", return_value=df):
+            out2 = a._pmb_death_cross_section()
+        self.assertNotIn("projected", out2)
+
+    def test_section_far_above_is_one_quiet_line(self):
+        closes = [100.0 + i for i in range(260)]
+        with patch.object(a, "fetch_df", return_value=self._df(closes)):
+            out = a._pmb_death_cross_section()
+        self.assertIn("SPY 50d above 200d", out)
+        self.assertNotIn("projected", out)
+        self.assertNotIn("History", out)
+
+    def test_section_never_raises(self):
+        with patch.object(a, "fetch_df", side_effect=RuntimeError("boom")):
+            self.assertEqual(a._pmb_death_cross_section(), "")
+        with patch.object(a, "fetch_df", return_value=None):
+            self.assertEqual(a._pmb_death_cross_section(), "")
+
+
 class TestCoreHoldExpiryReminder(unittest.TestCase):
     """Hands-off option legs have no exit logic; the operator has to hear
     that they are about to expire."""

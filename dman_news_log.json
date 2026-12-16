@@ -1,475 +1,5 @@
 [
   {
-    "ts": "2026-12-15T15:53:54.261215-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Nokia Locks In BT Partnership Through 2034 As AI Demand Grows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T15:53:57.464573-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Oracle Bond Yields Retreat From Record as Earnings Ease Credit Fears",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T15:53:59.007485-05:00",
-    "symbols": [
-      "UNIT"
-    ],
-    "headline": "Uniti Group shares are trading lower after Barclays lowered its price target on the stock from $13 to $10.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T16:02:19.870641-05:00",
-    "symbols": [
-      "BBD"
-    ],
-    "headline": "Knewin Reputation Ranking Highlights Bradesco's Media and Customer Service Performance",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T16:04:13.388111-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "&#39;Nvidia sweetens terms for US buyers to cushion export control blow&#39;- Semafor",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T16:04:13.441783-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "AMD Shares Rise 4% After Key Trading Signal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T16:04:13.610294-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "&#39;Nvidia sweetens terms for US buyers to cushion export control blow&#39;- Semafor",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T16:04:13.613489-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon Warns NYC Delivery Protection Act Could Cost 5,000 Jobs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T16:04:15.314039-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Michael Saylor Calls Bitcoin &#39;On Sale,&#39; but ETH, XRP Offer Even Deeper Discounts",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T16:04:16.717821-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "&#39;Nvidia sweetens terms for US buyers to cushion export control blow&#39;- Semafor",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T16:04:16.886556-05:00",
-    "symbols": [
-      "ANNX"
-    ],
-    "headline": "Annexon Says Phase 3 Vonaprument Trial In Geographic Atrophy Did Not Reach Month 15 Primary Endpoint Threshold; Continues To Month 24, Data Expected Q3 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T16:04:18.574940-05:00",
-    "symbols": [
-      "CMTG"
-    ],
-    "headline": "Claros Mortgage Trust, Inc. Announces Resolution of Three Risk Rated 5 Loans Totaling $619 Million",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T16:04:19.394170-05:00",
-    "symbols": [
-      "LYEL"
-    ],
-    "headline": "Lyell Immunopharma shares are trading higher after the company announced updated interim clinical data from its ongoing pivotal PiNACLE trial evaluating ronde-cel in 82 patients with third- or later-line relapsed or refractory large B-cell lymphoma",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T16:04:19.677077-05:00",
-    "symbols": [
-      "BMA"
-    ],
-    "headline": "JP Morgan Maintains Overweight on Banco Macro, Lowers Price Target to $73",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T16:04:19.717526-05:00",
-    "symbols": [
-      "GGAL"
-    ],
-    "headline": "JP Morgan Maintains Overweight on Grupo Financiero Galicia, Lowers Price Target to $43",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T16:04:19.796958-05:00",
-    "symbols": [
-      "LMND"
-    ],
-    "headline": "Lemonade Stock Rallies As Million-Dollar Insider Buy Signals Confidence",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T16:04:19.800068-05:00",
-    "symbols": [
-      "LMND"
-    ],
-    "headline": "Lemonade shares are trading higher after President Shai Wininger bought 28,000 shares at an average price of $36.08 per share.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T16:32:19.859088-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Declares Preferred Stock Dividends",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T16:32:19.906118-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Nearly 21 Million Viewers Watch Anthony Joshua vs. Tyson Fury on Netflix",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T16:33:19.842037-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "JonesTrading Initiates Coverage of Robinhood Markets With Buy Rating",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T16:33:19.889600-05:00",
-    "symbols": [
-      "KLAC"
-    ],
-    "headline": "KLA Corporation Insider Executes Stock Sale",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T17:32:19.879335-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Hydden Expands Partner Ecosystem to Include Palo Alto Networks",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T17:32:20.003291-05:00",
-    "symbols": [
-      "IEP"
-    ],
-    "headline": "Moody's Downgrades Icahn Enterprises Credit Rating to B3",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T17:32:20.140042-05:00",
-    "symbols": [
-      "MNKD"
-    ],
-    "headline": "MannKind Corporation Announces 2026-2027 Al Mann Centennial Scholarship",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T17:32:20.246544-05:00",
-    "symbols": [
-      "GT"
-    ],
-    "headline": "Interim Chief Executive Officer Reports Change in Stock Awards",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T17:32:20.319993-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Report Details Historical Audit of Moderna's Safety Systems",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T17:32:20.387808-05:00",
-    "symbols": [
-      "COUR"
-    ],
-    "headline": "Coursera Launches 'AI Series' Learning Plans",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T17:33:19.872775-05:00",
-    "symbols": [
-      "SECZ"
-    ],
-    "headline": "BlackRock's BUIDL Fund Launches on ADI Chain via Securitize",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T17:33:20.031052-05:00",
-    "symbols": [
-      "SABR"
-    ],
-    "headline": "Intellivisa Integrates Agentic Clearance Engine into Sabre Mosaic",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T17:33:20.089579-05:00",
-    "symbols": [
-      "DDOG"
-    ],
-    "headline": "Datadog Insider Executes Stock Sale",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T17:33:20.152546-05:00",
-    "symbols": [
-      "AI"
-    ],
-    "headline": "C3.ai CEO Thomas Siebel Discusses Generative AI and Social Media",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T17:33:20.238764-05:00",
-    "symbols": [
-      "ANNX"
-    ],
-    "headline": "Annexon Announces Phase 3 ARCHER II Trial of Vonaprument to Continue to Month 24",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T17:33:20.294144-05:00",
-    "symbols": [
-      "SBET"
-    ],
-    "headline": "Sharplink CEO Comments on Crypto Market Sentiment",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T17:33:20.362078-05:00",
-    "symbols": [
-      "RXRX"
-    ],
-    "headline": "BofA Adjusts Price Target on Recursion Pharmaceuticals",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T17:33:20.366373-05:00",
-    "symbols": [
-      "RXRX"
-    ],
-    "headline": "Recursion Pharmaceuticals Announces Inducement Equity Awards for New Employees",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T18:02:19.888025-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Deutsche Bank Adjusts Coinbase Global Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T18:02:19.967733-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "Rocket Lab Receives FCC Approval for Acquisition of Iridium Communications",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T18:02:20.037876-05:00",
-    "symbols": [
-      "DKNG"
-    ],
-    "headline": "DraftKings Outlines Strategic Timeline for Prediction Market Profitability",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T18:02:20.094068-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "Wall Street Analysts Update Ratings and Price Targets for Biogen",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T19:02:19.878369-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Teamsters Union Conducts Coordinated Walkouts at Amazon Facilities",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T19:02:19.952195-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Monteverde & Associates PC Investigates Proposed Acquisition of Lumentum Holdings Inc. by Marvell Technology, Inc.",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T20:02:19.919819-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft Releases Security Update for Internet Information Services (IIS)",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T20:02:19.978859-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "GE Vernova Doubles Quarterly Dividend and Appoints CEO Scott Strazik as Chair of the Board",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T20:02:20.063637-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Sabi Collaborates with Qualcomm Technologies on Brain-Computer Interface Wearable",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T20:03:19.886668-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Potential Re-entry of Turkey into F-35 Program",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:25:34.334005-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "&#39;States sue AI companies, seeking halt to new models; Two Republican and two Democratic attorneys general filed the suit&#39; - Axios",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:25:34.339015-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "What&#39;s Going On With SpaceX Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-16T09:25:34.343687-05:00",
     "symbols": [
       "SPCX"
@@ -4998,5 +4528,475 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T10:39:00.815810-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Nvidia\u2019s 50-50 Meltdown: 50 Days, 50% of Its Market Value Erased",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:00.931676-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Nvidia\u2019s 50-50 Meltdown: 50 Days, 50% of Its Market Value Erased",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:01.069056-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Live On CNBC, Senator Warren Says Commerce Department Has Not Slowed Down Or Stopped Flow Of Chips Into China; Jensen Huang Hearing Opened More Doors For Investigation; Jensen Huang Has Given Inconsistent Testimony To Congress Under Oath",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:01.074035-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Broadcom Stock Is Gaining Wednesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:01.079422-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia\u2019s 50-50 Meltdown: 50 Days, 50% of Its Market Value Erased",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:01.382856-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Nvidia\u2019s 50-50 Meltdown: 50 Days, 50% of Its Market Value Erased",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:01.387414-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Fervo Energy&#39;s $4.8 Billion Federal Loan Commitment Fuels AI Power Ambitions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:01.504798-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Broadcom Stock Is Gaining Wednesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T10:39:01.511073-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Nvidia\u2019s 50-50 Meltdown: 50 Days, 50% of Its Market Value Erased",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T10:39:01.632551-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "&#39;Tesla Seeks California\u2019s Blessing to Test Driverless Vehicles&#39;- Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:02.035077-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Broadcom Stock Is Gaining Wednesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:02.202033-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Broadcom Stock Is Gaining Wednesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:02.207476-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:02.707381-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Broadcom Stock Is Gaining Wednesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T10:39:03.738768-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T10:39:04.204024-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Exclusive: Coinbase Prediction Markets Chief Says Losing Sports Would Hurt Rivals More Than Coinbase",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:04.280347-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Exclusive: Coinbase Prediction Markets Chief Says Losing Sports Would Hurt Rivals More Than Coinbase",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:05.992551-05:00",
+    "symbols": [
+      "NRG"
+    ],
+    "headline": "Scotiabank Adjusts NRG Energy Price Target to $160 From $149",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:06.065701-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "Broadcom Stock Is Gaining Wednesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:06.425653-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Declares Preferred Stock Dividends",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:06.978108-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Broadcom Stock Is Gaining Wednesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T10:39:07.125269-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Live On CNBC, Senator Warren Says Commerce Department Has Not Slowed Down Or Stopped Flow Of Chips Into China; Jensen Huang Hearing Opened More Doors For Investigation; Jensen Huang Has Given Inconsistent Testimony To Congress Under Oath",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:07.130449-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "&#39;Samsung ups Texas investment to $133 billion, will build three more chip fabs&#39;- CNBC",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:07.203999-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Broadcom Stock Is Gaining Wednesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:39:07.412820-05:00",
+    "symbols": [
+      "ANNX"
+    ],
+    "headline": "Wells Fargo Maintains Overweight on Annexon, Lowers Price Target to $16",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:07.480665-05:00",
+    "symbols": [
+      "BBD"
+    ],
+    "headline": "Knewin Reputation Ranking Highlights Bradesco's Media and Customer Service Performance",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:08.139079-05:00",
+    "symbols": [
+      "GT"
+    ],
+    "headline": "Interim Chief Executive Officer Reports Change in Stock Awards",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:08.652339-05:00",
+    "symbols": [
+      "MNKD"
+    ],
+    "headline": "MannKind Corporation Announces 2026-2027 Al Mann Centennial Scholarship",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:09.039077-05:00",
+    "symbols": [
+      "SECZ"
+    ],
+    "headline": "BlackRock's BUIDL Fund Launches on ADI Chain via Securitize",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:09.173079-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "Stellantis shares are trading lower following a report suggesting that at least four suppliers serving the company are facing delays in year-end payments into 2027.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T10:39:09.437803-05:00",
+    "symbols": [
+      "UNIT"
+    ],
+    "headline": "Uniti Group shares are trading lower after Barclays lowered its price target on the stock from $13 to $10.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:09.811301-05:00",
+    "symbols": [
+      "XENE"
+    ],
+    "headline": "Why Is Xenon Pharmaceuticals Stock Skyrocketing Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:09.819450-05:00",
+    "symbols": [
+      "XENE"
+    ],
+    "headline": "Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:10.072371-05:00",
+    "symbols": [
+      "JBL"
+    ],
+    "headline": "Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:10.201956-05:00",
+    "symbols": [
+      "GYRE"
+    ],
+    "headline": "Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:10.272242-05:00",
+    "symbols": [
+      "EXK"
+    ],
+    "headline": "Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:10.403827-05:00",
+    "symbols": [
+      "WOR"
+    ],
+    "headline": "Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T10:39:10.472766-05:00",
+    "symbols": [
+      "ALKS"
+    ],
+    "headline": "Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:10.804859-05:00",
+    "symbols": [
+      "GGR"
+    ],
+    "headline": "Shares of automobile and auto-related companies are trading lower, possibly after the EU approved Tesla\u2019s assisted driving technology, pressuring competitors. General Motors announced a leadership transition as car buyers turn to low-cost electric or hybrid vehicles.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:10.873339-05:00",
+    "symbols": [
+      "FRVO"
+    ],
+    "headline": "Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T10:39:10.879344-05:00",
+    "symbols": [
+      "FRVO"
+    ],
+    "headline": "Fervo Energy&#39;s $4.8 Billion Federal Loan Commitment Fuels AI Power Ambitions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T10:39:10.945572-05:00",
+    "symbols": [
+      "STM"
+    ],
+    "headline": "Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T10:39:11.031436-05:00",
+    "symbols": [
+      "PWRL"
+    ],
+    "headline": "Powerlaw Reports November NAV Of $755.6M, NAV Per Share Rises 2.4% To $17.76",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:11.220574-05:00",
+    "symbols": [
+      "AXTI"
+    ],
+    "headline": "AXT, Inc. CEO Morris S. Young Reports Sale of Shares",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:11.669567-05:00",
+    "symbols": [
+      "NWCL"
+    ],
+    "headline": "newcleo shares are trading higher after the company announced that it has completed the assembly of the primary system of PRECURSOR.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:11.674415-05:00",
+    "symbols": [
+      "NWCL"
+    ],
+    "headline": "newcleo Begins Commissioning Of 10 MWt PRECURSOR Lead-Cooled Reactor Prototype In Italy, Initial Testing Expected In Q1 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:39:11.679240-05:00",
+    "symbols": [
+      "NWCL"
+    ],
+    "headline": "Newcleo CEO Says He Is Not Aware Of Any Shareholder Who Wants To Sell Shares",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

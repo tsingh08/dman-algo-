@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-16T14:14:59.667885-05:00",
-    "symbols": [
-      "FDX"
-    ],
-    "headline": "Amazon Stock Slides: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-16T14:14:59.815137-05:00",
     "symbols": [
       "SPY"
@@ -4996,6 +4986,16 @@
     ],
     "headline": "Top 3 Financial Stocks That May Fall Off A Cliff In December",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T16:02:20.014045-05:00",
+    "symbols": [
+      "NVO"
+    ],
+    "headline": "Novo Nordisk Reportedly Selects 'Glemway' Brand Name for Cagrisema",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
   }

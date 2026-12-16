@@ -1,565 +1,5 @@
 [
   {
-    "ts": "2026-12-16T09:45:06.329881-05:00",
-    "symbols": [
-      "HCAI"
-    ],
-    "headline": "US Stocks Mixed; Retail Sales Unchanged For November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:50:39.347776-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Here&#39;s How Much $1,000 Invested In NVIDIA 10 Years Ago Would Be Worth Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:50:42.012159-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Stifel Maintains Buy on CrowdStrike Holdings, Raises Price Target to $275",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:50:42.150310-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Rep. Jonathan Jackson Adds To Palo Alto Networks Position Again, Buying Up To $100,000 Of PANW",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:50:42.258705-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Stifel Maintains Buy on Cloudflare, Raises Price Target to $410",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:50:42.750387-05:00",
-    "symbols": [
-      "DECK"
-    ],
-    "headline": "Stifel Maintains Buy on Deckers Outdoor, Lowers Price Target to $100",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:50:44.970426-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Reports November 2026 Credit Card Charge-off Rate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:50:45.041171-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Visa and Marvel Release Bahasa Malaysia Edition of Avengers: Digital Shadows Comic",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:50:45.113567-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Mastercard Comments on Rising Debit Card Costs in the Netherlands",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:50:45.699840-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "USA S&amp;P Global Services PMI For December\u00a051.7 Vs 54.5 Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:50:45.706789-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Glassnode Sees Bitcoin Risk to $36,000 but Stays Bullish in the Next 6 Months",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:50:45.711208-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "USA S&amp;P Global Manufacturing PMI For December 52.2 Vs 54.0 Est.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:50:45.716880-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "USA S&amp;P Global Composite PMI Flash For December 51.3 Vs 53.7 Prior",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:50:45.981910-05:00",
-    "symbols": [
-      "ANNX"
-    ],
-    "headline": "US Stocks Mixed; Retail Sales Unchanged For November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:01:04.736291-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "&#39;OpenAI Says More Websites Grant Access to ChatGPT AI Agents&#39; - Bloomberg Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:01:05.043577-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Alphabet Short Interest Rises Near October Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:01:05.048259-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta\u2019s Big Data Center Push Is Off to a Rocky Start - Wired",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:01:05.133265-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Alphabet Short Interest Rises Near October Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:01:07.297312-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "AppLovin shares are trading higher. The company announced a binding offer to acquire Criteo at $27.50 per share in cash to expand its global advertiser network and accelerate consumer advertising growth in Europe.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:01:08.506132-05:00",
-    "symbols": [
-      "BIDU"
-    ],
-    "headline": "Alphabet Short Interest Rises Near October Peak",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:01:10.387636-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "NAHB Housing Market Index For December\u00a024 Vs 25 Est.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:01:10.392663-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "USA Business Inventories (MoM) For October 0.7% Vs 0.7% Est.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:01:10.397336-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "USA Retail Inventories Ex Auto For October 0.6% Vs. 0.6% Prior",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:01:12.474462-05:00",
-    "symbols": [
-      "STLA"
-    ],
-    "headline": "&#39;Stellantis Suppliers Facing Some Payment Delays Into 2027&#39; - Bloomberg Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T10:01:12.792112-05:00",
-    "symbols": [
-      "XNDU"
-    ],
-    "headline": "Xanadu Quantum Stock Soars After Bullish Wall Street Call: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:01:12.921916-05:00",
-    "symbols": [
-      "LIDR"
-    ],
-    "headline": "AEye Stock More Than Doubles as Anduril Deal Opens New Growth Opportunities",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:01:13.168464-05:00",
-    "symbols": [
-      "YMAT"
-    ],
-    "headline": "J-Star Holding Sets March 30, 2027 Target Closing Date For Planned Houston Commercial Property Acquisition As It Advances U.S. Expansion",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:01:13.761848-05:00",
-    "symbols": [
-      "GNSS"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Wednesday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:01:13.767065-05:00",
-    "symbols": [
-      "GNSS"
-    ],
-    "headline": "Genasys shares are trading higher after the company reported better-than-expected Q4 financial results.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:01:13.771948-05:00",
-    "symbols": [
-      "GNSS"
-    ],
-    "headline": "Genasys Q4 EPS $0.14 Beats $0.07 Estimate, Sales $21.384M Beat $18.333M Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:20:50.636230-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "OpenAI Has Approached Banks In Recent Weeks For Bigger Line Of Credit And Is Facing Some Resistance; Some Banks Wary About Exposure To AI Firms With Long Path To Profit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:20:50.715868-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "OpenAI Has Approached Banks In Recent Weeks For Bigger Line Of Credit And Is Facing Some Resistance; Some Banks Wary About Exposure To AI Firms With Long Path To Profit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:20:50.881003-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "OpenAI Has Approached Banks In Recent Weeks For Bigger Line Of Credit And Is Facing Some Resistance; Some Banks Wary About Exposure To AI Firms With Long Path To Profit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:20:51.118523-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "OpenAI Has Approached Banks In Recent Weeks For Bigger Line Of Credit And Is Facing Some Resistance; Some Banks Wary About Exposure To AI Firms With Long Path To Profit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:20:51.470001-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Salesforce shares are trading lower. Keybanc downgraded its rating on the stock from Sector Weight to Underweight and announced a $145 price target.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:20:53.363360-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Stifel Maintains Buy on Palo Alto Networks, Raises Price Target to $510",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:20:53.578411-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Coinbase Brings 11 BlackRock ETF-Backed Tokens to Base for 24/7 Trading",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:20:55.326824-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "UnitedHealth Stock Dips on Disappointing FY27 Revenue Guidance",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:20:55.524219-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "OpenAI Has Approached Banks In Recent Weeks For Bigger Line Of Credit And Is Facing Some Resistance; Some Banks Wary About Exposure To AI Firms With Long Path To Profit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:20:55.651118-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "OpenAI Has Approached Banks In Recent Weeks For Bigger Line Of Credit And Is Facing Some Resistance; Some Banks Wary About Exposure To AI Firms With Long Path To Profit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:20:55.729950-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "OpenAI Has Approached Banks In Recent Weeks For Bigger Line Of Credit And Is Facing Some Resistance; Some Banks Wary About Exposure To AI Firms With Long Path To Profit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:20:56.708056-05:00",
-    "symbols": [
-      "LAC"
-    ],
-    "headline": "Lithium Americas shares are trading lower after Jefferies downgraded the stock from Buy to Hold and lowered its price target from $6 to $1.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:20:57.585517-05:00",
-    "symbols": [
-      "UAA"
-    ],
-    "headline": "Stifel Maintains Hold on Under Armour, Lowers Price Target to $5",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:20:58.355543-05:00",
-    "symbols": [
-      "MB"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Wednesday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:20:58.934685-05:00",
-    "symbols": [
-      "GANX"
-    ],
-    "headline": "Gain Therapeutics shares are trading higher after the company reported 12-month Phase 1b Parkinson\u2019s data showing all nine evaluated patients had reductions in CSF GluSph biomarkers, with a median reduction of 87.1%, supporting sustained effects of rexaceract.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:20:59.196544-05:00",
-    "symbols": [
-      "RSVR"
-    ],
-    "headline": "Reservoir Media shares are trading higher after the company announced it will be acquired by Wesbild and Richmond Hill for $11.75 per share in an all-cash transaction at an enterprise value of $1.2 billion.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:20:59.478074-05:00",
-    "symbols": [
-      "BE"
-    ],
-    "headline": "What&#39;s Going On With Vertiv Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:20:59.570916-05:00",
-    "symbols": [
-      "TMCR"
-    ],
-    "headline": "The Metals Royalty Company Congratulates TMC on NOAA Certification of Deep-Sea Nodule Recovery Permit Application",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:20:59.637552-05:00",
-    "symbols": [
-      "GDS"
-    ],
-    "headline": "Ramsay Sant\u00e9 Launches Share Buyback Program and Increases Liquidity Agreement",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:28:44.962776-05:00",
-    "symbols": [
-      "NIO"
-    ],
-    "headline": "Shares of automobile and auto-related companies are trading lower, possibly after the EU approved Tesla\u2019s assisted driving technology, pressuring competitors. General Motors announced a leadership transition as car buyers turn to low-cost electric or hybrid vehicles.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:28:44.976484-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "The FCC Announced Earlier, It Approved RL Space\u2019s $8B Acquisition Of Iridium",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:32:20.003016-05:00",
-    "symbols": [
-      "SPOT"
-    ],
-    "headline": "beehiiv Launches Video Podcast Integration for Spotify and YouTube",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T10:32:20.007972-05:00",
-    "symbols": [
-      "SPOT"
-    ],
-    "headline": "DoubleVerify Expands Podcast Brand Suitability Controls to Spotify",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T10:39:00.815810-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Nvidia\u2019s 50-50 Meltdown: 50 Days, 50% of Its Market Value Erased",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:39:00.931676-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Nvidia\u2019s 50-50 Meltdown: 50 Days, 50% of Its Market Value Erased",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:39:01.069056-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Live On CNBC, Senator Warren Says Commerce Department Has Not Slowed Down Or Stopped Flow Of Chips Into China; Jensen Huang Hearing Opened More Doors For Investigation; Jensen Huang Has Given Inconsistent Testimony To Congress Under Oath",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-16T10:39:01.074035-05:00",
     "symbols": [
       "NVDA"
@@ -4995,6 +4435,566 @@
       "AEIS"
     ],
     "headline": "Cantor Fitzgerald Maintains Overweight on Advanced Energy Indus, Lowers Price Target to $355",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:07:42.909821-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "&#39;Apple Scales Back Vision Pro Sales, Raising Doubts About Headset\u2019s Future&#39;- Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:42.914055-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Stock Market Today: Micron Jumps on Apple Deal as S&amp;P 500 Fights to Stay Green for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:43.091850-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Citi Sees No AI Chip Slowdown Through 2028: Is the Selloff in Semiconductor ETFs Overdone?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:43.296016-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Stock Market Today: Micron Jumps on Apple Deal as S&amp;P 500 Fights to Stay Green for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:07:43.300306-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Citi Sees No AI Chip Slowdown Through 2028: Is the Selloff in Semiconductor ETFs Overdone?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:07:43.480660-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:43.485005-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Citi Sees No AI Chip Slowdown Through 2028: Is the Selloff in Semiconductor ETFs Overdone?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:43.845651-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Citi Sees No AI Chip Slowdown Through 2028: Is the Selloff in Semiconductor ETFs Overdone?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:43.970788-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Citi Sees No AI Chip Slowdown Through 2028: Is the Selloff in Semiconductor ETFs Overdone?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:44.108420-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Reported December 15, U.S. Reps. Dingell And Castor Introduce Legislation to Strengthen American Solar Manufacturing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:44.756291-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "Stock Market Today: Micron Jumps on Apple Deal as S&amp;P 500 Fights to Stay Green for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:07:44.891464-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Stock Market Today: Micron Jumps on Apple Deal as S&amp;P 500 Fights to Stay Green for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:44.894712-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Citi Sees No AI Chip Slowdown Through 2028: Is the Selloff in Semiconductor ETFs Overdone?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:45.019578-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:45.196266-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Stock Market Today: Micron Jumps on Apple Deal as S&amp;P 500 Fights to Stay Green for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:07:45.662065-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:45.838388-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:07:45.841859-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Citi Sees No AI Chip Slowdown Through 2028: Is the Selloff in Semiconductor ETFs Overdone?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:07:45.994481-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:07:46.127986-05:00",
+    "symbols": [
+      "ON"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:07:46.477265-05:00",
+    "symbols": [
+      "ENPH"
+    ],
+    "headline": "Reported December 15, U.S. Reps. Dingell And Castor Introduce Legislation to Strengthen American Solar Manufacturing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:07:46.595755-05:00",
+    "symbols": [
+      "FSLR"
+    ],
+    "headline": "Reported December 15, U.S. Reps. Dingell And Castor Introduce Legislation to Strengthen American Solar Manufacturing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:07:48.084783-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Rocket Lab Stock Tumbles Wednesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:48.230281-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:07:48.391676-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "AppLovin shares are trading higher. The company announced a binding offer to acquire Criteo at $27.50 per share in cash to expand its global advertiser network and accelerate consumer advertising growth in Europe.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:07:48.662070-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Stifel Maintains Buy on CrowdStrike Holdings, Raises Price Target to $275",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:07:48.822012-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Rep. Jonathan Jackson Adds To Palo Alto Networks Position Again, Buying Up To $100,000 Of PANW",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:48.977150-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Stifel Maintains Buy on Cloudflare, Raises Price Target to $410",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:07:49.410892-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Stock Market Today: Micron Jumps on Apple Deal as S&amp;P 500 Fights to Stay Green for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:07:49.553146-05:00",
+    "symbols": [
+      "CLSK"
+    ],
+    "headline": "Reported December 15, U.S. Reps. Dingell And Castor Introduce Legislation to Strengthen American Solar Manufacturing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:07:49.977933-05:00",
+    "symbols": [
+      "DECK"
+    ],
+    "headline": "Stifel Maintains Buy on Deckers Outdoor, Lowers Price Target to $100",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:51.049634-05:00",
+    "symbols": [
+      "BIDU"
+    ],
+    "headline": "Alphabet Short Interest Rises Near October Peak",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:07:54.141825-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Stock Market Today: Micron Jumps on Apple Deal as S&amp;P 500 Fights to Stay Green for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:07:54.508962-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Stock Market Today: Micron Jumps on Apple Deal as S&amp;P 500 Fights to Stay Green for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:07:54.664210-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Stock Market Today: Micron Jumps on Apple Deal as S&amp;P 500 Fights to Stay Green for 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:55.388311-05:00",
+    "symbols": [
+      "AMC"
+    ],
+    "headline": "What&#39;s Going On With AMC Entertainment Stock Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:07:55.534698-05:00",
+    "symbols": [
+      "ANNX"
+    ],
+    "headline": "US Stocks Mixed; Retail Sales Unchanged For November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:07:55.712945-05:00",
+    "symbols": [
+      "ARRY"
+    ],
+    "headline": "Reported December 15, U.S. Reps. Dingell And Castor Introduce Legislation to Strengthen American Solar Manufacturing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:07:56.672917-05:00",
+    "symbols": [
+      "CSIQ"
+    ],
+    "headline": "Reported December 15, U.S. Reps. Dingell And Castor Introduce Legislation to Strengthen American Solar Manufacturing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:07:59.103071-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "&#39;Stellantis Suppliers Facing Some Payment Delays Into 2027&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T13:08:00.167597-05:00",
+    "symbols": [
+      "LIDR"
+    ],
+    "headline": "AEye Stock More Than Doubles as Anduril Deal Opens New Growth Opportunities",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:08:00.170772-05:00",
+    "symbols": [
+      "LIDR"
+    ],
+    "headline": "US Stocks Mixed; Retail Sales Unchanged For November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:08:00.315406-05:00",
+    "symbols": [
+      "HCAI"
+    ],
+    "headline": "US Stocks Mixed; Retail Sales Unchanged For November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:08:00.763342-05:00",
+    "symbols": [
+      "YMAT"
+    ],
+    "headline": "J-Star Holding Sets March 30, 2027 Target Closing Date For Planned Houston Commercial Property Acquisition As It Advances U.S. Expansion",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:08:01.102733-05:00",
+    "symbols": [
+      "MB"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Wednesday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:08:02.358114-05:00",
+    "symbols": [
+      "GANX"
+    ],
+    "headline": "Gain Therapeutics Shows One-Year Biomarker Win for Potential Parkinson&#39;s Therapy, Next Test Is Whether Symptoms Follow",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:08:02.362025-05:00",
+    "symbols": [
+      "GANX"
+    ],
+    "headline": "Gain Therapeutics shares are trading higher after the company reported 12-month Phase 1b Parkinson\u2019s data showing all nine evaluated patients had reductions in CSF GluSph biomarkers, with a median reduction of 87.1%, supporting sustained effects of rexaceract.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:08:02.656020-05:00",
+    "symbols": [
+      "GNSS"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Wednesday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:08:03.522622-05:00",
+    "symbols": [
+      "ALAB"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:08:03.667040-05:00",
+    "symbols": [
+      "AEHR"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:08:03.996046-05:00",
+    "symbols": [
+      "TSEM"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:08:04.318547-05:00",
+    "symbols": [
+      "RSVR"
+    ],
+    "headline": "Reservoir Media shares are trading higher after the company announced it will be acquired by Wesbild and Richmond Hill for $11.75 per share in an all-cash transaction at an enterprise value of $1.2 billion.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:08:04.473412-05:00",
+    "symbols": [
+      "CRDO"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:08:04.583586-05:00",
+    "symbols": [
+      "TER"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:08:04.846710-05:00",
+    "symbols": [
+      "ONTO"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:08:05.125201-05:00",
+    "symbols": [
+      "AXTI"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

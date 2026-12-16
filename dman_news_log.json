@@ -1,255 +1,5 @@
 [
   {
-    "ts": "2026-12-16T11:02:24.564396-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "Biogen Marks 10th Anniversary of SPINRAZA FDA Approval",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:02:24.569350-05:00",
-    "symbols": [
-      "GILD"
-    ],
-    "headline": "Gilead Sciences Reaches National Agreement In Canada For Public Coverage Assessment Of Hepcludex For Hepatitis Delta Virus Infection",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.574981-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "&#39;Saudi\u2019s PIF to Unite EA and Savvy to Create Video Game Giant&#39; - Bloomberg Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.585168-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "This Anthropic Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.589916-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "AppLovin Expects Criteo Acquisition To Expand Global Advertiser Network And Accelerate Consumer Advertising Growth In Europe",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.594911-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "AppLovin-Criteo Deal Represents 55% Premium To Criteo&#39;s 30-Day VWAP, Funded Entirely With Cash On Hand",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.600034-05:00",
-    "symbols": [
-      "ANET"
-    ],
-    "headline": "Arista Networks Shareholder Andreas Bechtolsheim Files Form 144 for Stock Sale",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.605856-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike Integrates Falcon Security Platform Into Perplexity Computer, Extending Protection To Autonomous AI Agents",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.750326-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Congressman Sells Nvidia Stock in November, Loads Up on Dan Ives-Recommended Cybersecurity Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.763804-05:00",
-    "symbols": [
-      "DDOG"
-    ],
-    "headline": "Congressman Sells Nvidia Stock in November, Loads Up on Dan Ives-Recommended Cybersecurity Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.770500-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Coinbase Takes Aim at Wall Street With 57 US Stock Perpetual Futures",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.775395-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto Stocks as Bitcoin Slides Below $45,000",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.780042-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Dow Jones, Nasdaq Flip Red on the Year: Nvidia Slump Deepens, Oracle Rips 10%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.785017-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "SharpLink CEO Takes Aim at Saylor&#39;s &#39;Very Complicated&#39; Strategy Balance Sheet",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:02:24.790227-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "MSTR to Sink to $28 in 2027? Top Crypto Analyst Says Market Will &#39;Punish&#39; Michael Saylor&#39;s Strategy",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:02:24.795117-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Robert Kiyosaki Warns Unprepared Investors May Be \u2018Wiped Out\u2019 as Polymarket Bettors Weigh Odds of a 2027 Recession",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:02:24.799710-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction &#39;Could Be Nearing Its End&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:02:24.804815-05:00",
-    "symbols": [
-      "ELF"
-    ],
-    "headline": "Congressman Sells Nvidia Stock in November, Loads Up on Dan Ives-Recommended Cybersecurity Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.812318-05:00",
-    "symbols": [
-      "ONON"
-    ],
-    "headline": "Spinnova Agrees With On Holding To Explore Use Of SPINNOVA Fiber Made From Cellulosic Textile Waste-Based Pulp In Performance Apparel Through Joint Development Project",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.817828-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "AliExpress Outlines Corrective Measures To Terminate Breaches Of The Digital Services Act",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.822848-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "Reported Earlier, &#39;Trump says U.S. willing to export more chips to China in meeting with Xi&#39; - Xinhua",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.827465-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "Nvidia Faces Scrutiny as New York AG Subpoenas Chipmaker Over Megaspeed Ties, Jensen Huang\u2019s Affairs: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.832297-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "Nvidia Drops as Much as 3% Amid Fresh Revelations About Alleged $2.5B Chip Smuggling Scheme",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.837929-05:00",
-    "symbols": [
-      "BIDU"
-    ],
-    "headline": "Reported Earlier, &#39;Trump says U.S. willing to export more chips to China in meeting with Xi&#39; - Xinhua",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:02:24.842600-05:00",
-    "symbols": [
-      "JD"
-    ],
-    "headline": "JD.com Announces Start of the Acceptance Period for its Public Delisting Acquisition Offer for CECONOMY AG",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-16T11:02:24.847497-05:00",
     "symbols": [
       "IONQ"
@@ -4938,6 +4688,256 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:13:12.119199-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "AI Stocks Without Dividends? Direxion\u2019s New Amazon, Apple, Microsoft ETFs Target 20% Income",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:13:12.368802-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "AI Stocks Without Dividends? Direxion\u2019s New Amazon, Apple, Microsoft ETFs Target 20% Income",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:13:12.622339-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia Stock Drops Below 200-Week Moving Average for First Time Since ChatGPT: Is the Bottom Now in?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:13:13.661114-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Amazon Stock Slides: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:13:13.665885-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "AI Stocks Without Dividends? Direxion\u2019s New Amazon, Apple, Microsoft ETFs Target 20% Income",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:13:18.017747-05:00",
+    "symbols": [
+      "AFRM"
+    ],
+    "headline": "CraftStrom Partners with Affirm for Solar Kit Financing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:13:18.023313-05:00",
+    "symbols": [
+      "AFRM"
+    ],
+    "headline": "Wells Fargo Raises Affirm Holdings Price Target to $105",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:13:19.700428-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "UBS Raises Spotify Price Target to $725",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T14:13:20.150551-05:00",
+    "symbols": [
+      "CELH"
+    ],
+    "headline": "Citigroup Maintains Buy Rating and Raises Price Target for Celsius Holdings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:13:21.624404-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "JP Morgan Maintains Overweight on Palo Alto Networks, Raises Price Target to $493",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:13:22.257237-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "No V-Shaped Bitcoin Recovery Soon, VanEck&#39;s Sigel Cautions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:13:22.474382-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "No V-Shaped Bitcoin Recovery Soon, VanEck&#39;s Sigel Cautions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:13:28.929240-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "Citigroup Adjusts SLB Price Target to $60",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:13:29.361462-05:00",
+    "symbols": [
+      "FCX"
+    ],
+    "headline": "BMO Capital Adjusts Price Target on Freeport-McMoRan",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:13:30.231317-05:00",
+    "symbols": [
+      "FDX"
+    ],
+    "headline": "Amazon Stock Slides: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:13:30.430332-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Canadian Prime Minister Carney Says Canadian And U.S. Officials Have Had Detailed Talks On A Potential Trade Deal; Says There Will Be More Talks Between The Two Sides",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:13:31.044670-05:00",
+    "symbols": [
+      "CRTO"
+    ],
+    "headline": "AppLovin Proposes $1.5B Criteo Acquisition At 55% Premium",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:13:31.870026-05:00",
+    "symbols": [
+      "PRAX"
+    ],
+    "headline": "UBS Maintains Buy on Praxis Precision Medicine, Lowers Price Target to $695",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T14:13:32.084456-05:00",
+    "symbols": [
+      "ALKS"
+    ],
+    "headline": "Jefferies Maintains Buy on Alkermes, Raises Price Target to $95",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:13:32.699884-05:00",
+    "symbols": [
+      "IRDM"
+    ],
+    "headline": "Rocket Lab Stock Tumbles Wednesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:13:33.313932-05:00",
+    "symbols": [
+      "TPVG"
+    ],
+    "headline": "UBS Adjusts Price Target on TriplePoint Venture Growth BDC to $3 From $6.25",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:13:33.707158-05:00",
+    "symbols": [
+      "AXSM"
+    ],
+    "headline": "Axsome Therapeutics Commercial Chief Resigns",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:13:33.918226-05:00",
+    "symbols": [
+      "USA"
+    ],
+    "headline": "Americas Gold and Silver Announces New High-Grade Silver Drill Results at the Cosal\u00e1 Complex",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:13:34.384695-05:00",
+    "symbols": [
+      "HSBC"
+    ],
+    "headline": "HSBC Holdings plc Reports Recent Share Repurchase Activity",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:13:34.390201-05:00",
+    "symbols": [
+      "HSBC"
+    ],
+    "headline": "HSBC to Switch Bank of Communications Stake to Fair Value Accounting From 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   },
   {
     "ts": "2026-12-16T14:14:48.910334-05:00",

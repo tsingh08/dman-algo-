@@ -1,195 +1,5 @@
 [
   {
-    "ts": "2026-12-15T15:22:55.724975-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "Caterpillar Inc. Maintains Quarterly Dividend",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T15:22:56.380400-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Phillip Securities Downgrades Adobe to Reduce",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T15:22:58.325778-05:00",
-    "symbols": [
-      "AIB"
-    ],
-    "headline": "AIB Data Centers shares are trading higher after the company secured key approvals and permits for its South Carolina campus, clearing the way for construction of its CLT1 data center project.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T15:22:59.205367-05:00",
-    "symbols": [
-      "LYEL"
-    ],
-    "headline": "Needham Reiterates Buy on Lyell Immunopharma, Maintains $49 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T15:33:12.756795-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "AI\u2019s $232 Billion Bet Hinges On What Used Chips Are Worth",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T15:33:12.760457-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "EXCLUSIVE: Anthropic\u2019s 303 Million-Share Unlock Tests Scarcity Before Another 1 Billion Shares Arrive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T15:33:12.763958-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Amazon&#39;s 364-Day Nvidia AI Chip Deal - What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T15:33:12.767144-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Jim Cramer Says SpaceX Shareholders Dodged a Bullet With Tesla Merger Collapse: \u2018You Already Got Elon Musk\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T15:33:12.956284-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Nvidia Lost Nearly Half Its Value. Why Didn\u2019t the Nasdaq 100 Follow?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T15:33:12.959810-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple Begins Shipping Mac mini From Its Houston Facility, With Units Reaching U.S. Customers Next Week",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T15:33:12.962780-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "\u2018Too High for the Avg Soccer Mom\u2019: Tesla Bull Gary Black Wants Elon Musk to Slash FSD Price by 50%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T15:33:14.934551-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Short Sellers Circle Crypto Stocks Strategy and Coinbase After Bitcoin\u2019s 45% Dive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T15:33:14.981477-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Short Sellers Circle Crypto Stocks Strategy and Coinbase After Bitcoin\u2019s 45% Dive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T15:43:34.037272-05:00",
-    "symbols": [
-      "NIO"
-    ],
-    "headline": "Shares of automobile and auto-related companies are trading lower, possibly after the EU approved Tesla\u2019s assisted driving technology, pressuring competitors. General Motors announced a leadership transition as car buyers turn to low-cost electric or hybrid vehicles.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T15:43:35.210610-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "The FCC Announced Earlier, It Approved RL Space\u2019s $8B Acquisition Of Iridium",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T15:43:37.113236-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Ukraine President Zelenskiy Told Reuters Tuesday, He Is Ready To Step Aside And Not Contest Future Elections If Russia Agrees To Stop The War",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T15:43:37.117666-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "President Volodymyr Zelenskiy Said On Tuesday That He Was Ready To Step Aside And Not Contest Future Elections If Russia Agrees To Stop Its War",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T15:43:39.102817-05:00",
-    "symbols": [
-      "DGNX"
-    ],
-    "headline": "Why Dave &amp; Buster&#39;s Shares Are Trading Higher By Around 15%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T15:43:39.106546-05:00",
-    "symbols": [
-      "DGNX"
-    ],
-    "headline": "Diginex shares are trading higher. The company's 1-for-10 reverse share split took effect on December 14.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-15T15:43:39.510750-05:00",
     "symbols": [
       "KYTX"
@@ -4995,6 +4805,196 @@
       "GNSS"
     ],
     "headline": "Genasys Q4 EPS $0.14 Beats $0.07 Estimate, Sales $21.384M Beat $18.333M Estimate",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:20:50.636230-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "OpenAI Has Approached Banks In Recent Weeks For Bigger Line Of Credit And Is Facing Some Resistance; Some Banks Wary About Exposure To AI Firms With Long Path To Profit",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:20:50.715868-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "OpenAI Has Approached Banks In Recent Weeks For Bigger Line Of Credit And Is Facing Some Resistance; Some Banks Wary About Exposure To AI Firms With Long Path To Profit",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:20:50.881003-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "OpenAI Has Approached Banks In Recent Weeks For Bigger Line Of Credit And Is Facing Some Resistance; Some Banks Wary About Exposure To AI Firms With Long Path To Profit",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T10:20:51.118523-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "OpenAI Has Approached Banks In Recent Weeks For Bigger Line Of Credit And Is Facing Some Resistance; Some Banks Wary About Exposure To AI Firms With Long Path To Profit",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T10:20:51.470001-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Salesforce shares are trading lower. Keybanc downgraded its rating on the stock from Sector Weight to Underweight and announced a $145 price target.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:20:53.363360-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Stifel Maintains Buy on Palo Alto Networks, Raises Price Target to $510",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:20:53.578411-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Coinbase Brings 11 BlackRock ETF-Backed Tokens to Base for 24/7 Trading",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:20:55.326824-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "UnitedHealth Stock Dips on Disappointing FY27 Revenue Guidance",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:20:55.524219-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "OpenAI Has Approached Banks In Recent Weeks For Bigger Line Of Credit And Is Facing Some Resistance; Some Banks Wary About Exposure To AI Firms With Long Path To Profit",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T10:20:55.651118-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "OpenAI Has Approached Banks In Recent Weeks For Bigger Line Of Credit And Is Facing Some Resistance; Some Banks Wary About Exposure To AI Firms With Long Path To Profit",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:20:55.729950-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "OpenAI Has Approached Banks In Recent Weeks For Bigger Line Of Credit And Is Facing Some Resistance; Some Banks Wary About Exposure To AI Firms With Long Path To Profit",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:20:56.708056-05:00",
+    "symbols": [
+      "LAC"
+    ],
+    "headline": "Lithium Americas shares are trading lower after Jefferies downgraded the stock from Buy to Hold and lowered its price target from $6 to $1.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:20:57.585517-05:00",
+    "symbols": [
+      "UAA"
+    ],
+    "headline": "Stifel Maintains Hold on Under Armour, Lowers Price Target to $5",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:20:58.355543-05:00",
+    "symbols": [
+      "MB"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Wednesday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:20:58.934685-05:00",
+    "symbols": [
+      "GANX"
+    ],
+    "headline": "Gain Therapeutics shares are trading higher after the company reported 12-month Phase 1b Parkinson\u2019s data showing all nine evaluated patients had reductions in CSF GluSph biomarkers, with a median reduction of 87.1%, supporting sustained effects of rexaceract.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:20:59.196544-05:00",
+    "symbols": [
+      "RSVR"
+    ],
+    "headline": "Reservoir Media shares are trading higher after the company announced it will be acquired by Wesbild and Richmond Hill for $11.75 per share in an all-cash transaction at an enterprise value of $1.2 billion.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:20:59.478074-05:00",
+    "symbols": [
+      "BE"
+    ],
+    "headline": "What&#39;s Going On With Vertiv Stock Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T10:20:59.570916-05:00",
+    "symbols": [
+      "TMCR"
+    ],
+    "headline": "The Metals Royalty Company Congratulates TMC on NOAA Certification of Deep-Sea Nodule Recovery Permit Application",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:20:59.637552-05:00",
+    "symbols": [
+      "GDS"
+    ],
+    "headline": "Ramsay Sant\u00e9 Launches Share Buyback Program and Increases Liquidity Agreement",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

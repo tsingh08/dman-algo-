@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-15T15:43:40.625501-05:00",
-    "symbols": [
-      "PEW"
-    ],
-    "headline": "&#39;Gun Sales Surge as Blue Wave and Tech Outages Supercharge Demand&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T15:53:54.257935-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "What Is Going On With NVIDIA Stock on Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-15T15:53:54.261215-05:00",
     "symbols": [
       "AMD"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T10:32:20.003016-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "beehiiv Launches Video Podcast Integration for Spotify and YouTube",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T10:32:20.007972-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "DoubleVerify Expands Podcast Brand Suitability Controls to Spotify",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

@@ -1,115 +1,5 @@
 [
   {
-    "ts": "2026-12-16T09:33:19.968116-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Updates Analyst Rating for EssilorLuxottica",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:33:19.973427-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Leads $4 Billion Funding Round for Databricks",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:33:20.068258-05:00",
-    "symbols": [
-      "FCX"
-    ],
-    "headline": "Freeport-McMoRan Maintains Quarterly Dividend at $0.15 per Share",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:33:20.073250-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike to Integrate Falcon Platform Into Perplexity Computer",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:33:20.202302-05:00",
-    "symbols": [
-      "ENPH"
-    ],
-    "headline": "Enphase Energy Launches AI Assistant for Installers",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T09:33:20.297416-05:00",
-    "symbols": [
-      "LUNR"
-    ],
-    "headline": "Executive Appointment at T2S Involving Intuitive Machines Subsidiary",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:33:20.302352-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Adobe Launches New Tools for Personal AI Agent Engagement",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:33:20.307822-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Bernstein Adjusts Price Target on Sandisk Corporation to $160 From $375",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:33:20.312958-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "Mizuho Initiates Coverage on AppLovin With Outperform Rating",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:33:20.318294-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "AppLovin Submits Bid to Acquire Criteo for $27.50 Per Share",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:33:20.324721-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "UnitedHealth Group Announces 2027 Financial Outlook and Restructuring of Pharmacy Care Services",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-16T09:33:20.330697-05:00",
     "symbols": [
       "JOBY"
@@ -4995,6 +4885,116 @@
       "LGN"
     ],
     "headline": "Barclays Upgrades Legence to Overweight, Lowers Price Target to $50",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T11:54:17.170402-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "&#39;OpenAI Executives Discussed Springtime IPO; Some OpenAI Executives Have Discussed Making Its IPO Filing Public As Early As Late February&#39;- The Information",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T11:54:17.175285-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Elon Musk Says \u2018Yeah, That&#39;s Real\u2019 After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T11:54:17.773499-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Elon Musk Says \u2018Yeah, That&#39;s Real\u2019 After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T11:54:20.586867-05:00",
+    "symbols": [
+      "VST"
+    ],
+    "headline": "Scotiabank Raises Vistra Corp. Price Target to $186",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T11:54:20.650294-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Fortinet Releases 2026 Security Awareness and Training Global Research Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T11:54:21.790083-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Truist Securities Maintains Hold on JPMorgan Chase, Lowers Price Target to $335",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T11:54:22.235240-05:00",
+    "symbols": [
+      "FCX"
+    ],
+    "headline": "Freeport-McMoRan Maintains Quarterly Dividend at $0.15 per Share",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T11:54:22.376546-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Has 3 Roles in OpenAI&#39;s Business. Its Co-CEO Just Spelled Them Out",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T11:54:22.448668-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Adobe Stock Near 52-Week Low Gets Upgrade as Analyst Sees Limited Downside",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T11:54:25.213191-05:00",
+    "symbols": [
+      "NXL"
+    ],
+    "headline": "Nexalin Technology shares are trading lower after the company announced the pricing of its $3.5 million follow-on offering.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T11:54:25.823582-05:00",
+    "symbols": [
+      "SKIL"
+    ],
+    "headline": "CORRECTION: Skillsoft Reported Q3 Financial Results On Dec. 9",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

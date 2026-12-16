@@ -25,18 +25,6 @@
       "timestamp": "2026-11-27T10:04:08.742280-05:00"
     },
     {
-      "ticker": "ARTL",
-      "setup": "Low Float Catalyst",
-      "bias": "LONG",
-      "entry": 1.6126,
-      "stop": 1.2901,
-      "target1": 2.42,
-      "target2": 4.03,
-      "score": 90,
-      "date": "2026-12-01",
-      "timestamp": "2026-12-01T10:46:05.336700-05:00"
-    },
-    {
       "ticker": "CCTG",
       "setup": "Low Float Catalyst",
       "bias": "LONG",
@@ -71,6 +59,18 @@
       "score": 100,
       "date": "2026-12-15",
       "timestamp": "2026-12-15T10:21:14.225738-05:00"
+    },
+    {
+      "ticker": "HCAI",
+      "setup": "Low Float Catalyst",
+      "bias": "LONG",
+      "entry": 3.7074,
+      "stop": 2.9659,
+      "target1": 5.56,
+      "target2": 9.27,
+      "score": 90,
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T09:38:19.513863-05:00"
     }
   ]
 }

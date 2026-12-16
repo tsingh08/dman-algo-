@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-02T12:59:23.900164-04:00",
-  "ticker": "BSJQ",
-  "price": 22.845,
-  "rvol": 1.91,
-  "drift_pct": 0.09,
-  "range_ratio": 0.42,
-  "near_high": 0.995
- },
- {
   "ts": "2026-10-02T12:59:23.900169-04:00",
   "ticker": "SPGM",
   "price": 87.12,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.53,
   "range_ratio": 0.59,
   "near_high": 0.971
+ },
+ {
+  "ts": "2026-12-16T09:38:19.517416-05:00",
+  "ticker": "PRTH",
+  "price": 7.95,
+  "rvol": 1.61,
+  "drift_pct": 0.13,
+  "range_ratio": 0.33,
+  "near_high": 1.0
  }
 ]

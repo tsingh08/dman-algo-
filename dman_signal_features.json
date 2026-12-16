@@ -57871,8 +57871,8 @@
 "bias": "LONG",
 "taken": false,
 "reject": "mtf: weekly disagrees",
-"score": 80,
-"final_score": 80.0,
+"score": 85,
+"final_score": 85.0,
 "ai_scored": false,
 "entry": 107.87,
 "stop": 105.07,
@@ -57895,7 +57895,7 @@
 "breakdown": {
 "Regime": 5,
 "MTF": 0,
-"Rel Strength": 5,
+"Rel Strength": 10,
 "Sector": 0,
 "Sector ETF": 8,
 "AI Theme": 0,
@@ -57924,8 +57924,8 @@
 "ai_score": 3,
 "ai_v": 2,
 "ai_p": 0.22,
-"seen": 12,
-"last_ts": "2026-12-16T13:40:31.331433-05:00",
+"seen": 14,
+"last_ts": "2026-12-16T13:51:14.026178-05:00",
 "entry_min": 107.87,
 "entry_max": 108.35
 },
@@ -58056,8 +58056,8 @@
 "ai_score": 2,
 "ai_v": 2,
 "ai_p": 0.14,
-"seen": 10,
-"last_ts": "2026-12-16T13:40:32.410466-05:00",
+"seen": 12,
+"last_ts": "2026-12-16T13:51:14.968070-05:00",
 "entry_min": 16.62,
 "entry_max": 16.62
 }

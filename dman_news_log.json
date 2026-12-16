@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-12-16T10:49:27.023195-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Supermicro Denies Relationship with Shanghai Chengxin Following Chip Diversion Reports",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T10:49:27.092436-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Astera Labs Stock Pops: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:49:27.223736-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Apple Stock Falls Despite Micron Memory Deal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:49:27.484285-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Astera Labs Stock Pops: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:49:27.793458-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Report Details Historical Audit of Moderna's Safety Systems",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:49:27.924784-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "Wall Street Analysts Update Ratings and Price Targets for Biogen",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:49:28.052476-05:00",
-    "symbols": [
-      "RXRX"
-    ],
-    "headline": "Recursion Pharmaceuticals Announces Inducement Equity Awards for New Employees",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:49:28.058243-05:00",
-    "symbols": [
-      "RXRX"
-    ],
-    "headline": "BofA Adjusts Price Target on Recursion Pharmaceuticals",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:49:28.309482-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "Rocket Lab Receives FCC Approval for Acquisition of Iridium Communications",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:49:28.434741-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "AppLovin Proposes $1.5B Criteo Acquisition At 55% Premium",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-16T10:49:28.867336-05:00",
     "symbols": [
       "DDOG"
@@ -4998,5 +4898,105 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:50:48.522877-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "&#39;Chinese researcher uses OpenAI\u2019s new model to find cracks in encryption&#39;- Financial Times",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:50:48.959507-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "What&#39;s Going On With AMD Stock Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:50:49.438256-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Google To Pay $1B, Let Schools Opt Out Of AI Mode In FTC Settlement",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:50:50.106071-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Salesforce Gets a Wall Street Downgrade As Growth Risks Mount",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:50:50.591711-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Astera Labs Stock Pops: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:50:51.404747-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Qualcomm Stock Rises on China Chip Export Hopes: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:50:51.602667-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Astera Labs Stock Pops: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:50:52.730694-05:00",
+    "symbols": [
+      "BIIB"
+    ],
+    "headline": "Wall Street Analysts Update Ratings and Price Targets for Biogen",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T13:50:59.864817-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Salesforce Gets a Wall Street Downgrade As Growth Risks Mount",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T13:50:59.993774-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "&#39;Chinese researcher uses OpenAI\u2019s new model to find cracks in encryption&#39;- Financial Times",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

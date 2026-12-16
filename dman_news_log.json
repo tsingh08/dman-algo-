@@ -1,185 +1,5 @@
 [
   {
-    "ts": "2026-12-16T09:25:44.042093-05:00",
-    "symbols": [
-      "IRDM"
-    ],
-    "headline": "12 Communication Services Stocks Moving In Tuesday&#39;s After-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:25:44.109168-05:00",
-    "symbols": [
-      "RLAY"
-    ],
-    "headline": "TD Cowen Maintains Bullish Rating on Relay Therapeutics",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:25:44.228917-05:00",
-    "symbols": [
-      "IQMX"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Tuesday&#39;s After-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T09:25:44.288849-05:00",
-    "symbols": [
-      "PCG"
-    ],
-    "headline": "Morgan Stanley Adjusts PG&E Price Target to $22",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T09:25:44.293767-05:00",
-    "symbols": [
-      "PCG"
-    ],
-    "headline": "PG&E Completes 400 Miles of Undergrounding in 2026",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T09:25:44.355548-05:00",
-    "symbols": [
-      "BYND"
-    ],
-    "headline": "Nvidia, Pfizer, Grail, Beyond Meat and Blaize Holdings: Why These 5 Stocks Are on Investors&#39; Radar Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T09:25:44.360926-05:00",
-    "symbols": [
-      "BYND"
-    ],
-    "headline": "Beyond Meat Stock Soars: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T09:32:19.814891-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to Windows PC Accessories",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:32:19.826277-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Eli Lilly Retracts Announcement Regarding EU Approval of Foundayo",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:32:19.832202-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Cloudflare Publishes Annual 'Year in Review' Internet Trends Report",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:32:19.836975-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Micron and Apple Expand Strategic Partnership with $8.5 Billion Commitment",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:32:19.906174-05:00",
-    "symbols": [
-      "VST"
-    ],
-    "headline": "Scotiabank Raises Vistra Corp. Price Target to $186",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:32:19.911421-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Oracle Advances Financial Transparency for the City of Bettendorf",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:32:19.916302-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Oracle Collaborates with ObvioHealth for Clinical Trial Solutions",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:32:19.921766-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Tech Investor Dan Niles Liquidates NVIDIA Position",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:33:19.837236-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Rapid7 Integrates NVIDIA Garak into Metasploit Framework",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:33:19.850770-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "NVIDIA and HERE Technologies Collaborate on Automotive AI Stack",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:33:19.957659-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "Fortinet Releases 2026 Security Awareness and Training Global Research Report",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-16T09:33:19.968116-05:00",
     "symbols": [
       "JPM"
@@ -4995,6 +4815,186 @@
       "GRAL"
     ],
     "headline": "Nvidia, Pfizer, Grail, Beyond Meat and Blaize Holdings: Why These 5 Stocks Are on Investors&#39; Radar Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T11:43:52.582191-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Vs. Micron: Which US Manufacturing Push Holds More Upside?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T11:43:53.360505-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Uber Stock Continues to Drop: What&#39;s Happening?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T11:43:53.852563-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Micron Technology Announces $90M Investment To Accelerate Lake Hazel Road Extension And Orchard Street Realignment Projects In Boise",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T11:43:53.857965-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Apple Vs. Micron: Which US Manufacturing Push Holds More Upside?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T11:43:55.503451-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Shares of crypto-related companies are trading lower as Bitcoin extends its selloff, trading below $43,000, fueling renewed concerns over a prolonged crypto winter. Expectations for tighter monetary conditions, weaker risk appetite, and concerns over potential AI and quantum computing threats to crypto security are adding to selling pressure.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T11:43:55.508298-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Strategy Stock Sinks as Bitcoin Sell-Off Continues",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T11:43:55.572259-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Shares of crypto-related companies are trading lower as Bitcoin extends its selloff, trading below $43,000, fueling renewed concerns over a prolonged crypto winter. Expectations for tighter monetary conditions, weaker risk appetite, and concerns over potential AI and quantum computing threats to crypto security are adding to selling pressure.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T11:43:55.577501-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Strategy Stock Sinks as Bitcoin Sell-Off Continues",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T11:43:55.645291-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Uber Stock Continues to Drop: What&#39;s Happening?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T11:43:56.965649-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Here&#39;s How Much $1,000 Invested In JPMorgan Chase 20 Years Ago Would Be Worth Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T11:43:57.856530-05:00",
+    "symbols": [
+      "ABTC"
+    ],
+    "headline": "Shares of crypto-related companies are trading lower as Bitcoin extends its selloff, trading below $43,000, fueling renewed concerns over a prolonged crypto winter. Expectations for tighter monetary conditions, weaker risk appetite, and concerns over potential AI and quantum computing threats to crypto security are adding to selling pressure.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T11:43:58.229225-05:00",
+    "symbols": [
+      "BTDR"
+    ],
+    "headline": "Shares of crypto-related companies are trading lower as Bitcoin extends its selloff, trading below $43,000, fueling renewed concerns over a prolonged crypto winter. Expectations for tighter monetary conditions, weaker risk appetite, and concerns over potential AI and quantum computing threats to crypto security are adding to selling pressure.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T11:43:59.486837-05:00",
+    "symbols": [
+      "SBET"
+    ],
+    "headline": "Shares of crypto-related companies are trading lower as Bitcoin extends its selloff, trading below $43,000, fueling renewed concerns over a prolonged crypto winter. Expectations for tighter monetary conditions, weaker risk appetite, and concerns over potential AI and quantum computing threats to crypto security are adding to selling pressure.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T11:43:59.492215-05:00",
+    "symbols": [
+      "SBET"
+    ],
+    "headline": "Strategy Stock Sinks as Bitcoin Sell-Off Continues",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T11:44:01.263227-05:00",
+    "symbols": [
+      "ICHR"
+    ],
+    "headline": "Oppenheimer Upgrades Ichor to Outperform with $50 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T11:44:02.015340-05:00",
+    "symbols": [
+      "TPB"
+    ],
+    "headline": "Turning Point Brands Sets $800 Million Net Sales Target for 2029",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T11:44:02.020222-05:00",
+    "symbols": [
+      "TPB"
+    ],
+    "headline": "Turning Point Brands CEO Issues Annual Letter to Shareholders",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T11:44:02.305171-05:00",
+    "symbols": [
+      "LGN"
+    ],
+    "headline": "Barclays Upgrades Legence to Overweight, Lowers Price Target to $50",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

@@ -3298,5 +3298,45 @@
 "extension_pct": 13.4,
 "fresh_base": false,
 "weak_band": false
+},
+{
+"ticker": "RLAY",
+"date": "2026-12-15",
+"close": 22.81,
+"base_days": 110,
+"above_low_pct": 210.3,
+"extension_pct": 24.6,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "KOD",
+"date": "2026-12-15",
+"close": 123.09,
+"base_days": 9,
+"above_low_pct": 485.9,
+"extension_pct": 10.4,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "XERS",
+"date": "2026-12-15",
+"close": 20.24,
+"base_days": 0,
+"above_low_pct": 282.6,
+"extension_pct": 12.6,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "FENC",
+"date": "2026-12-15",
+"close": 16.71,
+"base_days": 0,
+"above_low_pct": 189.6,
+"extension_pct": 17.7,
+"fresh_base": false,
+"weak_band": false
 }
 ]

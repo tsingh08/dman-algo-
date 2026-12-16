@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-16T09:37:16.989459-05:00",
-    "symbols": [
-      "HUM"
-    ],
-    "headline": "&#39;Trump Administration Extends ACA Enrollment Period&#39;- WSJ",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:37:17.214809-05:00",
-    "symbols": [
-      "AXTA"
-    ],
-    "headline": "&#39;Akzo Nobel, Axalta Outline Leadership, Structure Ahead of $25 Billion Merger; Akzo Nobel is holding discussions with potential buyers of its European vehicle refinishing business&#39; - WSJ Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-16T09:37:17.637635-05:00",
     "symbols": [
       "APH"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T12:32:19.809463-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "Arm and Anthropic Collaborate on AI-Integrated Robotics",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T12:32:19.838035-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Netcall plc Reports First-Half FY27 Trading in Line with Expectations",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

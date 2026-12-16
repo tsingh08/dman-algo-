@@ -1,475 +1,5 @@
 [
   {
-    "ts": "2026-12-16T10:49:31.557596-05:00",
-    "symbols": [
-      "COUR"
-    ],
-    "headline": "Coursera Launches 'AI Series' Learning Plans",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:49:32.450506-05:00",
-    "symbols": [
-      "SABR"
-    ],
-    "headline": "Intellivisa Integrates Agentic Clearance Engine into Sabre Mosaic",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:49:35.112446-05:00",
-    "symbols": [
-      "FRVO"
-    ],
-    "headline": "Bernstein Reiterates Outperform on Fervo Energy, Maintains $47 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T10:49:35.548117-05:00",
-    "symbols": [
-      "CRTO"
-    ],
-    "headline": "AppLovin Proposes $1.5B Criteo Acquisition At 55% Premium",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:59:51.395575-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "What&#39;s Going On With Sandisk Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:59:51.541599-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Reported Earlier, &#39;Trump says U.S. willing to export more chips to China in meeting with Xi&#39; - Xinhua",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:59:51.617229-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Why Is Anthropic Stock Surging Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:59:51.722992-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "&#39;Things Will Actually Start to Get Wild&#39;: Box CEO Predicts AI Agents Will Upend Software Built for Human Users",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:59:51.808711-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon, Tradeweb Markets, Hewlett Packard Enterprise And More: CNBC\u2019s \u2018Final Trades\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:59:51.889340-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Larry Ellison Jumps Back into Top 10 Richest in the World Thanks to Oracle Stock Surge",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:59:51.894987-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "What&#39;s Going On With SpaceX Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:59:51.899987-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "\u2018No, I Doubled the Position\u2019: Charlie Munger\u2019s Epic Response After Elon Musk Tried to Talk Him Out of BYD",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:59:51.904743-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Elon Musk Has a Blunt Reponse to Cyclists Circling a Tesla Cybercab Like Sharks: \u2018They Will Get Bored a Lot Faster\u2026\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:59:51.974940-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Netflix Stock Is Now Cheaper Than Disney \u2014 Can Its $4B World Cup Bet Help Unlock 38% Upside?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T10:59:52.597411-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "What&#39;s Going On With Sandisk Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:59:53.842401-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "Arm And Anthropic Join Forces To Connect AI Agents To The Physical World",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:59:56.206923-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Larry Ellison Jumps Back into Top 10 Richest in the World Thanks to Oracle Stock Surge",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:59:56.532281-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "What&#39;s Going On With Sandisk Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:59:59.832520-05:00",
-    "symbols": [
-      "CBRS"
-    ],
-    "headline": "Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher On Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T10:59:59.961237-05:00",
-    "symbols": [
-      "TSEM"
-    ],
-    "headline": "Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher On Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:00:00.154843-05:00",
-    "symbols": [
-      "CRDO"
-    ],
-    "headline": "Astera Labs Stock Pops: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:00:00.865979-05:00",
-    "symbols": [
-      "AVRX"
-    ],
-    "headline": "UBS Initiates Coverage On Avere Therapeutics with Buy Rating, Announces Price Target of $32",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:00:00.873580-05:00",
-    "symbols": [
-      "AVRX"
-    ],
-    "headline": "Avere Therapeutics Lands Bullish Initiations from TD Cowen, Wedbush",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:00:00.950466-05:00",
-    "symbols": [
-      "HBCP"
-    ],
-    "headline": "Reported Earlier, Home Bancorp Authorizes New Share Repurchase Plan For Up To 375,000 Shares, Representing Approximately 5% Of Outstanding Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:02:19.820842-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Rebuts AT&T Allegations in FCC Spectrum License Dispute",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:19.832675-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:19.837639-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft Discloses Security Incidents Involving Azure AI Agents",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:19.843996-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Research Highlights Divergent AI Visibility Strategies for Amazon and Walmart",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:19.852054-05:00",
-    "symbols": [
-      "GILD"
-    ],
-    "headline": "Gilead Sciences Completes Negotiations with pCPA for HEPCLUDEX\u00ae in Canada",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:19.858555-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Deloitte and AMD Announce Strategic Relationship",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:20.009958-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Like Air\u00ae Expands Drizzled Rice Cakes Variety Pack to Additional Costco Regions",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:20.015916-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Leidos Advances Sensor Technology for Lockheed Martin's PrSM Program",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:20.021478-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "ScribeUp Data Indicates Netflix Maintains Lowest Subscriber Churn Rate Among Major Streamers",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.459698-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "\u2018The SaaS Apocalypse Was Real\u2019: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.464464-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "This Salesforce Analyst Turns Bearish; Here Are Top 5 Downgrades For Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.468885-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Keybanc Downgrades Salesforce to Underweight, Announces $145 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.473285-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto Stocks as Bitcoin Slides Below $45,000",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.482469-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "What&#39;s Going On With NVIDIA Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.487216-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Reported Earlier, &#39;Trump says U.S. willing to export more chips to China in meeting with Xi&#39; - Xinhua",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.491792-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "Cantor Fitzgerald Maintains Overweight on Applied Materials, Lowers Price Target to $425",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.496307-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "Reported Earlier, &#39;Trump says U.S. willing to export more chips to China in meeting with Xi&#39; - Xinhua",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.503715-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Micron Technology shares are trading higher after the company announced approximately $8.5 billion in financial commitments from Apple to produce memory to for use in that company's in-house 5G cellular modems.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.509005-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "General Motors To Rally Around 30%? Here Are 10 Top Analyst Forecasts For Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.513279-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Cantor Fitzgerald Maintains Overweight on SanDisk, Lowers Price Target to $170",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.518077-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "Micron Technology Stock Is Surging Wednesday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.522684-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "\u2018Cheapest Time to Buy\u2019: South Korea President Makes Bullish Stock Market Call With KOSPI Nearly Half Off Its Peak, Crypto Punters Smell a 2027 Rebound",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.527208-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "What&#39;s Going On With SpaceX Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-16T11:02:24.531440-05:00",
     "symbols": [
       "QCOM"
@@ -4998,5 +4528,475 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:01:54.009284-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "AI Stocks Without Dividends? Direxion\u2019s New Amazon, Apple, Microsoft ETFs Target 20% Income",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:01:54.184456-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "AI Stocks Without Dividends? Direxion\u2019s New Amazon, Apple, Microsoft ETFs Target 20% Income",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:01:54.399096-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia Stock Drops Below 200-Week Moving Average for First Time Since ChatGPT: Is the Bottom Now in?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:01:55.119609-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "AI Stocks Without Dividends? Direxion\u2019s New Amazon, Apple, Microsoft ETFs Target 20% Income",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:02:00.369286-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "No V-Shaped Bitcoin Recovery Soon, VanEck&#39;s Sigel Cautions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:02:00.491287-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "No V-Shaped Bitcoin Recovery Soon, VanEck&#39;s Sigel Cautions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:02:12.035362-05:00",
+    "symbols": [
+      "ALKS"
+    ],
+    "headline": "Jefferies Maintains Buy on Alkermes, Raises Price Target to $95",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:02:13.449384-05:00",
+    "symbols": [
+      "FRVO"
+    ],
+    "headline": "Bernstein Reiterates Outperform on Fervo Energy, Maintains $47 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T14:02:14.111701-05:00",
+    "symbols": [
+      "NNBR"
+    ],
+    "headline": "NN shares are trading higher after the company announced multiple new business awards from a maker of humanoid robotics.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:02:15.420194-05:00",
+    "symbols": [
+      "FORM"
+    ],
+    "headline": "Cantor Fitzgerald Maintains Overweight on FormFactor, Lowers Price Target to $150",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:02:15.781397-05:00",
+    "symbols": [
+      "ENTG"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:02:16.053546-05:00",
+    "symbols": [
+      "CRTO"
+    ],
+    "headline": "AppLovin Proposes $1.5B Criteo Acquisition At 55% Premium",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:02:19.835696-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Palo Alto Networks Named 2026 Enterprise Software Vendor of the Year",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:02:19.838880-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Bitget Wallet and Reap Partner to Launch USD-Denominated Visa Credit Card",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:02:19.843059-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle to Refund $13.3 Billion in Customer Prepayments Following Regulatory Changes",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:02:19.846142-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Broadcom Announces New Continuous Security Capabilities for TrueSource Data Services",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:02:19.849254-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "ButterflyMX Integrates with Amazon Key for Secure Property Access",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:02:19.862310-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Micron Commits $90 Million to Accelerate Boise Roadway Projects",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:02:34.289281-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Netflix Stock Is Now Cheaper Than Disney \u2014 Can Its $4B World Cup Bet Help Unlock 38% Upside?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:02:34.303686-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "What&#39;s Going On With Sandisk Stock Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:02:34.318787-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "Arm And Anthropic Join Forces To Connect AI Agents To The Physical World",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:02:34.356506-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "What&#39;s Going On With Sandisk Stock Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:02:34.404616-05:00",
+    "symbols": [
+      "CBRS"
+    ],
+    "headline": "Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:02:34.413451-05:00",
+    "symbols": [
+      "TSEM"
+    ],
+    "headline": "Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher On Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:02:34.419365-05:00",
+    "symbols": [
+      "CRDO"
+    ],
+    "headline": "Astera Labs Stock Pops: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:03:19.832976-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Rivian Achieves Second Milestone in Autonomous Vehicle Partnership with Uber",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:03:19.851880-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "Cantor Fitzgerald Adjusts Price Target for Applied Materials",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:03:20.023200-05:00",
+    "symbols": [
+      "AFRM"
+    ],
+    "headline": "Wells Fargo Raises Affirm Holdings Price Target to $105",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:03:20.029923-05:00",
+    "symbols": [
+      "AFRM"
+    ],
+    "headline": "CraftStrom Partners with Affirm for Solar Kit Financing",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:03:20.032947-05:00",
+    "symbols": [
+      "FCX"
+    ],
+    "headline": "BMO Capital Adjusts Price Target on Freeport-McMoRan",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:03:20.036487-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "UBS Raises Spotify Price Target to $725",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T14:03:20.045453-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Chevron and Joulent Receive Texas Air Permits for Kilby Power Plant",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:03:20.048365-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Chevron Advances Energy Projects in Iraq",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:03:20.052142-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Applies for California Permit to Test Driverless Vehicles",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:03:20.055639-05:00",
+    "symbols": [
+      "DUOL"
+    ],
+    "headline": "DA Davidson Analyst Raises Duolingo Price Target to $190",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:03:20.191647-05:00",
+    "symbols": [
+      "CELH"
+    ],
+    "headline": "Citigroup Maintains Buy Rating and Raises Price Target for Celsius Holdings",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:03:20.348382-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "Citigroup Adjusts SLB Price Target to $60",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:03:20.351634-05:00",
+    "symbols": [
+      "MDB"
+    ],
+    "headline": "Mizuho Securities Adjusts MongoDB Price Target to $400",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:03:20.354649-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Wells Fargo Adjusts Applied Digital Price Target to $18",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T14:04:19.891416-05:00",
+    "symbols": [
+      "ACHR"
+    ],
+    "headline": "Archer Aviation Partners with UAE's GANS to Test ZEE AI Platform",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:04:30.455704-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "\u2018The SaaS Apocalypse Was Real\u2019: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:04:30.458798-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "This Salesforce Analyst Turns Bearish; Here Are Top 5 Downgrades For Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:04:30.467036-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "Cantor Fitzgerald Maintains Overweight on Applied Materials, Lowers Price Target to $425",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:04:30.473607-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "General Motors To Rally Around 30%? Here Are 10 Top Analyst Forecasts For Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:04:30.476619-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Cantor Fitzgerald Maintains Overweight on SanDisk, Lowers Price Target to $170",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:04:30.480000-05:00",
+    "symbols": [
+      "SKHY"
+    ],
+    "headline": "Micron Technology Stock Is Surging Wednesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T14:04:30.523737-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Like Air\u00ae Expands Drizzled Rice Cakes Variety Pack to Additional Costco Regions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

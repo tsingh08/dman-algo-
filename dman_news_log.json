@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-16T09:33:20.330697-05:00",
-    "symbols": [
-      "JOBY"
-    ],
-    "headline": "Joby Aviation Subsidiary Blade, Tropic Ocean to Offer Miami-Palm Beach Seaplane Service",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:34:19.827850-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Morgan Stanley Adjusts Price Target on Lockheed Martin to $696 From $835",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:34:25.582536-05:00",
-    "symbols": [
-      "SMTC"
-    ],
-    "headline": "Semtech Announces AI and IoT Connectivity Demonstrations for CES 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T09:36:56.329231-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "How ExxonMobil Holdings Stacks Up Against Chevron, TotalEnergies, And The Rest Of The Oil, Gas &amp; Consumable Fuels Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:37:04.633854-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "UnitedHealth Executive Says Company Has Prudently Assumed A High Single-Digit Medical Trend For 2027, Reflecting Still-Elevated Cost Pressure - Enterprise Summit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T09:37:06.197563-05:00",
-    "symbols": [
-      "ABSI"
-    ],
-    "headline": "HC Wainwright &amp; Co. Reiterates Buy on Absci, Maintains $16 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T09:37:06.409247-05:00",
-    "symbols": [
-      "RYTM"
-    ],
-    "headline": "Guggenheim Downgrades Rhythm Pharmaceuticals to Neutral",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:37:06.412393-05:00",
-    "symbols": [
-      "RYTM"
-    ],
-    "headline": "Wells Fargo Downgrades Rhythm Pharmaceuticals to Equal-Weight, Lowers Price Target to $128",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-16T09:37:06.415530-05:00",
     "symbols": [
       "RYTM"
@@ -4998,5 +4918,85 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T12:02:19.924147-05:00",
+    "symbols": [
+      "BSBR"
+    ],
+    "headline": "Shareholders Approve Share Issuance for Santander Brasil Buyout",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T12:03:19.868254-05:00",
+    "symbols": [
+      "ONON"
+    ],
+    "headline": "On Holding AG Announces Joint Development Project with Spinnova",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T12:03:30.608373-05:00",
+    "symbols": [
+      "ENPH"
+    ],
+    "headline": "Enphase Energy Launches AI Assistant for Installers",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T12:03:30.653356-05:00",
+    "symbols": [
+      "LUNR"
+    ],
+    "headline": "Executive Appointment at T2S Involving Intuitive Machines Subsidiary",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T12:03:31.047664-05:00",
+    "symbols": [
+      "ALAB"
+    ],
+    "headline": "Astera Labs Stock Pops: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T12:03:31.052458-05:00",
+    "symbols": [
+      "ALAB"
+    ],
+    "headline": "RBC Capital Reiterates Outperform on Astera Labs, Maintains $400 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T12:03:31.076455-05:00",
+    "symbols": [
+      "ABSI"
+    ],
+    "headline": "HC Wainwright &amp; Co. Reiterates Buy on Absci, Maintains $16 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T12:04:19.813037-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "Stellantis Delays Payments to Suppliers",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

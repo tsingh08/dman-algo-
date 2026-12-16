@@ -1,135 +1,5 @@
 [
   {
-    "ts": "2026-12-15T15:00:18.121654-05:00",
-    "symbols": [
-      "OCUL"
-    ],
-    "headline": "Ocular Therapeutix shares are trading higher after Stifel initiated its coverage on the stock with a Buy rating and announced a price target of $31.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T15:00:18.185092-05:00",
-    "symbols": [
-      "FA"
-    ],
-    "headline": "Jefferies Upgrades First Advantage to Buy, Raises Price Target to $28",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T15:02:19.803136-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Reports November 2026 Credit Card Charge-off Rate",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T15:02:19.819740-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Mastercard Comments on Rising Debit Card Costs in the Netherlands",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-15T15:12:34.712354-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "The Information Reported Nvidia CEO Jensen Huang Set To Appear At CES In January",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T15:12:39.445067-05:00",
-    "symbols": [
-      "XNDU"
-    ],
-    "headline": "Xanadu Quantum Stock Soars After Bullish Wall Street Call: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T15:16:49.302536-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "The Information Reported Nvidia CEO Jensen Huang Set To Appear At CES In January",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T15:17:01.957513-05:00",
-    "symbols": [
-      "ABSI"
-    ],
-    "headline": "Veradermics Stock Jumps: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T15:17:01.961661-05:00",
-    "symbols": [
-      "ABSI"
-    ],
-    "headline": "What&#39;s Going on With Absci Stock On Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-15T15:17:02.092076-05:00",
-    "symbols": [
-      "RYTM"
-    ],
-    "headline": "Citigroup Downgrades Rhythm Pharmaceuticals to Neutral, Lowers Price Target to $128",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T15:17:02.533819-05:00",
-    "symbols": [
-      "KMTS"
-    ],
-    "headline": "Wells Fargo Maintains Overweight on Kestra Medical Techs, Raises Price Target to $29",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-15T15:17:03.010609-05:00",
-    "symbols": [
-      "ELVA"
-    ],
-    "headline": "Oppenheimer Maintains Outperform on Electrovaya, Lowers Price Target to $12",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T15:17:03.333262-05:00",
-    "symbols": [
-      "VNCE"
-    ],
-    "headline": "Vince Holding Corp. Reports Third Quarter 2026 Financial Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-15T15:17:03.722963-05:00",
     "symbols": [
       "PFE"
@@ -4998,5 +4868,135 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T09:50:39.347776-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Here&#39;s How Much $1,000 Invested In NVIDIA 10 Years Ago Would Be Worth Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T09:50:42.012159-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Stifel Maintains Buy on CrowdStrike Holdings, Raises Price Target to $275",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T09:50:42.150310-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Rep. Jonathan Jackson Adds To Palo Alto Networks Position Again, Buying Up To $100,000 Of PANW",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T09:50:42.258705-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Stifel Maintains Buy on Cloudflare, Raises Price Target to $410",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T09:50:42.750387-05:00",
+    "symbols": [
+      "DECK"
+    ],
+    "headline": "Stifel Maintains Buy on Deckers Outdoor, Lowers Price Target to $100",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T09:50:44.970426-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Reports November 2026 Credit Card Charge-off Rate",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T09:50:45.041171-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Visa and Marvel Release Bahasa Malaysia Edition of Avengers: Digital Shadows Comic",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T09:50:45.113567-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Mastercard Comments on Rising Debit Card Costs in the Netherlands",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T09:50:45.699840-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "USA S&amp;P Global Services PMI For December\u00a051.7 Vs 54.5 Est",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T09:50:45.706789-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Glassnode Sees Bitcoin Risk to $36,000 but Stays Bullish in the Next 6 Months",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T09:50:45.711208-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "USA S&amp;P Global Manufacturing PMI For December 52.2 Vs 54.0 Est.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T09:50:45.716880-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "USA S&amp;P Global Composite PMI Flash For December 51.3 Vs 53.7 Prior",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T09:50:45.981910-05:00",
+    "symbols": [
+      "ANNX"
+    ],
+    "headline": "US Stocks Mixed; Retail Sales Unchanged For November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-15T15:43:39.510750-05:00",
-    "symbols": [
-      "KYTX"
-    ],
-    "headline": "Kyverna Therapeutics shares are trading higher after the company announced the FDA has accepted for review its Biologics License Application for miv-cel for the treatment of stiff person syndrome.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-15T15:43:40.539568-05:00",
-    "symbols": [
-      "IRDM"
-    ],
-    "headline": "The FCC Announced Earlier, It Approved RL Space\u2019s $8B Acquisition Of Iridium",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-15T15:43:40.625501-05:00",
     "symbols": [
       "PEW"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T10:28:44.962776-05:00",
+    "symbols": [
+      "NIO"
+    ],
+    "headline": "Shares of automobile and auto-related companies are trading lower, possibly after the EU approved Tesla\u2019s assisted driving technology, pressuring competitors. General Motors announced a leadership transition as car buyers turn to low-cost electric or hybrid vehicles.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T10:28:44.976484-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "The FCC Announced Earlier, It Approved RL Space\u2019s $8B Acquisition Of Iridium",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

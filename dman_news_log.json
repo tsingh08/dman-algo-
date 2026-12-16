@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-16T10:49:28.867336-05:00",
-    "symbols": [
-      "DDOG"
-    ],
-    "headline": "Rep. Jonathan Jackson Sells Datadog Stake, Selling Up To $50,000 Of DDOG",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:49:29.385435-05:00",
-    "symbols": [
-      "DKNG"
-    ],
-    "headline": "DraftKings Outlines Strategic Timeline for Prediction Market Profitability",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T10:49:29.993123-05:00",
-    "symbols": [
-      "CEG"
-    ],
-    "headline": "Scotiabank Adjusts Constellation Energy Price Target to $367 From $355",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T10:49:31.056834-05:00",
-    "symbols": [
-      "AI"
-    ],
-    "headline": "C3.ai CEO Thomas Siebel Discusses Generative AI and Social Media",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-16T10:49:31.557596-05:00",
     "symbols": [
       "COUR"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:51:28.633302-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "AppLovin Proposes $1.5B Criteo Acquisition At 55% Premium",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:51:28.640991-05:00",
+    "symbols": [
+      "DDOG"
+    ],
+    "headline": "Rep. Jonathan Jackson Sells Datadog Stake, Selling Up To $50,000 Of DDOG",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T13:51:28.650485-05:00",
+    "symbols": [
+      "DKNG"
+    ],
+    "headline": "DraftKings Outlines Strategic Timeline for Prediction Market Profitability",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T13:51:28.658410-05:00",
+    "symbols": [
+      "CEG"
+    ],
+    "headline": "Scotiabank Adjusts Constellation Energy Price Target to $367 From $355",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

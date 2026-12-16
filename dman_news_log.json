@@ -1,455 +1,5 @@
 [
   {
-    "ts": "2026-12-16T11:02:24.847497-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "IonQ Signs MoU With Indian Institute Of Science To Establish Joint Quantum Computing Centre Of Excellence In India",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.852458-05:00",
-    "symbols": [
-      "SOUN"
-    ],
-    "headline": "SoundHound AI Director Hom James Ming Files Notice of Proposed Stock Sale",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.857476-05:00",
-    "symbols": [
-      "ACHR"
-    ],
-    "headline": "Archer Partners With UAE&#39;s GANS To Pilot ZEE AI Model For Safer, More Efficient Air Traffic Control Operations Across Abu Dhabi",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.863060-05:00",
-    "symbols": [
-      "JOBY"
-    ],
-    "headline": "Joby Aviation&#39;s Blade Partners With Tropic Ocean Airways To Launch Miami-Palm Beach Seaplane Service, Fares Start At $210 For 25-Minute Flights",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.870047-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "GE Vernova shares are trading higher after the company announced it raised its quarterly dividend.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.874338-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "GE Vernova Doubles Dividend, Names CEO Scott Strazik Board Chair",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.879375-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Leidos Says Its Moving-Target Sensor Was Used In Two 2026 Flight Tests Of Lockheed Martin&#39;s Precision Strike Missile Increment 2",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.885944-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Morgan Stanley Maintains Overweight on Lockheed Martin, Lowers Price Target to $696",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.890573-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "Caterpillar shares are trading higher after Barclays upgraded its rating on the stock from Equal-Weight to Overweight and lowered its price target from $900 to $625.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.895303-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "This Adobe Analyst Is No Longer Bearish; Here Are Top 5 Upgrades For Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.900181-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "Barclays Upgrades Caterpillar to Overweight, Lowers Price Target to $625",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.904844-05:00",
-    "symbols": [
-      "ETN"
-    ],
-    "headline": "Eaton Announces Commercial Availability Of Its NeoCore Platform, The First UL-Certified Medium-Voltage Solid-State Transformer",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.909760-05:00",
-    "symbols": [
-      "ETN"
-    ],
-    "headline": "What&#39;s Going On With Vertiv Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.915885-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Reports Growth in Latin American Wealth Management Assets",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.922022-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Chevron Signs Term Sheets With Iraq Government For West Qurna 2 And Nasiriyah Projects; Expects To Reach Agreements On Iraq Fields In The Coming Months",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:02:24.928551-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "Jim Cramer: This Materials Company Is Profitable With Good Growth",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:02:24.933732-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "UnitedHealth Group shares are trading lower after the company issued softer-than-expected FY27 revenue guidance. The company is realigning its pharmacy care delivery services business.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:02:24.938477-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "UnitedHealth To Realign Pharmacy Care Delivery Services Business Effective January 1, 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:03:19.836099-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Introduces Scroll Break Reminders and Algorithm Controls for Teens in the US",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:12:36.791569-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:36.796788-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Broadcom Short Interest Rises After Q4 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:36.877531-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "Broadcom Short Interest Rises After Q4 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:37.095804-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Google Introduces Gemini Titanium, Its Frontier Cybersecurity Model With State-Of-The-Art Performance For Cyber Defense",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:37.101161-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:37.188752-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:37.322796-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:37.528936-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Mizuho Adjusts Palantir Price Target to $230",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:12:37.699546-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:37.704725-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Broadcom Short Interest Rises After Q4 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:37.882130-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Broadcom Short Interest Rises After Q4 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:38.523354-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:41.340421-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:41.408330-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:41.609807-05:00",
-    "symbols": [
-      "NVO"
-    ],
-    "headline": "Avere Therapeutics Lands Bullish Initiations from TD Cowen, Wedbush",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:41.798032-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:41.868401-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Adobe Announces Tools For Brands To Identify And Sell To Personal AI Agents, With Support For Protocol Used By Meta&#39;s Muse",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:12:41.873724-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "This Adobe Analyst Is No Longer Bearish; Here Are Top 5 Upgrades For Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:12:41.878461-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Keybanc Upgrades Adobe to Sector Weight",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T11:12:41.944811-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:42.061537-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:42.068985-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chip Probe\u2014HEI, NDSN, PRAX in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T11:12:42.132383-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:12:42.255571-05:00",
-    "symbols": [
-      "AMC"
-    ],
-    "headline": "Airtel Money Partners with TerraPay for Cross-Border Mobile Money Transfers",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:12:42.323927-05:00",
-    "symbols": [
-      "ANNX"
-    ],
-    "headline": "General Motors To Rally Around 30%? Here Are 10 Top Analyst Forecasts For Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T11:12:42.328862-05:00",
-    "symbols": [
-      "ANNX"
-    ],
-    "headline": "First Majestic Silver, Annexon, Praxis Precision Medicines And Other Big Stocks Moving Lower In Wednesday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-16T11:12:42.333528-05:00",
     "symbols": [
       "ANNX"
@@ -4998,5 +4548,455 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:25:37.279509-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Jensen Huang Gets \u2018Credible Framework to Defend\u2019 from Howard Lutnick: Dan Ives on What Could Happen Next",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:39.973908-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "Cantor Fitzgerald Maintains Overweight on KLA, Lowers Price Target to $200",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:40.277255-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Jim Cramer: This Materials Company Is Profitable With Good Growth",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:40.280319-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Robinhood Approaches 52-Week Low After Nearly 50% Slide, but Jim Cramer Says Investors Could Start Buying",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:41.011415-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Eli Lilly&#39;s Foundayo Receives European Commission Approval For Weight Management And Type 2 Diabetes, Becomes First Small-Molecule GLP-1 Authorized In EU For Both Indications",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:41.190377-05:00",
+    "symbols": [
+      "BIIB"
+    ],
+    "headline": "Biogen Marks 10th Anniversary of SPINRAZA FDA Approval",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:25:41.324032-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Gilead Sciences Reaches National Agreement In Canada For Public Coverage Assessment Of Hepcludex For Hepatitis Delta Virus Infection",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:41.444834-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "&#39;Saudi\u2019s PIF to Unite EA and Savvy to Create Video Game Giant&#39; - Bloomberg Exclusive",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:42.435848-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "This Anthropic Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:42.438833-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "AppLovin Expects Criteo Acquisition To Expand Global Advertiser Network And Accelerate Consumer Advertising Growth In Europe",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:42.441632-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "AppLovin-Criteo Deal Represents 55% Premium To Criteo&#39;s 30-Day VWAP, Funded Entirely With Cash On Hand",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:42.552209-05:00",
+    "symbols": [
+      "ANET"
+    ],
+    "headline": "Arista Networks Shareholder Andreas Bechtolsheim Files Form 144 for Stock Sale",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:42.702693-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "CrowdStrike Integrates Falcon Security Platform Into Perplexity Computer, Extending Protection To Autonomous AI Agents",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:44.290337-05:00",
+    "symbols": [
+      "ONON"
+    ],
+    "headline": "Spinnova Agrees With On Holding To Explore Use Of SPINNOVA Fiber Made From Cellulosic Textile Waste-Based Pulp In Performance Apparel Through Joint Development Project",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:44.395873-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "AliExpress Outlines Corrective Measures To Terminate Breaches Of The Digital Services Act",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T14:25:44.399124-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "Reported Earlier, &#39;Trump says U.S. willing to export more chips to China in meeting with Xi&#39; - Xinhua",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T14:25:44.402252-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "Nvidia Faces Scrutiny as New York AG Subpoenas Chipmaker Over Megaspeed Ties, Jensen Huang\u2019s Affairs: Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-16T14:25:44.554524-05:00",
+    "symbols": [
+      "BIDU"
+    ],
+    "headline": "Reported Earlier, &#39;Trump says U.S. willing to export more chips to China in meeting with Xi&#39; - Xinhua",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:25:44.707908-05:00",
+    "symbols": [
+      "JD"
+    ],
+    "headline": "JD.com Announces Start of the Acceptance Period for its Public Delisting Acquisition Offer for CECONOMY AG",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:44.862657-05:00",
+    "symbols": [
+      "IONQ"
+    ],
+    "headline": "IonQ Signs MoU With Indian Institute Of Science To Establish Joint Quantum Computing Centre Of Excellence In India",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:44.984917-05:00",
+    "symbols": [
+      "SOUN"
+    ],
+    "headline": "SoundHound AI Director Hom James Ming Files Notice of Proposed Stock Sale",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:45.273061-05:00",
+    "symbols": [
+      "ACHR"
+    ],
+    "headline": "Archer Partners With UAE&#39;s GANS To Pilot ZEE AI Model For Safer, More Efficient Air Traffic Control Operations Across Abu Dhabi",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:45.426859-05:00",
+    "symbols": [
+      "JOBY"
+    ],
+    "headline": "Joby Aviation&#39;s Blade Partners With Tropic Ocean Airways To Launch Miami-Palm Beach Seaplane Service, Fares Start At $210 For 25-Minute Flights",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:45.852600-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "GE Vernova shares are trading higher after the company announced it raised its quarterly dividend.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:45.855627-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "GE Vernova Doubles Dividend, Names CEO Scott Strazik Board Chair",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:46.005186-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Leidos Says Its Moving-Target Sensor Was Used In Two 2026 Flight Tests Of Lockheed Martin&#39;s Precision Strike Missile Increment 2",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:46.008566-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Morgan Stanley Maintains Overweight on Lockheed Martin, Lowers Price Target to $696",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:46.127099-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "Caterpillar shares are trading higher after Barclays upgraded its rating on the stock from Equal-Weight to Overweight and lowered its price target from $900 to $625.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:46.130441-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "This Adobe Analyst Is No Longer Bearish; Here Are Top 5 Upgrades For Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:46.133194-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "Barclays Upgrades Caterpillar to Overweight, Lowers Price Target to $625",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:46.244217-05:00",
+    "symbols": [
+      "ETN"
+    ],
+    "headline": "Eaton Announces Commercial Availability Of Its NeoCore Platform, The First UL-Certified Medium-Voltage Solid-State Transformer",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:46.247401-05:00",
+    "symbols": [
+      "ETN"
+    ],
+    "headline": "What&#39;s Going On With Vertiv Stock Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:46.630466-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:46.782479-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:46.940942-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Chevron Signs Term Sheets With Iraq Government For West Qurna 2 And Nasiriyah Projects; Expects To Reach Agreements On Iraq Fields In The Coming Months",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:47.346768-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "Jim Cramer: This Materials Company Is Profitable With Good Growth",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:47.349732-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "UnitedHealth Group shares are trading lower after the company issued softer-than-expected FY27 revenue guidance. The company is realigning its pharmacy care delivery services business.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:47.352553-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "UnitedHealth To Realign Pharmacy Care Delivery Services Business Effective January 1, 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:48.070590-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Adobe Announces Tools For Brands To Identify And Sell To Personal AI Agents, With Support For Protocol Used By Meta&#39;s Muse",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:48.073504-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "This Adobe Analyst Is No Longer Bearish; Here Are Top 5 Upgrades For Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:48.081182-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Keybanc Upgrades Adobe to Sector Weight",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:48.511335-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T14:25:48.655407-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "Technology Leads Sectors In Wednesday Trading As Growth Trails",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T14:25:56.781713-05:00",
+    "symbols": [
+      "MXL"
+    ],
+    "headline": "Shares of semiconductor companies are trading higher, along with memory chip stocks, after Micron Technology\u2019s $8.5 billion deal with Apple boosted investor sentiment around AI infrastructure. Foreign reports suggest that President Trump told Chinese President Xi Jinping that the U.S. was open to expanding chip exports to China",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T14:25:57.381522-05:00",
+    "symbols": [
+      "SANM"
+    ],
+    "headline": "Shares of electronic equipment, instruments & components companies are trading higher in sympathy with chipmakers, as the Micron Technology/Apple deal and foreign reports about President Trump\u2019s comments about expanding chip exports to China signal increasing demand that could trigger new order opportunities.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-16T09:45:06.099227-05:00",
-    "symbols": [
-      "OXY"
-    ],
-    "headline": "Scotiabank Adjusts Occidental Petroleum Price Target to $62 From $65",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:45:06.104323-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "Rothschild & Co Redburn Adjusts Price Target on SLB to $63 From $64",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T09:45:06.240697-05:00",
-    "symbols": [
-      "LIDR"
-    ],
-    "headline": "US Stocks Mixed; Retail Sales Unchanged For November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-16T09:45:06.329881-05:00",
     "symbols": [
       "HCAI"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T12:56:19.952826-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "How ExxonMobil Holdings Stacks Up Against Chevron, TotalEnergies, And The Rest Of The Oil, Gas &amp; Consumable Fuels Sector",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T12:56:25.141037-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "UnitedHealth Executive Says Company Has Prudently Assumed A High Single-Digit Medical Trend For 2027, Reflecting Still-Elevated Cost Pressure - Enterprise Summit",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T12:56:34.820761-05:00",
+    "symbols": [
+      "AEIS"
+    ],
+    "headline": "Cantor Fitzgerald Maintains Overweight on Advanced Energy Indus, Lowers Price Target to $355",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

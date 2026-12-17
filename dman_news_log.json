@@ -1,185 +1,5 @@
 [
   {
-    "ts": "2026-12-17T11:02:20.087433-05:00",
-    "symbols": [
-      "RTX"
-    ],
-    "headline": "RTX's Raytheon Awarded $1.9 Billion Contract for Patriot Systems in Germany",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T11:02:20.187696-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Adobe Photoshop Named 2027 AI Image Editing Pick by Expert Consumers",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:02:20.192433-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Micron Announces $25 Billion Investment in New York Advanced Packaging Facility",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T11:02:20.698215-05:00",
-    "symbols": [
-      "WOLF"
-    ],
-    "headline": "Wolfspeed Stock Surges On $600 Million Micron AI Deal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:02:21.594216-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "Evercore ISI Group Maintains Outperform on UnitedHealth Group, Lowers Price Target to $430",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T11:02:21.918151-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Adobe Recognized in Constellation Research's 2026 Enterprise Awards",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:02:23.983711-05:00",
-    "symbols": [
-      "PSEC"
-    ],
-    "headline": "Prospect Capital Prices $25M Additional 8.95% Senior Unsecured Notes Due 2031, Increasing Total Outstanding Principal To $325M",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T11:02:25.917744-05:00",
-    "symbols": [
-      "HIND"
-    ],
-    "headline": "Vyome Granted U.S. Patent Titled &#39;Formulations And Method For Treatment Of Inflammatory Diseases&#39; On December 8",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T11:02:25.981671-05:00",
-    "symbols": [
-      "CHGG"
-    ],
-    "headline": "Chegg shares are trading higher after shareholder Nikos Capital Management issued an open letter to the company\u2019s Board of Directors urging the Board to pursue aggressive share repurchases and evaluate strategic alternatives.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T11:02:26.348499-05:00",
-    "symbols": [
-      "MWYN"
-    ],
-    "headline": "Marwynn shares are trading higher after the company announced that its wholly owned subsidiary, NexaCore Technologies, has entered into a Power Purchase Agreement with Singapore Heng Sheng Development Pte.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T11:02:26.532450-05:00",
-    "symbols": [
-      "BNKK"
-    ],
-    "headline": "Bonk shares are trading higher after the company announced a legal victory following a $95.8 million federal jury verdict returned on December 9, 2026.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T11:02:26.797696-05:00",
-    "symbols": [
-      "IREN"
-    ],
-    "headline": "IREN, Wolfspeed, Ondas And Other Big Stocks Moving Higher On Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T11:02:26.800967-05:00",
-    "symbols": [
-      "IREN"
-    ],
-    "headline": "Shares of AI cloud services providers are trading higher amid multiple catalysts including lukewarm comments from President Trump on the outlook for AI safeguards, bolstered confidence in CoreWeave's borrowing outlook after closing a $4.3 billion facility, and IREN's Mackenzie data center opening. The events may help ease some of the policy, credit strength and operational overhangs for the sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T11:02:26.807886-05:00",
-    "symbols": [
-      "IREN"
-    ],
-    "headline": "IREN Stock Climbs After First Managed Kubernetes Cluster Goes Live at Mackenzie",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T11:02:26.810583-05:00",
-    "symbols": [
-      "IREN"
-    ],
-    "headline": "IREN Brings First Managed Services Capacity Online At Mackenzie Data Center, Delivers First Managed Kubernetes Cluster Through IREN AI Cloud",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T11:02:26.877801-05:00",
-    "symbols": [
-      "GLXY"
-    ],
-    "headline": "Galaxy Digital Stock Surges: What&#39;s Driving the Move?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T11:02:26.881067-05:00",
-    "symbols": [
-      "GLXY"
-    ],
-    "headline": "Shares of cryptocurrency-related companies are trading higher with Bitcoin and other digital currencies rallying from near multi-year lows, as concerns over AI and AI and quantum-encryption security threats abate.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T11:02:27.005355-05:00",
-    "symbols": [
-      "BOT"
-    ],
-    "headline": "EXCLUSIVE: Forget Tesla Optimus \u2014 This CEO Sees a Bigger Near-Term Opportunity in Robot Arms",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-17T11:02:27.322611-05:00",
     "symbols": [
       "VELO"
@@ -4995,6 +4815,186 @@
       "ORCL"
     ],
     "headline": "FERC Approves Gas Pipeline For Oracle-OpenAI Data Center Campus In New Mexico In 5-0 Vote",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T14:30:11.169326-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Private Markets Shrug Off Tech Sell-Off as Forge Index Jumps 8% in November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T14:30:11.372023-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Mark Yusko Says Bitcoin in &#39;Screaming Buy&#39; Zone, Eyes 2027 Fund",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T14:30:12.643170-05:00",
+    "symbols": [
+      "NIO"
+    ],
+    "headline": "Moolenaar Introduces Legislation To Curb CCP Abuse Of The U.S. Financial System",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T14:30:13.656599-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Mark Yusko Says Bitcoin in &#39;Screaming Buy&#39; Zone, Eyes 2027 Fund",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-17T14:30:14.188761-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "Moolenaar Introduces Legislation To Curb CCP Abuse Of The U.S. Financial System",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-17T14:30:14.240305-05:00",
+    "symbols": [
+      "BIDU"
+    ],
+    "headline": "Moolenaar Introduces Legislation To Curb CCP Abuse Of The U.S. Financial System",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T14:30:14.349243-05:00",
+    "symbols": [
+      "JD"
+    ],
+    "headline": "Moolenaar Introduces Legislation To Curb CCP Abuse Of The U.S. Financial System",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T14:30:15.612451-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "FERC Approves Gas Pipeline For Oracle-OpenAI Data Center Campus In New Mexico In 5-0 Vote",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T14:30:15.732536-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Private Markets Shrug Off Tech Sell-Off as Forge Index Jumps 8% in November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T14:30:15.794726-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Private Markets Shrug Off Tech Sell-Off as Forge Index Jumps 8% in November",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T14:30:16.525222-05:00",
+    "symbols": [
+      "TROO"
+    ],
+    "headline": "TROOPS shares are trading higher after the company announced a strategic alliance with Blockbox to promote its Wield Money digital wallet.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T14:30:16.575548-05:00",
+    "symbols": [
+      "GRAL"
+    ],
+    "headline": "GRAIL Prices Upsized $350M Offering Of 2.75M Shares At $91 Per Share, Plus 1.1M Pre-Funded Warrants",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T14:30:16.626194-05:00",
+    "symbols": [
+      "LEN"
+    ],
+    "headline": "Warren Buffett Successor Increased Lennar Stock Bet: The Move May Have Backfired",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-17T14:30:16.772343-05:00",
+    "symbols": [
+      "KYTX"
+    ],
+    "headline": "Kyverna Therapeutics Stock Extends Rally From 52-Week Low",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T14:30:16.777175-05:00",
+    "symbols": [
+      "KYTX"
+    ],
+    "headline": "HC Wainwright &amp; Co. Reiterates Buy on Kyverna Therapeutics, Maintains $25 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T14:30:16.826498-05:00",
+    "symbols": [
+      "CMPS"
+    ],
+    "headline": "BTIG Reiterates Buy on Compass Pathways, Maintains $25 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T14:30:16.831232-05:00",
+    "symbols": [
+      "CMPS"
+    ],
+    "headline": "Compass Pathways shares are trading higher after the company announced plans to donate COMP360 psilocybin to the U.S. Department of Veterans Affairs for veterans with treatment-resistant depression, if FDA-approved.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T14:30:16.835893-05:00",
+    "symbols": [
+      "CMPS"
+    ],
+    "headline": "Compass Pathways Plans To Donate Commercial Supply Of COMP360 Psilocybin To US Department Of Veterans Affairs For Treatment Of Veterans Living With TRD, Post FDA Approval",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

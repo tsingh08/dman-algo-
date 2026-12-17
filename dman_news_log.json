@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-16T19:03:20.295921-05:00",
-    "symbols": [
-      "ISRG"
-    ],
-    "headline": "Intuitive Surgical Insider Sold Shares Worth $2,365,881",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T20:02:20.119921-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Begins Rolling Out Personal AI Agent 'Muse' on Smart Glasses",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-16T20:02:20.330202-05:00",
     "symbols": [
       "GS"
@@ -4995,6 +4975,26 @@
       "GRAL"
     ],
     "headline": "Baird Maintains Outperform on GRAIL, Lowers Price Target to $125",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:05:24.155766-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "AbbVie and Simcere Zaiming Present Phase I Data for SIM0500 at 2026 ASH Annual Meeting",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:05:24.185601-05:00",
+    "symbols": [
+      "ISRG"
+    ],
+    "headline": "Intuitive Surgical Insider Sold Shares Worth $2,365,881",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

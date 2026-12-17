@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-16T14:14:59.815137-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Canadian Prime Minister Carney Says Canadian And U.S. Officials Have Had Detailed Talks On A Potential Trade Deal; Says There Will Be More Talks Between The Two Sides",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T14:15:00.828848-05:00",
-    "symbols": [
-      "BORR"
-    ],
-    "headline": "Borr Drilling Appoints Rafael Andrade as Chief Financial Officer",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T14:25:37.279509-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Jensen Huang Gets \u2018Credible Framework to Defend\u2019 from Howard Lutnick: Dan Ives on What Could Happen Next",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T14:25:39.973908-05:00",
-    "symbols": [
-      "KLAC"
-    ],
-    "headline": "Cantor Fitzgerald Maintains Overweight on KLA, Lowers Price Target to $200",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T14:25:40.277255-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Jim Cramer: This Materials Company Is Profitable With Good Growth",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T14:25:40.280319-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Robinhood Approaches 52-Week Low After Nearly 50% Slide, but Jim Cramer Says Investors Could Start Buying",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-16T14:25:41.011415-05:00",
     "symbols": [
       "LLY"
@@ -4998,5 +4938,65 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-16T19:02:20.102326-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "AbbVie and Simcere Zaiming Present Phase I Data for SIM0500 at 2026 ASH Annual Meeting",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T19:02:20.354682-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Marvell Connectivity Group SVP Xi Wang to Speak at OFC 2027",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T19:03:20.040999-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Adjusts Price Target on Pfizer",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-16T19:03:20.295921-05:00",
+    "symbols": [
+      "ISRG"
+    ],
+    "headline": "Intuitive Surgical Insider Sold Shares Worth $2,365,881",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T20:02:20.119921-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Begins Rolling Out Personal AI Agent 'Muse' on Smart Glasses",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-16T20:02:20.330202-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs in Talks for $17 Billion Debt Financing for Anthropic",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

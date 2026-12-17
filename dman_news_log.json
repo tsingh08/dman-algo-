@@ -1,465 +1,5 @@
 [
   {
-    "ts": "2026-12-17T09:32:20.020508-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Eli Lilly Expands PeptiDream Partnership With $65 Million Upfront Payment",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:32:20.126261-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Supermicro Launches 20PB Petascale All-Flash Storage Server",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:32:20.129817-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Autonomous Research Adjusts Mastercard Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:32:20.132580-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Initiates Coverage on RS Group with Buy Rating",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:33:19.891925-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Costco Executive Vice President Sells $2.06 Million in Shares",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:33:19.931597-05:00",
-    "symbols": [
-      "KLAC"
-    ],
-    "headline": "Wells Fargo Adjusts KLA Price Target to $180 From $210",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:33:19.934546-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Palo Alto Networks Announces Intent to Acquire Clutch Security",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:33:19.940610-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Capital One Securities Maintains Sell Rating on Palo Alto Networks",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:33:20.064205-05:00",
-    "symbols": [
-      "ISRG"
-    ],
-    "headline": "Baird Adjusts Intuitive Surgical Price Target to $530 From $550",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:33:20.086587-05:00",
-    "symbols": [
-      "OKLO"
-    ],
-    "headline": "Oklo and Lightbridge Expand Nuclear Fuel Collaboration",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T09:33:20.115148-05:00",
-    "symbols": [
-      "ANET"
-    ],
-    "headline": "UBS Identifies Arista Networks as a Top Pick for AI Infrastructure",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:33:20.155746-05:00",
-    "symbols": [
-      "FSLR"
-    ],
-    "headline": "BNP Paribas Adjusts First Solar Price Target to $252 From $302",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:33:20.263004-05:00",
-    "symbols": [
-      "ONDS"
-    ],
-    "headline": "Cyberhawk Receives Nationwide FAA Waiver for Multi-Drone BVLOS Operations",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:33:20.395382-05:00",
-    "symbols": [
-      "ON"
-    ],
-    "headline": "Wells Fargo Adjusts Price Target on ON Semiconductor to $85 From $90",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:34:19.846294-05:00",
-    "symbols": [
-      "BULL"
-    ],
-    "headline": "Webull Expands Partnership with X to Integrate Real-Time Market Sentiment",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:34:40.501820-05:00",
-    "symbols": [
-      "ATEX"
-    ],
-    "headline": "Oppenheimer Initiates Coverage on Anterix With Outperform Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:34:40.589571-05:00",
-    "symbols": [
-      "TWST"
-    ],
-    "headline": "Twist Bioscience to Present at J.P. Morgan 2027 Healthcare Conference",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:37:07.758386-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "How Microsoft Stacks Up Against Palo Alto And Oracle, And The Rest Of The Software Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:37:07.999569-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Lutnick Denies That He Stood In The Way Of Trump Taking Action Against Suspected Diversions Of NVIDIA Chips",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:37:08.004116-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Lutnick Says We Are Doing A Good Job Stopping Smuggling To China",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:37:08.008550-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Lutnick Says Will Make All Communications With NVIDIA And Huang Available To Committee",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:37:08.012934-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Senate Banking Committee To Compel Testimony From NVIDIA Board And General Counsel",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:37:08.017314-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Lutnick Says Indictments Coming Very Soon",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:37:23.898445-05:00",
-    "symbols": [
-      "NVO"
-    ],
-    "headline": "Novo Nordisk Says Etavopivat Showed Significant Improvements In Vaso-Occlusive Crises And Hemoglobin Response In Sickle Cell Disease At ASH",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:37:25.225408-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Lutnick Denies That He Stood In The Way Of Trump Taking Action Against Suspected Diversions Of NVIDIA Chips",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:37:25.229901-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Lutnick Says We Are Doing A Good Job Stopping Smuggling To China",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:37:25.234293-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Lutnick Says Will Make All Communications With NVIDIA And Huang Available To Committee",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:37:25.238858-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Lutnick Says Indictments Coming Very Soon",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:37:25.243238-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "U.S. Commerce Secretary Lutnick Says He Expects Alice Huang To Be Indicted",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:37:25.886781-05:00",
-    "symbols": [
-      "IRDM"
-    ],
-    "headline": "Rocket Lab Completes Acquisition of Iridium Communications",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:37:26.101883-05:00",
-    "symbols": [
-      "ALKS"
-    ],
-    "headline": "Mizuho Maintains Outperform on Alkermes, Raises Price Target to $80",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:37:26.314615-05:00",
-    "symbols": [
-      "AZ"
-    ],
-    "headline": "A2Z Cust2Mate Increases Fourth Quarter 2026 Revenue Outlook and Advances International Expansion",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:37:26.525599-05:00",
-    "symbols": [
-      "DSP"
-    ],
-    "headline": "Viant Technology shares are trading lower after Needham lowered its price target on the stock from $18 to $14.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:37:26.750138-05:00",
-    "symbols": [
-      "BKV"
-    ],
-    "headline": "BKV Corporation Hedges Majority of Expected 2027 and 2028 Eagle Ford Production",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:37:26.754599-05:00",
-    "symbols": [
-      "BKV"
-    ],
-    "headline": "BKV Corporation Secures $300 Million Investment from Banpu North America",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:37:26.969644-05:00",
-    "symbols": [
-      "GYRE"
-    ],
-    "headline": "Gyre Therapeutics Receives NMPA Approval for CONPRAY\u2122 in China",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:37:27.196065-05:00",
-    "symbols": [
-      "AXSM"
-    ],
-    "headline": "Axsome Therapeutics Commercial Chief Resigns",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T09:37:27.414152-05:00",
-    "symbols": [
-      "JBL"
-    ],
-    "headline": "These Analysts Revise Their Forecasts On Jabil Following Q1 Results",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:37:27.418602-05:00",
-    "symbols": [
-      "JBL"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:37:27.423025-05:00",
-    "symbols": [
-      "JBL"
-    ],
-    "headline": "Argus Research Maintains Buy on Jabil, Lowers Price Target to $375",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:37:27.427420-05:00",
-    "symbols": [
-      "JBL"
-    ],
-    "headline": "B of A Securities Maintains Buy on Jabil, Raises Price Target to $440",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:37:27.459523-05:00",
-    "symbols": [
-      "JBL"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:37:27.675267-05:00",
-    "symbols": [
-      "MLKN"
-    ],
-    "headline": "Lennar Posts Downbeat Q4 Results, Joins MillerKnoll, T1 Energy And Other Big Stocks Moving Lower In Thursday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T09:37:27.679662-05:00",
-    "symbols": [
-      "MLKN"
-    ],
-    "headline": "MillerKnoll shares are trading lower after the company reported worse-than-expected Q2 financial results, issued Q3 adjusted EPS guidance below estimates, and issued Q3 sales guidance with its midpoint below estimates. Also, the company cut its FY27 guidance below estimates.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T09:37:27.684024-05:00",
-    "symbols": [
-      "MLKN"
-    ],
-    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T09:37:27.688431-05:00",
-    "symbols": [
-      "MLKN"
-    ],
-    "headline": "Why Autonomix Medical Shares Are Trading Higher By Around 40%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-17T09:37:27.692795-05:00",
     "symbols": [
       "MLKN"
@@ -4998,5 +4538,465 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:42:28.431919-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "IREN, Wolfspeed, Ondas And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-17T10:42:28.554537-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "IREN, Wolfspeed, Ondas And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-17T10:42:28.797494-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Newsweek Files Copyright Class Action Lawsuit Against OpenAI",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:28.802087-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "JPMorgan\u2019s Top Tech Stocks for 2027 Don\u2019t Include Nvidia. These 10 Made the Cut",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:28.871824-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "JPMorgan\u2019s Top Tech Stocks for 2027 Don\u2019t Include Nvidia. These 10 Made the Cut",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:42:28.874397-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Lutnick Says He Did Not Know Trump Was Trading Nvidia Stock",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:42:28.876925-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Lutnick Says Nobody Asked Him Not To Put MegaSpeed On Commerce Entity List",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:42:28.879421-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Senator Warren Wants Nvidia\u2019s Top Internal Lawyer Teter, Commerce Official Kessler, 4 Nvidia Board Members To Appear Before Senate Banking Committee",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:42:29.493538-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "JPMorgan\u2019s Top Tech Stocks for 2027 Don\u2019t Include Nvidia. These 10 Made the Cut",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:29.556279-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "Supermicro Launches 20PB Petascale All-Flash Storage Server",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:42:29.627566-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "JPMorgan\u2019s Top Tech Stocks for 2027 Don\u2019t Include Nvidia. These 10 Made the Cut",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:29.858489-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Wells Fargo Maintains Equal-Weight on SanDisk, Lowers Price Target to $100",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:30.192989-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "JPMorgan\u2019s Top Tech Stocks for 2027 Don\u2019t Include Nvidia. These 10 Made the Cut",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:30.652850-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Merck and Moderna\u2019s Bladder Cancer Trial Meets Expansion Criteria",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:31.202527-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "IREN, Wolfspeed, Ondas And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:31.351711-05:00",
+    "symbols": [
+      "ANET"
+    ],
+    "headline": "JPMorgan\u2019s Top Tech Stocks for 2027 Don\u2019t Include Nvidia. These 10 Made the Cut",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:32.013499-05:00",
+    "symbols": [
+      "CLSK"
+    ],
+    "headline": "IREN, Wolfspeed, Ondas And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:42:32.143580-05:00",
+    "symbols": [
+      "DECK"
+    ],
+    "headline": "Michael Burry Finds a &#39;Contrarian Value Play&#39; in Cheap Nvidia Calls",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:42:32.777944-05:00",
+    "symbols": [
+      "WOLF"
+    ],
+    "headline": "IREN, Wolfspeed, Ondas And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:42:32.780639-05:00",
+    "symbols": [
+      "WOLF"
+    ],
+    "headline": "Wolfspeed shares are trading higher after the company and Micron announced a $600 million strategic collaboration to advance next-gen semiconductor technologies and strengthen US manufacturing capabilities.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:42:32.848719-05:00",
+    "symbols": [
+      "CEG"
+    ],
+    "headline": "Constellation Implements Artificial Intelligence in Nuclear Power Operations",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:42:33.156813-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Lockheed Martin Selected as Deployment Manager for U.S. Army Next Generation Command and Control Effort",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:33.492285-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "JPMorgan\u2019s Top Tech Stocks for 2027 Don\u2019t Include Nvidia. These 10 Made the Cut",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:42:33.675900-05:00",
+    "symbols": [
+      "ISRG"
+    ],
+    "headline": "Baird Adjusts Intuitive Surgical Price Target to $530 From $550",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:33.806845-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Costco Executive Vice President Sells $2.06 Million in Shares",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:42:33.876062-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Forget the Earnings Beat: Oracle Bonds Are Still Flashing a 9% Warning",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:33.937819-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Michael Burry Finds a &#39;Contrarian Value Play&#39; in Cheap Nvidia Calls",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:42:34.760938-05:00",
+    "symbols": [
+      "COTY"
+    ],
+    "headline": "Citigroup Maintains Neutral on Coty, Lowers Price Target to $4",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:42:35.770603-05:00",
+    "symbols": [
+      "ONDS"
+    ],
+    "headline": "IREN, Wolfspeed, Ondas And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:42:38.083577-05:00",
+    "symbols": [
+      "BKKT"
+    ],
+    "headline": "Shares of cryptocurrency-related companies are trading higher with Bitcoin and other digital currencies rallying from near multi-year lows, as concerns over AI and AI and quantum-encryption security threats abate.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:42:38.141931-05:00",
+    "symbols": [
+      "UPB"
+    ],
+    "headline": "Upstream Bio shares are trading higher after the company published its Phase 2 VIBRANT trial results in The Lancet Respiratory Medicine, highlighting verekitug\u2019s potential as a treatment for chronic rhinosinusitis with nasal polyps.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:42:38.144589-05:00",
+    "symbols": [
+      "UPB"
+    ],
+    "headline": "Upstream Bio Publishes Phase 2 VIBRANT Trial Results In The Lancet Respiratory Medicine Journal; Notes Verekitug\u2019s Potential In Treating Chronic Rhinosinusitis With Nasal Polyps",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:42:38.268982-05:00",
+    "symbols": [
+      "HUT"
+    ],
+    "headline": "IREN, Wolfspeed, Ondas And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:42:38.271561-05:00",
+    "symbols": [
+      "HUT"
+    ],
+    "headline": "Shares of AI cloud services providers are trading higher amid multiple catalysts including lukewarm comments from President Trump on the outlook for AI safeguards, bolstered confidence in CoreWeave's borrowing outlook after closing a $4.3 billion facility, and IREN's Mackenzie data center opening. The events may help ease some of the policy, credit strength and operational overhangs for the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:42:38.337381-05:00",
+    "symbols": [
+      "USAR"
+    ],
+    "headline": "IREN, Wolfspeed, Ondas And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:42:38.418547-05:00",
+    "symbols": [
+      "ENLT"
+    ],
+    "headline": "Enlight Renewable Energy shares are trading higher after the company announced it will acquire a 90% stake in Erneuerbare Energien Fabrik.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:38.421153-05:00",
+    "symbols": [
+      "ENLT"
+    ],
+    "headline": "Enlight To Acquire 90% Stake In German Renewable Energy Development Platform EEF At Implied Equity Valuation Of ~\u20ac80M; Along With Shareholder Loans, Total Consideration At Closing Expected To Be ~\u20ac370M",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:38.538026-05:00",
+    "symbols": [
+      "VELO"
+    ],
+    "headline": "Velo3D Sells Two Sapphire XC Large-Format Metal 3D Printing Systems To Parallax To Make Critical Components For Its Gas Turbines",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:42:38.719637-05:00",
+    "symbols": [
+      "GENC"
+    ],
+    "headline": "Freedom Broker Upgrades Gencor Industries to Buy",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:42:38.831117-05:00",
+    "symbols": [
+      "SSNC"
+    ],
+    "headline": "SS&amp;C Technologies Holdings Set to Join S&amp;P MidCap 400; KBR and Miami International Holdings to Join S&amp;P SmallCap 600",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:42:38.958031-05:00",
+    "symbols": [
+      "CIFR"
+    ],
+    "headline": "IREN, Wolfspeed, Ondas And Other Big Stocks Moving Higher On Thursday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:42:39.094661-05:00",
+    "symbols": [
+      "JBL"
+    ],
+    "headline": "These Analysts Revise Their Forecasts On Jabil Following Q1 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:39.097643-05:00",
+    "symbols": [
+      "JBL"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:39.100231-05:00",
+    "symbols": [
+      "JBL"
+    ],
+    "headline": "Argus Research Maintains Buy on Jabil, Lowers Price Target to $375",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:39.102907-05:00",
+    "symbols": [
+      "JBL"
+    ],
+    "headline": "B of A Securities Maintains Buy on Jabil, Raises Price Target to $440",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:42:39.105417-05:00",
+    "symbols": [
+      "JBL"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

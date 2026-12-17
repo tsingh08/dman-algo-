@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-17T11:12:53.917179-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "What&#39;s Going On With FuelCell Energy Stock Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:23:16.876590-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Will AI Stock Rally Continue? Lutnick Holds A Trump Card, But Oil Could Kill The Buzz",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-17T11:23:16.956143-05:00",
     "symbols": [
       "MSFT"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T15:02:19.804652-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T15:02:23.069273-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "What&#39;s Going On With FuelCell Energy Stock Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

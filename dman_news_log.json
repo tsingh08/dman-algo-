@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-17T11:23:22.480798-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Fed&#39;s Goolsbee Warns AI Poses &#39;Dangerous&#39; Inflation Threat: CNBC",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:23:22.484149-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Will AI Stock Rally Continue? Lutnick Holds A Trump Card, But Oil Could Kill The Buzz",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-17T11:23:22.549444-05:00",
     "symbols": [
       "QQQ"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T15:23:00.836715-05:00",
+    "symbols": [
+      "NIO"
+    ],
+    "headline": "&#39;Congress passes bill banning Chinese vehicles in U.S., sends to Trump&#39;- CNBC",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T15:23:01.129689-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Edison Scientific Partners With Eli Lilly To Deploy AI Agents In Drug Discovery",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

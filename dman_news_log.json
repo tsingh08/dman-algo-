@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-16T15:56:00.168435-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "What&#39;s Going On With Sandisk Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T15:56:00.171379-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "General Motors To Rally Around 30%? Here Are 10 Top Analyst Forecasts For Wednesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T15:56:01.217130-05:00",
-    "symbols": [
-      "AFRM"
-    ],
-    "headline": "CraftStrom Partners with Affirm for Solar Kit Financing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T15:56:01.220382-05:00",
-    "symbols": [
-      "AFRM"
-    ],
-    "headline": "Wells Fargo Raises Affirm Holdings Price Target to $105",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T15:56:02.297797-05:00",
-    "symbols": [
-      "SPOT"
-    ],
-    "headline": "UBS Raises Spotify Price Target to $725",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-16T15:56:03.063066-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "Arm And Anthropic Join Forces To Connect AI Agents To The Physical World",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-16T15:56:04.188044-05:00",
     "symbols": [
       "COIN"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T09:49:24.756022-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Rep. William Timmons Sells Space Exploration Technologies Stake, Selling Up To $100,000",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T09:49:25.096504-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Lutnick Says Unlikely Chips Went Directly From NVIDIA To MegaSpeed",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T09:49:25.099582-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Lutnick Says He Learned Commerce Was Investigating MegaSpeed For Chip Smuggling From New York Times",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T09:49:26.663457-05:00",
+    "symbols": [
+      "AFRM"
+    ],
+    "headline": "CraftStrom Partners with Affirm for Solar Kit Financing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T09:49:26.666487-05:00",
+    "symbols": [
+      "AFRM"
+    ],
+    "headline": "Wells Fargo Raises Affirm Holdings Price Target to $105",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T09:49:27.286563-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "UBS Raises Spotify Price Target to $725",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

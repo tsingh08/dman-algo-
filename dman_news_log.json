@@ -1,345 +1,5 @@
 [
   {
-    "ts": "2026-12-17T09:25:26.261008-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.357135-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "Wells Fargo Adjusts Price Target on Applied Materials to $380 From $500",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.360093-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "Cantor Fitzgerald Adjusts Price Target for Applied Materials",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.494910-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Micron To Begin U.S. Advanced Packaging Pilot Line At Wolfspeed&#39;s Marcy Facility By 2028 Ahead Of Planned HBM Production In 2031",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.498067-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Micron To Invest $25B In New York To Build First U.S. Advanced Packaging Site For High-Bandwidth Memory, Creating 3,000 Direct Jobs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.500748-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Micron Could Post a $62 Billion Quarter Thursday \u2014 But Wall Street Is Pricing It Like the Party&#39;s Over",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.503383-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Wolfspeed And Micron Announce $600M Deal To Develop Silicon Carbide Chip Packaging For AI Data Centers, Including $200M Micron Equity Investment",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.506204-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "AMD Stock Is Gaining Thursday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.650312-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Trump Doesn&#39;t Want to Be Herbert Hoover \u2014 And Chip Stocks Just Added Over $500 Billion",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.721621-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "&#39;China\u2019s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.724496-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "Trump Doesn&#39;t Want to Be Herbert Hoover \u2014 And Chip Stocks Just Added Over $500 Billion",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.795837-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "What&#39;s Going On With Marvell Technology Stock Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.854226-05:00",
-    "symbols": [
-      "KLAC"
-    ],
-    "headline": "Susquehanna Adjusts KLA Price Target to $162 From $190",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.918402-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Robinhood Stock Climbs as Bitcoin Rebounds 4% Amid Easing Quantum Security Fears",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.921314-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Robinhood Seeks Crypto Trust Charter as Crypto Trading Volume Falls 48%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:26.923946-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Shares of cryptocurrency-related companies are trading higher with Bitcoin and other digital currencies rallying from near multi-year lows, as concerns over AI and AI and quantum-encryption security threats abate.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.053573-05:00",
-    "symbols": [
-      "RIVN"
-    ],
-    "headline": "Bill Ackman Bets on Uber as Robotaxis From Tesla, Waymo Threaten to Disrupt Ride-Hailing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.126646-05:00",
-    "symbols": [
-      "FSLR"
-    ],
-    "headline": "GLJ Research Upgrades First Solar to Buy, Raises Price Target to $176",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:25:27.216707-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.219658-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Merck and Moderna Can\u2019t Stockpile Skin Cancer Vaccine, Face Complex Manufacturing Hurdles",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.222621-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Moderna shares are trading higher after the company and Merck announced that their Phase 2 INTerpath-005 trial of intismeran plus KEYTRUDA in muscle-invasive urothelial cancer met the criteria for clinical program expansion, calling the topline results in a new tumor type an important step in evaluating the broader potential of individualized neoantigen therapy.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.225401-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Merck And Moderna Say Phase 2 INTerpath-005 Trial Met Criteria For Clinical Program Expansion",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.360659-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "PeptiDream Says Eli Lilly To Pay $65M Upfront In Expanded Peptide Discovery Technology Deal, Plus Potential Development Payments And Royalties",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.364199-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "What&#39;s Going On with Hims &amp; Hers Health Stock on Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.366959-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is \u2018Just Getting Started\u2019 as Morgan Stanley Sees 35% Upside",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.431033-05:00",
-    "symbols": [
-      "HIMS"
-    ],
-    "headline": "Hims &amp; Hers Announces Apple Health Integration For Weight Loss Customers On iOS, Rolling Out Now",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.433844-05:00",
-    "symbols": [
-      "HIMS"
-    ],
-    "headline": "What&#39;s Going On with Hims &amp; Hers Health Stock on Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.504600-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Canaccord Genuity Adjusts Price Target on Roblox to $80 From $58, Keeps Buy Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.507480-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Guosen Securities Initiates Coverage on Roblox with 'Outperform' Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.569021-05:00",
-    "symbols": [
-      "SPOT"
-    ],
-    "headline": "Triton Digital Integrates Omny Studio with Spotify for Video Podcasting",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.631130-05:00",
-    "symbols": [
-      "DUOL"
-    ],
-    "headline": "DA Davidson Analyst Raises Duolingo Price Target to $190",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.691897-05:00",
-    "symbols": [
-      "CELH"
-    ],
-    "headline": "Citigroup Maintains Buy Rating and Raises Price Target for Celsius Holdings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:25:27.764253-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:25:27.767213-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "TotalEnergies, Partners Greenlight $14 Billion Papua LNG Project",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-17T09:25:27.769908-05:00",
     "symbols": [
       "XOM"
@@ -4998,5 +4658,345 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:23:21.875698-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX, Anthropic Smashed IPO Records This Year. The Picture Could Be Different in 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:21.878915-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Gwynne Shotwell Reveals When SpaceX Could Launch Rockets From $100 Billion Louisiana Site \u2014 and How Many Jobs It Plans",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:21.881889-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "\u2018Focused Like a Laser\u2019: Elon Musk Spent 2 Hours on SpaceX\u2019s Raptor Heat Shield as Twitter Approved His $44 Billion Takeover, Says Walter Isaacson",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:21.884852-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "When Will SpaceX Shares Hit Trump Accounts? Elon Musk Reveals Expected Distribution Date",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:22.147153-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "AMD Stock Is Gaining Thursday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:22.150703-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "S&amp;P 500&#39;s 4-Month Slide Sparks a Safety Rush, But Semiconductor ETFs Have a Different Story to Tell",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:22.153682-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Is OpenAI\u2019s Skydive a Step Toward an iPhone Killer? Former Employee Decodes Clues Behind Sam Altman\u2019s Plan to Challenge Apple",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:22.156636-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Hims &amp; Hers Announces Apple Health Integration For Weight Loss Customers On iOS, Rolling Out Now",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:22.431337-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "OpenAI Device Launch Slips To March Or April: Information",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:23:22.434426-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:23:22.437239-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:23:22.440093-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Sen. Mark Kelly Unveils Sweeping AI Crackdown, Calls to Hit the \u2018Emergency Brake\u2019 on \u2018Dangerous AI Models Before People Get Hurt\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:23:22.962673-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "AMD Stock Is Gaining Thursday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:22.966109-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Micron (MU) Stock Trending Higher Overnight Ahead of Q1 Earnings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:22.968968-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Lisa Su Files for $16.3 Million Stock Sale as AMD Extends 9% Rally Overnight: What You Should Know",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.224472-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Reported Earlier, Louisiana Regulators Approve Entergy&#39;s Meta Data Center Infrastructure And Cottonwood Acquisition, With Over $4B In Projected Customer Benefits",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.227454-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Bill Ackman Says Stocks He Knows Are \u2018Stupid Cheap\u2019 as Dow Sits in the Red and AI Worries Linger",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.230317-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Reported Earlier, &#39;Meta Wins Louisiana Approval to Power Its Biggest Data Center&#39; - Bloomberg",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.233140-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.236014-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "\u2018I have Agreed to Allow\u2019: Amazon, Microsoft Get Trump\u2019s Nod to Sign \u2018Historic\u2019 White House Super Intelligence Accord",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.494136-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Sergey Brin Is Deciding Which AI Projects Live or Die at Google: FT",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.497185-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Bill Ackman Bets on Uber as Robotaxis From Tesla, Waymo Threaten to Disrupt Ride-Hailing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.500082-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "\u2018No Demand\u2026 No Awareness\u2019: Gary Black Has a Blunt Warning for Tesla Bulls Betting on Robotaxi",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.502965-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "China Wants Americans Hooked on Its Cheap Open-Weight AI Models, Says Tom Cotton: \u2018We Can\u2019t Let That Happen\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.505787-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Google to Pay Record $1 Billion Over Gemini Rollout to Children: Zohran Mamdani Says \u2018Big Tech Doesn\u2019t Dictate How Our Kids Learn\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.765260-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.768460-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "What&#39;s Going On With Marvell Technology Stock Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.771352-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.774258-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "&#39;If the Trump Administration Won&#39;t Step Up...&#39;: Elizabeth Warren Presses Congress for Click-to-Cancel Rule on Subscriptions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:23.777124-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Amazon Builds Delivery Backup Plan Amid Zohran Mamdani&#39;s NYC Bill, But the Expansion Could Come With a $230 Million Price Tag: Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:24.039127-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Bill Ackman Bets on Uber as Robotaxis From Tesla, Waymo Threaten to Disrupt Ride-Hailing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:24.042293-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "\u2018Own SpaceX\u2019: Jim Cramer Says SPCX Stock Is His Top 10-Year Pick, Calls It an \u2018Amazing Company\u2019 and CEO Elon Musk a \u2018Visionary\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:24.045189-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "\u2018No Demand\u2026 No Awareness\u2019: Gary Black Has a Blunt Warning for Tesla Bulls Betting on Robotaxi",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:23:24.048086-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "\u2018Not True\u2019: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

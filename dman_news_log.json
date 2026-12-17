@@ -1,165 +1,5 @@
 [
   {
-    "ts": "2026-12-17T11:23:22.549444-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Will AI Stock Rally Continue? Lutnick Holds A Trump Card, But Oil Could Kill The Buzz",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:23:25.931971-05:00",
-    "symbols": [
-      "STLA"
-    ],
-    "headline": "Stellantis Says Discussing Payment Terms With Individual Suppliers Is &#39;Normal Course Of Business&#39;, Following Reports Of Supplier Payment Deferrals",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T11:23:25.935287-05:00",
-    "symbols": [
-      "STLA"
-    ],
-    "headline": "Stellantis Firmly Denies Rumors Of Capital Increase, Says It Is Not Considering One",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T11:23:25.938048-05:00",
-    "symbols": [
-      "STLA"
-    ],
-    "headline": "&#39;Congress passes bill banning Chinese vehicles in U.S., sends to Trump&#39;- CNBC",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T11:23:27.647904-05:00",
-    "symbols": [
-      "KOD"
-    ],
-    "headline": "Reported Earlier, Kodiak Sciences Prices Upsized $438.3M Public Offering Of 3.48M Shares At $126/Share; Grants 521,739-Share Underwriters&#39; Option",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T11:23:27.841386-05:00",
-    "symbols": [
-      "GLXY"
-    ],
-    "headline": "Galaxy Digital Says ERCOT Confirmed Studied Load Classifications For Caspian, Selene Projects",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T11:33:19.949470-05:00",
-    "symbols": [
-      "LAES"
-    ],
-    "headline": "SEALSQ Announces Plans to Redomicile Its U.S. Subsidiary to Dallas, Texas",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:33:41.079690-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "How Apple Stacks Up Against Dell Tech TX And Seagate, And The Rest Of The Technology Hardware, Storage &amp; Peripherals Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:33:41.223075-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nvidia Faces Choice: Put More of Its Own Money at Risk or Sell Fewer AI Chips, FT Reports",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:33:43.185692-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Congressman Sells Moderna Shares Before Recent Rally, Here\u2019s How Much He Could Have Made Holding MRNA Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T11:44:12.559909-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Major indices are trading higher as investors extend Wednesday\u2019s tech-led rebound, with semiconductor stocks continuing to lead gains. Micron\u2019s $8.5 billion deal with Apple and renewed optimism around AI infrastructure demand are supporting sentiment, while investors are also positioning ahead of Micron\u2019s earnings report and Commerce Secretary Howard Lutnick\u2019s congressional testimony on potential U.S. chip exports to China.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:44:12.633865-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Major indices are trading higher as investors extend Wednesday\u2019s tech-led rebound, with semiconductor stocks continuing to lead gains. Micron\u2019s $8.5 billion deal with Apple and renewed optimism around AI infrastructure demand are supporting sentiment, while investors are also positioning ahead of Micron\u2019s earnings report and Commerce Secretary Howard Lutnick\u2019s congressional testimony on potential U.S. chip exports to China.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:44:12.704431-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "Major indices are trading higher as investors extend Wednesday\u2019s tech-led rebound, with semiconductor stocks continuing to lead gains. Micron\u2019s $8.5 billion deal with Apple and renewed optimism around AI infrastructure demand are supporting sentiment, while investors are also positioning ahead of Micron\u2019s earnings report and Commerce Secretary Howard Lutnick\u2019s congressional testimony on potential U.S. chip exports to China.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T11:44:17.112164-05:00",
-    "symbols": [
-      "NVTS"
-    ],
-    "headline": "Susquehanna Initiates Coverage of Navitas Semiconductor with Neutral Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:44:17.608466-05:00",
-    "symbols": [
-      "FWDI"
-    ],
-    "headline": "Shares of cryptocurrency-related companies are trading higher with Bitcoin and other digital currencies rallying from near multi-year lows, as concerns over AI and AI and quantum-encryption security threats abate.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T11:44:17.843756-05:00",
-    "symbols": [
-      "KMX"
-    ],
-    "headline": "CarMax CEO Says Consumers Remain Resilient",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-17T11:47:05.755420-05:00",
     "symbols": [
       "SPY"
@@ -4998,5 +4838,165 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T15:32:19.808418-05:00",
+    "symbols": [
+      "SGML"
+    ],
+    "headline": "Sigma Lithium Upgrades Mining Fleet with SANY to Support 2027 Production Ramp-Up",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T15:33:21.630281-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "EXCLUSIVE: Elon Musk Wants AI Data Centers in Space, but Lonestar CEO Says Orbit Is Better Suited to Data Storage",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T15:33:22.474458-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "EXCLUSIVE: Elon Musk Wants AI Data Centers in Space, but Lonestar CEO Says Orbit Is Better Suited to Data Storage",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T15:33:26.390620-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "QUICK SPARK: JPMorgan Brings Wall Street Stock Pickers to Take on Passive ETF Giants",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T15:33:26.838773-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "Citigroup Maintains Buy on SLB, Lowers Price Target to $60",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T15:33:27.379335-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Will AI Stock Rally Continue? Lutnick Holds A Trump Card, But Oil Could Kill The Buzz",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T15:33:29.405071-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "Stellantis Says Discussing Payment Terms With Individual Suppliers Is &#39;Normal Course Of Business&#39;, Following Reports Of Supplier Payment Deferrals",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-17T15:33:29.408118-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "Stellantis Firmly Denies Rumors Of Capital Increase, Says It Is Not Considering One",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-17T15:33:29.411224-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "&#39;Congress passes bill banning Chinese vehicles in U.S., sends to Trump&#39;- CNBC",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-17T15:33:31.303173-05:00",
+    "symbols": [
+      "RDHL"
+    ],
+    "headline": "HC Wainwright &amp; Co. Reiterates Buy on Redhill Biopharma, Maintains $5 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T15:33:31.306205-05:00",
+    "symbols": [
+      "RDHL"
+    ],
+    "headline": "RedHill Biopharma Reports Positive In Vitro Results for Opaganib Against Nipah Virus; NIAID-Supported Animal Study Results Expected Q1 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T15:33:31.354115-05:00",
+    "symbols": [
+      "KOD"
+    ],
+    "headline": "Reported Earlier, Kodiak Sciences Prices Upsized $438.3M Public Offering Of 3.48M Shares At $126/Share; Grants 521,739-Share Underwriters&#39; Option",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T15:33:31.628945-05:00",
+    "symbols": [
+      "GLXY"
+    ],
+    "headline": "Galaxy Digital Says ERCOT Confirmed Studied Load Classifications For Caspian, Selene Projects",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T15:33:32.551632-05:00",
+    "symbols": [
+      "SKIL"
+    ],
+    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T15:33:32.608244-05:00",
+    "symbols": [
+      "JBL"
+    ],
+    "headline": "Shares of electronic equipment, instruments & components companies are trading higher alongside chipmakers as yesterday\u2019s rally extends into today\u2019s session. Investors are also evaluating AI infrastructure growth and how it could raise component demand and new order opportunities.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T15:33:32.611068-05:00",
+    "symbols": [
+      "JBL"
+    ],
+    "headline": "Jabil shares are trading higher after B of A Securities and JP Morgan raised their respective price targets on the stock.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

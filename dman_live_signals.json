@@ -71,6 +71,30 @@
       "score": 100,
       "date": "2026-12-16",
       "timestamp": "2026-12-16T15:18:49.122619-05:00"
+    },
+    {
+      "ticker": "IMCC",
+      "setup": "Low Float Catalyst",
+      "bias": "LONG",
+      "entry": 0.5903,
+      "stop": 0.4722,
+      "target1": 0.89,
+      "target2": 1.48,
+      "score": 100,
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T09:39:21.864369-05:00"
+    },
+    {
+      "ticker": "RETO",
+      "setup": "Low Float Catalyst",
+      "bias": "LONG",
+      "entry": 0.1469,
+      "stop": 0.1175,
+      "target1": 0.22,
+      "target2": 0.37,
+      "score": 100,
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T09:39:21.867165-05:00"
     }
   ]
 }

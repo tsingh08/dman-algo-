@@ -3475,45 +3475,45 @@
 "ticker": "MRNA",
 "entry": 246.75,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": 0.56,
 "entry_lim": 246.75,
-"pnl_lim_pct": null
+"pnl_lim_pct": 0.56
 },
 {
 "date": "2026-12-09",
 "ticker": "LLY",
 "entry": 1396.5,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": -5.56,
 "entry_lim": 1396.5,
-"pnl_lim_pct": null
+"pnl_lim_pct": -5.56
 },
 {
 "date": "2026-12-09",
 "ticker": "GILD",
 "entry": 171.0,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": -9.68,
 "entry_lim": 171.0,
-"pnl_lim_pct": null
+"pnl_lim_pct": -9.68
 },
 {
 "date": "2026-12-09",
 "ticker": "GME",
 "entry": 25.3,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": -15.65,
 "entry_lim": 25.3,
-"pnl_lim_pct": null
+"pnl_lim_pct": -15.65
 },
 {
 "date": "2026-12-09",
 "ticker": "COST",
 "entry": 1072.28,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": -5.68,
 "entry_lim": 1072.28,
-"pnl_lim_pct": null
+"pnl_lim_pct": -5.68
 },
 {
 "date": "2026-12-10",
@@ -4134,6 +4134,87 @@
 "rsi2": 0.0,
 "pnl_pct": null,
 "entry_lim": 1002.335,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-16",
+"ticker": "AAPL",
+"entry": 326.05,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 326.05,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-16",
+"ticker": "AMZN",
+"entry": 254.8,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": null,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-16",
+"ticker": "LLY",
+"entry": 1320.0,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 1320.0,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-16",
+"ticker": "VRTX",
+"entry": 515.71,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 515.71,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-16",
+"ticker": "SPOT",
+"entry": 600.0,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 600.0,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-16",
+"ticker": "ELF",
+"entry": 109.0,
+"rsi2": 9.8,
+"pnl_pct": null,
+"entry_lim": 109.0,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-16",
+"ticker": "LMT",
+"entry": 574.8,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 574.8,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-16",
+"ticker": "RTX",
+"entry": 195.82,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 195.82,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-16",
+"ticker": "COST",
+"entry": 1010.24,
+"rsi2": 6.4,
+"pnl_pct": null,
+"entry_lim": 1010.24,
 "pnl_lim_pct": null
 }
 ]

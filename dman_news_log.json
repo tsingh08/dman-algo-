@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-17T11:02:17.106603-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon Convinces U.S. Appeals Court To Overturn $525M Verdict In Data-Storage Patent Dispute",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:02:17.186351-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "EXCLUSIVE: Forget Tesla Optimus \u2014 This CEO Sees a Bigger Near-Term Opportunity in Robot Arms",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:02:17.337433-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "JPMorgan Maintains Overweight Rating on Netflix",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T11:02:17.838361-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "Susquehanna Maintains Positive on Applied Materials, Lowers Price Target to $800",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-17T11:02:17.944786-05:00",
     "symbols": [
       "MU"
@@ -4995,6 +4955,46 @@
       "JBL"
     ],
     "headline": "Argus Research Maintains Buy on Jabil, Lowers Price Target to $375",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T14:23:06.659741-05:00",
+    "symbols": [
+      "NIO"
+    ],
+    "headline": "Moolenaar Introduces Legislation To Curb CCP Abuse Of The U.S. Financial System",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T14:23:08.164984-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "Moolenaar Introduces Legislation To Curb CCP Abuse Of The U.S. Financial System",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-17T14:23:08.312492-05:00",
+    "symbols": [
+      "JD"
+    ],
+    "headline": "Moolenaar Introduces Legislation To Curb CCP Abuse Of The U.S. Financial System",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T14:23:09.762439-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "FERC Approves Gas Pipeline For Oracle-OpenAI Data Center Campus In New Mexico In 5-0 Vote",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

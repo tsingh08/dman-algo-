@@ -3378,5 +3378,75 @@
 "extension_pct": 26.8,
 "fresh_base": false,
 "weak_band": false
+},
+{
+"ticker": "VSTS",
+"date": "2026-12-17",
+"close": 17.05,
+"base_days": 107,
+"above_low_pct": 169.8,
+"extension_pct": 10.1,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "XERS",
+"date": "2026-12-17",
+"close": 20.64,
+"base_days": 1,
+"above_low_pct": 290.2,
+"extension_pct": 12.7,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "RLAY",
+"date": "2026-12-17",
+"close": 24.5,
+"base_days": 0,
+"above_low_pct": 233.3,
+"extension_pct": 29.3,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "FENC",
+"date": "2026-12-17",
+"close": 17.72,
+"base_days": 0,
+"above_low_pct": 207.1,
+"extension_pct": 21.6,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "TLS",
+"date": "2026-12-17",
+"close": 10.87,
+"base_days": 8,
+"above_low_pct": 180.2,
+"extension_pct": 21.1,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "LSCC",
+"date": "2026-12-17",
+"close": 181.31,
+"base_days": 0,
+"above_low_pct": 152.3,
+"extension_pct": 41.2,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "GTN",
+"date": "2026-12-17",
+"close": 7.5,
+"base_days": 4,
+"above_low_pct": 115.4,
+"extension_pct": 15.3,
+"fresh_base": false,
+"weak_band": false
 }
 ]

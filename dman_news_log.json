@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-17T09:37:33.158014-05:00",
-    "symbols": [
-      "HUCK"
-    ],
-    "headline": "Domo, Inc. Reports Financial Results for Quarter Ended October 31, 2026",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-17T09:37:33.739579-05:00",
     "symbols": [
       "WGO"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T11:03:19.839528-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Morgan Stanley Adjusts Salesforce Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

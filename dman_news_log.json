@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-17T12:15:20.421600-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple Gets \u2018Long-Term Supply Answer\u2019 with Micron Deal: Dan Ives Says \u2018Another Building Block\u2019 for Tech Giant",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T12:15:20.555333-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "OpenAI Job Posting Signals Plans To Court Retail Investors Ahead Of Expected IPO: CNBC",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T12:15:21.898191-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Apple Gets \u2018Long-Term Supply Answer\u2019 with Micron Deal: Dan Ives Says \u2018Another Building Block\u2019 for Tech Giant",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T12:15:22.754855-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T12:15:24.886191-05:00",
-    "symbols": [
-      "WOLF"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T12:15:27.371068-05:00",
-    "symbols": [
-      "GDHG"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T12:15:27.878528-05:00",
-    "symbols": [
-      "LICN"
-    ],
-    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T12:15:28.504387-05:00",
-    "symbols": [
-      "RZLT"
-    ],
-    "headline": "Rezolute Announces Positive Phase 3 Results for Ersodetug in Tumor Hyperinsulinism",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-17T12:15:28.762031-05:00",
     "symbols": [
       "SERV"
@@ -4995,6 +4915,86 @@
       "HSAI"
     ],
     "headline": "Moolenaar Introduces Legislation To Curb CCP Abuse Of The U.S. Financial System",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T15:57:52.025542-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Security Researcher Publicly Releases iOS Zero-Day Flaw After Apple Fails To Respond: TechRadar",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T15:57:52.031644-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Gets \u2018Long-Term Supply Answer\u2019 with Micron Deal: Dan Ives Says \u2018Another Building Block\u2019 for Tech Giant",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T15:57:52.039351-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "OpenAI Job Posting Signals Plans To Court Retail Investors Ahead Of Expected IPO: CNBC",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T15:57:52.079878-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Apple Gets \u2018Long-Term Supply Answer\u2019 with Micron Deal: Dan Ives Says \u2018Another Building Block\u2019 for Tech Giant",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T15:57:52.101748-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "12 Health Care Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T15:57:52.162054-05:00",
+    "symbols": [
+      "WOLF"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T15:57:52.233954-05:00",
+    "symbols": [
+      "GDHG"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Thursday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T15:57:52.248467-05:00",
+    "symbols": [
+      "LICN"
+    ],
+    "headline": "12 Industrials Stocks Moving In Thursday&#39;s Intraday Session",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

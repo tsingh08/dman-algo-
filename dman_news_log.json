@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-17T09:37:41.416547-05:00",
-    "symbols": [
-      "VTRS"
-    ],
-    "headline": "Viatris to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:37:41.641314-05:00",
-    "symbols": [
-      "ALSN"
-    ],
-    "headline": "Allison Transmission Completes Partial Redemption of Senior Notes",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:37:41.856235-05:00",
-    "symbols": [
-      "PCG"
-    ],
-    "headline": "Regulatory Update on PG&E Shareholder Liability for Past Wildfires",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T09:37:41.860619-05:00",
-    "symbols": [
-      "PCG"
-    ],
-    "headline": "PG&E Sponsors $2.5 Million XPRIZE Wildfire Impact Pilot Program",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-17T09:37:42.073955-05:00",
     "symbols": [
       "ARQQ"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T11:33:19.949470-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "SEALSQ Announces Plans to Redomicile Its U.S. Subsidiary to Dallas, Texas",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T11:33:41.079690-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "How Apple Stacks Up Against Dell Tech TX And Seagate, And The Rest Of The Technology Hardware, Storage &amp; Peripherals Sector",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T11:33:41.223075-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia Faces Choice: Put More of Its Own Money at Risk or Sell Fewer AI Chips, FT Reports",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T11:33:43.185692-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Congressman Sells Moderna Shares Before Recent Rally, Here\u2019s How Much He Could Have Made Holding MRNA Stock",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

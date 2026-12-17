@@ -1,155 +1,5 @@
 [
   {
-    "ts": "2026-12-16T15:56:04.188044-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "No V-Shaped Bitcoin Recovery Soon, VanEck&#39;s Sigel Cautions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T15:56:04.336819-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "No V-Shaped Bitcoin Recovery Soon, VanEck&#39;s Sigel Cautions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T15:56:04.606985-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "&#39;Uber Is Planning to Launch a Credit Card for Loyal Members Again&#39;- WSJ",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T15:56:08.671727-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "Citigroup Adjusts SLB Price Target to $60",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T15:56:08.926450-05:00",
-    "symbols": [
-      "FCX"
-    ],
-    "headline": "BMO Capital Adjusts Price Target on Freeport-McMoRan",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T15:56:09.048364-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Like Air\u00ae Expands Drizzled Rice Cakes Variety Pack to Additional Costco Regions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T15:56:09.624563-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "QUICK SPARK: S&amp;P 500 Heads for Fourth Straight Monthly Loss \u2014 First Since 2011",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T15:56:09.937061-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "What&#39;s Going On With Sandisk Stock Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T15:56:16.059453-05:00",
-    "symbols": [
-      "ALKS"
-    ],
-    "headline": "Jefferies Maintains Buy on Alkermes, Raises Price Target to $95",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T16:00:55.655236-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon Stock Slides: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T16:00:55.933408-05:00",
-    "symbols": [
-      "MAAS"
-    ],
-    "headline": "Top 3 Financial Stocks That May Fall Off A Cliff In December",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T16:02:20.014045-05:00",
-    "symbols": [
-      "NVO"
-    ],
-    "headline": "Novo Nordisk Reportedly Selects 'Glemway' Brand Name for Cagrisema",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-16T19:02:20.102326-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "AbbVie and Simcere Zaiming Present Phase I Data for SIM0500 at 2026 ASH Annual Meeting",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-16T19:02:20.354682-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Marvell Connectivity Group SVP Xi Wang to Speak at OFC 2027",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-16T19:03:20.040999-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Adjusts Price Target on Pfizer",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-16T19:03:20.295921-05:00",
     "symbols": [
       "ISRG"
@@ -4995,6 +4845,156 @@
       "SPOT"
     ],
     "headline": "UBS Raises Spotify Price Target to $725",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:00:51.060682-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Liquidation or Squeeze? Micron Earnings and Quad Witching Put Wall Street on a Knife&#39;s Edge",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:00:51.064173-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Micron Holds a Top 5 Spot Among Stocks Leading the Nasdaq 100 for December",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:00:52.197438-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Liquidation or Squeeze? Micron Earnings and Quad Witching Put Wall Street on a Knife&#39;s Edge",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:00:52.201307-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Micron Holds a Top 5 Spot Among Stocks Leading the Nasdaq 100 for December",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:00:54.297388-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "&#39;Uber Is Planning to Launch a Credit Card for Loyal Members Again&#39;- WSJ",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:00:54.501315-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Micron Holds a Top 5 Spot Among Stocks Leading the Nasdaq 100 for December",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T10:00:55.626141-05:00",
+    "symbols": [
+      "OKLO"
+    ],
+    "headline": "Oklo to Explore Uranium Supply Deal With Lightbridge Through 2029",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-17T10:00:56.348003-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "Citigroup Adjusts SLB Price Target to $60",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:00:56.876051-05:00",
+    "symbols": [
+      "FCX"
+    ],
+    "headline": "BMO Capital Adjusts Price Target on Freeport-McMoRan",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:00:57.235258-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "USA Pending Home Sales Index For November\u00a062.7 Vs 63.1 Prior",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T10:01:00.272724-05:00",
+    "symbols": [
+      "OPTU"
+    ],
+    "headline": "Optimum Communications Reaches Restructuring Agreement To Reduce Debt From $25.3B To $7.4B; Commences Prepackaged Chapter 11 Proceedings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:01:01.177508-05:00",
+    "symbols": [
+      "ESYN"
+    ],
+    "headline": "9 Communication Services Stocks Moving In Thursday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:01:01.249012-05:00",
+    "symbols": [
+      "MIAX"
+    ],
+    "headline": "SS&amp;C Technologies Holdings Set to Join S&amp;P MidCap 400; KBR and Miami International Holdings to Join S&amp;P SmallCap 600",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:01:01.324388-05:00",
+    "symbols": [
+      "CIFR"
+    ],
+    "headline": "Wells Fargo Adjusts Price Target for Cipher Digital",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T10:01:01.558110-05:00",
+    "symbols": [
+      "GRAL"
+    ],
+    "headline": "Baird Maintains Outperform on GRAIL, Lowers Price Target to $125",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

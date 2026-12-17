@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-17T09:37:42.073955-05:00",
-    "symbols": [
-      "ARQQ"
-    ],
-    "headline": "Arqit Quantum FY EPS $(3.12) Misses $(1.52) Estimate, Sales $990.000K Miss $2.482M Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:37:42.284449-05:00",
-    "symbols": [
-      "LVS"
-    ],
-    "headline": "Barclays Adjusts Las Vegas Sands Price Target to $45 From $50",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:37:42.288823-05:00",
-    "symbols": [
-      "LVS"
-    ],
-    "headline": "Citigroup Adjusts Las Vegas Sands Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T09:37:42.502631-05:00",
-    "symbols": [
-      "CVS"
-    ],
-    "headline": "Ellipsis Health Raises $70 Million Series B Co-Led by CVS Health Ventures",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:37:42.933621-05:00",
-    "symbols": [
-      "BLCO"
-    ],
-    "headline": "Bausch &amp; Lomb Affirms FY2026 Sales Guidance of $5.450B-$5.550B vs $5.496B Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T09:37:42.938096-05:00",
-    "symbols": [
-      "BLCO"
-    ],
-    "headline": "Bausch + Lomb Makes Organizational Changes To Simplify Structure And Strengthen Alignment Across Businesses",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-17T09:37:42.942441-05:00",
     "symbols": [
       "BLCO"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T11:44:12.559909-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Major indices are trading higher as investors extend Wednesday\u2019s tech-led rebound, with semiconductor stocks continuing to lead gains. Micron\u2019s $8.5 billion deal with Apple and renewed optimism around AI infrastructure demand are supporting sentiment, while investors are also positioning ahead of Micron\u2019s earnings report and Commerce Secretary Howard Lutnick\u2019s congressional testimony on potential U.S. chip exports to China.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T11:44:12.633865-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Major indices are trading higher as investors extend Wednesday\u2019s tech-led rebound, with semiconductor stocks continuing to lead gains. Micron\u2019s $8.5 billion deal with Apple and renewed optimism around AI infrastructure demand are supporting sentiment, while investors are also positioning ahead of Micron\u2019s earnings report and Commerce Secretary Howard Lutnick\u2019s congressional testimony on potential U.S. chip exports to China.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T11:44:12.704431-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "Major indices are trading higher as investors extend Wednesday\u2019s tech-led rebound, with semiconductor stocks continuing to lead gains. Micron\u2019s $8.5 billion deal with Apple and renewed optimism around AI infrastructure demand are supporting sentiment, while investors are also positioning ahead of Micron\u2019s earnings report and Commerce Secretary Howard Lutnick\u2019s congressional testimony on potential U.S. chip exports to China.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T11:44:17.112164-05:00",
+    "symbols": [
+      "NVTS"
+    ],
+    "headline": "Susquehanna Initiates Coverage of Navitas Semiconductor with Neutral Rating",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T11:44:17.608466-05:00",
+    "symbols": [
+      "FWDI"
+    ],
+    "headline": "Shares of cryptocurrency-related companies are trading higher with Bitcoin and other digital currencies rallying from near multi-year lows, as concerns over AI and AI and quantum-encryption security threats abate.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T11:44:17.843756-05:00",
+    "symbols": [
+      "KMX"
+    ],
+    "headline": "CarMax CEO Says Consumers Remain Resilient",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

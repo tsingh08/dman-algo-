@@ -1,165 +1,5 @@
 [
   {
-    "ts": "2026-12-17T10:32:02.524167-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Wells Fargo Maintains Overweight on NVIDIA, Lowers Price Target to $200",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T10:32:02.689293-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "&#39;Meta to Roll Out AI Token Budgets in January to Rein In Costs&#39; -The Information",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T10:32:03.022743-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Bill Ackman Says Stocks He Knows Are \u2018Stupid Cheap\u2019 as Dow Sits in the Red and AI Worries Linger",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T10:32:03.088880-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Morgan Stanley Maintains Equal-Weight on Salesforce, Lowers Price Target to $185",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T10:32:03.162519-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Snowflake Names Slalom 2026 Global Services Innovation Partner of the Year",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T10:32:03.253922-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T10:32:03.458348-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Gwynne Shotwell Reveals When SpaceX Could Launch Rockets From $100 Billion Louisiana Site \u2014 and How Many Jobs It Plans",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T10:32:03.461314-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "\u2018Own SpaceX\u2019: Jim Cramer Says SPCX Stock Is His Top 10-Year Pick, Calls It an \u2018Amazing Company\u2019 and CEO Elon Musk a \u2018Visionary\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T10:32:03.464145-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Micron (MU) Stock Trending Higher Overnight Ahead of Q1 Earnings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T10:32:03.466902-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "\u2018Not True\u2019: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T10:32:03.608424-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Micron To Begin U.S. Advanced Packaging Pilot Line At Wolfspeed&#39;s Marcy Facility By 2028 Ahead Of Planned HBM Production In 2031",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T10:32:03.611433-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Micron To Invest $25B In New York To Build First U.S. Advanced Packaging Site For High-Bandwidth Memory, Creating 3,000 Direct Jobs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T10:32:03.940559-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "&#39;China\u2019s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T10:32:04.116971-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "What&#39;s Going On With Marvell Technology Stock Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T10:32:04.272131-05:00",
-    "symbols": [
-      "ON"
-    ],
-    "headline": "Wells Fargo Maintains Overweight on ON Semiconductor, Lowers Price Target to $85",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T10:32:04.335834-05:00",
-    "symbols": [
-      "RIOT"
-    ],
-    "headline": "Shares of AI cloud services providers are trading higher amid multiple catalysts including lukewarm comments from President Trump on the outlook for AI safeguards, bolstered confidence in CoreWeave's borrowing outlook after closing a $4.3 billion facility, and IREN's Mackenzie data center opening. The events may help ease some of the policy, credit strength and operational overhangs for the sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-17T10:32:04.408621-05:00",
     "symbols": [
       "HOOD"
@@ -4995,6 +4835,166 @@
       "JBL"
     ],
     "headline": "JP Morgan Maintains Overweight on Jabil, Raises Price Target to $440",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T13:41:52.767106-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Shares of AI cloud services providers are trading higher amid multiple catalysts including lukewarm comments from President Trump on the outlook for AI safeguards, bolstered confidence in CoreWeave's borrowing outlook after closing a $4.3 billion facility, and IREN's Mackenzie data center opening. The events may help ease some of the policy, credit strength and operational overhangs for the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-17T13:41:52.839378-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Shares of AI cloud services providers are trading higher amid multiple catalysts including lukewarm comments from President Trump on the outlook for AI safeguards, bolstered confidence in CoreWeave's borrowing outlook after closing a $4.3 billion facility, and IREN's Mackenzie data center opening. The events may help ease some of the policy, credit strength and operational overhangs for the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-17T13:41:53.100764-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Shares of software companies are trading higher amid a broader technology rebound as investors regain confidence in the AI trade following recent weakness. Renewed optimism around AI infrastructure spending, including reports that Anthropic is exploring a $17 billion financing deal to purchase Nvidia chips, is helping lift sentiment across technology stocks.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T13:41:53.364635-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "&#39;Meta to Roll Out AI Token Budgets in January to Rein In Costs&#39; -The Information",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T13:41:54.036182-05:00",
+    "symbols": [
+      "CRM"
+    ],
+    "headline": "Morgan Stanley Maintains Equal-Weight on Salesforce, Lowers Price Target to $185",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T13:41:54.178930-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Shares of software companies are trading higher amid a broader technology rebound as investors regain confidence in the AI trade following recent weakness. Renewed optimism around AI infrastructure spending, including reports that Anthropic is exploring a $17 billion financing deal to purchase Nvidia chips, is helping lift sentiment across technology stocks.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-17T13:41:56.368729-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Shares of software companies are trading higher amid a broader technology rebound as investors regain confidence in the AI trade following recent weakness. Renewed optimism around AI infrastructure spending, including reports that Anthropic is exploring a $17 billion financing deal to purchase Nvidia chips, is helping lift sentiment across technology stocks.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T13:41:56.616829-05:00",
+    "symbols": [
+      "DDOG"
+    ],
+    "headline": "Shares of software companies are trading higher amid a broader technology rebound as investors regain confidence in the AI trade following recent weakness. Renewed optimism around AI infrastructure spending, including reports that Anthropic is exploring a $17 billion financing deal to purchase Nvidia chips, is helping lift sentiment across technology stocks.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T13:41:57.380346-05:00",
+    "symbols": [
+      "SOUN"
+    ],
+    "headline": "Shares of software companies are trading higher amid a broader technology rebound as investors regain confidence in the AI trade following recent weakness. Renewed optimism around AI infrastructure spending, including reports that Anthropic is exploring a $17 billion financing deal to purchase Nvidia chips, is helping lift sentiment across technology stocks.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T13:41:58.485770-05:00",
+    "symbols": [
+      "FCX"
+    ],
+    "headline": "Shares of copper-related companies are trading higher as the metal\u2019s price increases, while growth in data-center build out boosts the commodity\u2019s demand since it helps supply power. Reports suggest that the Democratic Republic of Congo, the world\u2019s second-largest copper supplier, intervened to block subcontractors from an expansion project, possibly creating supply bottlenecks.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T13:41:58.991345-05:00",
+    "symbols": [
+      "AUR"
+    ],
+    "headline": "Shares of software companies are trading higher amid a broader technology rebound as investors regain confidence in the AI trade following recent weakness. Renewed optimism around AI infrastructure spending, including reports that Anthropic is exploring a $17 billion financing deal to purchase Nvidia chips, is helping lift sentiment across technology stocks.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T13:42:00.870227-05:00",
+    "symbols": [
+      "RZLV"
+    ],
+    "headline": "Shares of software companies are trading higher amid a broader technology rebound as investors regain confidence in the AI trade following recent weakness. Renewed optimism around AI infrastructure spending, including reports that Anthropic is exploring a $17 billion financing deal to purchase Nvidia chips, is helping lift sentiment across technology stocks.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T13:42:01.416188-05:00",
+    "symbols": [
+      "UROY"
+    ],
+    "headline": "Shares of precious metals companies are trading higher as gold rebounds from a two-week low following Wednesday\u2019s sell-off. A slight pullback in the U.S. dollar from near its strongest level since early 2025 is also supporting bullion prices.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T13:42:01.465685-05:00",
+    "symbols": [
+      "USAS"
+    ],
+    "headline": "Shares of precious metals companies are trading higher as gold rebounds from a two-week low following Wednesday\u2019s sell-off. A slight pullback in the U.S. dollar from near its strongest level since early 2025 is also supporting bullion prices.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T13:42:03.131464-05:00",
+    "symbols": [
+      "AUID"
+    ],
+    "headline": "Shares of software companies are trading higher amid a broader technology rebound as investors regain confidence in the AI trade following recent weakness. Renewed optimism around AI infrastructure spending, including reports that Anthropic is exploring a $17 billion financing deal to purchase Nvidia chips, is helping lift sentiment across technology stocks.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T13:42:04.172005-05:00",
+    "symbols": [
+      "JBL"
+    ],
+    "headline": "Jabil Analyst Cuts Price Target, But Cites Multi-Billion-Dollar Annual AI Revenue Opportunity",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

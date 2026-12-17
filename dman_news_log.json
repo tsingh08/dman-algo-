@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-16T15:55:59.619892-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "SpaceX Is Developing In-House AI Chip With Broadcom; Aims To Complete Design Of The Chip As Early As 2028",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-16T15:56:00.168435-05:00",
     "symbols": [
       "SNDK"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T09:46:15.574349-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Salesforce Gets a Wall Street Downgrade As Growth Risks Mount",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

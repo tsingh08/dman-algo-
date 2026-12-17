@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-17T11:23:16.956143-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Will AI Stock Rally Continue? Lutnick Holds A Trump Card, But Oil Could Kill The Buzz",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T11:23:17.023989-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Will AI Stock Rally Continue? Lutnick Holds A Trump Card, But Oil Could Kill The Buzz",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-17T11:23:17.028332-05:00",
     "symbols": [
       "NVDA"
@@ -4996,6 +4976,26 @@
     ],
     "headline": "What&#39;s Going On With FuelCell Energy Stock Thursday?",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T15:03:19.814874-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "Wells Fargo and Susquehanna Adjust Price Targets for Applied Materials",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T15:03:19.830395-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Adjusts Price Target on Nucor",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
   }

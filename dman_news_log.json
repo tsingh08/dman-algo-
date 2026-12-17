@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-17T10:23:23.771352-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T10:23:23.774258-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "&#39;If the Trump Administration Won&#39;t Step Up...&#39;: Elizabeth Warren Presses Congress for Click-to-Cancel Rule on Subscriptions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T10:23:23.777124-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon Builds Delivery Backup Plan Amid Zohran Mamdani&#39;s NYC Bill, But the Expansion Could Come With a $230 Million Price Tag: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T10:23:24.039127-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Bill Ackman Bets on Uber as Robotaxis From Tesla, Waymo Threaten to Disrupt Ride-Hailing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T10:23:24.042293-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "\u2018Own SpaceX\u2019: Jim Cramer Says SPCX Stock Is His Top 10-Year Pick, Calls It an \u2018Amazing Company\u2019 and CEO Elon Musk a \u2018Visionary\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T10:23:24.045189-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "\u2018No Demand\u2026 No Awareness\u2019: Gary Black Has a Blunt Warning for Tesla Bulls Betting on Robotaxi",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-17T10:23:24.048086-05:00",
     "symbols": [
       "TSLA"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T13:29:41.408618-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Nebius Stock Rallies as AI Cloud Funding Fears Ease: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-17T13:29:41.911990-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Meta Holds 94% AI Glasses Market Share as Apple, Google, OpenAI Chase",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T13:29:42.702037-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Holds 94% AI Glasses Market Share as Apple, Google, OpenAI Chase",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T13:29:42.829078-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Meta Holds 94% AI Glasses Market Share as Apple, Google, OpenAI Chase",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T13:29:42.833666-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Sergey Brin Is Deciding Which AI Projects Live or Die at Google: FT",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T13:29:43.016913-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

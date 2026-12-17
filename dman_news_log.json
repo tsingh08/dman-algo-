@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-17T09:37:38.113326-05:00",
-    "symbols": [
-      "CHD"
-    ],
-    "headline": "Citigroup Maintains Neutral on Church &amp; Dwight Co, Raises Price Target to $115",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-17T09:37:38.329789-05:00",
     "symbols": [
       "ABM"
@@ -4995,6 +4985,16 @@
       "TARA"
     ],
     "headline": "Protara Therapeutics shares are trading lower after the company announced a proposed public offering.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-17T11:12:53.917179-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "What&#39;s Going On With FuelCell Energy Stock Thursday?",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"

@@ -1,7 +1,7 @@
 {
  "MONTHLY_HALT_LIFTED_2026-09": true,
  "MONTHLY_HALT_LIFTED_2026-10": true,
- "_updated": "2026-12-18T01:00:00-05:00",
+ "_updated": "2026-12-18T04:30:00-05:00",
  "FOMC_BLACKOUT_LIFTED_2026-10-28": true,
  "MONTHLY_HALT_LIFTED_2026-11": true,
  "MONTHLY_HALT_FLOOR_LIFTED_2026-11": true,
@@ -34,6 +34,32 @@
    "start": "0945",
    "end": "1530",
    "max_attempts": 6
+  },
+  {
+   "id": "AMD610620",
+   "date": "2026-12-18",
+   "qty": 1,
+   "max_debit": 2.1,
+   "legs": [
+    {
+     "symbol": "AMD270716C00610000",
+     "side": "buy"
+    },
+    {
+     "symbol": "AMD270716C00620000",
+     "side": "sell"
+    }
+   ],
+   "trigger": {
+    "symbol": "AMD",
+    "above": 495
+   },
+   "skip_if_tracked": "AMD",
+   "start": "0945",
+   "end": "1530",
+   "max_attempts": 6
   }
- ]
+ ],
+ "CORE_HOLD_AMD270716C00610000": true,
+ "CORE_HOLD_AMD270716C00620000": true
 }

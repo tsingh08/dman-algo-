@@ -27727,7 +27727,10 @@ def _manual_combo_spec_ok(spec) -> bool:
         return (isinstance(_legs, list) and len(_legs) >= 2
                 and all(str(l["side"]).lower() in ("buy", "sell")
                         and _is_core_hold(str(l["symbol"]).upper()) for l in _legs)
-                and float(spec["max_debit"]) > 0 and str(spec["id"]).isalnum())
+                and float(spec["max_debit"]) > 0 and str(spec["id"]).isalnum()
+                and (not spec.get("trigger")
+                     or (str(spec["trigger"]["symbol"]).isalpha()
+                         and float(spec["trigger"]["above"]) > 0)))
     except Exception:
         return False
 
@@ -27799,6 +27802,32 @@ def run_manual_combo_orders(now: Optional[datetime] = None, client=None) -> dict
             if is_halted():
                 print(f"  🧾 combo {_id}: /halt active — not submitting")
                 continue
+            # Optional price trigger: {"symbol": "AMD", "above": 495}.
+            _trig = spec.get("trigger") or {}
+            if _trig:
+                try:
+                    _tp = float(get_live_price(str(_trig["symbol"]).upper()) or 0)
+                except Exception:
+                    _tp = 0.0
+                if _tp <= float(_trig["above"]):
+                    print(f"  🧾 combo {_id}: waiting for {_trig['symbol']} > "
+                          f"{float(_trig['above']):.2f} (now {_tp:.2f})")
+                    continue
+            # Optional: never stack on the bot's own position in a name
+            # (e.g. its Day 2 AMD call spread). Unreadable tracker -> skip.
+            _skip = str(spec.get("skip_if_tracked") or "").upper()
+            if _skip:
+                try:
+                    _held = {str(p.ticker).upper() for p in PositionTracker().positions}
+                except Exception:
+                    _held = {_skip}
+                if _skip in _held:
+                    _k = f"__MANUAL_COMBO_SKIP__:{_id}:{_now.date()}"
+                    if not _is_duplicate_alert(_k, 24 * 60):
+                        _save_last_alert(_k)
+                        send_telegram(f"⏭️ {html.escape(_id)} combo skipped — the bot already holds "
+                                      f"its own {_skip} position today. Order placed: none.")
+                    continue
             _q = _manual_combo_price(spec["legs"])
             if not _q or _q["mid"] <= 0:
                 print(f"  🧾 combo {_id}: no two-sided quote on every leg yet — waiting")

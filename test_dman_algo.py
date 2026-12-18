@@ -2668,6 +2668,28 @@ class TestManualComboOrders(unittest.TestCase):
         self._run(c, flags=self._flags(self._spec(date="2026-12-21")))
         self.assertEqual(c.submitted, [])
 
+    def test_price_trigger(self):
+        flags = self._flags(self._spec(trigger={"symbol": "AMD", "above": 495}))
+        c = self._Client()
+        with patch.object(a, "get_live_price", return_value=494.9):
+            self._run(c, flags=flags)
+        self.assertEqual(c.submitted, [])
+        with patch.object(a, "get_live_price", return_value=495.5):
+            self._run(c, flags=flags)
+        self.assertEqual(len(c.submitted), 1)
+
+    def test_skip_when_bot_holds_the_name(self):
+        flags = self._flags(self._spec(skip_if_tracked="AMD"))
+        c = self._Client()
+        held = SimpleNamespace(positions=[SimpleNamespace(ticker="AMD")])
+        with patch.object(a, "PositionTracker", return_value=held):
+            _, tg = self._run(c, flags=flags)
+        self.assertEqual(c.submitted, [])
+        self.assertIn("already holds", tg[0])
+        with patch.object(a, "PositionTracker", return_value=SimpleNamespace(positions=[])):
+            self._run(c, flags=flags)
+        self.assertEqual(len(c.submitted), 1)
+
     def test_other_prefixes_are_ignored(self):
         c = self._Client([self._order("filled", "manual-dman-NVDA-1", 20)])
         out, _ = self._run(c)

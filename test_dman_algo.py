@@ -2544,6 +2544,136 @@ class TestDeathCrossBriefingLine(unittest.TestCase):
             self.assertEqual(a._pmb_death_cross_section(), "")
 
 
+class TestManualComboOrders(unittest.TestCase):
+    """Operator-approved combo queued in dman_flags.json, placed by the daemon."""
+
+    L, S = "NVDA270617C00160000", "NVDA270617C00170000"
+
+    def _spec(self, **kw):
+        s = {"id": "NVDA160170", "date": "2026-12-18", "qty": 1, "max_debit": 2.55,
+             "legs": [{"symbol": self.L, "side": "buy"}, {"symbol": self.S, "side": "sell"}],
+             "start": "0945", "end": "1530", "max_attempts": 6}
+        s.update(kw)
+        return s
+
+    def _flags(self, spec=None, core=True):
+        f = {"MANUAL_COMBO_ORDERS": [spec or self._spec()]}
+        if core:
+            f[f"CORE_HOLD_{self.L}"] = True
+            f[f"CORE_HOLD_{self.S}"] = True
+        return f
+
+    class _Client:
+        def __init__(self, orders=()):
+            self.orders = list(orders)
+            self.submitted, self.cancelled = [], []
+
+        def get_orders(self, filter=None):
+            return list(self.orders)
+
+        def submit_order(self, req):
+            self.submitted.append(req)
+            return SimpleNamespace(id="abc12345-0000")
+
+        def cancel_order_by_id(self, oid):
+            self.cancelled.append(oid)
+
+    @staticmethod
+    def _order(status, coid, mins_ago=0, px=0.0, now=None):
+        now = now or datetime(2026, 12, 18, 10, 0, tzinfo=a.ET)
+        return SimpleNamespace(id=f"id-{coid}", status=status, client_order_id=coid,
+                               filled_avg_price=px,
+                               submitted_at=(now - timedelta(minutes=mins_ago)).astimezone(_dt_timezone.utc))
+
+    def _run(self, client, flags=None, now=None, quotes=None, halted=False):
+        now = now or datetime(2026, 12, 18, 10, 0, tzinfo=a.ET)
+        quotes = quotes or {self.L: {"bid": 12.6, "ask": 12.8, "mid": 12.7},
+                            self.S: {"bid": 10.3, "ask": 10.5, "mid": 10.4}}
+        tg = []
+        with patch.object(a, "_load_flags", return_value=flags or self._flags()), \
+             patch.object(a, "is_market_open", return_value=True), \
+             patch.object(a, "is_halted", return_value=halted), \
+             patch.object(a, "_get_option_snapshot", side_effect=lambda s: quotes.get(s)), \
+             patch.object(a, "send_telegram", side_effect=lambda m, *x, **k: tg.append(m)), \
+             patch.object(a, "_is_duplicate_alert", return_value=False), \
+             patch.object(a, "_save_last_alert"):
+            out = a.run_manual_combo_orders(now=now, client=client)
+        return out, tg
+
+    def test_waits_for_start_time(self):
+        c = self._Client()
+        self._run(c, now=datetime(2026, 12, 18, 9, 40, tzinfo=a.ET))
+        self.assertEqual(c.submitted, [])
+
+    def test_submits_at_live_mid_opening_both_legs(self):
+        c = self._Client()
+        out, tg = self._run(c)
+        self.assertEqual(out["submitted"], 1)
+        req = c.submitted[0]
+        self.assertAlmostEqual(float(req.limit_price), 2.30)          # 12.70 - 10.40
+        self.assertTrue(req.client_order_id.startswith("manual-combo-NVDA160170-"))
+        self.assertEqual(str(req.time_in_force.value).lower(), "day")
+        sides = {l.symbol: (str(l.side.value), str(l.position_intent.value)) for l in req.legs}
+        self.assertEqual(sides[self.L], ("buy", "buy_to_open"))
+        self.assertEqual(sides[self.S], ("sell", "sell_to_open"))
+        self.assertIn("combo order submitted", tg[0])
+
+    def test_mid_above_cap_places_nothing(self):
+        q = {self.L: {"bid": 13.0, "ask": 13.2, "mid": 13.1},
+             self.S: {"bid": 10.3, "ask": 10.5, "mid": 10.4}}          # mid 2.70 > 2.55
+        c = self._Client()
+        _, tg = self._run(c, quotes=q)
+        self.assertEqual(c.submitted, [])
+        self.assertIn("above", tg[0])
+
+    def test_limit_steps_up_per_attempt_but_never_past_cap_or_natural(self):
+        prior = [self._order("canceled", f"manual-combo-NVDA160170-x-{i}", 30) for i in range(4)]
+        c = self._Client(prior)
+        self._run(c)
+        # mid 2.30 + 4 x 0.05 = 2.50; natural 12.80 - 10.30 = 2.50; cap 2.55
+        self.assertAlmostEqual(float(c.submitted[0].limit_price), 2.50)
+
+    def test_young_open_order_waits_old_one_is_cancelled(self):
+        c = self._Client([self._order("new", "manual-combo-NVDA160170-a-1", 5)])
+        self._run(c)
+        self.assertEqual((c.submitted, c.cancelled), ([], []))
+        c = self._Client([self._order("new", "manual-combo-NVDA160170-a-1", 16)])
+        out, _ = self._run(c)
+        self.assertEqual(c.cancelled, ["id-manual-combo-NVDA160170-a-1"])
+        self.assertEqual(c.submitted, [])                    # resubmits on the next pass
+
+    def test_filled_is_reported_once_and_nothing_new(self):
+        c = self._Client([self._order("filled", "manual-combo-NVDA160170-a-1", 20, px=-2.31)])
+        out, tg = self._run(c)
+        self.assertEqual((out["filled"], c.submitted), (1, []))
+        self.assertIn("FILLED", tg[0])
+        self.assertIn("2.31", tg[0])
+
+    def test_legs_must_be_core_holds(self):
+        c = self._Client()
+        _, tg = self._run(c, flags=self._flags(core=False))
+        self.assertEqual(c.submitted, [])
+        self.assertIn("NOT placed", tg[0])
+
+    def test_attempts_exhausted_and_halt_and_other_dates(self):
+        prior = [self._order("canceled", f"manual-combo-NVDA160170-x-{i}", 30) for i in range(6)]
+        c = self._Client(prior)
+        _, tg = self._run(c)
+        self.assertEqual(c.submitted, [])
+        self.assertIn("not filled after 6", tg[0])
+        c = self._Client()
+        self._run(c, halted=True)
+        self.assertEqual(c.submitted, [])
+        c = self._Client()
+        self._run(c, flags=self._flags(self._spec(date="2026-12-21")))
+        self.assertEqual(c.submitted, [])
+
+    def test_other_prefixes_are_ignored(self):
+        c = self._Client([self._order("filled", "manual-dman-NVDA-1", 20)])
+        out, _ = self._run(c)
+        self.assertEqual(out["submitted"], 1)
+
+
 class TestHolidayFridayExpiry(unittest.TestCase):
     """A weekly option whose Friday is a market holiday expires the business
     day before. Every picker walked Fridays only, so on 2026-12-17/18 they

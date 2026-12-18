@@ -1172,6 +1172,14 @@ def scan_loop() -> None:
                             git_sync()
                     except Exception as _psexc:
                         log(f"put spread sleeve error: {_psexc}")
+                    # Operator-approved combo orders queued in dman_flags.json
+                    # (2026-12-18): placed after the open from live quotes.
+                    try:
+                        _mc = algo.run_manual_combo_orders()
+                        if _mc.get("submitted") or _mc.get("filled"):
+                            git_sync()
+                    except Exception as _mcexc:
+                        log(f"manual combo order error: {_mcexc}")
                     # A manual close blocked by a PENDING_CANCEL outside hours
                     # has to be retried once the broker releases the shares,
                     # or the position ends up with neither a stop nor a sell.

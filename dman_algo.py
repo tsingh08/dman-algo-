@@ -27666,6 +27666,168 @@ def _putspread_book_close(r: dict, debit: float, reason: str, today: date) -> No
         + f"Sleeve record: {_n} closed.")
 
 
+# Operator-approved multi-leg orders queued for the cloud daemon. Added
+# 2026-12-18: the operator approved an NVDA Jun-27 160/170 call spread at
+# 00:50 ET; the PC is never on in session and cloud routines hold no broker
+# keys, so only the daemon can place it after the open. The spec lives in
+# dman_flags.json under MANUAL_COMBO_ORDERS (a list of dicts):
+#   {"id": "NVDA160170", "date": "2026-12-18", "qty": 1, "max_debit": 2.55,
+#    "legs": [{"symbol": "NVDA270617C00160000", "side": "buy"},
+#             {"symbol": "NVDA270617C00170000", "side": "sell"}],
+#    "start": "0945", "end": "1530", "max_attempts": 6}
+# Rules: only on `date`, never before `start` (combos filled AT the limit in
+# the 11-10 opening auction -- see feedback), priced from LIVE leg quotes
+# (mid, +$0.05 per attempt), never above max_debit, an unfilled order is
+# cancelled and repriced after MANUAL_COMBO_REPRICE_MIN, manual /halt
+# respected. The broker's order history (client_order_id prefix) is the only
+# state, so a restart or a second process cannot double-submit. It never
+# manages the position afterwards: the legs must be CORE_HOLD_<OCC> flags.
+MANUAL_COMBO_REPRICE_MIN = 15
+MANUAL_COMBO_STEP = 0.05
+_MANUAL_COMBO_OPEN = frozenset({"new", "accepted", "pending_new", "accepted_for_bidding",
+                                "held", "partially_filled", "pending_replace",
+                                "pending_cancel", "calculated"})
+_MANUAL_COMBO_LOCK = threading.RLock()
+
+
+def _manual_combo_price(legs: list) -> Optional[dict]:
+    """Live per-share debit of `legs`: mid and natural (buy at ask, sell at
+    bid). None unless every leg has a two-sided quote."""
+    _mid = _nat = 0.0
+    for _l in legs:
+        _q = _get_option_snapshot(str(_l.get("symbol", "")).upper())
+        if not _q or _q.get("bid", 0) <= 0 or _q.get("ask", 0) <= 0 or _q["ask"] < _q["bid"]:
+            return None
+        _buy = str(_l.get("side", "")).lower() == "buy"
+        _mid += _q["mid"] if _buy else -_q["mid"]
+        _nat += _q["ask"] if _buy else -_q["bid"]
+    return {"mid": round(_mid, 2), "natural": round(_nat, 2)}
+
+
+def _manual_combo_submit(client, spec: dict, limit: float, coid: str):
+    """One MLEG DAY limit order opening every leg (debit -> positive limit)."""
+    from alpaca.trading.requests import OptionLegRequest
+    from alpaca.trading.enums import PositionIntent
+    legs = []
+    for _l in spec["legs"]:
+        _buy = str(_l["side"]).lower() == "buy"
+        legs.append(OptionLegRequest(
+            symbol=str(_l["symbol"]).upper(), ratio_qty=1,
+            side=OrderSide.BUY if _buy else OrderSide.SELL,
+            position_intent=PositionIntent.BUY_TO_OPEN if _buy else PositionIntent.SELL_TO_OPEN))
+    return client.submit_order(LimitOrderRequest(
+        qty=int(spec.get("qty") or 1), order_class=OrderClass.MLEG,
+        time_in_force=TimeInForce.DAY, limit_price=round(abs(limit), 2),
+        legs=legs, client_order_id=coid[:48]))
+
+
+def _manual_combo_spec_ok(spec) -> bool:
+    try:
+        _legs = spec["legs"]
+        return (isinstance(_legs, list) and len(_legs) >= 2
+                and all(str(l["side"]).lower() in ("buy", "sell")
+                        and _is_core_hold(str(l["symbol"]).upper()) for l in _legs)
+                and float(spec["max_debit"]) > 0 and str(spec["id"]).isalnum())
+    except Exception:
+        return False
+
+
+def run_manual_combo_orders(now: Optional[datetime] = None, client=None) -> dict:
+    """Place/reprice today's operator-approved combo orders. See above."""
+    with _MANUAL_COMBO_LOCK:
+        out = {"submitted": 0, "cancelled": 0, "filled": 0}
+        _now = now or datetime.now(ET)
+        _specs = [s for s in (_load_flags().get("MANUAL_COMBO_ORDERS") or [])
+                  if isinstance(s, dict) and str(s.get("date")) == _now.date().isoformat()]
+        if not _specs or not is_market_open():
+            return out
+        _hm = _now.hour * 100 + _now.minute
+        client = client or get_alpaca_client()
+        if client is None:
+            return out
+        for spec in _specs:
+            _id = str(spec.get("id", ""))
+            if not _manual_combo_spec_ok(spec):
+                if not _is_duplicate_alert(f"__MANUAL_COMBO_BAD__:{_id}", 24 * 60):
+                    _save_last_alert(f"__MANUAL_COMBO_BAD__:{_id}")
+                    send_telegram(f"⛔ Queued combo order {html.escape(_id)} NOT placed — the spec "
+                                  "is malformed or a leg is not a CORE_HOLD_ flag (the bot "
+                                  "would manage it). Fix dman_flags.json. Order placed: none.")
+                continue
+            if _hm < int(spec.get("start", "0945")) or _hm > int(spec.get("end", "1530")):
+                continue
+            _pfx = f"manual-combo-{_id}-"
+            _start = datetime.combine(_now.date(), datetime.min.time(), tzinfo=ET)
+            mine = [o for o in client.get_orders(filter=GetOrdersRequest(
+                        status=QueryOrderStatus.ALL, after=_start, limit=500))
+                    if str(getattr(o, "client_order_id", "") or "").startswith(_pfx)]
+            _st = lambda o: str(getattr(o.status, "value", o.status)).lower()
+            _filled = [o for o in mine if _st(o) == "filled"]
+            if _filled:
+                _o = _filled[0]
+                out["filled"] += 1
+                _k = f"__MANUAL_COMBO_FILLED__:{_id}:{_now.date()}"
+                if not _is_duplicate_alert(_k, 24 * 60):
+                    _save_last_alert(_k)
+                    _px = abs(float(getattr(_o, "filled_avg_price", 0) or 0))
+                    send_telegram(f"✅ <b>{html.escape(_id)} combo FILLED</b> @ ${_px:.2f} "
+                                  f"(x{int(spec.get('qty') or 1)} = ${_px * 100 * int(spec.get('qty') or 1):,.0f}). "
+                                  "Core hold — the bot will not manage or close it.")
+                continue
+            _open = [o for o in mine if _st(o) in _MANUAL_COMBO_OPEN]
+            if _open:
+                _o = _open[0]
+                _sub = getattr(_o, "submitted_at", None)
+                if _st(_o) == "pending_cancel" or _sub is None:
+                    continue
+                _sub = _sub if _sub.tzinfo else _sub.replace(tzinfo=zoneinfo.ZoneInfo("UTC"))
+                if (_now - _sub).total_seconds() >= MANUAL_COMBO_REPRICE_MIN * 60:
+                    client.cancel_order_by_id(_o.id)
+                    out["cancelled"] += 1
+                    print(f"  🧾 combo {_id}: cancelled unfilled attempt "
+                          f"{getattr(_o, 'client_order_id', '')} to reprice")
+                continue                          # next pass submits after the cancel lands
+            _n = len(mine)
+            if _n >= int(spec.get("max_attempts", 6)):
+                _k = f"__MANUAL_COMBO_GAVEUP__:{_id}:{_now.date()}"
+                if not _is_duplicate_alert(_k, 24 * 60):
+                    _save_last_alert(_k)
+                    send_telegram(f"⏹️ {html.escape(_id)} combo not filled after {_n} attempts "
+                                  f"(cap ${float(spec['max_debit']):.2f}). Order placed: none open. "
+                                  "Re-queue it for another day if you still want it.")
+                continue
+            if is_halted():
+                print(f"  🧾 combo {_id}: /halt active — not submitting")
+                continue
+            _q = _manual_combo_price(spec["legs"])
+            if not _q or _q["mid"] <= 0:
+                print(f"  🧾 combo {_id}: no two-sided quote on every leg yet — waiting")
+                continue
+            _cap = float(spec["max_debit"])
+            _lim = round(min(_cap, _q["mid"] + MANUAL_COMBO_STEP * _n, _q["natural"]), 2)
+            if _q["mid"] > _cap:
+                _k = f"__MANUAL_COMBO_CAP__:{_id}:{_now.date()}"
+                if not _is_duplicate_alert(_k, 24 * 60):
+                    _save_last_alert(_k)
+                    send_telegram(f"⏸️ {html.escape(_id)} combo: live mid ${_q['mid']:.2f} is above "
+                                  f"your ${_cap:.2f} cap — waiting, nothing placed. Checks again "
+                                  f"every scan until {spec.get('end', '1530')} ET.")
+                continue
+            _coid = f"{_pfx}{_now.strftime('%Y%m%d%H%M')}-{_n + 1}"
+            try:
+                _o = _manual_combo_submit(client, spec, _lim, _coid)
+            except Exception as exc:
+                send_telegram(f"❌ {html.escape(_id)} combo order FAILED: {html.escape(str(exc)[:200])}")
+                continue
+            out["submitted"] += 1
+            _legs_txt = " / ".join(f"{l['side'].upper()} {l['symbol']}" for l in spec["legs"])
+            send_telegram(f"📤 <b>{html.escape(_id)} combo order submitted</b> — attempt {_n + 1}/"
+                          f"{int(spec.get('max_attempts', 6))}\n{_legs_txt}\n"
+                          f"Limit ${_lim:.2f} (live mid ${_q['mid']:.2f}, natural ${_q['natural']:.2f}, "
+                          f"cap ${_cap:.2f}) · id {str(getattr(_o, 'id', ''))[:8]}…")
+        return out
+
+
 def run_put_spread_sleeve(now: Optional[datetime] = None) -> dict:
     """One pass: settle orders, take profit, close on expiry day, then maybe
     open. Idempotent; safe every scan. Returns a summary dict."""

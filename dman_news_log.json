@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-18T09:33:01.134715-05:00",
-    "symbols": [
-      "HIVE"
-    ],
-    "headline": "&#39;Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers&#39;- Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T09:33:40.034721-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Eli Lilly to Begin Foundayo Launch in Europe",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:33:40.071815-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Seaport Global Securities Adjusts Tesla Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:33:40.084378-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla Cybercab Involved in Road Barrier Collision",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:33:40.089101-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "Wells Fargo Adjusts Airbnb Price Target to $210 From $215",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:33:40.429375-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "Mizuho Securities Upgrades Exxon Mobil to Outperform",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:33:40.669273-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "Wells Fargo Adjusts Adobe Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:33:40.676050-05:00",
-    "symbols": [
-      "VST"
-    ],
-    "headline": "Mizuho Securities Adjusts Vistra Price Target to $163 From $169",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:33:40.681736-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "Stephens Adjusts Fortinet Price Target to $185 From $136",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-18T09:33:40.689535-05:00",
     "symbols": [
       "SNOW"
@@ -4996,6 +4906,96 @@
     ],
     "headline": "SEALSQ Issues CEO Letter Highlighting 2026 Milestones and 2027 Strategy",
     "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:36:21.846243-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Congresswoman Shares First Stock Trade in 7 Years: Here\u2019s the Magnificent Seven Stock She Now Owns",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:36:22.385209-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla shares are trading higher after Seaport Global maintained its Buy rating on the stock and raised its price target from $475 to $483.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T11:36:25.682671-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "How AbbVie Stacks Up Against Amgen And Gilead Sciences",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T11:36:28.642025-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Palo Alto Networks Stock Hits Record High As Cybersecurity Rally Accelerates",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:36:28.885856-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Palo Alto Networks Stock Hits Record High As Cybersecurity Rally Accelerates",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:36:30.405989-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Palo Alto Networks Stock Hits Record High As Cybersecurity Rally Accelerates",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:36:30.736495-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Palo Alto Networks Stock Hits Record High As Cybersecurity Rally Accelerates",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-18T11:36:48.147938-05:00",
+    "symbols": [
+      "RBRK"
+    ],
+    "headline": "Palo Alto Networks Stock Hits Record High As Cybersecurity Rally Accelerates",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:36:48.594549-05:00",
+    "symbols": [
+      "KMX"
+    ],
+    "headline": "Truist Securities Maintains Hold on CarMax, Raises Price Target to $61",
+    "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
   }

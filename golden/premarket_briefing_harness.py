@@ -196,6 +196,7 @@ def run(name, over):
         "_pmb_gap_watch":       [],
         "_pmb_overseas_section": "overseas",
         "_pmb_death_cross_section": "deathcross",
+        "_pmb_day2_watch_section": "day2watch",
         "_pmb_live_suggestion": "suggestion",
         "_pmb_weekend_section": "weekend",
         "_pmb_breakout_zone_section": "bzone",

@@ -16969,6 +16969,121 @@ def _pmb_death_cross_section() -> str:
         return ""
 
 
+# Day 2 watch in the briefing. INFORMATIONAL ONLY -- it reads the same rule
+# _rs_day2_continuation() trades (Day 1 gap >= 4%, held >= 60% of its range)
+# and pre-checks the gates that are already decided before the open: the weekly
+# MTF hard gate and the DAY2_MAX_CUMULATIVE_MOVE_PCT ceiling. Added 2026-12-18:
+# on 12-17 ANET was the only name with a chance, the operator chose "let the bot
+# decide", and it passed silently (live RVOL 1.1 < 1.5) -- nothing told anyone
+# what the bot was waiting for. On 12-18 the rally gave 15 Day-1 passes and the
+# weekly chart blocked 14 of them; this section says which and why.
+DAY2_WATCH_MAX_LINES = 5
+
+
+def _alpaca_daily_bars(symbols, start: date) -> dict:
+    """{SYMBOL: [bar, ...]} daily bars from Alpaca, 100 symbols per request."""
+    _hdrs = {"APCA-API-KEY-ID": ALPACA_API_KEY, "APCA-API-SECRET-KEY": ALPACA_SECRET_KEY}
+    _syms = list(dict.fromkeys(str(s).upper() for s in symbols if s))
+    out: dict = {}
+    for _i in range(0, len(_syms), 100):
+        _params = {"symbols": ",".join(_syms[_i:_i + 100]), "timeframe": "1Day",
+                   "start": start.isoformat(), "feed": _resolve_stock_feed(),
+                   "adjustment": "all", "limit": 10000}
+        for _ in range(20):                                   # page through
+            r = requests.get("https://data.alpaca.markets/v2/stocks/bars",
+                             headers=_hdrs, params=_params, timeout=30)
+            if r.status_code != 200:
+                break
+            _j = r.json() or {}
+            for _s, _b in (_j.get("bars") or {}).items():
+                out.setdefault(_s, []).extend(_b)
+            if not _j.get("next_page_token"):
+                break
+            _params["page_token"] = _j["next_page_token"]
+    return out
+
+
+def _day2_watch_rows(bars: dict, today: date) -> list[dict]:
+    """Day-1 passes in `bars` (last bar dated before `today`), pre-checked.
+
+    Each row: ticker, gap, held, close, floor (98% of the Day 1 close),
+    ceiling (the cumulative-move cap from the pre-gap close), rsi, macd_ok
+    (both at the Day 1 close; Day 2 re-checks them live), blocked ("" = can
+    still fire, "cap" = the floor is already above the move cap, "mtf" = the
+    weekly chart disagrees)."""
+    rows: list[dict] = []
+    for _s, _b in bars.items():
+        if not TICKER_SECTOR.get(_s):          # regime ETFs carry a blank sector
+            continue
+        _b = [x for x in _b if str(x.get("t", ""))[:10] < today.isoformat()]
+        if len(_b) < 35:
+            continue
+        df = pd.DataFrame({"Open": [x["o"] for x in _b], "High": [x["h"] for x in _b],
+                           "Low": [x["l"] for x in _b], "Close": [x["c"] for x in _b],
+                           "Volume": [x["v"] for x in _b]})
+        p3, p = df.iloc[-2], df.iloc[-1]
+        _gap = (p["Open"] - p3["Close"]) / p3["Close"] * 100
+        _rng = p["High"] - p["Open"]
+        _held = (p["Close"] - p["Open"]) / _rng if _rng > 0 else 0.0
+        if _gap < 4.0 or _held < 0.6:
+            continue
+        df = compute_indicators(df)
+        r = df.iloc[-1]
+        _floor = float(p["Close"]) * 0.98
+        _ceil = float(p3["Close"]) * (1 + DAY2_MAX_CUMULATIVE_MOVE_PCT / 100)
+        _blocked = ""
+        if _ceil < _floor:
+            _blocked = "cap"
+        else:
+            try:
+                if not check_mtf(_s, "LONG")[0]:
+                    _blocked = "mtf"
+            except Exception:
+                pass                            # the live scan decides; do not guess here
+        rows.append({"ticker": _s, "gap": float(_gap), "held": float(_held),
+                     "close": float(p["Close"]), "floor": _floor, "ceiling": _ceil,
+                     "rsi": float(r["RSI"]), "macd_ok": bool(r["MACD"] > r["MACD_sig"]),
+                     "blocked": _blocked})
+    rows.sort(key=lambda x: -x["gap"])
+    return rows
+
+
+def _pmb_day2_watch_section(today: Optional[date] = None) -> str:
+    """Briefing block: today's Day 2 Continuation candidates and what each
+    still needs. Empty string on any data failure -- never blocks the briefing."""
+    try:
+        _today = today or datetime.now(ET).date()
+        bars = _alpaca_daily_bars([s for s in WATCHLIST if TICKER_SECTOR.get(s)],
+                                  _today - timedelta(days=150))
+        if not bars:
+            return ""
+        rows = _day2_watch_rows(bars, _today)
+        if not rows:
+            return ("\n\n🎯 <b>DAY 2 WATCH</b>: no WATCHLIST name gapped ≥4% and held "
+                    "yesterday — expect no auto entries.")
+        live = [x for x in rows if not x["blocked"]]
+        out = [f"\n\n🎯 <b>DAY 2 WATCH</b> — {len(rows)} Day-1 pass(es), "
+               f"{len(live)} still tradeable"]
+        for x in live[:DAY2_WATCH_MAX_LINES]:
+            _rsi = "" if 45 < x["rsi"] < 75 else " ⚠️ RSI outside 45-75"
+            _macd = "" if x["macd_ok"] else " ⚠️ MACD below signal"
+            out.append(f"✅ <b>{x['ticker']}</b> ${x['floor']:.2f}–${x['ceiling']:.2f} "
+                       f"(D1 +{x['gap']:.1f}%, held {x['held'] * 100:.0f}%, "
+                       f"RSI {x['rsi']:.0f}){_rsi}{_macd}")
+        if live:
+            out.append("<i>Fires only inside the window with live RVOL ≥1.5, RSI 45-75, "
+                       "MACD above signal, regime not BEAR.</i>")
+        for _kind, _label in (("mtf", "weekly chart disagrees (MTF)"),
+                              ("cap", f"already past the {DAY2_MAX_CUMULATIVE_MOVE_PCT:.0f}% move cap")):
+            _ts = [x["ticker"] for x in rows if x["blocked"] == _kind]
+            if _ts:
+                out.append(f"⛔ {_label}: {', '.join(_ts)}")
+        return "\n".join(out)
+    except Exception as _d2_exc:
+        print(f"  ⚠️  Day 2 watch failed (non-fatal): {_d2_exc}")
+        return ""
+
+
 def run_premarket_briefing() -> None:
     """
     Daily 9:10 AM ET pre-market briefing.
@@ -17279,6 +17394,7 @@ def run_premarket_briefing() -> None:
         f"{_milestone_section}"
         f"{weekend_section}"
         f"{gap_section}"
+        f"{_pmb_day2_watch_section()}"
         f"{_pmb_overseas_section()}"
         f"{_pmb_breakout_zone_section()}"
         f"{_pmb_gate_preflight()}\n"

@@ -2544,6 +2544,85 @@ class TestDeathCrossBriefingLine(unittest.TestCase):
             self.assertEqual(a._pmb_death_cross_section(), "")
 
 
+class TestDay2WatchBriefingSection(unittest.TestCase):
+    """Day 2 candidates in the pre-market briefing (informational only)."""
+
+    TODAY = date(2026, 12, 18)
+
+    @staticmethod
+    def _bars(day1_open, day1_high, day1_close, pre_close=100.0, n=40,
+              end=date(2026, 12, 17), extra=None):
+        """n daily bars ending `end`: a flat-ish base at pre_close, then Day 1."""
+        days = [d.date() for d in a.pd.bdate_range(end=a.pd.Timestamp(end), periods=n)]
+        out = []
+        for i, d in enumerate(days[:-1]):
+            c = pre_close * (0.97 + 0.03 * i / (n - 2))     # gentle rise into Day 1
+            out.append({"t": f"{d}T05:00:00Z", "o": c, "h": c * 1.01, "l": c * 0.99,
+                        "c": c, "v": 1_000_000})
+        out.append({"t": f"{days[-1]}T05:00:00Z", "o": day1_open, "h": day1_high,
+                    "l": day1_open * 0.995, "c": day1_close, "v": 3_000_000})
+        return out + list(extra or [])
+
+    def _render(self, bars, mtf=(True, 14)):
+        with patch.object(a, "_alpaca_daily_bars", return_value=bars), \
+             patch.object(a, "check_mtf", return_value=mtf) as m:
+            return a._pmb_day2_watch_section(self.TODAY), m
+
+    def test_tradeable_candidate_shows_its_window(self):
+        out, _ = self._render({"AMD": self._bars(105.0, 110.0, 109.0)})
+        self.assertIn("DAY 2 WATCH", out)
+        self.assertIn("1 still tradeable", out)
+        # floor = 98% of the Day 1 close, ceiling = pre-gap close * 1.15
+        self.assertIn(f"${109.0 * 0.98:.2f}–${100.0 * 1.15:.2f}", out)
+        self.assertIn("RVOL ≥1.5", out)
+
+    def test_weekly_chart_block_is_named(self):
+        out, _ = self._render({"NVDA": self._bars(105.0, 110.0, 109.0)}, mtf=(False, 0))
+        self.assertIn("0 still tradeable", out)
+        self.assertIn("weekly chart disagrees (MTF): NVDA", out)
+        self.assertNotIn("✅", out)
+
+    def test_past_the_move_cap_skips_the_mtf_lookup(self):
+        # Day 1 close 125 -> floor 122.5 > ceiling 115
+        out, m = self._render({"WOLF": self._bars(110.0, 126.0, 125.0)})
+        self.assertIn("already past the 15% move cap: WOLF", out)
+        m.assert_not_called()
+
+    def test_failed_hold_or_small_gap_is_not_a_candidate(self):
+        bars = {"AAA": self._bars(105.0, 110.0, 105.5),   # held 10%
+                "BBB": self._bars(102.0, 106.0, 105.5)}   # gap +2%
+        out, _ = self._render(bars)
+        self.assertIn("expect no auto entries", out)
+
+    def test_todays_partial_bar_is_ignored(self):
+        # A pre-market bar dated today must not become "Day 1".
+        today = {"t": f"{self.TODAY}T05:00:00Z", "o": 140.0, "h": 150.0,
+                 "l": 139.0, "c": 149.0, "v": 10}
+        out, _ = self._render({"AMD": self._bars(105.0, 110.0, 109.0, extra=[today])})
+        self.assertIn(f"${109.0 * 0.98:.2f}", out)
+
+    def test_regime_etfs_are_skipped(self):
+        out, _ = self._render({"SPY": self._bars(105.0, 110.0, 109.0)})
+        self.assertIn("expect no auto entries", out)
+
+    def test_rsi_outside_band_is_flagged(self):
+        rows = None
+        with patch.object(a, "check_mtf", return_value=(True, 14)):
+            rows = a._day2_watch_rows({"AMD": self._bars(105.0, 110.0, 109.0)}, self.TODAY)
+        self.assertEqual(len(rows), 1)
+        rows[0]["rsi"] = 80.0
+        with patch.object(a, "_day2_watch_rows", return_value=rows), \
+             patch.object(a, "_alpaca_daily_bars", return_value={"AMD": []}):
+            out = a._pmb_day2_watch_section(self.TODAY)
+        self.assertIn("RSI outside 45-75", out)
+
+    def test_never_raises(self):
+        with patch.object(a, "_alpaca_daily_bars", side_effect=RuntimeError("boom")):
+            self.assertEqual(a._pmb_day2_watch_section(self.TODAY), "")
+        with patch.object(a, "_alpaca_daily_bars", return_value={}):
+            self.assertEqual(a._pmb_day2_watch_section(self.TODAY), "")
+
+
 class TestCoreHoldExpiryReminder(unittest.TestCase):
     """Hands-off option legs have no exit logic; the operator has to hear
     that they are about to expire."""

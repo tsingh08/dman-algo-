@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-18T11:03:12.018246-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Dan Ives Says Nvidia&#39;s &#39;Jensen Scandal&#39; Isn&#39;t Over. Huang Faces A Crucial CES 2027 Test",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T11:03:12.289613-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "AMD Stock Pulls Back After 22% Two-Day Surge: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:03:12.582307-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Communication Services Leads With A 2.33% Gain",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T11:03:12.587719-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Growth Sectors Provide Leadership",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T11:03:12.860661-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Communication Services Leads With A 2.33% Gain",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:03:12.866882-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Growth Sectors Provide Leadership",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-18T11:03:13.140481-05:00",
     "symbols": [
       "TSLA"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T13:56:50.377774-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Palantir Stock Nears 52-Week High As Chip Stocks Slide: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T13:56:51.240136-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Robinhood Users Trading With Grok AI Can Opt Out Of Human Controls: FT",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T13:56:51.462631-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna Stock Slides As Cancer Trial Rally Fades: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T13:56:52.893672-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "Arm Contributes 'Device Connect' Technology to Model Hardware Standard (MHS)",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T13:57:04.709664-05:00",
+    "symbols": [
+      "BDL"
+    ],
+    "headline": "Flanigan's Enterprises shares are trading higher after the company reported a year-over-year increase in its Q4 financial results.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T13:57:05.615446-05:00",
+    "symbols": [
+      "BLND"
+    ],
+    "headline": "Wells Fargo Maintains Overweight on Blend Labs, Lowers Price Target to $1.5",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

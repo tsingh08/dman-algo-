@@ -1,115 +1,5 @@
 [
   {
-    "ts": "2026-12-17T14:30:14.349243-05:00",
-    "symbols": [
-      "JD"
-    ],
-    "headline": "Moolenaar Introduces Legislation To Curb CCP Abuse Of The U.S. Financial System",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T14:30:15.612451-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "FERC Approves Gas Pipeline For Oracle-OpenAI Data Center Campus In New Mexico In 5-0 Vote",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T14:30:15.732536-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Private Markets Shrug Off Tech Sell-Off as Forge Index Jumps 8% in November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T14:30:15.794726-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Private Markets Shrug Off Tech Sell-Off as Forge Index Jumps 8% in November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T14:30:16.525222-05:00",
-    "symbols": [
-      "TROO"
-    ],
-    "headline": "TROOPS shares are trading higher after the company announced a strategic alliance with Blockbox to promote its Wield Money digital wallet.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T14:30:16.575548-05:00",
-    "symbols": [
-      "GRAL"
-    ],
-    "headline": "GRAIL Prices Upsized $350M Offering Of 2.75M Shares At $91 Per Share, Plus 1.1M Pre-Funded Warrants",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T14:30:16.626194-05:00",
-    "symbols": [
-      "LEN"
-    ],
-    "headline": "Warren Buffett Successor Increased Lennar Stock Bet: The Move May Have Backfired",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-17T14:30:16.772343-05:00",
-    "symbols": [
-      "KYTX"
-    ],
-    "headline": "Kyverna Therapeutics Stock Extends Rally From 52-Week Low",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T14:30:16.777175-05:00",
-    "symbols": [
-      "KYTX"
-    ],
-    "headline": "HC Wainwright &amp; Co. Reiterates Buy on Kyverna Therapeutics, Maintains $25 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T14:30:16.826498-05:00",
-    "symbols": [
-      "CMPS"
-    ],
-    "headline": "BTIG Reiterates Buy on Compass Pathways, Maintains $25 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T14:30:16.831232-05:00",
-    "symbols": [
-      "CMPS"
-    ],
-    "headline": "Compass Pathways shares are trading higher after the company announced plans to donate COMP360 psilocybin to the U.S. Department of Veterans Affairs for veterans with treatment-resistant depression, if FDA-approved.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-17T14:30:16.835893-05:00",
     "symbols": [
       "CMPS"
@@ -3788,6 +3678,116 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T09:36:28.893399-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "How Meta Platforms Stacks Up Against Alphabet, Reddit And The Rest Of The Interactive Media And Services Sector",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T09:36:29.747889-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "U.S. House Has Enough Votes To Pass Chinese Car Ban; Voting Continues",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T09:36:33.376630-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "AbbVie Joins Global Alzheimer's Platform Foundation's Bio-Hermes-002 Study",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T09:36:34.085879-05:00",
+    "symbols": [
+      "VRTX"
+    ],
+    "headline": "BofA Securities Names Vertex Pharmaceuticals a Top Large-Cap Pick for 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T09:36:36.360624-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "CrowdStrike Holdings CEO George Kurtz Sells Shares Worth $4.66 Million",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T09:36:38.859985-05:00",
+    "symbols": [
+      "ABNB"
+    ],
+    "headline": "Airbnb Recognized for High Customer Satisfaction in 2026 ACSI Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T09:36:39.783417-05:00",
+    "symbols": [
+      "PDD"
+    ],
+    "headline": "Temu Partners with CREEX to Support Small Businesses in Spain",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T09:36:41.843284-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "John Newman Joins Board of Directors of First Responders Children's Foundation",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T09:36:49.310622-05:00",
+    "symbols": [
+      "PSEC"
+    ],
+    "headline": "Prospect Capital shares are trading higher. The company announced the pricing of a $25 million institutional offering of additional 8.95% senior unsecured notes due 2031.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T09:36:49.959902-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "U.S. House Has Enough Votes To Pass Chinese Car Ban; Voting Continues",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-18T09:36:57.999484-05:00",
+    "symbols": [
+      "GLXY"
+    ],
+    "headline": "ERCOT Confirms Studied Load Classifications for Galaxy's Caspian and Selene Projects",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   },
   {
     "ts": "2026-12-18T09:37:12.082400-05:00",

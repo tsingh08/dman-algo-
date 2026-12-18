@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-18T11:03:16.030059-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Communication Services Leads With A 2.33% Gain",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T11:03:16.035157-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Growth Sectors Provide Leadership",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T11:03:17.910811-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Communication Services Leads With A 2.33% Gain",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T11:03:17.915974-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Growth Sectors Provide Leadership",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T11:03:19.040427-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Wells Fargo Maintains Overweight on CrowdStrike Holdings, Raises Price Target to $280",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:03:19.261552-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Wells Fargo Maintains Overweight on Palo Alto Networks, Raises Price Target to $540",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:03:25.276336-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Communication Services Leads With A 2.33% Gain",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:03:25.281772-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Growth Sectors Provide Leadership",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-18T11:03:25.502445-05:00",
     "symbols": [
       "UNH"
@@ -4998,5 +4918,85 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T14:03:40.048598-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Cloudflare CEO Matthew Prince Discusses AI Cybersecurity Risks",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T14:03:40.052740-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "BofA Securities Reaffirms Buy Rating on Cloudflare Amid Cybersecurity Sector Outlook",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T14:03:40.128284-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Wells Fargo Adjusts Price Target on CrowdStrike Holdings to $280 From $265",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T14:03:40.255931-05:00",
+    "symbols": [
+      "HIMS"
+    ],
+    "headline": "Hims & Hers Launches New Tropical Tadalafil Gummy and Oral Sildenafil Spray",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-18T14:03:40.279315-05:00",
+    "symbols": [
+      "CELH"
+    ],
+    "headline": "BofA Securities Adjusts Celsius Holdings Price Target to $42",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T14:03:40.671813-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Morgan Stanley Adjusts Price Target on Applied Digital to $22 From $25, Maintains Equalweight Rating",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T14:03:40.675636-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Coinbase Discloses Security Incident at Third-Party Identity Provider",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T14:04:40.182912-05:00",
+    "symbols": [
+      "OXY"
+    ],
+    "headline": "Mizuho Adjusts Price Target on Occidental Petroleum",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

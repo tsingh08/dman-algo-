@@ -58372,14 +58372,14 @@
 "catalyst_headline": "",
 "news_boost": true,
 "regime": "CHOP",
-"regime_score": 6,
+"regime_score": 10,
 "mtf_ok": true,
 "regime_ok": true,
 "earnings_ok": false,
 "macro_ok": true,
 "divergence_free": false,
 "breakdown": {
-"Regime": 6,
+"Regime": 8,
 "MTF": 20,
 "Rel Strength": 15,
 "Sector": 6,
@@ -58410,8 +58410,8 @@
 "ai_score": 3,
 "ai_v": 2,
 "ai_p": 0.2,
-"seen": 2,
-"last_ts": "2026-12-18T10:13:52.826160-05:00",
+"seen": 4,
+"last_ts": "2026-12-18T10:30:54.853402-05:00",
 "entry_min": 31.1,
 "entry_max": 31.1
 }

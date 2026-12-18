@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-17T15:33:26.838773-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "Citigroup Maintains Buy on SLB, Lowers Price Target to $60",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T15:33:27.379335-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Will AI Stock Rally Continue? Lutnick Holds A Trump Card, But Oil Could Kill The Buzz",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T15:33:29.405071-05:00",
-    "symbols": [
-      "STLA"
-    ],
-    "headline": "Stellantis Says Discussing Payment Terms With Individual Suppliers Is &#39;Normal Course Of Business&#39;, Following Reports Of Supplier Payment Deferrals",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-17T15:33:29.408118-05:00",
     "symbols": [
       "STLA"
@@ -4995,6 +4965,36 @@
       "TMS"
     ],
     "headline": "Roth Capital Partners Initiates Coverage of Teamshares Inc. with Buy Rating",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T10:30:49.708045-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "QUICK SPARK: JPMorgan Brings Wall Street Stock Pickers to Take on Passive ETF Giants",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T10:30:49.726384-05:00",
+    "symbols": [
+      "SLB"
+    ],
+    "headline": "Citigroup Maintains Buy on SLB, Lowers Price Target to $60",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T10:30:49.775316-05:00",
+    "symbols": [
+      "SGML"
+    ],
+    "headline": "Sigma Lithium Upgrades Mining Fleet with SANY to Support 2027 Production Ramp-Up",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

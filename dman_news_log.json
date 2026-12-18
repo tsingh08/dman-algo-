@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-18T09:37:39.784123-05:00",
-    "symbols": [
-      "LSPD"
-    ],
-    "headline": "Lightspeed DMS Acquires Winboats to Expand Marine Industry Capabilities",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T09:37:39.994985-05:00",
-    "symbols": [
-      "MGM"
-    ],
-    "headline": "Macquarie Adjusts Price Target on MGM Resorts International to $44 From $46",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T09:37:40.000272-05:00",
-    "symbols": [
-      "MGM"
-    ],
-    "headline": "Wells Fargo Adjusts MGM Resorts International Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T09:37:40.214654-05:00",
-    "symbols": [
-      "FDS"
-    ],
-    "headline": "Morgan Stanley Maintains Equal-Weight on FactSet Research Systems, Raises Price Target to $353",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:37:40.427389-05:00",
-    "symbols": [
-      "GILT"
-    ],
-    "headline": "Oppenheimer Initiates Coverage of Gilat Satellite Networks with Perform Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T09:37:40.849251-05:00",
-    "symbols": [
-      "PRGS"
-    ],
-    "headline": "Why Is Progress Software Stock Sinking Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T09:37:40.854735-05:00",
-    "symbols": [
-      "PRGS"
-    ],
-    "headline": "Micron, BlackBerry, Progress Software And Other Big Stocks Moving Lower In Friday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-18T09:37:40.859240-05:00",
     "symbols": [
       "PRGS"
@@ -4995,6 +4925,76 @@
       "SER"
     ],
     "headline": "BTIG Reiterates Buy on Serina Therapeutics, Maintains $8 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T12:34:07.901194-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Live On CNBC, Bryn Talkington Announces Sold Uber Technologies",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T12:34:09.045878-05:00",
+    "symbols": [
+      "IONQ"
+    ],
+    "headline": "Shares of quantum computing companies are trading higher amid possible sympathy with the cybersecurity rally after reports suggest banks face AI-fueled cyberattacks as Jamie Dimon targets quantum-computing preparedness by July 1st. The NSA recently released an advisory urging companies to transition to post-quantum cryptography, while ENISA\u2019s statement today covers threat activity and mentions short-to-medium-term disruption risks.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T12:34:12.992909-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "SealSQ Says Commercial Pipeline Exceeds $200M Through 2029; More Than 30 Prospective Customers, Partners Evaluating QS7001",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T12:34:12.998972-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "SEALSQ Sees FY27 Revenue $45M-$55M; Revenue Guidance Excludes Potential Revenue Contributions From Future Acquisitions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T12:34:14.878615-05:00",
+    "symbols": [
+      "XNDU"
+    ],
+    "headline": "Shares of quantum computing companies are trading higher amid possible sympathy with the cybersecurity rally after reports suggest banks face AI-fueled cyberattacks as Jamie Dimon targets quantum-computing preparedness by July 1st. The NSA recently released an advisory urging companies to transition to post-quantum cryptography, while ENISA\u2019s statement today covers threat activity and mentions short-to-medium-term disruption risks.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T12:34:16.691913-05:00",
+    "symbols": [
+      "DUOT"
+    ],
+    "headline": "Duos Technologies shares are trading higher after TD Cowen initiated coverage on the stock with a Buy rating and announced a price target of $8.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T12:34:18.553541-05:00",
+    "symbols": [
+      "BB"
+    ],
+    "headline": "These Analysts Boost Their Forecasts On BlackBerry Following Q3 Results",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

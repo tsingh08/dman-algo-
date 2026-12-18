@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-17T15:12:45.768469-05:00",
-    "symbols": [
-      "OPTU"
-    ],
-    "headline": "OPTU stock has given up its prior gain. Optimum Communications shares were trading higher after the company announced that it has reached a landmark agreement with its creditors,\u200b\u200b\u200b expected to reduce the company\u2019s total funded debt from over $25 billion to $7.4 billion.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-17T15:23:00.836715-05:00",
     "symbols": [
       "NIO"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T10:13:46.324934-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "Wells Fargo and Susquehanna Adjust Price Targets for Applied Materials",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

@@ -2544,6 +2544,45 @@ class TestDeathCrossBriefingLine(unittest.TestCase):
             self.assertEqual(a._pmb_death_cross_section(), "")
 
 
+class TestHolidayFridayExpiry(unittest.TestCase):
+    """A weekly option whose Friday is a market holiday expires the business
+    day before. Every picker walked Fridays only, so on 2026-12-17/18 they
+    chose 12-25 (Christmas), found zero contracts, and every spread failed."""
+
+    def test_listed_weekly_expiry(self):
+        self.assertEqual(a._listed_weekly_expiry(date(2026, 12, 25)), date(2026, 12, 24))
+        self.assertEqual(a._listed_weekly_expiry(date(2027, 1, 1)), date(2026, 12, 31))
+        self.assertEqual(a._listed_weekly_expiry(date(2027, 3, 26)), date(2027, 3, 25))  # Good Friday
+        self.assertEqual(a._listed_weekly_expiry(date(2027, 1, 8)), date(2027, 1, 8))    # normal
+
+    def test_option_target_expiry_never_a_holiday(self):
+        d = date(2026, 12, 1)
+        while d < date(2027, 4, 30):
+            e = a._target_friday_expiry(d)
+            if e is not None:
+                self.assertNotIn(e, a._MARKET_HOLIDAYS, f"picked {e} from {d}")
+                self.assertLess(e.weekday(), 5)
+            d += timedelta(days=1)
+
+    def test_atm_iv_expiry_shifts_off_christmas(self):
+        with patch.object(a, "_et_today", return_value=date(2026, 12, 18)):
+            self.assertEqual(a._atm_iv_expiry(7), date(2026, 12, 24))
+
+    def test_spread_legs_query_the_thursday(self):
+        seen = {}
+
+        class _C:
+            def get_option_contracts(self, req):
+                seen["exp"] = req.expiration_date
+                return SimpleNamespace(option_contracts=[])
+
+        fi = SimpleNamespace(three_month_average_volume=50_000_000)
+        with patch.object(a, "_et_today", return_value=date(2026, 12, 18)), \
+             patch.object(a.yf, "Ticker", return_value=SimpleNamespace(fast_info=fi)):
+            self.assertIsNone(a._find_spread_legs(_C(), "AMD", 507.0, "CALL", 300.0))
+        self.assertEqual(seen["exp"], date(2026, 12, 24))
+
+
 class TestDay2WatchBriefingSection(unittest.TestCase):
     """Day 2 candidates in the pre-market briefing (informational only)."""
 
@@ -21559,7 +21598,7 @@ class TestDuplicationGuards(unittest.TestCase):
         the algo BUYS while the chain shown to the user still priced the old one.
         """
         src = inspect.getsource(a)
-        self.assertEqual(src.count("abs(offset - OPTIONS_TARGET_DTE)"), 1)
+        self.assertEqual(src.count("abs((candidate - today).days - OPTIONS_TARGET_DTE)"), 1)
         for fn in (a._find_best_call_contract, a._find_best_put_contract,
                    a._fetch_option_chain_for_display):
             self.assertIn("_target_friday_expiry", inspect.getsource(fn))

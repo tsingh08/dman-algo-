@@ -19138,6 +19138,22 @@ def _fetch_benzinga_earnings_time(ticker: str, earn_date: date) -> Optional[str]
     return None
 
 
+def _listed_weekly_expiry(friday: date) -> date:
+    """The date a weekly option for `friday` actually expires.
+
+    When the expiration Friday is a market holiday the contracts are listed on
+    the business day before it (Christmas 2026-12-25 -> Thu 12-24, New Year
+    2027-01-01 -> Thu 12-31, Good Friday -> Thursday). Every expiry picker here
+    walked Fridays only, so on 2026-12-17 _find_spread_legs chose 12-25, the
+    chain lookup returned ZERO contracts and every momentum/earnings spread
+    came back "no liquid spread" for NVDA, PLTR and AMD alike.
+    """
+    d = friday
+    while d.weekday() >= 5 or d in _MARKET_HOLIDAYS:
+        d -= timedelta(days=1)
+    return d
+
+
 def _atm_iv_expiry(target_dte: int) -> Optional[date]:
     """The Friday expiry _get_atm_iv() reads for target_dte: the one nearest it."""
     today = _et_today()
@@ -19146,7 +19162,8 @@ def _atm_iv_expiry(target_dte: int) -> Optional[date]:
     for offset in range(1, target_dte + 21):
         candidate = today + timedelta(days=offset)
         if candidate.weekday() == 4:   # Friday
-            diff = abs(offset - target_dte)
+            candidate = _listed_weekly_expiry(candidate)
+            diff = abs((candidate - today).days - target_dte)
             if diff < best_diff:
                 best_diff = diff
                 target_expiry = candidate
@@ -21751,7 +21768,7 @@ def _confirm_directional_with_options_flow(ticker: str, hist_direction: str) -> 
     for offset in range(EARNINGS_SPREAD_TARGET_DTE, EARNINGS_SPREAD_TARGET_DTE + 8):
         candidate = today + timedelta(days=offset)
         if candidate.weekday() == 4:
-            target_expiry = candidate
+            target_expiry = _listed_weekly_expiry(candidate)
             break
     if not target_expiry:
         return None
@@ -34324,7 +34341,8 @@ def _target_friday_expiry(today=None):
     for offset in range(OPTIONS_DTE_MIN, OPTIONS_DTE_MAX + 8):
         candidate = today + timedelta(days=offset)
         if candidate.weekday() == 4:   # Friday
-            diff = abs(offset - OPTIONS_TARGET_DTE)
+            candidate = _listed_weekly_expiry(candidate)
+            diff = abs((candidate - today).days - OPTIONS_TARGET_DTE)
             if diff < best_diff:
                 best_diff, best = diff, candidate
     return best
@@ -34739,7 +34757,8 @@ def _find_spread_legs(client, ticker: str, current_price: float, side: str,
     for offset in range(EARNINGS_SPREAD_MIN_DTE, EARNINGS_SPREAD_MAX_DTE + 8):
         candidate = today + timedelta(days=offset)
         if candidate.weekday() == 4:   # Friday
-            diff = abs(offset - EARNINGS_SPREAD_TARGET_DTE)
+            candidate = _listed_weekly_expiry(candidate)
+            diff = abs((candidate - today).days - EARNINGS_SPREAD_TARGET_DTE)
             if diff < best_diff:
                 best_diff = diff
                 target_expiry = candidate

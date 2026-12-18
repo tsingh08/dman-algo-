@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-18T11:03:37.857887-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "AMD Stock Pulls Back After 22% Two-Day Surge: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:03:38.080957-05:00",
-    "symbols": [
-      "RBRK"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading higher amid multiple catalysts including a rotation out of AI hardware stocks after Micron's Q1 financial results and lackluster guidance, as well as numerous breaches of U.S. federal and state government portals and tech platforms by exploiting Microsoft IIS and ASP.NET. Also, an FBI warning on North Korean hackers targeting crypto engineers may help bring more attention to the sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:03:38.110734-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Communication Services Leads With A 2.33% Gain",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T11:03:38.113775-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Growth Sectors Provide Leadership",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-18T11:03:38.712122-05:00",
     "symbols": [
       "AMZN"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T14:26:29.022812-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Xanadu Rallies Amid Banks&#39; AI Cyberattack Warnings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T14:26:31.575545-05:00",
+    "symbols": [
+      "AMC"
+    ],
+    "headline": "AMC, Disney Set For Boost As &#39;Avengers: Doomsday&#39; Breaks Box Office Preview Record",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T14:26:33.878625-05:00",
+    "symbols": [
+      "TLRY"
+    ],
+    "headline": "Shares of cannabis-related companies are trading lower after a DEA administrative judge recommended keeping non-medical marijuana in Schedule I, rejecting the Trump administration\u2019s proposal to move it to Schedule III.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T14:26:34.414333-05:00",
+    "symbols": [
+      "XNDU"
+    ],
+    "headline": "Xanadu Rallies Amid Banks&#39; AI Cyberattack Warnings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

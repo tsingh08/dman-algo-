@@ -1,185 +1,5 @@
 [
   {
-    "ts": "2026-12-18T09:36:34.085879-05:00",
-    "symbols": [
-      "VRTX"
-    ],
-    "headline": "BofA Securities Names Vertex Pharmaceuticals a Top Large-Cap Pick for 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:36:36.360624-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike Holdings CEO George Kurtz Sells Shares Worth $4.66 Million",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:36:38.859985-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "Airbnb Recognized for High Customer Satisfaction in 2026 ACSI Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:36:39.783417-05:00",
-    "symbols": [
-      "PDD"
-    ],
-    "headline": "Temu Partners with CREEX to Support Small Businesses in Spain",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:36:41.843284-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "John Newman Joins Board of Directors of First Responders Children's Foundation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:36:49.310622-05:00",
-    "symbols": [
-      "PSEC"
-    ],
-    "headline": "Prospect Capital shares are trading higher. The company announced the pricing of a $25 million institutional offering of additional 8.95% senior unsecured notes due 2031.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T09:36:49.959902-05:00",
-    "symbols": [
-      "STLA"
-    ],
-    "headline": "U.S. House Has Enough Votes To Pass Chinese Car Ban; Voting Continues",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-18T09:36:57.999484-05:00",
-    "symbols": [
-      "GLXY"
-    ],
-    "headline": "ERCOT Confirms Studied Load Classifications for Galaxy's Caspian and Selene Projects",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T09:37:12.082400-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "How Meta Platforms Stacks Up Against Alphabet, Reddit And The Rest Of The Interactive Media And Services Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:37:12.931685-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "U.S. House Has Enough Votes To Pass Chinese Car Ban; Voting Continues",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:37:16.393253-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "AbbVie Joins Global Alzheimer's Platform Foundation's Bio-Hermes-002 Study",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:37:17.084889-05:00",
-    "symbols": [
-      "VRTX"
-    ],
-    "headline": "BofA Securities Names Vertex Pharmaceuticals a Top Large-Cap Pick for 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:37:19.562969-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike Holdings CEO George Kurtz Sells Shares Worth $4.66 Million",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:37:21.969241-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "Airbnb Recognized for High Customer Satisfaction in 2026 ACSI Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:37:22.829091-05:00",
-    "symbols": [
-      "PDD"
-    ],
-    "headline": "Temu Partners with CREEX to Support Small Businesses in Spain",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:37:25.008116-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "John Newman Joins Board of Directors of First Responders Children's Foundation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:37:28.342221-05:00",
-    "symbols": [
-      "IA"
-    ],
-    "headline": "Innovative Aerosystems Stock Soars After Q3 Earnings \u2014 Here&#39;s Why",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:37:28.771805-05:00",
-    "symbols": [
-      "DMRA"
-    ],
-    "headline": "Damora Therapeutics Raises Approximately $269.9M In Public Offering, Including Full Exercise Of Underwriters&#39; Option To Purchase 1.25M Additional Shares",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-18T09:37:29.198683-05:00",
     "symbols": [
       "MLKN"
@@ -4998,5 +4818,185 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:50:59.871859-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Eli Lilly&#39;s Zepbound to &#39;Reign Supreme&#39; Over Novo Nordisk Despite New Weight Loss Drug Approval: Analyst",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:51:01.354863-05:00",
+    "symbols": [
+      "ANET"
+    ],
+    "headline": "Arista Networks Insider Sells Shares Worth $57.4 Million",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:51:01.527630-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Missed the Cybersecurity Rally? Bank of America Names 7 Stocks to Buy in a &#39;New Golden Age&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:51:01.650710-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Missed the Cybersecurity Rally? Bank of America Names 7 Stocks to Buy in a &#39;New Golden Age&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:51:01.774231-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Missed the Cybersecurity Rally? Bank of America Names 7 Stocks to Buy in a &#39;New Golden Age&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:51:02.310833-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Darden Stock Hits 52-Week High With Olive Garden Momentum and Exclusive Uber Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:51:02.314943-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Uber Secures Exclusive Darden Delivery Deal Covering Nine Restaurant Brands",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:51:02.601732-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Missed the Cybersecurity Rally? Bank of America Names 7 Stocks to Buy in a &#39;New Golden Age&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:51:04.332177-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "Bernstein Adjusts Caterpillar Price Target to $575 From $664",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T11:51:04.909914-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "BMO Capital Adjusts Mastercard Price Target to $740 From $702",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T11:51:05.442802-05:00",
+    "symbols": [
+      "NVO"
+    ],
+    "headline": "Eli Lilly&#39;s Zepbound to &#39;Reign Supreme&#39; Over Novo Nordisk Despite New Weight Loss Drug Approval: Analyst",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T11:51:05.722111-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Costco Taiwan Indicates Potential Price Adjustments Amid Rising Costs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:51:06.032850-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Rep. Gilbert Ray Cisneros Trims Adobe Holdings Again, Selling Up To $50,000",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T11:51:06.154286-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Missed the Cybersecurity Rally? Bank of America Names 7 Stocks to Buy in a &#39;New Golden Age&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T11:51:09.266618-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "U.S. House Has Enough Votes To Pass Chinese Car Ban; Voting Continues",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-18T11:51:11.762111-05:00",
+    "symbols": [
+      "DRI"
+    ],
+    "headline": "Darden Stock Hits 52-Week High With Olive Garden Momentum and Exclusive Uber Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T11:51:11.766311-05:00",
+    "symbols": [
+      "DRI"
+    ],
+    "headline": "Uber Secures Exclusive Darden Delivery Deal Covering Nine Restaurant Brands",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T11:51:13.208517-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "Missed the Cybersecurity Rally? Bank of America Names 7 Stocks to Buy in a &#39;New Golden Age&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

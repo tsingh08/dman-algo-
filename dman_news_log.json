@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-18T11:14:09.802366-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Ellipsis Health Raises $70 Million Series B Funding Co-Led by Salesforce",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:14:09.807908-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Salesforce Contributes to NVIDIA Nemotron Model Performance Gains",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:14:09.813321-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "CloudFiles Launches MCP Server for Salesforce Integration",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:14:10.120305-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "EU Says &#39;ENISA, the EU CSIRTs Network and Europol note the continued evolution of the cybersecurity threat landscape across the European Union, including the increased number of cyber incidents and vulnerability exploitations, as well as developments in the use of artificial intelligence to support and automate malicious cyber activities.&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-18T11:14:10.632949-05:00",
     "symbols": [
       "SMCI"
@@ -4995,6 +4955,46 @@
       "LAES"
     ],
     "headline": "SEALSQ shares are trading higher after WISeSat.Space Holdings announced plans for new post-quantum hardened satellite launches in 2027 incorporating advanced PQC technologies developed by SEALSQ.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T15:25:11.562801-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna Shares Rise Over 8% After Key Trading Signal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T15:25:16.612096-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "The Air Current Reports Emirates Removes Boeing 777-9 From 2027 Flying Program After GE Aerospace Engine Setback",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T15:25:25.488220-05:00",
+    "symbols": [
+      "XPRO"
+    ],
+    "headline": "Expro Insider Purchases Shares Worth $257,625",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T15:25:26.613828-05:00",
+    "symbols": [
+      "NCLH"
+    ],
+    "headline": "Shares of cruise companies are trading higher amid sympathy with Carnival after that company reported better-than-expected Q4 financial results and raised its quarterly dividend by 33% To $0.20 per share.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

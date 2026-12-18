@@ -1,18 +1,6 @@
 {
   "pending": [
     {
-      "ticker": "PUSA",
-      "setup": "Low Float Catalyst",
-      "bias": "LONG",
-      "entry": 1.1874,
-      "stop": 0.9499,
-      "target1": 1.78,
-      "target2": 2.97,
-      "score": 92,
-      "date": "2026-11-27",
-      "timestamp": "2026-11-27T10:04:08.742280-05:00"
-    },
-    {
       "ticker": "CCTG",
       "setup": "Low Float Catalyst",
       "bias": "LONG",
@@ -23,18 +11,6 @@
       "score": 100,
       "date": "2026-12-03",
       "timestamp": "2026-12-03T09:39:59.478979-05:00"
-    },
-    {
-      "ticker": "MANE",
-      "setup": "Gap & Hold",
-      "bias": "LONG",
-      "entry": 147.49,
-      "stop": 136.03,
-      "target1": 182.82,
-      "target2": 204.01,
-      "score": 100,
-      "date": "2026-12-15",
-      "timestamp": "2026-12-15T10:01:21.453824-05:00"
     },
     {
       "ticker": "RLAY",
@@ -59,18 +35,6 @@
       "score": 100,
       "date": "2026-12-16",
       "timestamp": "2026-12-16T15:18:49.122619-05:00"
-    },
-    {
-      "ticker": "IMCC",
-      "setup": "Low Float Catalyst",
-      "bias": "LONG",
-      "entry": 0.5903,
-      "stop": 0.4722,
-      "target1": 0.89,
-      "target2": 1.48,
-      "score": 100,
-      "date": "2026-12-17",
-      "timestamp": "2026-12-17T09:39:21.864369-05:00"
     },
     {
       "ticker": "RETO",

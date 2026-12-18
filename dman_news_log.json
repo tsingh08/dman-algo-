@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-18T09:37:39.353318-05:00",
-    "symbols": [
-      "ALMU"
-    ],
-    "headline": "Shares of companies within the broader tech sector are trading higher as tailwinds from yesterday\u2019s chip rally extend into today\u2019s session, signaling growing demand. Strength may also be ahead of Micron Technology\u2019s Q1 earnings report, scheduled for after the market closes, as investors continue to digest yesterday\u2019s announcement that the company expanded its partnership with Apple.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T09:37:39.569771-05:00",
-    "symbols": [
-      "STLD"
-    ],
-    "headline": "Wells Fargo Maintains Buy Rating on Steel Dynamics",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:37:39.779233-05:00",
-    "symbols": [
-      "LSPD"
-    ],
-    "headline": "Lightspeed Commerce Appoints Katya Laviolette to Board of Directors",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-18T09:37:39.784123-05:00",
     "symbols": [
       "LSPD"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T12:23:24.940787-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "FuelCell Energy Analysts Revise Their Forecasts Following Q4 Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T12:23:25.113871-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Rocket Lab Launches First Mission Under Record $266M U.S. Space Force Contract",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T12:23:33.911353-05:00",
+    "symbols": [
+      "SER"
+    ],
+    "headline": "BTIG Reiterates Buy on Serina Therapeutics, Maintains $8 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-17T15:43:45.062780-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Congressman Sells Moderna Shares Before Recent Rally, Here\u2019s How Much He Could Have Made Holding MRNA Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T15:43:48.235174-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Major indices are trading higher as investors extend Wednesday\u2019s tech-led rebound, with semiconductor stocks continuing to lead gains. Micron\u2019s $8.5 billion deal with Apple and renewed optimism around AI infrastructure demand are supporting sentiment, while investors are also positioning ahead of Micron\u2019s earnings report and Commerce Secretary Howard Lutnick\u2019s congressional testimony on potential U.S. chip exports to China.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T15:43:48.303625-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Michael Burry Revisits the Dot-Com Crash: What QQQ Investors Could Lose Sight of in the AI Boom",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T15:43:48.307444-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Major indices are trading higher as investors extend Wednesday\u2019s tech-led rebound, with semiconductor stocks continuing to lead gains. Micron\u2019s $8.5 billion deal with Apple and renewed optimism around AI infrastructure demand are supporting sentiment, while investors are also positioning ahead of Micron\u2019s earnings report and Commerce Secretary Howard Lutnick\u2019s congressional testimony on potential U.S. chip exports to China.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T15:43:48.356325-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "Major indices are trading higher as investors extend Wednesday\u2019s tech-led rebound, with semiconductor stocks continuing to lead gains. Micron\u2019s $8.5 billion deal with Apple and renewed optimism around AI infrastructure demand are supporting sentiment, while investors are also positioning ahead of Micron\u2019s earnings report and Commerce Secretary Howard Lutnick\u2019s congressional testimony on potential U.S. chip exports to China.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T15:43:52.749294-05:00",
-    "symbols": [
-      "FWDI"
-    ],
-    "headline": "Shares of cryptocurrency-related companies are trading higher with Bitcoin and other digital currencies rallying from near multi-year lows, as concerns over AI and AI and quantum-encryption security threats abate.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-17T15:43:53.159733-05:00",
     "symbols": [
       "KMX"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T10:52:27.290072-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Palantir Stock Nears 52-Week High As Chip Stocks Slide: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T10:52:29.681767-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Palantir Stock Nears 52-Week High As Chip Stocks Slide: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T10:52:30.633084-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Palantir Stock Nears 52-Week High As Chip Stocks Slide: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T10:52:31.792324-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna Stock Slides As Cancer Trial Rally Fades: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T10:52:36.805206-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Wells Fargo Maintains Overweight on Zscaler, Raises Price Target to $315",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-18T10:52:42.562068-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Wells Fargo Maintains Underweight on Adobe, Lowers Price Target to $180",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

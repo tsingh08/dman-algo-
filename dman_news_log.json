@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-18T11:14:11.205445-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "What&#39;s Going On With Apple Stock Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:14:11.211989-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Micron CEO Says Have Said That Excess Cash, We Will Return It To Shareholders",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:14:11.216422-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Wedbush Reiterates Outperform on Micron Technology, Maintains $1200 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:14:11.486604-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Micron, BlackBerry, Progress Software And Other Big Stocks Moving Lower In Friday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:14:11.491411-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Why Is Sandisk Stock Falling on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-18T11:14:11.496491-05:00",
     "symbols": [
       "SNDK"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T15:46:39.668573-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Culper Highlighted China Problems for Nvidia in May, Here\u2019s Why They\u2019re Still Short After 38% Drop",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T15:46:40.417788-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Culper Highlighted China Problems for Nvidia in May, Here\u2019s Why They\u2019re Still Short After 38% Drop",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T15:46:49.621536-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Culper Highlighted China Problems for Nvidia in May, Here\u2019s Why They\u2019re Still Short After 38% Drop",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T15:46:55.440826-05:00",
+    "symbols": [
+      "DIT"
+    ],
+    "headline": "AMCON Distributing Company Declares Special Cash Dividend",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T15:46:56.790747-05:00",
+    "symbols": [
+      "DRK"
+    ],
+    "headline": "DarkHorse Technologies Receives Local Approval For Its First Site Plan; Intends To Redevelop Property For 2027 Delivery",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

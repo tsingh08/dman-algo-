@@ -1,145 +1,5 @@
 [
   {
-    "ts": "2026-12-17T14:54:13.193325-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "General Electric Pension Trust Seeds JUSE ETF Launch",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T14:54:13.708597-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "UBS Maintains Buy on UnitedHealth Group, Raises Price Target to $500",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T14:54:13.711340-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "Evercore ISI Group Maintains Outperform on UnitedHealth Group, Lowers Price Target to $430",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T15:02:19.804652-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T15:02:23.069273-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "What&#39;s Going On With FuelCell Energy Stock Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T15:03:19.814874-05:00",
-    "symbols": [
-      "AMAT"
-    ],
-    "headline": "Wells Fargo and Susquehanna Adjust Price Targets for Applied Materials",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T15:03:19.830395-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Adjusts Price Target on Nucor",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T15:12:37.548214-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Will AI Stock Rally Continue? Lutnick Holds A Trump Card, But Oil Could Kill The Buzz",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T15:12:37.605852-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "President Trump Says We Fight Very Hard For Advanced Chips To Remain In Our Control",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T15:12:37.891867-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Will AI Stock Rally Continue? Lutnick Holds A Trump Card, But Oil Could Kill The Buzz",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T15:12:38.202492-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Will AI Stock Rally Continue? Lutnick Holds A Trump Card, But Oil Could Kill The Buzz",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T15:12:38.261146-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "&#39;Congress passes bill banning Chinese vehicles in U.S., sends to Trump&#39;- CNBC",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T15:12:38.263976-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Will AI Stock Rally Continue? Lutnick Holds A Trump Card, But Oil Could Kill The Buzz",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-17T15:12:43.042571-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Trump Says Expecting To Extend China  Trade Pact Beyond Jan 10",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-17T15:12:45.768469-05:00",
     "symbols": [
       "OPTU"
@@ -4998,5 +4858,145 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-18T10:07:32.568701-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Culper Research Says It Remains Short Nvidia, Claims Nvidia Is Now Lending Customers Cash To Buy Its GPUs, Starting With Up To $80B To Amazon: X Post",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T10:07:33.637063-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Culper Research Says It Remains Short Nvidia, Claims Nvidia Is Now Lending Customers Cash To Buy Its GPUs, Starting With Up To $80B To Amazon: X Post",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T10:07:35.616842-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "TD Cowen Maintains Buy on Micron Technology, Lowers Price Target to $1200",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T10:07:48.061479-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "US Leading Index (MoM) For November -0.5% Vs -0.1% Est.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T10:07:48.067235-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Michigan Consumer Expectations For December 58.7 Vs 58.8 Est.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T10:07:48.073316-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Michigan Consumer Sentiment For December 56.4 Vs 55.7 Est.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T10:07:57.210849-05:00",
+    "symbols": [
+      "BDL"
+    ],
+    "headline": "Flanigan&#39;S Enterprises Q4 EPS $1.23 Up From $0.48 YoY, Sales $57.407M Up From $49.190M YoY",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T10:07:57.426233-05:00",
+    "symbols": [
+      "CCL"
+    ],
+    "headline": "Carnival shares are trading higher after the company reported better-than-expected Q4 financial results and raised its quarterly dividend by 33% To $0.20 per share.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T10:07:57.431353-05:00",
+    "symbols": [
+      "CCL"
+    ],
+    "headline": "Carnival Sees FY2027 Adj EPS $2.50 vs $2.58 Est",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T10:07:57.436483-05:00",
+    "symbols": [
+      "CCL"
+    ],
+    "headline": "Carnival Sees Q1 Adj EPS $0.07 vs $0.10 Est",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T10:07:57.441594-05:00",
+    "symbols": [
+      "CCL"
+    ],
+    "headline": "Carnival Corporation Raises Quarterly Dividend From $0.15 To $0.20 Per Share For Q1 2027, Payable February 26, 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T10:07:57.446903-05:00",
+    "symbols": [
+      "CCL"
+    ],
+    "headline": "Carnival Q4 Adj. EPS $0.24 Beats $0.22 Estimate, Sales $6.463B Beat $6.395B Estimate",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T10:07:57.952521-05:00",
+    "symbols": [
+      "BB"
+    ],
+    "headline": "BlackBerry Posts Upbeat Q3 Results, Joins Prelude Therapeutics, Carmax And Other Big Stocks Moving Higher On Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T10:07:58.177224-05:00",
+    "symbols": [
+      "KMX"
+    ],
+    "headline": "BlackBerry Posts Upbeat Q3 Results, Joins Prelude Therapeutics, Carmax And Other Big Stocks Moving Higher On Friday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

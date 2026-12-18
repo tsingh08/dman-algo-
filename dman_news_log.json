@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-18T09:32:40.287658-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "NVIDIA Implements New Export Control Reporting Requirements for Cloud Providers",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-18T09:33:01.134715-05:00",
     "symbols": [
       "HIVE"
@@ -4996,6 +4986,16 @@
     ],
     "headline": "RBC Capital Maintains Sector Perform on CarMax, Raises Price Target to $59",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:32:40.045468-05:00",
+    "symbols": [
+      "LAES"
+    ],
+    "headline": "SEALSQ Issues CEO Letter Highlighting 2026 Milestones and 2027 Strategy",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
   }

@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-17T12:25:55.422052-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "What&#39;s Going on with Arm Holdings Stock Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T12:25:55.469854-05:00",
-    "symbols": [
-      "VBIO"
-    ],
-    "headline": "Valion Bio Appoints Eric Sherb As Interim CFO, Effective Immediately",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T12:25:55.472740-05:00",
-    "symbols": [
-      "VBIO"
-    ],
-    "headline": "Valion Bio Projects 50% Reduction In Annualized Operating Expenses, Representing Nearly $20M In Annual Savings, Following Exit From CDMO Operations",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T12:25:55.475658-05:00",
-    "symbols": [
-      "VBIO"
-    ],
-    "headline": "Valion Bio Reports Significant Progress In Transition To Pure-Play Biologics Company, Citing Reduced Projected Costs, Stronger Financial Position And New Financial Leadership",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-17T12:25:55.801588-05:00",
-    "symbols": [
-      "BNKK"
-    ],
-    "headline": "Bonk Announces Legal Victory After $95.8M Federal Jury Verdict Returned On December 9 And Entered As Final On December 10",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-17T12:25:56.125406-05:00",
     "symbols": [
       "ICHR"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T20:02:40.206173-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T20:02:40.305453-05:00",
+    "symbols": [
+      "MLCO"
+    ],
+    "headline": "Citi Maintains Buy Rating for Melco Resorts & Entertainment",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-17T20:03:40.221969-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Plans Enterprise Version of Muse AI Assistant for 2027",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T20:03:40.351583-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "Analysts Adjust UnitedHealth Group Price Targets Following Enterprise Summit",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-17T20:03:40.465869-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Qualcomm Insider Sold Shares Worth $2.57 Million",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

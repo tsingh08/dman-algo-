@@ -57597,7 +57597,13 @@
 "entry_max": 147.76,
 "ai_score": 3,
 "ai_v": 2,
-"ai_p": 0.2
+"ai_p": 0.2,
+"label_fill": 142.72,
+"label_exit_reason": "horizon",
+"label_pnl_pct": 4.28,
+"label_outcome": "WIN",
+"label_mfe_pct": 6.48,
+"label_mae_pct": 0.0
 },
 {
 "ts": "2026-12-15T10:20:45.246116-05:00",
@@ -57663,7 +57669,13 @@
 "entry_max": 4.39,
 "ai_score": 2,
 "ai_v": 2,
-"ai_p": 0.15
+"ai_p": 0.15,
+"label_fill": 3.07,
+"label_exit_reason": "horizon",
+"label_pnl_pct": -5.7,
+"label_outcome": "LOSS",
+"label_mfe_pct": 5.37,
+"label_mae_pct": -8.11
 },
 {
 "ts": "2026-12-15T10:20:47.202757-05:00",
@@ -57729,7 +57741,13 @@
 "entry_max": 23.06,
 "ai_score": 3,
 "ai_v": 2,
-"ai_p": 0.2
+"ai_p": 0.2,
+"label_fill": 22.905,
+"label_exit_reason": "horizon",
+"label_pnl_pct": 6.96,
+"label_outcome": "WIN",
+"label_mfe_pct": 9.26,
+"label_mae_pct": -3.91
 },
 {
 "ts": "2026-12-15T10:20:48.385522-05:00",
@@ -57795,7 +57813,13 @@
 "entry_max": 130.72,
 "ai_score": 3,
 "ai_v": 2,
-"ai_p": 0.2
+"ai_p": 0.2,
+"label_fill": 120.41,
+"label_exit_reason": "horizon",
+"label_pnl_pct": 11.62,
+"label_outcome": "WIN",
+"label_mfe_pct": 21.57,
+"label_mae_pct": -3.09
 },
 {
 "ts": "2026-12-16T09:25:52.506709-05:00",

@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-18T09:33:40.689535-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "BTIG Names Snowflake Top Software Stock Pick for 2027",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-18T09:33:40.694970-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "Bernstein Adjusts Caterpillar Price Target to $575 From $664",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:33:40.699941-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "Costco Taiwan Indicates Potential Price Adjustments Amid Rising Costs",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T09:33:41.063369-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "BMO Capital Adjusts Mastercard Price Target to $740 From $702",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:33:41.069312-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "Macquarie Adjusts Price Target on AppLovin to $530 From $470",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:36:28.893399-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "How Meta Platforms Stacks Up Against Alphabet, Reddit And The Rest Of The Interactive Media And Services Sector",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:36:29.747889-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "U.S. House Has Enough Votes To Pass Chinese Car Ban; Voting Continues",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-18T09:36:33.376630-05:00",
     "symbols": [
       "ABBV"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:39:06.460159-05:00",
+    "symbols": [
+      "VST"
+    ],
+    "headline": "Mizuho Securities Adjusts Vistra Price Target to $163 From $169",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T11:39:15.835393-05:00",
+    "symbols": [
+      "RPGL"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Thursday&#39;s After-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T11:39:16.552538-05:00",
+    "symbols": [
+      "MGRT"
+    ],
+    "headline": "Shares of companies within the broader tech sector are trading higher as tailwinds from yesterday\u2019s chip rally extend into today\u2019s session, signaling growing demand. Strength may also be ahead of Micron Technology\u2019s Q1 earnings report, scheduled for after the market closes, as investors continue to digest yesterday\u2019s announcement that the company expanded its partnership with Apple.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T11:39:17.077613-05:00",
+    "symbols": [
+      "TSSI"
+    ],
+    "headline": "Shares of companies within the broader tech sector are trading higher as tailwinds from yesterday\u2019s chip rally extend into today\u2019s session, signaling growing demand. Strength may also be ahead of Micron Technology\u2019s Q1 earnings report, scheduled for after the market closes, as investors continue to digest yesterday\u2019s announcement that the company expanded its partnership with Apple.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T11:39:17.622519-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "EU Says &#39;ENISA, the EU CSIRTs Network and Europol note the continued evolution of the cybersecurity threat landscape across the European Union, including the increased number of cyber incidents and vulnerability exploitations, as well as developments in the use of artificial intelligence to support and automate malicious cyber activities.&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T11:39:17.626813-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "Shares of cybersecurity-related companies are trading higher amid multiple catalysts including a rotation out of AI hardware stocks after Micron's Q1 financial results and lackluster guidance, as well as numerous breaches of U.S. federal and state government portals and tech platforms by exploiting Microsoft IIS and ASP.NET. Also, an FBI warning on North Korean hackers targeting crypto engineers may help bring more attention to the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T11:39:17.630735-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "Wells Fargo Maintains Equal-Weight on SentinelOne, Raises Price Target to $33",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

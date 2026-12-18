@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-18T09:37:30.969854-05:00",
-    "symbols": [
-      "WGO"
-    ],
-    "headline": "Winnebago Industries Q1 Adj. EPS $0.22 Misses $0.33 Estimate, Sales $633.100M Miss $643.443M Estimate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-18T09:37:30.974246-05:00",
     "symbols": [
       "WGO"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T12:02:40.166834-05:00",
+    "symbols": [
+      "ABEV"
+    ],
+    "headline": "Ambev S.A. Announces Upcoming Ex-Dividend Date and Payouts",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

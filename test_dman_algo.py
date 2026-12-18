@@ -2696,6 +2696,34 @@ class TestManualComboOrders(unittest.TestCase):
         self.assertEqual(out["submitted"], 1)
 
 
+class TestNoSpreadTickerDayFlag(unittest.TestCase):
+    """NO_SPREAD_<TICKER>_<date> blocks the bot's call spread on that name,
+    that day only; other names and other days are untouched."""
+
+    def _try(self, ticker, flags, today=date(2026, 12, 18)):
+        """(returned value, True if the operator block fired)."""
+        sig = SimpleNamespace(ticker=ticker, bias="LONG", confluence_score=100,
+                              setup="Day 2 Continuation", entry=507.0)
+        # Past the block, a tracked ticker stops it at the next check.
+        tracker = MagicMock(return_value=SimpleNamespace(
+            positions=[SimpleNamespace(ticker=ticker)]))
+        buf = io.StringIO()
+        with patch.object(a, "_load_flags", return_value=flags), \
+             patch.object(a, "_et_today", return_value=today), \
+             patch.object(a, "PositionTracker", tracker), \
+             contextlib.redirect_stdout(buf):
+            out = a._try_momentum_call_spread(sig, 1.0)
+        return out, "blocked for today" in buf.getvalue()
+
+    def test_blocks_named_ticker_today(self):
+        self.assertEqual(self._try("AMD", {"NO_SPREAD_AMD_2026-12-18": True}), (False, True))
+
+    def test_other_ticker_and_other_day_unaffected(self):
+        self.assertFalse(self._try("NVDA", {"NO_SPREAD_AMD_2026-12-18": True})[1])
+        self.assertFalse(self._try("AMD", {"NO_SPREAD_AMD_2026-12-18": True},
+                                   today=date(2026, 12, 21))[1])
+
+
 class TestHolidayFridayExpiry(unittest.TestCase):
     """A weekly option whose Friday is a market holiday expires the business
     day before. Every picker walked Fridays only, so on 2026-12-17/18 they

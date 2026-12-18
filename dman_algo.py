@@ -35943,6 +35943,12 @@ def _try_momentum_call_spread(sig, risk_mult: float) -> bool:
     """
     if not flag("ENABLE_MOMENTUM_SPREADS", ENABLE_MOMENTUM_SPREADS) or sig.bias != "LONG":
         return False
+    # Operator per-name, per-day block: NO_SPREAD_<TICKER>_<YYYY-MM-DD> in
+    # dman_flags.json. Added 2026-12-18 so the bot's Day 2 AMD spread could not
+    # stack on the operator's own AMD Jul-27 610/620; dated, so it lapses alone.
+    if flag(f"NO_SPREAD_{str(sig.ticker).upper()}_{_et_today().isoformat()}", False):
+        print(f"  ⏭️  {sig.ticker}: call spreads blocked for today by the operator")
+        return False
     # Never onto a ticker already tracked in any form. Spread rows key on the
     # bare ticker (_position_identity), so open() would MERGE the spread into a
     # share or zone row on the same name -- one row, the share count and share

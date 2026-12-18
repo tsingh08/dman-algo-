@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-18T11:03:13.140481-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Seaport Global Maintains Buy on Tesla, Raises Price Target to $483",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T11:03:13.145395-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Communication Services Leads With A 2.33% Gain",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T11:03:13.150027-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Growth Sectors Provide Leadership",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T11:03:13.424582-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Communication Services Leads With A 2.33% Gain",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:03:13.430185-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Friday Trading As Growth Sectors Provide Leadership",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-18T11:03:16.030059-05:00",
     "symbols": [
       "ABBV"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T14:02:40.041313-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Rocket Lab Completes First Mission Under $266 Million U.S. Space Force Contract",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T14:02:40.235436-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "HedFleet Unveils R2PD Adventure Patrol Vehicle Based on Rivian R2",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T14:02:40.245951-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "SanDisk Launches SANDISK Guardian Series High-Endurance Storage Solutions",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T14:02:40.253455-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "Evercore ISI Adjusts Price Target on AppLovin to $600 From $540",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T14:02:40.463211-05:00",
+    "symbols": [
+      "FCX"
+    ],
+    "headline": "Finlay Minerals Announces Gold-Copper Discovery at PIL Project",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

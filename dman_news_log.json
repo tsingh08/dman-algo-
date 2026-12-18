@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-17T14:30:16.835893-05:00",
-    "symbols": [
-      "CMPS"
-    ],
-    "headline": "Compass Pathways Plans To Donate Commercial Supply Of COMP360 Psilocybin To US Department Of Veterans Affairs For Treatment Of Veterans Living With TRD, Post FDA Approval",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T14:33:27.064564-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Private Markets Shrug Off Tech Sell-Off as Forge Index Jumps 8% in November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T14:33:27.193381-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Mark Yusko Says Bitcoin in &#39;Screaming Buy&#39; Zone, Eyes 2027 Fund",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-17T14:33:30.392460-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Mark Yusko Says Bitcoin in &#39;Screaming Buy&#39; Zone, Eyes 2027 Fund",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-17T14:33:30.936542-05:00",
     "symbols": [
       "BIDU"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T09:45:29.684920-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Extole Launches Bidirectional Data Integration on Snowflake AI Data Cloud",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-18T09:45:29.689638-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Morgan Stanley Maintains Buy Rating on Snowflake and Adjusts Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-18T09:45:29.720985-05:00",
+    "symbols": [
+      "AFRM"
+    ],
+    "headline": "Affirm Partners With FARFETCH to Bring BNPL to Luxury Shoppers",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T09:45:29.738029-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Superplanet Media and Chartis Announce Jumanji: Open World Activation on Roblox",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

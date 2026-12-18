@@ -58410,8 +58410,8 @@
 "ai_score": 3,
 "ai_v": 2,
 "ai_p": 0.2,
-"seen": 22,
-"last_ts": "2026-12-18T12:34:23.619532-05:00",
+"seen": 24,
+"last_ts": "2026-12-18T12:55:55.703796-05:00",
 "entry_min": 31.1,
 "entry_max": 31.36
 },
@@ -58422,7 +58422,7 @@
 "setup": "Gap & Hold",
 "bias": "LONG",
 "taken": false,
-"reject": "setup disabled: 21W/60L over 81 live trades (26% WR, -99.4% ",
+"reject": "setup disabled: 21W/61L over 82 live trades (26% WR, -99.4% ",
 "score": 100,
 "final_score": 100.0,
 "ai_scored": false,
@@ -58476,8 +58476,8 @@
 "ai_score": 4,
 "ai_v": 2,
 "ai_p": 0.3,
-"seen": 3,
-"last_ts": "2026-12-18T12:34:24.117572-05:00",
+"seen": 4,
+"last_ts": "2026-12-18T12:55:56.304474-05:00",
 "entry_min": 61.2,
 "entry_max": 61.2
 }

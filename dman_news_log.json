@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-18T09:37:45.485251-05:00",
-    "symbols": [
-      "CSCO"
-    ],
-    "headline": "Shares of companies within the broader tech sector are trading higher as tailwinds from yesterday\u2019s chip rally extend into today\u2019s session, signaling growing demand. Strength may also be ahead of Micron Technology\u2019s Q1 earnings report, scheduled for after the market closes, as investors continue to digest yesterday\u2019s announcement that the company expanded its partnership with Apple.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T09:37:45.700846-05:00",
-    "symbols": [
-      "XYZ"
-    ],
-    "headline": "Block Agrees to $964 Million Penalty Over Anti-Money Laundering Failures",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-18T09:37:45.705571-05:00",
-    "symbols": [
-      "XYZ"
-    ],
-    "headline": "Block  Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-18T09:37:45.921251-05:00",
-    "symbols": [
-      "TTMI"
-    ],
-    "headline": "Shares of electronic equipment, instruments & components companies are trading higher alongside chipmakers as yesterday\u2019s rally extends into today\u2019s session. Investors are also evaluating AI infrastructure growth and how it could raise component demand and new order opportunities.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:37:46.133915-05:00",
-    "symbols": [
-      "TRMB"
-    ],
-    "headline": "Bernstein Adjusts Trimble Price Target to $72 From $67",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T09:37:46.347127-05:00",
-    "symbols": [
-      "AXON"
-    ],
-    "headline": "Axon shares are trading higher after the company announced widespread adoption of its Skydio-powered drone programs, reducing priority response times by up to 65%.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T09:37:46.563376-05:00",
-    "symbols": [
-      "SHAZ"
-    ],
-    "headline": "Sharon AI CEO Says AI Infrastructure Demand Continues to Outstrip Supply",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T09:37:46.568332-05:00",
-    "symbols": [
-      "SHAZ"
-    ],
-    "headline": "Sharon AI Secures $400M Brookfield GPU-Backed Debt Facility, Successfully Deploys 8K NVIDIA B300 GPU Cluster In Sydney, Australia",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T09:37:46.784396-05:00",
-    "symbols": [
-      "ESS"
-    ],
-    "headline": "Essex Property Trust Reaches $19.25 Million Class Action Settlement Over Security Deposit Charges",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-18T09:37:46.996749-05:00",
     "symbols": [
       "TKLF"
@@ -4995,6 +4905,96 @@
       "KMX"
     ],
     "headline": "Micron Slides 8%, Cyber Stocks Soar as S&amp;P 500 Extends Rebound: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T12:55:33.315347-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Space Stock Tracker: Bill Ackman Backs SpaceX, Rocket Lab Closes Iridium Deal and More Sector News",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T12:55:34.870293-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Space Stock Tracker: Bill Ackman Backs SpaceX, Rocket Lab Closes Iridium Deal and More Sector News",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T12:55:38.141246-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Space Stock Tracker: Bill Ackman Backs SpaceX, Rocket Lab Closes Iridium Deal and More Sector News",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T12:55:44.439511-05:00",
+    "symbols": [
+      "DJT"
+    ],
+    "headline": "Space Stock Tracker: Bill Ackman Backs SpaceX, Rocket Lab Closes Iridium Deal and More Sector News",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T12:55:45.975203-05:00",
+    "symbols": [
+      "SPCE"
+    ],
+    "headline": "Space Stock Tracker: Bill Ackman Backs SpaceX, Rocket Lab Closes Iridium Deal and More Sector News",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T12:55:49.484807-05:00",
+    "symbols": [
+      "TMS"
+    ],
+    "headline": "Roth Capital Initiates Coverage On Teamshares with Buy Rating, Announces Price Target of $12",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T12:55:49.753870-05:00",
+    "symbols": [
+      "CCL"
+    ],
+    "headline": "Carnival Stock Jumps After Earnings: Why a Weak 2027 Outlook Isn&#39;t Spoiling the Rally",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T12:55:50.525946-05:00",
+    "symbols": [
+      "BB"
+    ],
+    "headline": "Shares of cybersecurity-related companies are trading higher amid multiple catalysts including a rotation out of AI hardware stocks after Micron's Q1 financial results and lackluster guidance, as well as numerous breaches of U.S. federal and state government portals and tech platforms by exploiting Microsoft IIS and ASP.NET. Also, an FBI warning on North Korean hackers targeting crypto engineers may help bring more attention to the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T12:55:50.795644-05:00",
+    "symbols": [
+      "KMX"
+    ],
+    "headline": "CarMax shares are trading higher after multiple analysts raised their respective price targets on the stock.",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

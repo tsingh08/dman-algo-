@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-18T10:07:48.073316-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Michigan Consumer Sentiment For December 56.4 Vs 55.7 Est.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T10:07:57.210849-05:00",
-    "symbols": [
-      "BDL"
-    ],
-    "headline": "Flanigan&#39;S Enterprises Q4 EPS $1.23 Up From $0.48 YoY, Sales $57.407M Up From $49.190M YoY",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T10:07:57.426233-05:00",
-    "symbols": [
-      "CCL"
-    ],
-    "headline": "Carnival shares are trading higher after the company reported better-than-expected Q4 financial results and raised its quarterly dividend by 33% To $0.20 per share.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T10:07:57.431353-05:00",
-    "symbols": [
-      "CCL"
-    ],
-    "headline": "Carnival Sees FY2027 Adj EPS $2.50 vs $2.58 Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T10:07:57.436483-05:00",
-    "symbols": [
-      "CCL"
-    ],
-    "headline": "Carnival Sees Q1 Adj EPS $0.07 vs $0.10 Est",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T10:07:57.441594-05:00",
-    "symbols": [
-      "CCL"
-    ],
-    "headline": "Carnival Corporation Raises Quarterly Dividend From $0.15 To $0.20 Per Share For Q1 2027, Payable February 26, 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-18T10:07:57.446903-05:00",
     "symbols": [
       "CCL"
@@ -4995,6 +4935,66 @@
       "BB"
     ],
     "headline": "Amerx Maintains Buy on BlackBerry, Raises Price Target to $16.5",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T13:35:27.167938-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Cintas Has Room To Run, But A Cooling Job Market Poses Risks: Analyst",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T13:35:27.171284-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Cintas Has Room to Run, but a Cooling Job Market Poses Risks: Analyst",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T13:35:41.898257-05:00",
+    "symbols": [
+      "BDL"
+    ],
+    "headline": "Flanigan's Enterprises, Inc. Reports Fiscal Year 2026 Financial Results",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T13:35:42.312494-05:00",
+    "symbols": [
+      "CCL"
+    ],
+    "headline": "Carnival shares are trading higher after the company reported better-than-expected Q4 financial results and raised its quarterly dividend by 33% To $0.20 per share.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T13:35:42.315641-05:00",
+    "symbols": [
+      "CCL"
+    ],
+    "headline": "Carnival Sees FY2027 Adj EPS $2.50 vs $2.58 Est",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T13:35:42.603597-05:00",
+    "symbols": [
+      "BB"
+    ],
+    "headline": "Why BlackBerry Stock Is Soaring\u2014And Why Analysts Say Upside May Be Limited?",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

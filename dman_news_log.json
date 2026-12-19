@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-18T11:14:11.956821-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Qualcomm Confirms Global Job Cuts",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T11:14:11.962062-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Why Is BlackBerry Stock Trading Lower Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T11:14:11.967802-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "&#39;Qualcomm Is Engaged In Global Qualcomm-Wide Headcount Reduction Process Across Enlarged Group&#39; - Reuters",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T11:14:11.973017-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "&#39;Qualcomm Says Further Headcount Reductions Do Not Impact Qualcomm&#39;s And Bidco&#39;s Fundamental Rationale For Acquisition&#39; - Reuters",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T11:14:12.193087-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Shares of semiconductor and chip companies are trading lower amid sympathy with Micron Technology after that company reported Q1 financial results and noted a flat gross margin outlook, higher fabrication costs, slowing sequential NAND and DRAM prices, weaker PC and smartphone demand, and regulatory risk from chip controls and data center financing and policy.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T11:14:13.120590-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "&#39;Eli Lilly Plans Fast Launch Of Foundayo Obesity And Diabetes Pill Across Europe&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-18T11:14:13.126384-05:00",
     "symbols": [
       "LLY"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-18T20:02:40.206596-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Schedules Fourth-Quarter and Full-Year 2026 Earnings Call",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-18T20:02:40.373257-05:00",
+    "symbols": [
+      "WRD"
+    ],
+    "headline": "WeRide Unveils World's First Mass-Produced Right-Hand-Drive Robotaxi",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T20:02:40.537630-05:00",
+    "symbols": [
+      "PONY"
+    ],
+    "headline": "Pony.ai and Verne Expand Robotaxi Testing in Zagreb",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-18T20:02:40.700784-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Microsoft 365 Copilot Paid Seat Growth Slows in September Quarter",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T20:02:40.704699-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Microsoft Accelerates Post-Quantum Cryptography Transition to 2027",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-18T20:03:40.168259-05:00",
+    "symbols": [
+      "LICN"
+    ],
+    "headline": "Lichen International Reports Revenue Breakthroughs from Shandong Empowerment Project",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

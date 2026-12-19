@@ -103,6 +103,7 @@ def _today_bar_ts() -> str:
 _flags_isolation = None
 _wl_isolation = None
 _journal_isolation = None
+_spreads_only_isolation = None
 _halt_isolation = None
 _probation_isolation = None
 _outcomes_isolation = None
@@ -135,6 +136,14 @@ def setUpModule():
     global _journal_isolation
     _journal_isolation = patch.object(a, "ENABLE_WEEKLY_JOURNAL", False)
     _journal_isolation.start()
+    # Spreads-only (2026-12-19) routes every option BUY to the call spread and
+    # makes strangles advisory. The single-call, single-put and strangle tests
+    # pin mechanics that still exist behind `/flags spreadsonly off`, so the
+    # suite runs with it off; TestOptionsSpreadsOnly turns it back on and
+    # checks the production default.
+    global _spreads_only_isolation
+    _spreads_only_isolation = patch.object(a, "OPTIONS_SPREADS_ONLY", False)
+    _spreads_only_isolation.start()
     # The daily-loss stop latches to a file once tripped, which is right in
     # production and poisonous in a suite: one test simulating a losing day
     # would halt every test that ran after it. Here the guards see the
@@ -227,6 +236,8 @@ def tearDownModule():
         _wl_isolation.stop()
     if _journal_isolation is not None:
         _journal_isolation.stop()
+    if _spreads_only_isolation is not None:
+        _spreads_only_isolation.stop()
 
 def _options_on(tc):
     """The buy-side options paths are OFF by default since 2026-10-25. Tests of
@@ -22579,7 +22590,7 @@ class TestStrangleIsOnePositionWithTwoLegs(unittest.TestCase):
                         "bid": 0.98, "ask": 1.02, "iv_pct": 20, "volume": 10, "oi": 10}}
 
     def _ctx(self, client, cash=(True, "")):
-        return [patch.object(a, "flag", return_value=True),
+        return [patch.object(a, "flag", side_effect=lambda n, d: n != "OPTIONS_SPREADS_ONLY"),
                 patch.object(a, "_entry_circuit_breakers_ok", return_value=(True, "")),
                 patch.object(a, "_is_duplicate_alert", return_value=False),
                 patch.object(a, "_save_last_alert"),
@@ -25298,7 +25309,7 @@ class TestEventStrangleDecidedOnLiveQuotes(unittest.TestCase):
                   "move_needed_pct": 9.0, "expected_move_pct": 1.0,
                   "call": {"premium": 1.0}, "put": {"premium": 1.0}}
         with patch.object(a, "_is_duplicate_alert", side_effect=dup), \
-             patch.object(a, "flag", return_value=True), \
+             patch.object(a, "flag", side_effect=lambda n, d: n != "OPTIONS_SPREADS_ONLY"), \
              patch.object(a, "_entry_circuit_breakers_ok", return_value=(True, "")), \
              patch.object(a, "PositionTracker", return_value=MagicMock(positions=[])):
             a._submit_strangle(result, "FOMC")
@@ -35237,14 +35248,15 @@ class TestKilledSetupTakesThePltrSpreadOnly(unittest.TestCase):
         with patch.object(a, "ENABLE_MOMENTUM_SPREADS", False):
             self.assertFalse(ok(self._sig()))
 
-    def _submit(self, sig, spread_ok=True):
+    def _submit(self, sig, spread_ok=True, route=(True, False)):
         # ExitStack, not one `with`: Python 3.11 (CI) allows 20 nested blocks.
         with contextlib.ExitStack() as st:
             P = lambda *a_, **k: st.enter_context(patch.object(a, *a_, **k))
             P("_options_eligible", return_value=(True, False))
-            P("_options_route", return_value=(True, False))
-            single = P("_submit_path_options_attempt")
-            shares = P("_submit_path_shares")
+            P("_options_route", return_value=route)
+            single = P("_submit_path_options_attempt",
+                       return_value=(False, None, False, False, None))
+            shares = P("_submit_path_shares", return_value=(True, False, None, None))
             spread = P("_try_momentum_call_spread", return_value=spread_ok)
             not_taken = P("_mark_signal_not_taken")
             P("_disabled_setups_alert")
@@ -35289,6 +35301,121 @@ class TestKilledSetupTakesThePltrSpreadOnly(unittest.TestCase):
         self.assertTrue(any("setup disabled" in c.args[1] for c in not_taken.call_args_list))
 
 
+class TestOptionsSpreadsOnly(unittest.TestCase):
+    """Operator 2026-12-19: option buys are defined-risk spreads only. Single
+    long calls/puts were the worst live family (17 fills, -$1,205)."""
+
+    _sig = TestKilledSetupTakesThePltrSpreadOnly._sig        # shared harness,
+    _submit = TestKilledSetupTakesThePltrSpreadOnly._submit  # not its tests
+
+    def setUp(self):
+        for _p in (patch.object(a, "check_macro_safe", return_value=(True, 0)),
+                   patch.object(a, "_MAJOR_MACRO_EVENT_DATES", ()),
+                   patch.object(a, "_setup_is_disabled", return_value=(False, "")),
+                   patch.object(a, "_ticker_bench_reason", return_value=""),
+                   patch.object(a, "flag", side_effect=lambda n, d: d),
+                   patch.object(a, "OPTIONS_SPREADS_ONLY", True)):
+            _p.start(); self.addCleanup(_p.stop)
+
+    def test_production_default_is_on(self):
+        src = inspect.getsource(a)
+        self.assertRegex(src, r"(?m)^OPTIONS_SPREADS_ONLY\s*=\s*True")
+        self.assertEqual(a.TOGGLEABLE_FLAGS["spreadsonly"][0], "OPTIONS_SPREADS_ONLY")
+
+    def test_a_call_signal_buys_the_spread_never_the_single_call(self):
+        spread, single, shares, _nt = self._submit(self._sig(setup="Day 2 Continuation"))
+        spread.assert_called_once()
+        self.assertFalse(any(c.args[2] for c in single.call_args_list),
+                         "the single-call attempt must run with _use_options False")
+        shares.assert_not_called()
+
+    def test_no_spread_falls_back_to_shares_like_a_missing_call(self):
+        spread, single, shares, _nt = self._submit(self._sig(setup="Day 2 Continuation"),
+                                                   spread_ok=False)
+        spread.assert_called_once()                 # tried once, not twice
+        self.assertFalse(any(c.args[2] for c in single.call_args_list))
+        shares.assert_called_once()
+
+    def test_a_single_put_is_skipped(self):
+        spread, single, shares, nt = self._submit(
+            self._sig(setup="Day 2 Continuation", bias="SHORT"), route=(False, True))
+        spread.assert_not_called(); single.assert_not_called(); shares.assert_not_called()
+        self.assertTrue(any("single puts off" in c.args[1] for c in nt.call_args_list))
+
+    def test_strangles_stay_advisory(self):
+        with patch.object(a, "flag", side_effect=lambda n, d: d), \
+             patch.object(a, "ENABLE_STRANGLE_AUTO_EXEC", True), \
+             patch.object(a, "_entry_circuit_breakers_ok") as breakers:
+            msg = a._submit_strangle({"ticker": "SPY"}, "CPI")
+        self.assertIn("spreads only", msg)
+        breakers.assert_not_called()
+
+
+class TestShareTakeProfitThreePercent(unittest.TestCase):
+    """Operator 2026-12-19: shares take profit at +3% of the resting limit,
+    keep the original stop, and the bot's trail progression leaves it alone.
+    Minute-bar replay of 165 live signals: -0.57% / 76% win vs the live
+    exit's -2.77% / 12% win."""
+
+    def _sig(self, **kw):
+        base = dict(ticker="TESTX", setup="Day 2 Continuation", bias="LONG",
+                    entry=100.0, stop=90.0, target1=125.0, target2=140.0,
+                    rr=2.5, rsi=60, rvol=2.0, reason="t", shares=2)
+        base.update(kw)
+        return a.ProSignal(**base)
+
+    def _send(self, sig):
+        mock_order = MagicMock(); mock_order.id = "abc123"
+        mock_client = MagicMock()
+        mock_client.get_account.return_value = MagicMock(cash="100000")
+        mock_client.submit_order.return_value = mock_order
+        with patch.object(a, "get_alpaca_client", return_value=mock_client), \
+             patch.object(a, "_cash_available_for", return_value=(True, "")), \
+             patch.object(a, "flag", side_effect=lambda n, d: d), \
+             contextlib.redirect_stdout(io.StringIO()):
+            a.submit_alpaca_trade(sig)
+        return mock_client.submit_order.call_args[0][0]
+
+    def test_defaults(self):
+        self.assertEqual(a.SHARE_TAKE_PROFIT_PCT, 3.0)
+        self.assertEqual(a.SHARE_MIN_REWARD_RISK, 0.0)
+
+    def test_bracket_take_profit_is_three_percent_over_the_resting_limit(self):
+        sig = self._sig()
+        req = self._send(sig)
+        limit = float(req.limit_price)                       # 97.00 pullback limit
+        self.assertAlmostEqual(float(req.take_profit.limit_price), round(limit * 1.03, 2))
+        self.assertEqual(float(req.stop_loss.stop_price), 90.0)   # original stop kept
+        self.assertAlmostEqual(sig.target1, round(limit * 1.03, 2))
+        self.assertTrue(sig.fixed_tp)
+
+    def test_zero_restores_the_setup_target(self):
+        with patch.object(a, "SHARE_TAKE_PROFIT_PCT", 0.0):
+            req = self._send(self._sig())
+        self.assertEqual(float(req.take_profit.limit_price), 125.0)
+
+    def test_swing_entries_keep_no_take_profit(self):
+        sig = self._sig()
+        sig.swing_mode = True
+        req = self._send(sig)
+        self.assertIsNone(getattr(req, "take_profit", None))
+        self.assertFalse(getattr(sig, "fixed_tp", False))
+
+    def test_fixed_tp_positions_are_never_progressed_to_a_trail(self):
+        pos = a.OpenPosition(ticker="TESTX", bias="LONG", setup="Day 2 Continuation",
+                             entry=100.0, stop=90.0, target1=103.0, target2=140.0,
+                             shares=2, entry_date="2026-12-21", stop_stage="fixed_tp")
+        mock_client = MagicMock()
+        with patch.object(a, "get_alpaca_client", return_value=mock_client):
+            self.assertIsNone(a._progress_equity_stop_to_trailing(pos, cur_price=110.0))
+        mock_client.get_orders.assert_not_called()
+        mock_client.cancel_order_by_id.assert_not_called()
+
+    def test_the_three_to_one_gate_no_longer_skips_shares(self):
+        src = inspect.getsource(a._submit_signals_to_alpaca)
+        self.assertIn("if not oid and SHARE_MIN_REWARD_RISK > 0:", src)
+
+
 class TestSharesNeedThreeToOne(unittest.TestCase):
     """Operator 2026-12-12: "i want 3 to 1 potential of gains on a trade" --
     for shares; the PLTR-pattern ATM call spread is kept as it is."""
@@ -35298,6 +35425,7 @@ class TestSharesNeedThreeToOne(unittest.TestCase):
                            stop=stop, target1=t1, target2=t1 + 2, rr=0, rsi=50.0, rvol=2.0,
                            reason="t", confluence_score=100, shares=5, cost=entry * 5)
 
+    @patch.object(a, "SHARE_MIN_REWARD_RISK", 3.0)   # retired 2026-12-19; the check stays
     def test_the_ratio(self):
         ok = a._share_reward_risk_ok
         self.assertEqual(ok(self._sig())[0], True)                       # exactly 3:1

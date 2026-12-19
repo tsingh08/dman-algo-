@@ -649,6 +649,15 @@ EARNINGS_SPREAD_TAKE_PROFIT_PCT= 0.70    # optional early close at this fraction
 # does NOT need _options_earned() (operator's choice), but still needs a setup
 # the kill switch has not disabled. `/flags mspread off` stops it.
 ENABLE_MOMENTUM_SPREADS       = True
+# Option BUYS are defined-risk spreads only (operator 2026-12-19). Single long
+# calls/puts were the worst live family: 17 fills, 47% win, -$1,205 -- the
+# losers ran to -50..-100% of premium. A signal that would have bought a single
+# call tries the momentum call spread instead (same budget; max loss = debit),
+# and falls back to shares exactly as a failed call did. There is no put
+# spread builder, so a single put is skipped; event strangles (two single
+# legs) stay advisory. Option buying stays ON. `/flags spreadsonly off` restores
+# single contracts.
+OPTIONS_SPREADS_ONLY          = True
 MOMENTUM_SPREAD_MIN_PRICE     = 100.0   # below this, a call or shares already fit the budget
 MOMENTUM_SPREAD_LONG_OTM_PCT  = 0.0     # long leg at the money
 MOMENTUM_SPREAD_SHORT_OTM_PCT = 0.03    # start 3% wide, narrow to fit the budget
@@ -3150,6 +3159,9 @@ TOGGLEABLE_FLAGS = {
     "strangle":("ENABLE_STRANGLE_AUTO_EXEC",
                 "event strangles on SPY/QQQ: advisory + automatic order. OFF "
                 "sends neither (bought event vol lost every year studied)."),
+    "spreadsonly":("OPTIONS_SPREADS_ONLY",
+                "option buys are debit spreads only: no single calls/puts, "
+                "strangles advisory only. OFF restores single contracts."),
     "shadow":  ("ENABLE_SHADOW_REVIEW",
                 "second-opinion reviewer on alerted signals and DMan plays. "
                 "Records a verdict only — never blocks a trade."),
@@ -13657,6 +13669,10 @@ def _progress_equity_stop_to_trailing(pos: "OpenPosition", cur_price: float,
         return None
     if pos.stop_stage == "trailing":
         return None
+    # A +N% take-profit bracket (SHARE_TAKE_PROFIT_PCT) is the measured exit:
+    # cancelling its stop to arm a trail would also drop its take-profit.
+    if pos.stop_stage == "fixed_tp":
+        return None
     _gate = trigger_price if trigger_price is not None else pos.target1
     if _gate <= 0 or cur_price < _gate or pos.entry <= 0:
         return None
@@ -13980,7 +13996,10 @@ def _check_equity_position_target(pos: dict, cur_price: Optional[float] = None) 
                 _stop_msg = f"\n🔒 {_prog}"
         except Exception as _pe:
             print(f"  ⚠️  {t}: stop progression failed — {_pe}")
-        if _stop_msg or pos.get("stop_stage") == "trailing":
+        if pos.get("stop_stage") == "fixed_tp":
+            _t1_tail = (f"The broker take-profit at ${_t1e} sells the position — "
+                        f"no action needed.")
+        elif _stop_msg or pos.get("stop_stage") == "trailing":
             _t1_tail = (f"Trailing stop manages the exit — no action needed "
                         f"(tightens to {TRAIL_TIGHTEN_PCT:.0f}% at "
                         f"+{TRAIL_TIGHTEN_GAIN_PCT:.0f}% or T2 ${_t2e}).{_stop_msg}")
@@ -16718,6 +16737,12 @@ def _reanchor_entries_to_fills(_pt_r, _alp_positions: dict) -> list:
             # Equity shorts are not opened (ALLOW_SHORTS=False) and the
             # arithmetic below assumes a long, so do not guess at one.
             if _rp.bias != "LONG" or _rp.stop_stage == "trailing":
+                continue
+            if _rp.stop_stage == "fixed_tp":
+                # The bracket's legs are fixed at the broker; only the entry
+                # is corrected, so the record shows what is really resting.
+                _rp.entry = _actual_entry
+                _updated.append(_rp.ticker)
                 continue
             _risk = abs(_rp.entry - _rp.stop)
             _rp.entry   = _actual_entry
@@ -25130,6 +25155,9 @@ def _submit_strangle(result: dict, event: str) -> str:
     """
     if not flag("ENABLE_STRANGLE_AUTO_EXEC", ENABLE_STRANGLE_AUTO_EXEC):
         return "📋 Advisory only — <code>/flags strangle on</code> to auto-execute."
+    if flag("OPTIONS_SPREADS_ONLY", OPTIONS_SPREADS_ONLY):
+        return ("📋 Advisory only — option buys are spreads only (a strangle is two "
+                "single contracts). <code>/flags spreadsonly off</code> to auto-execute.")
     _ok, _why = _entry_circuit_breakers_ok()
     if not _ok:
         return f"⛔ Not executed — {_why}"
@@ -31968,6 +31996,16 @@ def submit_alpaca_trade(signal: ProSignal) -> tuple[Optional[str], Optional[str]
     stop_px   = round(signal.stop,    2)
     target_px = round(signal.target1, 2)
     label     = "PAPER" if ALPACA_PAPER else "LIVE"
+    # +N% take-profit off the price actually resting (SHARE_TAKE_PROFIT_PCT,
+    # 2026-12-19). Only the full bracket carries a take-profit; swing (OTO)
+    # and no-stop entries have none and keep their own exits.
+    _tp_pct = float(SHARE_TAKE_PROFIT_PCT or 0)
+    if (_tp_pct > 0 and not getattr(signal, "no_stop_entry", False)
+            and not signal.swing_mode):
+        target_px = round(limit_px * (1 + _tp_pct / 100) if signal.bias == "LONG"
+                          else limit_px * (1 - _tp_pct / 100), 2)
+        signal.target1 = target_px
+        signal.fixed_tp = True
 
     try:
         if getattr(signal, "no_stop_entry", False):
@@ -35954,14 +35992,29 @@ def _killed_setup_spread_ok(sig) -> bool:
         return False
 
 
-# Share trades must offer at least 3:1 (operator 2026-12-12: "i want 3 to 1
-# potential of gains on a trade"). Checked at the order, on the live
-# re-anchored entry/stop/target1 (target1 is the bracket's take-profit).
-# Deliberately NOT applied to the PLTR-pattern ATM call spread: the operator
-# kept that as it is -- it pays ~1.5:1 at most and earns by winning often
-# (14/17 in the 2026-12-12 replay). Nor to MIN_RR, which gates signal
-# GENERATION and so also feeds the spread.
-SHARE_MIN_REWARD_RISK = 3.0
+# Share trades had to offer 3:1 (operator 2026-12-12). RETIRED 2026-12-19 by
+# the operator, with SHARE_TAKE_PROFIT_PCT below: a minute-bar replay of the
+# 165 LONG live signals in dman_live_outcomes.csv put 3:1-style targets
+# (TP +10/+15%) among the WORST exits tested, and a +3% take-profit with the
+# original stop the best. 0 disables the gate; the check is kept so the rule
+# can come back as a number. MIN_RR still gates signal GENERATION.
+SHARE_MIN_REWARD_RISK = 0.0
+
+# Share brackets take profit at +N% of the actual entry limit, whatever the
+# setup's own target1 was (operator 2026-12-19). Minute-bar replay of 165 LONG
+# live signals (2026-05-28..12-17, Alpaca SIP 1-min RTH bars, stop checked
+# before target inside a bar, 0.1-0.3% cost):
+#                         all 165          $10+ (105)       WATCHLIST (18)
+#   +3% TP, orig stop     -0.57%  76% win  -0.43%  73% win  +0.71%  78% win
+#   live exit (BE@5, T2)  -2.77%  12% win  -3.18%  15% win  -2.35%  11% win
+# beat the live exit in both halves (p<0.001) and held with entries forced
+# after 10:00/11:00 and 0.3-0.5% extra stop slippage ($10+, entry >= 10:00:
+# +0.43% vs -1.83%). Not a proven edge on its own -- all-signal mean is still
+# slightly negative -- but it loses far less than the exit it replaces. The
+# position is marked stop_stage="fixed_tp": the bracket owns the exit and the
+# bot's breakeven/trailing progression leaves it alone. Swing (OTO, no TP) and
+# no-stop entries are unchanged. 0 restores the setup's target1.
+SHARE_TAKE_PROFIT_PCT = 3.0
 
 
 def _share_reward_risk_ok(sig) -> tuple[bool, float]:
@@ -36060,7 +36113,9 @@ def _try_momentum_call_spread(sig, risk_mult: float) -> bool:
         px = float(get_live_price(sig.ticker) or sig.entry)
     except Exception:
         px = float(sig.entry)
-    print(f"  🪜 {sig.ticker}: single call over budget — trying ATM call spread  budget=${budget:.0f}")
+    _why_spread = ("spreads only" if flag("OPTIONS_SPREADS_ONLY", OPTIONS_SPREADS_ONLY)
+                   else "single call over budget")
+    print(f"  🪜 {sig.ticker}: {_why_spread} — trying ATM call spread  budget=${budget:.0f}")
     leg = _find_spread_legs(client, sig.ticker, px, "CALL", budget,
                             long_otm_pct=MOMENTUM_SPREAD_LONG_OTM_PCT,
                             short_otm_pct=MOMENTUM_SPREAD_SHORT_OTM_PCT,
@@ -36503,6 +36558,8 @@ def _submit_path_record_fill(_opt_contract, _submit_err, _use_options, _use_puts
                 # trades swing mode existed to avoid.
                 day_only   = (sig.setup == MOMENTUM_DAY_ONLY_SETUP
                               and not getattr(sig, "swing_mode", False)),
+                # The bracket's +N% take-profit owns the exit (2026-12-19).
+                stop_stage = "fixed_tp" if getattr(sig, "fixed_tp", False) else "initial",
             ))
             if not _tracked:
                 print(f"  ⚠️  MAX_POSITIONS reached — cancelling {sig.ticker} order {oid[:8]}")
@@ -36905,6 +36962,25 @@ def _submit_signals_to_alpaca(signals: list[ProSignal], size_mult: float = 1.0) 
                                                    f"no PLTR-pattern spread placed")
             continue
 
+        # Spreads only (OPTIONS_SPREADS_ONLY, 2026-12-19): the single call
+        # becomes the momentum call spread; if that is refused the signal falls
+        # back to shares exactly as an unavailable call did. A single put has no
+        # spread equivalent here, so the SHORT signal is skipped.
+        _spread_tried = False
+        if (_use_options or _use_puts) and flag("OPTIONS_SPREADS_ONLY", OPTIONS_SPREADS_ONLY):
+            if _use_puts:
+                print(f"  ⏭️  {sig.ticker}: single puts off (spreads only) — SHORT signal skipped")
+                _mark_signal_not_taken(sig.ticker, "single puts off (spreads only)")
+                continue
+            _spread_tried = True
+            if _try_momentum_call_spread(sig, _risk_off_mult):
+                already_tracked.add(sig.ticker)
+                pt._load()
+                continue
+            print(f"  ↩️  {sig.ticker}: no call spread (spreads only, no single call) — "
+                  f"falling back to shares")
+            _use_options = False
+
         _skip_options_attempt, _opt_contract, _use_options, _use_puts, oid = _submit_path_options_attempt(_opt_contract, _risk_off_mult, _use_options, _use_puts, cur, oid, sig)
         if _skip_options_attempt:
             continue
@@ -36914,7 +36990,7 @@ def _submit_signals_to_alpaca(signals: list[ProSignal], size_mult: float = 1.0) 
         # to trade -- the shares path must never see qty=0.
         # The single call did not fit. On a high-priced name, one or two shares
         # is not the trade either -- an ATM call spread for the same budget is.
-        if (_calls_route and not _use_options and not oid
+        if (_calls_route and not _use_options and not oid and not _spread_tried
                 and (sig.shares <= 0 or sig.entry >= MOMENTUM_SPREAD_MIN_PRICE)):
             if _try_momentum_call_spread(sig, _risk_off_mult):
                 # The spread was recorded by its own PositionTracker, so this
@@ -36930,10 +37006,10 @@ def _submit_signals_to_alpaca(signals: list[ProSignal], size_mult: float = 1.0) 
                   f"the risk budget — skipping")
             continue
 
-        # 3:1 or no share trade (operator 2026-12-12). Measured on the prices
-        # actually being sent: the bracket's take-profit is target1, so that is
-        # the reward; the stop is the risk.
-        if not oid:
+        # 3:1 or no share trade (operator 2026-12-12; off since 2026-12-19,
+        # see SHARE_MIN_REWARD_RISK). Measured on the prices actually being
+        # sent: the bracket's take-profit is target1, the stop is the risk.
+        if not oid and SHARE_MIN_REWARD_RISK > 0:
             _rr_ok, _rr_now = _share_reward_risk_ok(sig)
             if not _rr_ok:
                 print(f"  📐 {sig.ticker:<8} shares skipped — reward:risk {_rr_now:.2f}:1 "

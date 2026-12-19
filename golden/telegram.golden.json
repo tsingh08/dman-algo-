@@ -126,6 +126,11 @@
     ],
     [
      "flag",
+     "('OPTIONS_SPREADS_ONLY', True)",
+     "[]"
+    ],
+    [
+     "flag",
      "('ENABLE_SHADOW_REVIEW', True)",
      "[]"
     ],
@@ -223,6 +228,11 @@
     [
      "flag",
      "('ENABLE_STRANGLE_AUTO_EXEC', True)",
+     "[]"
+    ],
+    [
+     "flag",
+     "('OPTIONS_SPREADS_ONLY', True)",
      "[]"
     ],
     [

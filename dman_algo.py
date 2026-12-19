@@ -33616,6 +33616,66 @@ def _describe_occ_symbol(occ: str) -> str:
         return occ
 
 
+EOD_MARK_GAP_MIN_USD = 25.0      # smaller mark-vs-mid gaps are not worth a line
+EOD_MARK_GAP_MIN_PCT = 1.0       # ... nor ones under 1% of equity
+
+
+def _option_marks_vs_mids(positions) -> Optional[tuple]:
+    """(Alpaca's value, value at live quote mids) of the option positions,
+    in dollars; None when there are none or any leg has no two-sided quote
+    (a partial sum would be worse than none)."""
+    _mark = _mid = 0.0
+    _n = 0
+    for _p in positions or []:
+        _sym = str(getattr(_p, "symbol", "") or "")
+        if len(_sym) < 15 or _sym[-9] not in "CP" or not _sym[-8:].isdigit():
+            continue
+        _snap = _get_option_snapshot(_sym)
+        if not _snap or not _snap.get("bid") or not _snap.get("mid"):
+            return None
+        _mark += float(getattr(_p, "market_value", 0) or 0)
+        _mid += float(getattr(_p, "qty", 0) or 0) * float(_snap["mid"]) * 100
+        _n += 1
+    return (_mark, _mid) if _n else None
+
+
+def _eod_pnl_context_lines(positions, equity: float, day_pl: float) -> list:
+    """Lines under the EOD headline that say what the day's number is made of.
+
+    2026-12-18: the summary read "Day P&L -$378.01 (-17.64%)" in red. The bot
+    had lost nothing: about -$376 of it was the operator's new AMD Jul-27
+    610/620 spread, and that was a MARK, not a loss -- Alpaca valued the two
+    thin legs off stale prints (the short 620C marked ABOVE the long 610C,
+    which no market allows), -$90 for a spread paid $286 and quoting ~$415
+    at the mid. Equity never fell 17%; the headline made it look like it did.
+    Two lines, each only when it matters:
+      * core holds (the operator's own positions) vs the rest, and
+      * option value at live quote mids when Alpaca's marks are far off.
+    """
+    out: list = []
+    try:
+        _core = 0.0
+        _have_core = False
+        for _p in positions or []:
+            _sym = str(getattr(_p, "symbol", "") or "").upper()
+            if _sym and _is_core_hold(_sym):
+                _core += float(getattr(_p, "unrealized_intraday_pl", 0) or 0)
+                _have_core = True
+        if _have_core and abs(_core) >= 0.01:
+            out.append(f"  ↳ your core holds ${_core:+.2f} · everything else ${day_pl - _core:+.2f}")
+        _mv = _option_marks_vs_mids(positions)
+        if _mv:
+            _gap = _mv[1] - _mv[0]
+            if abs(_gap) >= max(EOD_MARK_GAP_MIN_USD, equity * EOD_MARK_GAP_MIN_PCT / 100):
+                out.append(
+                    f"  ℹ️ Alpaca marks your options at ${_mv[0]:,.0f}; at live quote mids "
+                    f"they are ${_mv[1]:,.0f} (thin legs mark off stale prints). "
+                    f"At mids: equity ≈ ${equity + _gap:,.2f}, day ≈ ${day_pl + _gap:+.2f}")
+    except Exception as exc:
+        _log_swallowed("EOD P&L context lines", exc)
+    return out
+
+
 _DAY_START_EQUITY_FILE = "dman_day_start_equity.json"
 
 def _net_transfers_today(tc) -> Optional[float]:
@@ -33975,6 +34035,7 @@ def send_account_pnl_telegram(label: str = "EOD") -> None:
         ]
 
         positions = tc.get_all_positions()
+        lines[3:3] = _eod_pnl_context_lines(positions, equity, day_pl)
         if positions:
             from alpaca.trading.enums import AssetClass
             lines.append(f"\n<b>Open Positions ({len(positions)})</b>")

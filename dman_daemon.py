@@ -1272,6 +1272,52 @@ def dman_call_loop() -> None:
         _shutdown_event.wait(algo.DMAN_AUTO_POLL_S)
 
 
+def _fill_text(o) -> str:
+    """One fill, as the operator should read it.
+
+    A multi-leg (mleg) order has no symbol of its own and its parent side is
+    always "buy", so 2026-12-18's three spread fills read "None BUY ×1 @
+    $2.75", and closing the NVDA 195/205 for a $0.07 credit read "None BUY
+    ×1 @ $-0.07". Spreads name their legs, say debit or credit, and whether
+    they opened or closed."""
+    sym  = getattr(o, "symbol", None)
+    side = str(getattr(o, "side", "?")).split(".")[-1].upper()
+    qty  = getattr(o, "filled_qty", "?")
+    px   = getattr(o, "filled_avg_price", "?")
+    _cls = str(getattr(o, "order_class", "") or "").split(".")[-1].lower()
+    legs = list(getattr(o, "legs", None) or [])
+    if sym and _cls != "mleg":
+        return f"{sym} {side} ×{qty} @ ${px}"
+    try:
+        _p = float(px)
+        _price = f"${abs(_p):.2f} {'credit' if _p < 0 else 'debit'}"
+    except (TypeError, ValueError):
+        _price = f"${px}"
+    if not legs:
+        return f"{sym or 'multi-leg order'} ×{qty} @ {_price}"
+    _parts, _unders, _exps, _intents = [], [], [], set()
+    for _l in legs:
+        _desc = algo._describe_occ_symbol(str(getattr(_l, "symbol", "") or "?"))
+        _lside = str(getattr(_l, "side", "?")).split(".")[-1].upper()
+        if "  exp " in _desc:
+            _head, _exp = _desc.split("  exp ", 1)
+            _u, _, _k = _head.partition(" ")
+            _unders.append(_u)
+            _exps.append(_exp)
+            _parts.append(f"{_lside} {_k}")
+        else:
+            _parts.append(f"{_lside} {_desc}")
+        _intent = str(getattr(_l, "position_intent", "") or "").split(".")[-1].lower()
+        if _intent.endswith("_open"):
+            _intents.add("opened")
+        elif _intent.endswith("_close"):
+            _intents.add("closed")
+    _head = f"{_unders[0]} spread" if _unders and len(set(_unders)) == 1 else "spread"
+    _when = f" exp {_exps[0]}" if _exps and len(set(_exps)) == 1 else ""
+    _what = f" ({_intents.pop()})" if len(_intents) == 1 else ""
+    return f"{_head}: {' / '.join(_parts)}{_when} ×{qty} @ {_price}{_what}"
+
+
 def stream_loop() -> None:
     """
     Alpaca TradingStream — instant Telegram alert on every fill.
@@ -1313,12 +1359,9 @@ def stream_loop() -> None:
             ev = str(getattr(data, "event", ""))
             o  = getattr(data, "order", None)
             if ev in ("fill", "partial_fill") and o is not None:
-                sym  = getattr(o, "symbol", "?")
-                side = str(getattr(o, "side", "?")).split(".")[-1].upper()
-                qty  = getattr(o, "filled_qty", "?")
-                px   = getattr(o, "filled_avg_price", "?")
-                log(f"FILL {sym} {side} ×{qty} @ ${px}")
-                algo.send_telegram(f"⚡ <b>FILL</b> — {sym} {side} ×{qty} @ ${px}"
+                _txt = _fill_text(o)
+                log(f"FILL {_txt}")
+                algo.send_telegram(f"⚡ <b>FILL</b> — {_txt}"
                                    + (" (partial)" if ev == "partial_fill" else ""))
         except Exception as exc:
             log(f"fill handler error: {exc}")

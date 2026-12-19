@@ -17796,6 +17796,97 @@ class TestDescribeOccSymbol(unittest.TestCase):
         self.assertEqual(a._describe_occ_symbol("TOOSHORTXXXXXX"), "TOOSHORTXXXXXX")
 
 
+class TestEodPnlContextLines(unittest.TestCase):
+    """2026-12-18: the EOD summary read "Day P&L -$378.01 (-17.64%)". About
+    -$376 was the operator's new AMD 610/620 spread marked off stale prints
+    (short 620C marked above the long 610C); at the quote mids the day was
+    about +$24. The summary now says what the number is made of."""
+
+    AMD610 = "AMD270716C00610000"
+    AMD620 = "AMD270716C00620000"
+
+    def _pos(self, sym, qty, mv, intraday):
+        p = MagicMock()
+        p.symbol, p.qty, p.market_value, p.unrealized_intraday_pl = sym, qty, mv, intraday
+        return p
+
+    def _amd(self):
+        return [self._pos(self.AMD610, "1", "6095", "132"),
+                self._pos(self.AMD620, "-1", "-6185", "-508"),
+                self._pos("AVGO", "0.4673", "182.74", "-2.0")]
+
+    def _snap(self, mids):
+        return lambda s: ({"bid": mids[s] - 2, "ask": mids[s] + 2, "mid": mids[s]}
+                          if mids.get(s) is not None else None)
+
+    def _lines(self, positions, mids, core=lambda s: True, equity=1764.76, day=-377.63):
+        with patch.object(a, "_get_option_snapshot", side_effect=self._snap(mids)), \
+             patch.object(a, "_is_core_hold", side_effect=core):
+            return a._eod_pnl_context_lines(positions, equity, day)
+
+    def test_stale_option_marks_get_a_mid_line_and_the_core_split(self):
+        out = self._lines(self._amd(), {self.AMD610: 63.63, self.AMD620: 59.48})
+        self.assertEqual(len(out), 2)
+        self.assertIn("core holds $-378.00", out[0])
+        self.assertIn("everything else $+0.37", out[0])
+        self.assertIn("at $-90", out[1])
+        self.assertIn("are $415", out[1])
+        self.assertIn("equity ≈ $2,269.76", out[1])
+        self.assertIn("day ≈ $+127.37", out[1])
+
+    def test_marks_close_to_the_mids_add_no_mid_line(self):
+        out = self._lines(self._amd(), {self.AMD610: 60.95, self.AMD620: 61.70})
+        self.assertEqual(len(out), 1)
+        self.assertNotIn("mids", out[0])
+
+    def test_a_leg_without_a_quote_drops_the_mid_line(self):
+        out = self._lines(self._amd(), {self.AMD610: 63.63})
+        self.assertFalse(any("mids" in l for l in out))
+
+    def test_no_core_holds_no_core_line(self):
+        out = self._lines(self._amd(), {}, core=lambda s: False)
+        self.assertEqual(out, [])
+
+    def test_a_failure_returns_no_lines_instead_of_raising(self):
+        with patch.object(a, "_is_core_hold", side_effect=RuntimeError("boom")):
+            self.assertEqual(a._eod_pnl_context_lines(self._amd(), 1000.0, -5.0), [])
+
+
+class TestFillTextNamesSpreadLegs(unittest.TestCase):
+    """2026-12-18: every spread fill TG read "None BUY ×1 @ $2.75", and the
+    $0.07 credit close of the NVDA 195/205 read "None BUY ×1 @ $-0.07"."""
+
+    def _leg(self, sym, side, intent):
+        return SimpleNamespace(symbol=sym, side=side, position_intent=intent)
+
+    def _text(self, **kw):
+        import dman_daemon as d
+        base = dict(symbol=None, side="OrderSide.BUY", filled_qty="1",
+                    filled_avg_price="2.86", order_class="OrderClass.MLEG", legs=[])
+        base.update(kw)
+        return d._fill_text(SimpleNamespace(**base))
+
+    def test_debit_open(self):
+        txt = self._text(legs=[self._leg("AMD270716C00610000", "buy", "buy_to_open"),
+                               self._leg("AMD270716C00620000", "sell", "sell_to_open")])
+        self.assertEqual(txt, "AMD spread: BUY $610C / SELL $620C exp 2027-07-16 ×1 @ $2.86 debit (opened)")
+
+    def test_credit_close(self):
+        txt = self._text(filled_avg_price="-0.07",
+                         legs=[self._leg("NVDA270115C00195000", "OrderSide.SELL", "PositionIntent.SELL_TO_CLOSE"),
+                               self._leg("NVDA270115C00205000", "OrderSide.BUY", "PositionIntent.BUY_TO_CLOSE")])
+        self.assertEqual(txt, "NVDA spread: SELL $195C / BUY $205C exp 2027-01-15 ×1 @ $0.07 credit (closed)")
+
+    def test_mleg_without_legs_never_says_none(self):
+        txt = self._text()
+        self.assertNotIn("None", txt)
+        self.assertIn("$2.86 debit", txt)
+
+    def test_single_symbol_order_unchanged(self):
+        txt = self._text(symbol="AMD", order_class="OrderClass.SIMPLE", filled_avg_price="514.5")
+        self.assertEqual(txt, "AMD BUY ×1 @ $514.5")
+
+
 class TestAccountPnlTelegramOptionsPositionDisplay(unittest.TestCase):
     """Regression: send_account_pnl_telegram()'s Open Positions block
     pulls straight from Alpaca's raw position list, bypassing
@@ -17819,6 +17910,7 @@ class TestAccountPnlTelegramOptionsPositionDisplay(unittest.TestCase):
             patch.object(a, "_get_day_start_equity", return_value=5000.0),
             patch.object(a, "ALPACA_API_KEY", "k"),
             patch.object(a, "ALPACA_SECRET_KEY", "s"),
+            patch.object(a, "_get_option_snapshot", return_value=None),   # no network
         ]
         for p in self._patches:
             p.start()

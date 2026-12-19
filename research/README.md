@@ -76,6 +76,17 @@ tools/ for numbers):
   (desk smoke test 2026-12-19): train -0.29% vs SPY (t -1.8), holdout -0.03%.
 * "Buy the day's worst decile above MA200 after a -1.25..-1.75% day": h10
   +0.3..+0.7, t ~1 -- 36 cells searched, research only.
+* High-volume return premium (GKM: dv >= 3x prior-50d mean, |day ret| <= 2%,
+  hold 10, desk 2026-12-19): train n=7022 mean -0.70% vs SPY, t -5.78, all
+  years negative. On $10M+ names a quiet volume spike is distribution, not
+  attention -- robustly a FADE, not a long.
+* Post-index-shock residual reversal (SPY <= -1.5%, residual vs 120d beta
+  <= -2.5%, hold 5, desk 2026-12-19): train n=9483 mean -0.31% vs SPY,
+  t -2.00, 2022 +0.17 / 2023 -2.09 / 2024 -0.31. Works only in true
+  deleveraging regimes; in bull years the beta-adjusted losers had real news.
+* Down-gap absorbed intraday on deep-liquidity names (open gap <= -3%,
+  close > open, ADV >= $100M, hold 3, desk 2026-12-19): train n=4844 mean
+  -0.19% vs SPY, t -1.01, all years negative.
 
 ## Where an edge could still plausibly live (ideas, not results)
 

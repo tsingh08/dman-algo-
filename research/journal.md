@@ -5,6 +5,12 @@ idea was tested and why, its train result, and what to try next.
 
 ## 2026-12-19 — desk week 1: three ideas tried, none registered
 
+> CORRECTION (operator session, same day): the "live week" below is WRONG.
+> dman_live_outcomes.csv is the paper outcome of every alerted signal; Low
+> Float Catalyst is kill-switched and alert-only. The bot placed ZERO trades
+> Dec 14-18 (no is_live rows in dman_win_rate.json). Real trades = is_live
+> rows only. The research part of this entry stands.
+
 **Live week (exits Dec 14–18, from dman_live_outcomes.csv):** 10 closes.
 Wins: PUSA +100.44% (Low Float Catalyst, 15-session time exit), NEXR +7.41%.
 Losses: CABO -18.0, BRNX -19.99, HCAI -20.0, IMCC -20.01 — all Low Float

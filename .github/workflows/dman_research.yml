@@ -125,12 +125,17 @@ jobs:
           tested) and research/journal.md (your own notes from earlier weeks), then
           run: python tools/research_desk.py status
 
-          STEP 1 -- LIVE WEEK REVIEW (report only). From the git-tracked state:
-          dman_win_rate.json, dman_live_outcomes.csv, dman_daily_pnl.json,
-          dman_monthly_pnl.json, dman_positions.json, dman_flags.json and
-          git log --since='8 days ago' --oneline. Summarise in 3-6 lines: trades
-          closed this week and their P&L, the month so far, open risk, anything that
-          looks broken. Entries whose symbol is set CORE_HOLD_<SYM> in dman_flags.json
+          STEP 1 -- LIVE WEEK REVIEW (report only). REAL trades are ONLY the rows of
+          dman_win_rate.json with \"is_live\": true (pnl_usd = dollars), plus
+          dman_daily_pnl.json / dman_monthly_pnl.json (realized P&L) and
+          dman_positions.json (open). dman_live_outcomes.csv is NOT trades: it is the
+          paper outcome of every ALERTED signal, including setups that are
+          kill-switched or alert-only and were never bought -- call those 'alert
+          outcomes', never 'trades' or 'wins'. A week with zero is_live rows is a week
+          with zero trades; say so. Also read dman_flags.json and
+          git log --since='8 days ago' --oneline. Summarise in 3-6 lines: real trades
+          closed this week and their dollar P&L, the month so far, open risk, anything
+          that looks broken. Entries whose symbol is set CORE_HOLD_<SYM> in dman_flags.json
           are the operator's own long-term holds: report, never question them. Do not
           propose code changes to the live bot here; the nightly review does fixes.
 

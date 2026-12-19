@@ -2919,6 +2919,7 @@ TELEGRAM_COMMANDS: list[tuple[str, str]] = [
     ("restart",   "Force a fresh daemon session (last resort)"),
     ("scan",      "Force an immediate scanner run now (real submission if market's open)"),
     ("review",    "Run a session review now (report only — also runs automatically after close)"),
+    ("research",  "Run the research desk now (paper only — also runs automatically on Saturdays)"),
 ]
 
 
@@ -5171,6 +5172,18 @@ def _tg_cmd_review():
                       f"Fallback: GitHub app → Actions → DMan Session Review → Run workflow.")
 
 
+def _tg_cmd_research():
+    """/research: dispatch .github/workflows/dman_research.yml now (it also
+    runs every Saturday). Paper only by construction -- the desk's agent has
+    no broker keys and only research/ is committed (see research/README.md)."""
+    send_telegram("🧪 <b>Research desk requested</b> — reviewing the week and testing one "
+                  "idea on paper. Takes ~20-40 min; the report posts here.")
+    _ok, _msg = _trigger_workflow_restart("dman_research.yml", inputs={"force": "true"})
+    if not _ok:
+        send_telegram(f"❌ Research desk dispatch failed: {_msg}\n"
+                      f"Fallback: GitHub app → Actions → DMan Research Desk → Run workflow.")
+
+
 
 # Operator sizing, stated 2026-10: $250-$300 a trade expressed as a FRACTION
 # so it compounds with the account instead of going stale.
@@ -5814,6 +5827,9 @@ def _handle_telegram_command_inner(text: str) -> None:
         # Alpaca credentials, so it's structurally unable to push code or
         # place a real trade regardless of what it decides to do.
         _tg_cmd_review()
+
+    elif _cmd == "research":
+        _tg_cmd_research()
 
     elif _cmd == "spread":
         _tg_cmd_spread(_parts)

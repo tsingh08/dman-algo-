@@ -64,6 +64,9 @@ INTENDED_ET = {
     "dman_stocktwits.yml": None,
     "dman_review.yml": None,
     "dman_weekend.yml": None,
+    # Saturday, any hour: no market session to land around, and a cloud
+    # scheduled task dispatches it as a backstop.
+    "dman_research.yml": None,
     "ci.yml": None,
 }
 

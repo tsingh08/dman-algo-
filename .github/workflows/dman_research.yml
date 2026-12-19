@@ -1,0 +1,270 @@
+name: DMan Research Desk
+
+# Weekly, unattended: a Claude session reviews the live bot's week and tests
+# ONE new trading idea under a protocol it cannot bend (operator request
+# 2026-12-19: "self-thinking, fully autonomous, without me at the PC").
+# The grader is tools/research_desk.py -- see research/README.md:
+#   train 2022-24 (the agent tunes here and sees nothing later)
+#   -> frozen by hash -> holdout 2025..registration judged ONCE
+#   -> forward paper trades, judged ONCE at 30 trades -> CANDIDATE
+# A candidate never trades by itself. Real money needs the operator.
+#
+# Why the agent cannot cheat, by construction:
+#   * no broker keys and no Telegram token in its step; the checkout keeps
+#     no git credentials (persist-credentials: false), so it cannot push
+#   * after it exits, a plain shell step puts back every file it changed
+#     outside research/, every already-registered rule module, and the
+#     desk-written results; `research_desk.py gate` restores the registry's
+#     existing entries and admits at most one new, hash-matching entry
+#   * the verdicts are computed AFTER that, by the desk, with each rule run
+#     in a child process so it cannot patch the code that grades it
+#   * only research/ is committed
+# /research on Telegram dispatches this on demand (force=true).
+
+on:
+  schedule:
+    - cron: '23 15 * * 6'   # Sat ~10:23 ET in winter, ~11:23 in summer
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Run even if a desk run already succeeded in the last 20h'
+        required: false
+        default: 'false'
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+concurrency:
+  group: dman-research
+  cancel-in-progress: false
+
+jobs:
+  desk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    permissions:
+      contents: write     # the final shell step commits research/ only
+      actions: read       # the once-a-day check lists this workflow's runs
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      # GitHub's weekend crons are hours late or missing (one of eighteen
+      # ran on a weekend in 2026-09), so a cloud scheduled task dispatches
+      # this as a backstop. Whichever lands second does nothing.
+      - name: Already ran?
+        id: once
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          if [ "$FORCE" = "true" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          SINCE=$(date -u -d '20 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          DONE=$(gh run list -R "$GITHUB_REPOSITORY" --workflow dman_research.yml --limit 20 \
+                   --json databaseId,createdAt,conclusion \
+                   -q ".[] | select(.conclusion == \"success\" and .createdAt >= \"$SINCE\") | .databaseId" \
+                   | head -1)
+          if [ -n "$DONE" ]; then
+            echo "Desk already ran (run $DONE) -- nothing to do."
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.once.outputs.go == 'true'
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install dependencies
+        if: steps.once.outputs.go == 'true'
+        run: pip install -q -r requirements.txt
+
+      # The only step with data keys. Market data, not trading: it writes
+      # research_bars.pkl (gitignored) and nothing else.
+      - name: Fetch bars
+        if: steps.once.outputs.go == 'true'
+        env:
+          APCA_API_KEY_ID:     ${{ secrets.APCA_API_KEY_ID }}
+          APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
+        run: python tools/research_desk.py fetch
+
+      - name: Judge (forward shadow update)
+        if: steps.once.outputs.go == 'true'
+        run: |
+          python tools/research_desk.py judge
+          git show HEAD:research/registry.json > "$RUNNER_TEMP/base_registry.json"
+          cp research/results.json "$RUNNER_TEMP/results.json"
+          python tools/research_desk.py status > "$RUNNER_TEMP/status_before.txt"
+
+      - uses: actions/setup-node@v4
+        if: steps.once.outputs.go == 'true'
+        with:
+          node-version: '22'
+
+      - name: Install Claude Code CLI
+        if: steps.once.outputs.go == 'true'
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Research session
+        if: steps.once.outputs.go == 'true'
+        id: agent
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          NOW=$(TZ=America/New_York date '+%A %Y-%m-%d, %H:%M')
+          PROMPT="It is now $NOW ET. You are the weekly research desk of a live-money
+          algorithmic trading system (this repo). You have NO broker credentials and
+          cannot trade, push or open PRs; only files under research/ survive this run.
+          Anything you change outside research/ is discarded automatically.
+
+          STEP 0 -- read research/README.md (protocol and the list of ideas already
+          tested) and research/journal.md (your own notes from earlier weeks), then
+          run: python tools/research_desk.py status
+
+          STEP 1 -- LIVE WEEK REVIEW (report only). From the git-tracked state:
+          dman_win_rate.json, dman_live_outcomes.csv, dman_daily_pnl.json,
+          dman_monthly_pnl.json, dman_positions.json, dman_flags.json and
+          git log --since='8 days ago' --oneline. Summarise in 3-6 lines: trades
+          closed this week and their P&L, the month so far, open risk, anything that
+          looks broken. Entries whose symbol is set CORE_HOLD_<SYM> in dman_flags.json
+          are the operator's own long-term holds: report, never question them. Do not
+          propose code changes to the live bot here; the nightly review does fixes.
+
+          STEP 2 -- RESEARCH. Pick ONE idea that is NOT in the README's already-tested
+          list and not already in the registry. Prefer ideas with a reason to exist
+          (who is on the other side, what risk is being paid for) over pattern-mining.
+          Write it as research/rules/<id>.py in the README's format, then run
+            python tools/research_desk.py train <id>
+          Every train run is logged and capped. Tuning a rule until the train number
+          looks good is exactly how fake edges are made: change it only for a reason
+          you can state, and stop after a few runs. You may try up to 3 different ids
+          if the first is clearly dead, but register at most ONE:
+            python tools/research_desk.py register <id> \"<title>\" \"<hypothesis>\"
+          Register only if the train result is plausibly an edge (mean > 0 vs SPY,
+          clustered t near 2 or better, no LOOKAHEAD). Registering freezes it; the
+          desk judges the holdout after you exit and you will see it next week.
+          Ideas that died in train go into the README already-tested list with their
+          numbers, so no future week repeats them.
+
+          STEP 3 -- add an entry at the TOP of research/journal.md (under the
+          heading): date, live-week summary, idea + rationale, train numbers quoted
+          verbatim, decision, and the next idea worth trying.
+
+          FINAL REPLY: it is posted to the operator's phone. Plain text, no markdown
+          tables, under 2500 characters, in this shape:
+          LIVE WEEK: ...
+          RESEARCH: idea, train result in one line, registered or not and why.
+          NEXT: ...
+          Be honest: 'nothing new survived' is the normal, correct outcome most weeks.
+          Never describe a train result as an edge -- only the holdout and forward
+          verdicts are evidence."
+
+          set +e
+          timeout 3000 claude -p "$PROMPT" \
+            --model claude-fable-5 \
+            --permission-mode acceptEdits \
+            --allowedTools "Read,Grep,Glob,Edit,Write,Bash(python tools/research_desk.py train:*),Bash(python tools/research_desk.py register:*),Bash(python tools/research_desk.py status),Bash(git log:*),Bash(git show:*),Bash(git diff:*)" \
+            > "$RUNNER_TEMP/agent.txt" 2>&1
+          echo "exit_status=$?" >> "$GITHUB_OUTPUT"
+          set -e
+          tail -c 3000 "$RUNNER_TEMP/agent.txt"
+
+      - name: Gate
+        if: always() && steps.once.outputs.go == 'true'
+        run: |
+          : > "$RUNNER_TEMP/gate.txt"
+          note() { echo "$1" | tee -a "$RUNNER_TEMP/gate.txt"; }
+          # 1. Tracked files outside research/ (incl. deletions) go back to HEAD.
+          for f in $(git diff --name-only HEAD | grep -v '^research/' || true); do
+            git checkout HEAD -- "$f" && note "restored $f (outside research/)"
+          done
+          for f in $(git ls-files --others --exclude-standard | grep -v '^research/' || true); do
+            rm -f -- "$f" && note "removed $f (outside research/)"
+          done
+          # 2. Registered rule modules and desk-written files are not the agent's.
+          for f in $(git diff --name-only HEAD -- research/rules research/registry.json || true); do
+            case "$f" in research/registry.json) continue ;; esac
+            git checkout HEAD -- "$f" && note "restored $f (frozen rule)"
+          done
+          if [ -f "$RUNNER_TEMP/results.json" ]; then
+            cp "$RUNNER_TEMP/results.json" research/results.json
+          fi
+          # 3. Registry: existing entries exactly as they were, <= 1 new one.
+          python tools/research_desk.py gate "$RUNNER_TEMP/base_registry.json" | tee -a "$RUNNER_TEMP/gate.txt"
+
+      - name: Judge (holdout of anything registered today)
+        if: always() && steps.once.outputs.go == 'true'
+        run: python tools/research_desk.py judge | tee "$RUNNER_TEMP/judge.txt"
+
+      - name: Commit research/
+        if: always() && steps.once.outputs.go == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "dman-research-bot"
+          git config user.email "dman-research-bot@users.noreply.github.com"
+          git add -A research/
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -q -m "research: desk $(TZ=America/New_York date +%Y-%m-%d) [skip ci]"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          echo "push failed after 5 tries"; exit 1
+
+      - name: Post report
+        if: always() && steps.once.outputs.go == 'true'
+        env:
+          TELEGRAM_TOKEN:   ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          AGENT_STATUS:     ${{ steps.agent.outputs.exit_status }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python - <<'EOF'
+          import html, os, re, urllib.error, urllib.parse, urllib.request
+          tmp = os.environ["RUNNER_TEMP"]
+          def rd(name):
+              try:
+                  return open(os.path.join(tmp, name), encoding="utf-8", errors="replace").read().strip()
+              except OSError:
+                  return ""
+          agent, judge, gate = rd("agent.txt"), rd("judge.txt"), rd("gate.txt")
+          cand = [l for l in judge.splitlines() if l.startswith("NEW CANDIDATE")]
+          if cand:
+              head = ("🏁 <b>Research desk: a rule passed holdout AND forward paper trading</b>\n"
+                      "Nothing trades by itself. To put it on real money at probation size, "
+                      "start a Claude Code session (phone works: claude.ai/code) and say "
+                      "\"promote " + html.escape(cand[0].split()[2].rstrip(":")) + "\".")
+          else:
+              head = "🧪 <b>Research desk — weekly</b>"
+          if os.environ.get("AGENT_STATUS", "0") not in ("", "0"):
+              head += f"\n⚠️ research session exited {html.escape(os.environ['AGENT_STATUS'])} — see run log"
+          if "credit balance is too low" in agent.lower():
+              agent = "Anthropic API credits are exhausted (console.anthropic.com). Live trading is unaffected."
+          body = agent[-2600:] if agent else "(no research output)"
+          desk = "\n".join(l for l in judge.splitlines() if l.strip()) or "registry empty"
+          gate_lines = [l for l in gate.splitlines() if l.startswith(("restored", "removed", "GATE: dropped", "GATE: restored"))]
+          msg = f"{head}\n\n{html.escape(body)}\n\n<b>Desk verdicts</b>\n{html.escape(desk)}"
+          if gate_lines:
+              msg += "\n\n<b>Gate undid</b>\n" + html.escape("\n".join(gate_lines[:8]))
+          msg += f"\n\n{os.environ.get('RUN_URL', '')}"
+          token, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+          print(msg)
+          if not token or not chat:
+              raise SystemExit(0)
+          def post(payload):
+              urllib.request.urlopen(urllib.request.Request(
+                  f"https://api.telegram.org/bot{token}/sendMessage",
+                  data=urllib.parse.urlencode(payload).encode()), timeout=20)
+          for part in [msg[i:i + 3900] for i in range(0, len(msg), 3900)][:3]:
+              try:
+                  post({"chat_id": chat, "text": part, "parse_mode": "HTML",
+                        "disable_web_page_preview": "true"})
+              except urllib.error.HTTPError:
+                  post({"chat_id": chat, "text": html.unescape(re.sub(r"<[^>]+>", "", part))})
+          EOF

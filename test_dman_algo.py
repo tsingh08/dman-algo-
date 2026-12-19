@@ -16400,6 +16400,21 @@ class TestWorkflowRestartFeature(unittest.TestCase):
         self.assertTrue(any("Review requested" in t for t in sent_texts))
         self.assertTrue(any("dispatched" in t.lower() for t in sent_texts))
 
+    def test_research_command_dispatches_the_desk_forced(self):
+        with patch.object(a, "_trigger_workflow_restart", return_value=(True, "dispatched")) as mock_trigger:
+            with patch.object(a, "send_telegram", return_value=True) as mock_tg:
+                a._handle_telegram_command("/research")
+        mock_trigger.assert_called_once_with("dman_research.yml", inputs={"force": "true"})
+        self.assertTrue(any("Research desk requested" in c.args[0] for c in mock_tg.call_args_list))
+        self.assertIn("research", [c for c, _d in a.TELEGRAM_COMMANDS])
+
+    def test_research_command_reports_failure_with_fallback(self):
+        with patch.object(a, "_trigger_workflow_restart", return_value=(False, "HTTP 403: nope")):
+            with patch.object(a, "send_telegram", return_value=True) as mock_tg:
+                a._handle_telegram_command("/research")
+        self.assertTrue(any("failed" in c.args[0].lower() and "Run workflow" in c.args[0]
+                            for c in mock_tg.call_args_list))
+
     def test_review_command_reports_failure_with_fallback_instructions(self):
         with patch.object(a, "_trigger_workflow_restart", return_value=(False, "HTTP 403: nope")):
             with patch.object(a, "send_telegram", return_value=True) as mock_tg:

@@ -125,6 +125,14 @@ jobs:
           PYTHONIOENCODING: utf-8
         run: python -m unittest test_dman_algo -v
 
+      # The research desk's grader (dman_research.yml): lookahead, frozen
+      # verdicts and the registry gate. Synthetic bars, no network.
+      - name: Research desk tests (test_research_desk.py)
+        id: research
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python -m unittest test_research_desk -v
+
       - name: Validate JSON data files
         id: json
         run: |
@@ -158,12 +166,14 @@ jobs:
           S_NAMES:   ${{ steps.names.outcome }}
           S_GOLDEN:  ${{ steps.golden.outcome }}
           S_SUITE:   ${{ steps.suite.outcome }}
+          S_RESEARCH: ${{ steps.research.outcome }}
           SHA:       ${{ github.sha }}
           RUN_URL:   ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           failed=""
           for p in "syntax=$S_SYNTAX" "import=$S_IMPORTS" "state JSON=$S_JSON" \
-                   "undefined names=$S_NAMES" "golden harness=$S_GOLDEN" "test suite=$S_SUITE"; do
+                   "undefined names=$S_NAMES" "golden harness=$S_GOLDEN" "test suite=$S_SUITE" \
+                   "research desk tests=$S_RESEARCH"; do
             [ "${p##*=}" = "failure" ] && failed="$failed ${p%%=*},"
           done
           if [ "$S_SYNTAX" = failure ] || [ "$S_IMPORTS" = failure ] || [ "$S_JSON" = failure ]; then

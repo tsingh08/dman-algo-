@@ -208,7 +208,12 @@ def setUpModule():
         os.remove(_tp_tmp)
     except OSError:
         pass
-    for _const, _val in (("LIVE_OUTCOMES_TP_FILE", _tp_tmp), ("TP_SCORING_START", "9999-12-31")):
+    # The PDT budget mechanics (swing mode, options-only, PDT-zero shares)
+    # still run below PDT_RETIRED_MIN_EQUITY or with /flags pdtretired off, so
+    # the suite pins them with the rule in force; TestPdtRuleRetired checks
+    # the production default.
+    for _const, _val in (("LIVE_OUTCOMES_TP_FILE", _tp_tmp), ("TP_SCORING_START", "9999-12-31"),
+                         ("PDT_RULE_RETIRED", False)):
         _p = patch.object(a, _const, _val)
         _p.start()
         _state_write_isolation.append(_p)
@@ -36003,3 +36008,53 @@ class TestTpScoringUsesTheLiveEntry(unittest.TestCase):
         r = self._score(self._row(stop=96.0), bars)
         self.assertEqual(r["fill_px"], 100.0)
         self.assertEqual(r["exit_reason"], "TP")
+
+
+class TestPdtRuleRetired(unittest.TestCase):
+    """FINRA retired the PDT rule 2026-06-04 and Alpaca dropped the day-trade
+    fields; the bot stops rationing day trades while equity is $2,000+."""
+
+    def setUp(self):
+        p = patch.object(a, "PDT_RULE_RETIRED", True)
+        p.start()
+        self.addCleanup(p.stop)
+
+    def _status(self, equity, last_equity=0.0, flag_on=True, used_today=3):
+        acct = MagicMock(equity=str(equity), last_equity=str(last_equity), cash="900")
+        del acct.daytrade_count
+        client = MagicMock()
+        client.get_account.return_value = acct
+        _d = max(a._pdt_window_dates())          # a business day inside the window
+        ledger = [{"ticker": f"T{i}", "date": _d} for i in range(used_today)]
+        with patch.object(a, "get_alpaca_client", return_value=client), \
+             patch.object(a, "_load_day_trades", return_value=ledger), \
+             patch.object(a, "flag", side_effect=lambda n, d=None: flag_on if n == "PDT_RULE_RETIRED" else d):
+            return a._get_pdt_status()
+
+    def test_no_budget_above_the_floor_even_after_three_day_trades(self):
+        s = self._status(2100.0)
+        self.assertEqual(s["remaining"], 99)
+        self.assertFalse(s["swing_mode"])
+        self.assertTrue(s.get("retired"))
+
+    def test_stale_option_marks_do_not_drop_it_below_the_floor(self):
+        # 12-18: live equity $1,765 on stale leg marks, prior close $2,211
+        self.assertEqual(self._status(1765.0, 2210.6)["remaining"], 99)
+
+    def test_below_the_floor_the_old_budget_still_applies(self):
+        s = self._status(1500.0, 1600.0)
+        self.assertEqual(s["remaining"], 0)
+        self.assertTrue(s["swing_mode"])
+
+    def test_the_flag_turns_it_off(self):
+        self.assertEqual(self._status(2100.0, flag_on=False)["remaining"], 0)
+
+    def test_it_is_a_phone_toggle(self):
+        self.assertEqual(a.TOGGLEABLE_FLAGS["pdtretired"][0], "PDT_RULE_RETIRED")
+
+    def test_exits_are_never_refused_for_pdt(self):
+        with patch.object(a, "_get_pdt_status",
+                          return_value={"used": 0, "remaining": 99, "swing_mode": False,
+                                        "equity": 2100.0, "retired": True}):
+            self.assertIsNone(a._spread_close_would_violate_pdt(
+                {"entry_date": a.datetime.now(a.ET).date().isoformat()}))

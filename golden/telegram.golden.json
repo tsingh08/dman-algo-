@@ -143,6 +143,11 @@
     ],
     [
      "flag",
+     "('PDT_RULE_RETIRED', True)",
+     "[]"
+    ],
+    [
+     "flag",
      "('ENTRY_STOP_AWARE', True)",
      "[]"
     ],
@@ -255,6 +260,11 @@
     [
      "flag",
      "('ENABLE_SWING_TAKE_PROFIT', True)",
+     "[]"
+    ],
+    [
+     "flag",
+     "('PDT_RULE_RETIRED', True)",
      "[]"
     ],
     [
@@ -376,7 +386,7 @@
    "calls": [
     [
      "send_telegram",
-     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, dipauto, dmanauto, english, entryrule, market, mspread, options, putspread, quiet, rvol, setupk",
+     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, dipauto, dmanauto, english, entryrule, market, mspread, options, pdtretired, putspread, quiet, ",
      "[]"
     ]
    ],
@@ -387,7 +397,7 @@
    "calls": [
     [
      "send_telegram",
-     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, dipauto, dmanauto, english, entryrule, market, mspread, options, putspread, quiet, rvol, setupk",
+     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, dipauto, dmanauto, english, entryrule, market, mspread, options, pdtretired, putspread, quiet, ",
      "[]"
     ]
    ],

@@ -3192,6 +3192,10 @@ TOGGLEABLE_FLAGS = {
                 "swing (PDT-saving) share entries get the +3% take-profit from "
                 "the session after the fill (stop + target, one cancels the "
                 "other). OFF leaves them stop-only."),
+    "pdtretired": ("PDT_RULE_RETIRED",
+                "day trades are unlimited (FINRA retired the PDT rule 2026-06-04) "
+                "while equity is $2,000+. OFF restores the old 3-in-5 budget, "
+                "swing mode and options-only fallbacks."),
     "entryrule": ("ENTRY_STOP_AWARE",
                 "share buys rest AT the signal price when the stop is within "
                 "6%, else 2% under it. OFF restores the flat 3% pullback."),
@@ -17202,6 +17206,9 @@ def _pmb_milestones(_pdt_section):
             # PDT budget line
             if _live_eq >= 25_000:
                 _pdt_section = "\n\n🔓 <b>PDT</b>: Unlimited day trades (equity ≥ $25k)"
+            elif _pdt_live.get("retired"):
+                _pdt_section = ("\n\n🔓 <b>Day trades</b>: no limit (FINRA retired the PDT rule "
+                                "2026-06-04; cash-funded entries only)")
             elif _dt_rem == 0:
                 _pdt_section = (f"\n\n🚫 <b>PDT HALT</b>: {_dt_used}/3 day trades used — "
                                 "window resets Monday. No new day trades until reset.")
@@ -32421,6 +32428,36 @@ def _pdt_window_dates(now_et: Optional[datetime] = None) -> set[str]:
     return days
 
 
+# FINRA retired the pattern-day-trader rule (Rule 4210 amendments, SEC
+# approval 2026-04-14, effective 2026-06-04): no $25,000 minimum, no
+# round-trip count, no 3-in-5 restriction. Alpaca lifted it in production on
+# that date and removed daytrade_count / pattern_day_trader /
+# daytrading_buying_power from the account API -- confirmed on this account
+# 2026-12-20 (fields absent, multiplier 4). What replaces it is an intraday
+# MARGIN check (deficits after purchases), with a $2,000 equity floor for
+# intraday debits. Every entry here is cash-capped (_cap_shares_to_cash,
+# _cash_available_for), so day trades no longer need rationing: swing mode,
+# options-only and PDT-zero shares were all workarounds for a rule that no
+# longer exists, and they forced the overnight holds the studies say lose.
+# Below PDT_RETIRED_MIN_EQUITY the old 3-in-5 ledger budget still applies as a
+# fallback. Off: /flags pdtretired (flag PDT_RULE_RETIRED).
+PDT_RULE_RETIRED       = True
+PDT_RETIRED_MIN_EQUITY = 2_000.0
+
+
+def _pdt_rule_retired_for(equity, last_equity=0) -> bool:
+    """True when day trades need no budget: the rule is retired, the flag is
+    on and equity clears PDT_RETIRED_MIN_EQUITY. Takes the larger of live and
+    prior-close equity: live equity on this account swings hundreds of dollars
+    on stale option-leg marks (12-18: $1,765 live vs ~$2,167 at mids)."""
+    try:
+        if not PDT_RULE_RETIRED or flag("PDT_RULE_RETIRED", True) is False:
+            return False
+        return max(float(equity or 0), float(last_equity or 0)) >= float(PDT_RETIRED_MIN_EQUITY)
+    except (TypeError, ValueError):
+        return False
+
+
 def _get_pdt_status() -> dict:
     """
     Query Alpaca for current PDT day-trade count.
@@ -32463,6 +32500,9 @@ def _get_pdt_status() -> dict:
         _dt_count = int(getattr(_acct, "daytrade_count", 0) or 0)
         if _equity >= 25_000:
             return {"used": _dt_count, "remaining": 99, "swing_mode": False, "equity": _equity}
+        if _pdt_rule_retired_for(_equity, getattr(_acct, "last_equity", 0)):
+            return {"used": 0, "remaining": 99, "swing_mode": False, "equity": _equity,
+                    "retired": True}
         _today_str = datetime.now(ET).date().isoformat()
         # Completed same-day round trips inside the rolling 5-business-day
         # window. This is the piece Alpaca does not give us for this account

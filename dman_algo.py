@@ -449,6 +449,25 @@ OPTIONS_TARGET_DTE      = 14            # target 2-week DTE — DMan gap plays r
 # are worse than either -- that is chasing.
 DAILY_HALT_FILE    = "dman_daily_halt.json"   # latches the daily-loss stop, see _daily_loss_limit_hit()
 ENTRY_PULLBACK_PCT = 3.0
+# Stop-aware entry, 2026-12-20 (LONG shares; ENTRY_PULLBACK_PCT above stays
+# for shorts and for callers with no stop). Minute-bar replay of 119 live LONG
+# alerts, each order from the minute AFTER the real alert, +3% take-profit off
+# the resting limit, original stop, drift gate applied as live:
+#   stop within ENTRY_TIGHT_STOP_PCT of the signal -> rest AT the signal price.
+#     +1.41%/signal (61), vs +0.16..+0.72 for a 1-3% pullback: the trades that
+#     never come back down are the ones that reach +3%.
+#   stop further away -> rest ENTRY_WIDE_STOP_PULLBACK_PCT under it. At the
+#     signal these lose -0.98%/signal (a +3% target against a 6%+ stop needs a
+#     67%+ hit rate); 1-3% back, day-only: +0.07..+0.46.
+# Combined: +0.89%/signal vs +0.17% for the flat 3% GTC rule (all, p=0.004),
+# +0.82% vs +0.02% at $10+ (p=0.011), both halves positive; thresholds 5-7%
+# and pullbacks 1-3% all land close. The 3% rule was chosen 2026-09-15 on
+# daily-bar fixtures before the +3% exit existed, and with that exit it put
+# the take-profit at about the signal price. Unfilled entries now expire after
+# the alert session (SESSION_ONLY_ENTRY_SETUPS): later fills were worse.
+# Off: /flags entryrule (flag ENTRY_STOP_AWARE) -> the 3% rule again.
+ENTRY_TIGHT_STOP_PCT         = 6.0
+ENTRY_WIDE_STOP_PULLBACK_PCT = 2.0
 
 # ── Accumulation: volume building while price goes nowhere ─────────────────
 # Volume over the last 5 sessions running ACCUM_MIN_RVOL x the prior 20, price
@@ -936,7 +955,11 @@ STALE_ENTRY_CANCEL_SESSIONS = 3
 # have rested over the weekend, filling Monday only on a gap DOWN, i.e. on the
 # exact day the continuation thesis had failed. These cancel the next calendar
 # day, before the open, instead of after STALE_ENTRY_CANCEL_SESSIONS.
-SESSION_ONLY_ENTRY_SETUPS = ("Day 2 Continuation",)
+# 2026-12-20: the alert setups too. A minute-bar replay of their live alerts
+# filled worse on every later session than on the alert day (flat 3% pullback:
+# +0.27%/signal day-only vs +0.12% resting 3 sessions; $10+ +0.34 vs +0.02).
+SESSION_ONLY_ENTRY_SETUPS = ("Day 2 Continuation", "Gap & Hold", "Morning Runner",
+                             "Low Float Catalyst")
 
 
 def _session_only_entry(sym: str, sub_date) -> bool:
@@ -950,7 +973,8 @@ def _session_only_entry(sym: str, sub_date) -> bool:
         day = sub_date.isoformat()
         return any(isinstance(r, dict) and r.get("ticker") == sym
                    and str(r.get("date", ""))[:10] == day
-                   and r.get("setup") in SESSION_ONLY_ENTRY_SETUPS for r in rows)
+                   and str(r.get("setup") or "").replace("SWING — ", "", 1)
+                   in SESSION_ONLY_ENTRY_SETUPS for r in rows)
     except Exception:
         return False
 
@@ -3168,6 +3192,9 @@ TOGGLEABLE_FLAGS = {
                 "swing (PDT-saving) share entries get the +3% take-profit from "
                 "the session after the fill (stop + target, one cancels the "
                 "other). OFF leaves them stop-only."),
+    "entryrule": ("ENTRY_STOP_AWARE",
+                "share buys rest AT the signal price when the stop is within "
+                "6%, else 2% under it. OFF restores the flat 3% pullback."),
     "shadow":  ("ENABLE_SHADOW_REVIEW",
                 "second-opinion reviewer on alerted signals and DMan plays. "
                 "Records a verdict only — never blocks a trade."),
@@ -3832,7 +3859,9 @@ def _score_tp_exit(row: dict, bars: list, tp_pct: float, today: date,
     """Replay one alert on minute bars at the in-force share exit. Pure.
 
     Fill: the first bar at/after the alert minute on the entry date that
-    trades through the entry (a buy limit there fills at min(open, entry)).
+    trades through the price the live order rests at (_entry_limit_price,
+    stop-aware; a buy limit there fills at min(open, limit)), take-profit off
+    that limit as the live bracket's is.
     Then the ORIGINAL stop, checked before the take-profit inside a bar
     (conservative), and a time exit at the close of session `max_sessions`.
     Cost 0.30% round trip under $10, 0.10% otherwise (the study's). Bars must
@@ -3853,20 +3882,26 @@ def _score_tp_exit(row: dict, bars: list, tp_pct: float, today: date,
         if (today - d0).days >= 5:
             return {"exit_reason": "NO_DATA", "pnl_pct": None}
         return None
+    # The price the live order rests at (stop-aware entry, 2026-12-20) and the
+    # through-the-stop fallback submit_alpaca_trade() applies to it.
+    lim = _entry_limit_price(e, "LONG" if _long else "SHORT", s)
+    if _limit_through_stop(lim, s, "LONG" if _long else "SHORT"):
+        lim = e
     i0 = fill = None
     for i in _day0:
         _t, o, h, l, c = bars[i]
         if _alert is not None and _t < _alert:
             continue
-        if _long and l <= e:
-            i0, fill = i, min(o, e)
+        if _long and l <= lim:
+            i0, fill = i, min(o, lim)
             break
-        if not _long and h >= e:
-            i0, fill = i, max(o, e)
+        if not _long and h >= lim:
+            i0, fill = i, max(o, lim)
             break
     if i0 is None:
         return {"exit_reason": "NO_FILL", "pnl_pct": None}
-    tp = fill * (1 + tp_pct / 100) if _long else fill * (1 - tp_pct / 100)
+    # Off the resting limit, as the live bracket's take-profit is.
+    tp = lim * (1 + tp_pct / 100) if _long else lim * (1 - tp_pct / 100)
     _days: list = []
     px = reason = None
     _last = bars[i0]
@@ -32487,11 +32522,24 @@ def _daily_loss_limit_hit() -> bool:
     return True
 
 
-def _entry_limit_price(entry: float, bias: str) -> float:
-    """Where to rest the entry limit: ENTRY_PULLBACK_PCT better than the signal
-    price (below for longs, above for shorts). The stop stays where the setup
-    says it is, so a filled trade simply carries more room. Unfilled means the
-    move left without us, which the study says is the cheaper mistake."""
+def _entry_limit_price(entry: float, bias: str, stop: Optional[float] = None) -> float:
+    """Where to rest the entry limit.
+
+    LONG with a usable stop (and flag ENTRY_STOP_AWARE on): AT the signal
+    price when the stop is within ENTRY_TIGHT_STOP_PCT, else
+    ENTRY_WIDE_STOP_PULLBACK_PCT under it -- see the 2026-12-20 note at
+    ENTRY_TIGHT_STOP_PCT. Otherwise ENTRY_PULLBACK_PCT better than the signal
+    (below for longs, above for shorts). The stop never moves with the entry."""
+    if (stop is not None and str(bias).upper() != "SHORT"
+            and flag("ENTRY_STOP_AWARE", True) is not False):
+        try:
+            _e, _s = float(entry), float(stop)
+        except (TypeError, ValueError):
+            _e = _s = 0.0
+        if 0 < _s < _e:
+            if (_e - _s) / _e * 100 <= float(ENTRY_TIGHT_STOP_PCT):
+                return _e
+            return _e * (1 - float(ENTRY_WIDE_STOP_PULLBACK_PCT) / 100)
     try:
         # flag() only honours a bool override, so it is an on/off switch:
         # off rests at the signal price, on uses the configured percentage.
@@ -32502,6 +32550,19 @@ def _entry_limit_price(entry: float, bias: str) -> float:
     if pct <= 0 or entry <= 0:
         return entry
     return entry * (1 + pct / 100) if str(bias).upper() == "SHORT" else entry * (1 - pct / 100)
+
+
+def _limit_through_stop(limit: float, stop: float, bias: str) -> bool:
+    """True when a resting entry limit sits within 1% of (or through) the
+    setup's stop -- the broker rejects that bracket or fills it a few cents
+    above its own stop; the caller rests at the signal price instead."""
+    try:
+        _l, _s = float(limit), float(stop)
+    except (TypeError, ValueError):
+        return False
+    if _s <= 0:
+        return False
+    return (_l * 0.99 <= _s) if str(bias).upper() != "SHORT" else (_l * 1.01 >= _s)
 
 
 def _cap_shares_to_cash(ticker: str, qty: int, price: float) -> tuple[int, str]:
@@ -32577,7 +32638,7 @@ def submit_alpaca_trade(signal: ProSignal) -> tuple[Optional[str], Optional[str]
             return None, _err
 
     side      = OrderSide.BUY  if signal.bias == "LONG" else OrderSide.SELL
-    limit_px  = round(_entry_limit_price(signal.entry, signal.bias), 2)
+    limit_px  = round(_entry_limit_price(signal.entry, signal.bias, signal.stop), 2)
     # The pullback entry keeps the signal's stop. When that stop is inside
     # the pullback, the limit lands at or through it: Day 2 Continuation's
     # stop is 3% under Day 1's close, so with price at or below that close a
@@ -32588,8 +32649,7 @@ def submit_alpaca_trade(signal: ProSignal) -> tuple[Optional[str], Optional[str]
     _s = float(signal.stop or 0)
     _sig_px = round(float(signal.entry), 2)
     if _s > 0 and limit_px != _sig_px:
-        _through = (limit_px * 0.99 <= _s) if signal.bias == "LONG" else (limit_px * 1.01 >= _s)
-        if _through:
+        if _limit_through_stop(limit_px, _s, signal.bias):
             print(f"  ↩️  {signal.ticker}: pullback limit ${limit_px} would sit at/through "
                   f"the stop ${_s:.2f} — resting at the signal price ${_sig_px:.2f}")
             limit_px = _sig_px

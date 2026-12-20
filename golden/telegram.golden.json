@@ -26,12 +26,13 @@
   "_save_earnings_state",
   "_save_setup_probation",
   "_setup_forward_record",
-  "_setup_kill_verdict",
+  "_setup_is_disabled",
   "_setup_live_record",
   "_setup_probation_alt_key",
   "_setup_retired",
   "_setup_revival_status",
   "_setup_revive_flag_name",
+  "_setup_revived",
   "_submit_options_close",
   "_trigger_workflow_restart",
   "_write_json_atomic",
@@ -138,6 +139,11 @@
     [
      "flag",
      "('ENABLE_SWING_TAKE_PROFIT', True)",
+     "[]"
+    ],
+    [
+     "flag",
+     "('ENTRY_STOP_AWARE', True)",
      "[]"
     ],
     [
@@ -249,6 +255,11 @@
     [
      "flag",
      "('ENABLE_SWING_TAKE_PROFIT', True)",
+     "[]"
+    ],
+    [
+     "flag",
+     "('ENTRY_STOP_AWARE', True)",
      "[]"
     ],
     [
@@ -365,7 +376,7 @@
    "calls": [
     [
      "send_telegram",
-     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, dipauto, dmanauto, english, market, mspread, options, putspread, quiet, rvol, setupkill, shadow",
+     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, dipauto, dmanauto, english, entryrule, market, mspread, options, putspread, quiet, rvol, setupk",
      "[]"
     ]
    ],
@@ -376,7 +387,7 @@
    "calls": [
     [
      "send_telegram",
-     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, dipauto, dmanauto, english, market, mspread, options, putspread, quiet, rvol, setupkill, shadow",
+     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, dipauto, dmanauto, english, entryrule, market, mspread, options, putspread, quiet, rvol, setupk",
      "[]"
     ]
    ],

@@ -2152,7 +2152,11 @@ class TestSubmitAlpacaTradeErrorSurfacing(unittest.TestCase):
         self.assertEqual(self._limit_sent(100.0, 96.5), 100.0)   # only 0.5% of room
 
     def test_a_wide_stop_still_gets_the_pullback_entry(self):
-        self.assertEqual(self._limit_sent(100.0, 90.0), 97.0)
+        # Stop-aware entry 2026-12-20: 6%+ away -> 2% under the signal.
+        self.assertEqual(self._limit_sent(100.0, 90.0), 98.0)
+
+    def test_a_tight_stop_rests_at_the_signal_price(self):
+        self.assertEqual(self._limit_sent(100.0, 95.0), 100.0)
 
     def test_stop_loss_leg_has_no_limit_price(self):
         # Confirmed live 2026-08-06: a bracket's STOP_LIMIT child leg
@@ -35520,10 +35524,11 @@ class TestTakeProfitScoring(unittest.TestCase):
 
     def test_csv_rows_without_an_alert_time_fill_from_the_open(self):
         bars = [_mbar(self.D0, 9, 30, 99.5, 100.5, 99.4, 100.0),
-                _mbar(self.D0, 9, 31, 100.0, 102.6, 99.9, 102.5)]
+                _mbar(self.D0, 9, 31, 100.0, 103.1, 99.9, 103.0)]
         r = a._score_tp_exit(self._row(alert_ts=""), bars, 3.0, date(2026, 12, 22))
         self.assertEqual(r["fill_px"], 99.5)                 # limit through the open
-        self.assertEqual(r["exit_reason"], "TP")             # 99.5 * 1.03 = 102.485
+        self.assertEqual(r["exit_reason"], "TP")             # off the 100.00 limit: 103.00
+        self.assertAlmostEqual(r["exit_px"], 103.0, places=4)
 
     def test_time_exit_at_the_close_of_the_last_session(self):
         days = [self.D0 + timedelta(days=i) for i in range(4)]
@@ -35899,3 +35904,102 @@ class TestSwingTakeProfit(unittest.TestCase):
         prog.assert_not_called()
         self.assertEqual(len(sent), 1)
         self.assertIn("Swing take-profit", sent[0])
+
+
+class TestStopAwareEntry(unittest.TestCase):
+    """2026-12-20 minute-bar replay of 119 live LONG alerts: rest AT the
+    signal price when the stop is within ENTRY_TIGHT_STOP_PCT, else
+    ENTRY_WIDE_STOP_PULLBACK_PCT under it; the flat 3% pullback was worse for
+    both kinds (+0.17%/signal vs +0.89%)."""
+
+    def _px(self, entry, bias, stop, on=True):
+        with patch.object(a, "flag", side_effect=lambda n, d=None: on if n == "ENTRY_STOP_AWARE" else d):
+            return a._entry_limit_price(entry, bias, stop)
+
+    def test_a_tight_stop_rests_at_the_signal_price(self):
+        self.assertEqual(self._px(100.0, "LONG", 97.0), 100.0)
+        self.assertEqual(self._px(100.0, "LONG", 94.0), 100.0)      # exactly 6%: still tight
+
+    def test_a_wide_stop_rests_two_percent_under(self):
+        self.assertAlmostEqual(self._px(100.0, "LONG", 93.9), 98.0, places=6)
+        self.assertAlmostEqual(self._px(100.0, "LONG", 80.0), 98.0, places=6)
+
+    def test_off_restores_the_flat_pullback(self):
+        self.assertAlmostEqual(self._px(100.0, "LONG", 97.0, on=False),
+                               100.0 * (1 - a.ENTRY_PULLBACK_PCT / 100), places=6)
+
+    def test_shorts_and_stopless_callers_keep_the_flat_pullback(self):
+        self.assertAlmostEqual(self._px(100.0, "SHORT", 103.0),
+                               100.0 * (1 + a.ENTRY_PULLBACK_PCT / 100), places=6)
+        self.assertAlmostEqual(self._px(100.0, "LONG", None),
+                               100.0 * (1 - a.ENTRY_PULLBACK_PCT / 100), places=6)
+
+    def test_a_bad_stop_falls_back_to_the_flat_pullback(self):
+        for s in (0, -1, 100.0, 105.0, "x"):
+            self.assertAlmostEqual(self._px(100.0, "LONG", s),
+                                   100.0 * (1 - a.ENTRY_PULLBACK_PCT / 100), places=6)
+
+    def test_submit_passes_the_stop(self):
+        self.assertIn("_entry_limit_price(signal.entry, signal.bias, signal.stop)",
+                      inspect.getsource(a.submit_alpaca_trade))
+
+    def test_it_is_a_phone_toggle(self):
+        self.assertEqual(a.TOGGLEABLE_FLAGS["entryrule"][0], "ENTRY_STOP_AWARE")
+
+    def test_through_stop_guard(self):
+        self.assertTrue(a._limit_through_stop(97.0, 96.5, "LONG"))
+        self.assertFalse(a._limit_through_stop(98.0, 93.0, "LONG"))
+        self.assertTrue(a._limit_through_stop(103.0, 103.5, "SHORT"))
+        self.assertFalse(a._limit_through_stop(98.0, 0, "LONG"))
+
+    def test_the_alert_setups_expire_after_their_session(self):
+        for su in ("Gap & Hold", "Morning Runner", "Low Float Catalyst", "Day 2 Continuation"):
+            self.assertIn(su, a.SESSION_ONLY_ENTRY_SETUPS)
+
+    def test_a_swing_tagged_signal_is_session_only_too(self):
+        with tempfile.TemporaryDirectory() as td:
+            f = os.path.join(td, "sig.json")
+            with open(f, "w", encoding="utf-8") as fh:
+                json.dump({"pending": [{"ticker": "AMD", "date": "2026-12-21",
+                                        "setup": "SWING — Gap & Hold"}]}, fh)
+            with patch.object(a, "LIVE_SIGNALS_FILE", f):
+                self.assertTrue(a._session_only_entry("AMD", date(2026, 12, 21)))
+                self.assertFalse(a._session_only_entry("AMD", date(2026, 12, 22)))
+
+
+class TestTpScoringUsesTheLiveEntry(unittest.TestCase):
+    """The kill switch's forward scorer replays the price the order really
+    rests at, and takes profit off that limit like the live bracket."""
+    D0 = date(2026, 12, 21)
+
+    def _row(self, **kw):
+        r = {"ticker": "AMD", "setup": "Gap & Hold", "bias": "LONG",
+             "entry_date": self.D0.isoformat(),
+             "alert_ts": datetime(2026, 12, 21, 10, 5, tzinfo=a.ET).isoformat(),
+             "entry": 100.0, "stop": 90.0, "score": 100, "status": "open"}
+        r.update(kw)
+        return r
+
+    def _score(self, row, bars):
+        with patch.object(a, "flag", side_effect=lambda n, d=None: d):
+            return a._score_tp_exit(row, bars, 3.0, date(2026, 12, 22))
+
+    def test_a_wide_stop_needs_the_two_percent_pullback_to_fill(self):
+        bars = [_mbar(self.D0, 10, 6, 100.0, 101.0, 98.5, 100.5),     # never reaches 98
+                _mbar(self.D0, 15, 59, 100.5, 101.0, 99.0, 100.0)]
+        self.assertEqual(self._score(self._row(), bars)["exit_reason"], "NO_FILL")
+
+    def test_a_wide_stop_fill_takes_profit_off_the_limit(self):
+        bars = [_mbar(self.D0, 10, 6, 99.0, 99.5, 97.9, 98.2),        # fills at 98
+                _mbar(self.D0, 10, 7, 98.2, 101.0, 98.1, 100.9)]       # 98 * 1.03 = 100.94
+        r = self._score(self._row(), bars)
+        self.assertEqual(r["exit_reason"], "TP")
+        self.assertEqual(r["fill_px"], 98.0)
+        self.assertAlmostEqual(r["exit_px"], 100.94, places=2)
+
+    def test_a_tight_stop_fills_at_the_signal_price(self):
+        bars = [_mbar(self.D0, 10, 6, 100.2, 100.4, 99.9, 100.1),
+                _mbar(self.D0, 10, 7, 100.1, 103.2, 100.0, 103.0)]
+        r = self._score(self._row(stop=96.0), bars)
+        self.assertEqual(r["fill_px"], 100.0)
+        self.assertEqual(r["exit_reason"], "TP")

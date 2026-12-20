@@ -199,6 +199,19 @@ def setUpModule():
         _p = patch.object(a, _const, _tmp)
         _p.start()
         _state_write_isolation.append(_p)
+    # dman_live_outcomes.csv's in-force-exit twin (2026-12-19), which
+    # run_pro_scanner() WRITES. TP_SCORING_START moves past every fixture date
+    # so the kill-switch tests keep judging their CSV rows;
+    # TestTakeProfitScoring sets its own.
+    _tp_tmp = os.path.join(tempfile.gettempdir(), "dman_live_outcomes_tp_test_isolation.json")
+    try:
+        os.remove(_tp_tmp)
+    except OSError:
+        pass
+    for _const, _val in (("LIVE_OUTCOMES_TP_FILE", _tp_tmp), ("TP_SCORING_START", "9999-12-31")):
+        _p = patch.object(a, _const, _val)
+        _p.start()
+        _state_write_isolation.append(_p)
     # sync_alpaca_fills() asks origin whether another checkout already
     # recorded a close (2026-11-02). In the suite that would be a real
     # `git fetch` per recorded close against the live repo; the function is
@@ -32464,7 +32477,9 @@ class TestSyncConflictKeepsBothSides(unittest.TestCase):
     def test_the_keyed_row_files_are_the_algos_files(self):
         import dman_state_merge as sm
         self.assertEqual(set(sm.KEYED_ROW_FILES),
-                         {a.DIP_BASKET_FILE, a.DMAN_PLAY_LOG_FILE, a.PUTSPREAD_FILE})
+                         {a.DIP_BASKET_FILE, a.DMAN_PLAY_LOG_FILE, a.PUTSPREAD_FILE,
+                          # literal: the suite points the constant at a temp file
+                          "dman_live_outcomes_tp.json"})
 
     def test_basket_rows_appended_on_both_sides_are_both_kept(self):
         # 2026-12-10: two appends at the list end overlap as lines, and the
@@ -35458,3 +35473,429 @@ class TestSharesNeedThreeToOne(unittest.TestCase):
         g = src.index("_share_reward_risk_ok(sig)")
         self.assertLess(src.rindex("_try_momentum_call_spread("), g)
         self.assertLess(g, src.index("_submit_path_shares("))
+
+
+def _mbar(d: date, hh: int, mm: int, o: float, h: float, l: float, c: float):
+    return (datetime(d.year, d.month, d.day, hh, mm, tzinfo=a.ET), o, h, l, c)
+
+
+class TestTakeProfitScoring(unittest.TestCase):
+    """2026-12-19: the kill switch judged setups on a daily-bar replay of the
+    OLD plan exit (BE@1R, T1/T2, entry day skipped) after the bot had moved to
+    a +3% take-profit. New alerts are scored on minute bars at the exit in
+    force, and those scores are what the kill switch counts from then on."""
+
+    D0 = date(2026, 12, 21)
+
+    def _row(self, **kw):
+        r = {"ticker": "AMD", "setup": "Day 2 Continuation", "bias": "LONG",
+             "entry_date": self.D0.isoformat(),
+             "alert_ts": datetime(2026, 12, 21, 10, 5, tzinfo=a.ET).isoformat(),
+             "entry": 100.0, "stop": 97.0, "score": 100, "status": "open"}
+        r.update(kw)
+        return r
+
+    def test_take_profit_on_the_entry_day_after_the_fill(self):
+        bars = [_mbar(self.D0, 10, 5, 100.2, 100.4, 99.9, 100.1),
+                _mbar(self.D0, 10, 6, 100.1, 103.2, 100.0, 103.0)]
+        r = a._score_tp_exit(self._row(), bars, 3.0, date(2026, 12, 22))
+        self.assertEqual(r["exit_reason"], "TP")
+        self.assertEqual(r["fill_px"], 100.0)
+        self.assertAlmostEqual(r["pnl_pct"], 3.0 - 0.10, places=2)
+
+    def test_stop_is_checked_before_the_target_in_one_bar(self):
+        bars = [_mbar(self.D0, 10, 5, 100.0, 100.0, 99.9, 100.0),
+                _mbar(self.D0, 10, 6, 100.0, 104.0, 96.0, 100.0)]
+        r = a._score_tp_exit(self._row(), bars, 3.0, date(2026, 12, 22))
+        self.assertEqual(r["exit_reason"], "STOP")
+        self.assertAlmostEqual(r["pnl_pct"], -3.0 - 0.10, places=2)
+
+    def test_bars_before_the_alert_do_not_fill_or_exit(self):
+        bars = [_mbar(self.D0, 9, 40, 100.0, 104.0, 99.0, 103.5),   # before the alert
+                _mbar(self.D0, 10, 5, 103.5, 103.8, 103.2, 103.4),
+                _mbar(self.D0, 15, 59, 103.4, 103.5, 103.3, 103.4)]
+        r = a._score_tp_exit(self._row(), bars, 3.0, date(2026, 12, 22))
+        self.assertEqual(r["exit_reason"], "NO_FILL")
+        self.assertIsNone(r["pnl_pct"])
+
+    def test_csv_rows_without_an_alert_time_fill_from_the_open(self):
+        bars = [_mbar(self.D0, 9, 30, 99.5, 100.5, 99.4, 100.0),
+                _mbar(self.D0, 9, 31, 100.0, 102.6, 99.9, 102.5)]
+        r = a._score_tp_exit(self._row(alert_ts=""), bars, 3.0, date(2026, 12, 22))
+        self.assertEqual(r["fill_px"], 99.5)                 # limit through the open
+        self.assertEqual(r["exit_reason"], "TP")             # 99.5 * 1.03 = 102.485
+
+    def test_time_exit_at_the_close_of_the_last_session(self):
+        days = [self.D0 + timedelta(days=i) for i in range(4)]
+        bars = [_mbar(self.D0, 10, 5, 100.0, 100.5, 99.8, 100.2)]
+        bars += [_mbar(d, 15, 59, 101.0, 101.5, 100.5, 101.0) for d in days[1:]]
+        r = a._score_tp_exit(self._row(), bars, 3.0, date(2027, 1, 30), max_sessions=3)
+        self.assertEqual(r["exit_reason"], "TIME")
+        self.assertEqual(r["hold_sessions"], 3)
+        self.assertEqual(r["exit_date"], days[2].isoformat())
+
+    def test_still_open_returns_none(self):
+        bars = [_mbar(self.D0, 10, 5, 100.0, 100.5, 99.8, 100.2)]
+        self.assertIsNone(a._score_tp_exit(self._row(), bars, 3.0, date(2026, 12, 22)))
+
+    def test_no_bars_yet_waits_then_closes_as_no_data(self):
+        self.assertIsNone(a._score_tp_exit(self._row(), [], 3.0, date(2026, 12, 22)))
+        self.assertEqual(a._score_tp_exit(self._row(), [], 3.0, date(2027, 1, 5))["exit_reason"],
+                         "NO_DATA")
+
+    def test_penny_names_pay_the_wider_cost(self):
+        bars = [_mbar(self.D0, 10, 5, 5.0, 5.0, 4.95, 5.0), _mbar(self.D0, 10, 6, 5.0, 5.2, 5.0, 5.1)]
+        r = a._score_tp_exit(self._row(entry=5.0, stop=4.8), bars, 3.0, date(2026, 12, 22))
+        self.assertAlmostEqual(r["pnl_pct"], 3.0 - 0.30, places=2)
+
+    def test_a_stop_above_the_entry_is_not_scored(self):
+        r = a._score_tp_exit(self._row(stop=101.0), [], 3.0, date(2026, 12, 22))
+        self.assertEqual(r["exit_reason"], "BAD_LEVELS")
+
+    def _files(self, td, pending=(), csv_rows=(), tp_rows=None):
+        sig = os.path.join(td, "sig.json")
+        out = os.path.join(td, "out.csv")
+        tp = os.path.join(td, "tp.json")
+        with open(sig, "w") as f:
+            json.dump({"pending": list(pending)}, f)
+        with open(out, "w", newline="") as f:
+            f.write("ticker,setup,bias,entry_date,exit_date,entry,stop,target1,target2,"
+                    "exit_px,exit_reason,pnl_pct,outcome,score,hold_bars\n")
+            for r in csv_rows:
+                f.write(r + "\n")
+        if tp_rows is not None:
+            with open(tp, "w") as f:
+                json.dump(tp_rows, f)
+        return [patch.object(a, "LIVE_SIGNALS_FILE", sig), patch.object(a, "LIVE_OUTCOMES_FILE", out),
+                patch.object(a, "LIVE_OUTCOMES_TP_FILE", tp),
+                patch.object(a, "TP_SCORING_START", "2026-12-19"),
+                patch.object(a, "_spy_return_pct", return_value=None)]
+
+    def test_enroll_takes_new_alerts_from_both_sources_once(self):
+        with tempfile.TemporaryDirectory() as td:
+            ps = self._files(td, pending=[
+                {"ticker": "AMD", "setup": "Day 2 Continuation", "bias": "LONG", "entry": 100,
+                 "stop": 97, "date": "2026-12-21", "timestamp": "2026-12-21T10:05:00-05:00"},
+                {"ticker": "OLD", "setup": "Gap & Hold", "bias": "LONG", "entry": 10,
+                 "stop": 9, "date": "2026-12-18", "timestamp": ""}],
+                csv_rows=["NVDA,Gap & Hold,LONG,2026-12-22,2026-12-23,150,145,155,160,145,STOP,-3.3,LOSS,100,1",
+                          "AMD,Day 2 Continuation,LONG,2026-12-21,2026-12-22,100,97,103,106,97,STOP,-3,LOSS,100,1"])
+            with contextlib.ExitStack() as st:
+                for p in ps:
+                    st.enter_context(p)
+                rows = []
+                self.assertEqual(a._enroll_tp_outcomes(rows), 2)
+                self.assertEqual(a._enroll_tp_outcomes(rows), 0)
+        by = {r["ticker"]: r for r in rows}
+        self.assertEqual(set(by), {"AMD", "NVDA"})           # OLD predates the start
+        self.assertTrue(by["AMD"]["alert_ts"])               # pending copy kept its time
+        self.assertEqual(by["NVDA"]["alert_ts"], "")
+
+    def test_kill_switch_counts_new_exit_rows_not_old_ones_for_the_same_signals(self):
+        with tempfile.TemporaryDirectory() as td:
+            ps = self._files(td, csv_rows=[
+                "A,Gap & Hold,LONG,2026-11-02,2026-11-03,10,9,11,12,9,STOP,-10,LOSS,100,1",
+                "B,Gap & Hold,LONG,2026-12-21,2026-12-22,10,9,11,12,9,STOP,-10,LOSS,100,1"],
+                tp_rows=[{"ticker": "B", "setup": "Gap & Hold", "bias": "LONG",
+                          "entry_date": "2026-12-21", "exit_date": "2026-12-21",
+                          "status": "closed", "pnl_pct": 2.9},
+                         {"ticker": "C", "setup": "Gap & Hold", "bias": "LONG",
+                          "entry_date": "2026-12-22", "status": "open"}])
+            with contextlib.ExitStack() as st:
+                for p in ps:
+                    st.enter_context(p)
+                rec = a._setup_live_record()["Gap & Hold"]
+        self.assertEqual(rec["n"], 2)                        # A (old exit) + B (new exit)
+        self.assertAlmostEqual(rec["cum_pct"], -10 + 2.9)
+
+    def _killed_with_forward(self, fwd_pnls, tickers=None):
+        tickers = tickers or ["AMD"] * len(fwd_pnls)
+        tp = [{"ticker": t, "setup": "Gap & Hold", "bias": "LONG",
+               "entry_date": f"2026-12-{21 + i:02d}" if i < 10 else f"2027-01-{i - 9:02d}",
+               "exit_date": "2027-01-20", "status": "closed", "pnl_pct": p}
+              for i, (t, p) in enumerate(zip(tickers, fwd_pnls))]
+        old = [f"X{i},Gap & Hold,LONG,2026-10-{10 + i:02d},2026-10-20,10,9,11,12,9,STOP,-10,LOSS,100,1"
+               for i in range(5)]
+        return old, tp
+
+    def test_revival_needs_enough_tradeable_forward_signals_and_a_positive_record(self):
+        with tempfile.TemporaryDirectory() as td:
+            flags = os.path.join(td, "flags.json")
+            old, tp = self._killed_with_forward([2.9] * 7)
+            ps = self._files(td, csv_rows=old, tp_rows=tp)
+            with contextlib.ExitStack() as st:
+                for p in ps:
+                    st.enter_context(p)
+                st.enter_context(patch.object(a, "FLAGS_FILE", flags))
+                st.enter_context(patch.object(a, "WATCHLIST", ["AMD"]))
+                self.assertTrue(a._setup_is_disabled("Gap & Hold")[0])
+                ok, why = a._setup_revival_status("Gap & Hold")
+                self.assertFalse(ok)
+                self.assertIn("needs 8", why)
+
+    def test_good_new_rows_never_switch_a_killed_setup_back_on_by_themselves(self):
+        # 5 old rows at -10 (killed) + 20 new at +2.9: combined -50+58 > 0,
+        # which would clear both bars. Only /revive may bring it back.
+        with tempfile.TemporaryDirectory() as td:
+            old, tp = self._killed_with_forward([2.9] * 20)
+            ps = self._files(td, csv_rows=old, tp_rows=tp)
+            with contextlib.ExitStack() as st:
+                for p in ps:
+                    st.enter_context(p)
+                st.enter_context(patch.object(a, "FLAGS_FILE", os.path.join(td, "f.json")))
+                st.enter_context(patch.object(a, "WATCHLIST", ["AMD"]))
+                self.assertGreater(a._setup_live_record()["Gap & Hold"]["cum_pct"], 0)
+                self.assertTrue(a._setup_is_disabled("Gap & Hold")[0])
+                self.assertTrue(a._setup_revival_status("Gap & Hold")[0])
+
+    def test_off_list_signals_do_not_count_toward_revival(self):
+        with tempfile.TemporaryDirectory() as td:
+            old, tp = self._killed_with_forward([2.9] * 9, ["JUNK"] * 9)
+            ps = self._files(td, csv_rows=old, tp_rows=tp)
+            with contextlib.ExitStack() as st:
+                for p in ps:
+                    st.enter_context(p)
+                st.enter_context(patch.object(a, "WATCHLIST", ["AMD"]))
+                self.assertFalse(a._setup_revival_status("Gap & Hold")[0])
+
+    def test_revive_command_then_judged_on_the_forward_record_only(self):
+        with tempfile.TemporaryDirectory() as td:
+            flags = os.path.join(td, "flags.json")
+            old, tp = self._killed_with_forward([2.9, 2.9, -3.1, 2.9, 2.9, 2.9, -3.1, 2.9, 2.9])
+            ps = self._files(td, csv_rows=old, tp_rows=tp)
+            sent = []
+            with contextlib.ExitStack() as st:
+                for p in ps:
+                    st.enter_context(p)
+                st.enter_context(patch.object(a, "FLAGS_FILE", flags))
+                st.enter_context(patch.object(a, "WATCHLIST", ["AMD"]))
+                st.enter_context(patch.object(a, "send_telegram", side_effect=sent.append))
+                self.assertTrue(a._setup_is_disabled("Gap & Hold")[0])
+                self.assertTrue(a._setup_revival_status("Gap & Hold")[0])
+                a._handle_telegram_command("/revive gap & hold")
+                self.assertTrue(a.flag("SETUP_REVIVED_GAP_HOLD", False))
+                self.assertFalse(a._setup_is_disabled("Gap & Hold")[0])
+                a._handle_telegram_command("/revive off Gap & Hold")
+                self.assertTrue(a._setup_is_disabled("Gap & Hold")[0])
+        self.assertIn("REVIVED", sent[0])
+        self.assertIn("withdrawn", sent[1])
+
+    def test_a_revived_setup_is_killed_again_by_a_bad_forward_record(self):
+        with tempfile.TemporaryDirectory() as td:
+            flags = os.path.join(td, "flags.json")
+            with open(flags, "w") as f:
+                json.dump({"SETUP_REVIVED_GAP_HOLD": True}, f)
+            old, tp = self._killed_with_forward([-15.0, -15.0, -15.0])
+            ps = self._files(td, csv_rows=old, tp_rows=tp)
+            with contextlib.ExitStack() as st:
+                for p in ps:
+                    st.enter_context(p)
+                st.enter_context(patch.object(a, "FLAGS_FILE", flags))
+                st.enter_context(patch.object(a, "WATCHLIST", ["AMD"]))
+                off, why = a._setup_is_disabled("Gap & Hold")
+        self.assertTrue(off)
+        self.assertIn("since its revival", why)
+
+    def test_revive_refuses_before_the_record_earns_it(self):
+        with tempfile.TemporaryDirectory() as td:
+            flags = os.path.join(td, "flags.json")
+            old, tp = self._killed_with_forward([2.9] * 3)
+            ps = self._files(td, csv_rows=old, tp_rows=tp)
+            sent = []
+            with contextlib.ExitStack() as st:
+                for p in ps:
+                    st.enter_context(p)
+                st.enter_context(patch.object(a, "FLAGS_FILE", flags))
+                st.enter_context(patch.object(a, "WATCHLIST", ["AMD"]))
+                st.enter_context(patch.object(a, "send_telegram", side_effect=sent.append))
+                a._handle_telegram_command("/revive Gap & Hold")
+                self.assertFalse(a.flag("SETUP_REVIVED_GAP_HOLD", False))
+        self.assertIn("not revived", sent[0])
+
+    def test_eligible_setup_is_announced_once_per_forward_count(self):
+        with tempfile.TemporaryDirectory() as td:
+            old, tp = self._killed_with_forward([2.9] * 8)
+            ps = self._files(td, csv_rows=old, tp_rows=tp)
+            sent = []
+            with contextlib.ExitStack() as st:
+                for p in ps:
+                    st.enter_context(p)
+                st.enter_context(patch.object(a, "FLAGS_FILE", os.path.join(td, "f.json")))
+                st.enter_context(patch.object(a, "WATCHLIST", ["AMD"]))
+                st.enter_context(patch.object(a, "LAST_ALERTS_FILE", os.path.join(td, "la.json")))
+                st.enter_context(patch.object(a, "_ALERT_DEDUP_FILE", os.path.join(td, "dd.json")))
+                st.enter_context(patch.object(a, "send_telegram", side_effect=sent.append))
+                self.assertEqual(a._notify_revival_candidates(), 1)
+                self.assertEqual(a._notify_revival_candidates(), 0)
+        self.assertIn("/revive Gap & Hold", sent[0])
+        self.assertIn("approval", sent[0])               # passes quiet mode
+
+    def test_resolver_enrolls_in_session_but_fetches_only_after_the_close(self):
+        with tempfile.TemporaryDirectory() as td:
+            ps = self._files(td, pending=[
+                {"ticker": "AMD", "setup": "Day 2 Continuation", "bias": "LONG", "entry": 100,
+                 "stop": 97, "date": "2026-12-21", "timestamp": "2026-12-21T10:05:00-05:00"}])
+            with contextlib.ExitStack() as st:
+                for p in ps:
+                    st.enter_context(p)
+                st.enter_context(patch.object(a, "is_market_open", return_value=True))
+                fetch = st.enter_context(patch.object(a, "_minute_bars_raw"))
+                self.assertEqual(a.resolve_live_outcomes_tp(), 0)
+                fetch.assert_not_called()
+                self.assertEqual(len(a._load_tp_outcomes()), 1)
+
+    def test_resolver_closes_rows_once_scored(self):
+        with tempfile.TemporaryDirectory() as td:
+            ps = self._files(td, tp_rows=[self._row()])
+            bars = [_mbar(self.D0, 10, 5, 100.0, 100.0, 99.9, 100.0),
+                    _mbar(self.D0, 10, 6, 100.0, 103.5, 100.0, 103.0)]
+            with contextlib.ExitStack() as st:
+                for p in ps:
+                    st.enter_context(p)
+                st.enter_context(patch.object(a, "_minute_bars_raw", return_value=bars))
+                st.enter_context(patch.object(a, "_notify_revival_candidates", return_value=0))
+                self.assertEqual(a.resolve_live_outcomes_tp(force=True), 1)
+                rows = a._load_tp_outcomes()
+        self.assertEqual(rows[0]["status"], "closed")
+        self.assertEqual(rows[0]["exit_reason"], "TP")
+
+    def test_scanner_scores_before_the_daily_resolver_drops_pending(self):
+        src = inspect.getsource(a.run_pro_scanner)
+        self.assertLess(src.index("resolve_live_outcomes_tp("), src.index("resolve_live_outcomes(verbose"))
+
+    def test_the_file_syncs_on_both_writers_and_merges_by_row(self):
+        import dman_daemon
+        import dman_state_merge as sm
+        self.assertIn("dman_live_outcomes_tp.json", dman_daemon.STATE_FILES)
+        with open(os.path.join(os.path.dirname(_SRC_PATH), ".github", "workflows",
+                               "dman_scanner.yml"), encoding="utf-8") as f:
+            self.assertIn("dman_live_outcomes_tp.json", f.read())
+        base = json.dumps([{"ticker": "A", "entry_date": "d", "status": "open"}])
+        loc = json.dumps([{"ticker": "A", "entry_date": "d", "status": "closed", "pnl_pct": 2.9}])
+        org = json.dumps([{"ticker": "A", "entry_date": "d", "status": "open"},
+                          {"ticker": "B", "entry_date": "d", "status": "open"}])
+        out, how = sm.reconcile("dman_live_outcomes_tp.json", base, loc, org)
+        rows = {r["ticker"]: r for r in json.loads(out)}
+        self.assertEqual(how, "rows")
+        self.assertEqual(rows["A"]["status"], "closed")
+        self.assertIn("B", rows)
+
+    def test_weekly_journal_carries_the_comparison(self):
+        src = inspect.getsource(a._maybe_send_weekly_journal)
+        self.assertIn("_exit_scoring_lines()", src)
+
+    def test_revive_is_a_confirm_required_command(self):
+        self.assertIn("revive", a.NL_CONFIRM_REQUIRED)
+        self.assertIn("revive", [c for c, _ in a.TELEGRAM_COMMANDS])
+
+
+class TestSwingTakeProfit(unittest.TestCase):
+    """2026-12-19: swing (OTO) entries had a stop and no take-profit, so they
+    missed the +3% exit. From the session after the fill the stop becomes a
+    stop + take-profit OCO pair."""
+
+    def _pos(self, **kw):
+        p = {"ticker": "AMD", "bias": "LONG", "setup": "SWING — Day 2 Continuation",
+             "entry": 100.0, "stop": 97.0, "target1": 106.0, "target2": 110.0,
+             "shares": 2, "entry_date": "2026-12-21", "stop_stage": "initial"}
+        p.update(kw)
+        return p
+
+    def test_due_only_for_an_older_long_swing_on_its_initial_stop(self):
+        today = date(2026, 12, 22)
+        self.assertTrue(a._swing_tp_due(self._pos(), today))
+        self.assertFalse(a._swing_tp_due(self._pos(entry_date="2026-12-22"), today))
+        self.assertFalse(a._swing_tp_due(self._pos(setup="Day 2 Continuation"), today))
+        self.assertFalse(a._swing_tp_due(self._pos(stop_stage="fixed_tp"), today))
+        self.assertFalse(a._swing_tp_due(self._pos(stop_stage="trailing"), today))
+        with patch.object(a, "ENABLE_SWING_TAKE_PROFIT", False):
+            self.assertFalse(a._swing_tp_due(self._pos(), today))
+
+    def test_toggle_is_reachable_from_a_phone(self):
+        self.assertEqual(a.TOGGLEABLE_FLAGS["swingtp"][0], "ENABLE_SWING_TAKE_PROFIT")
+
+    def _client(self, orders, oco_raises=None):
+        from alpaca.trading.enums import OrderType, OrderSide
+        c = MagicMock()
+        c.get_open_position.return_value = SimpleNamespace(qty="2", avg_entry_price="98.50")
+        c.get_orders.side_effect = [orders, []]          # open orders, then cleared
+        stop = SimpleNamespace(id="stop1", side=OrderSide.SELL, order_type=OrderType.STOP,
+                               status="new", stop_price=97.0)
+        if oco_raises:
+            c.submit_order.side_effect = [oco_raises, SimpleNamespace(id="restored")]
+        else:
+            c.submit_order.return_value = SimpleNamespace(id="oco12345abc")
+        return c, stop
+
+    def _run(self, c, pos=None, bought_today=False):
+        upd = []
+        with patch.object(a, "_et_today", return_value=date(2026, 12, 22)), \
+             patch.object(a, "is_market_open", return_value=True), \
+             patch.object(a, "_is_duplicate_alert", return_value=False), \
+             patch.object(a, "_save_last_alert"), \
+             patch.object(a, "get_alpaca_client", return_value=c), \
+             patch.object(a, "_bought_today", return_value=bought_today), \
+             patch.object(a, "_wait_for_orders_clear", return_value=True), \
+             patch.object(a, "_update_position_field", side_effect=lambda t, **k: upd.append(k)):
+            return a._arm_swing_take_profit(pos or self._pos(), 99.0), upd
+
+    def test_swaps_the_stop_for_a_take_profit_pair(self):
+        from alpaca.trading.enums import OrderClass
+        c, stop = self._client([])
+        c.get_orders.side_effect = [[stop]]
+        res, upd = self._run(c)
+        c.cancel_order_by_id.assert_called_once_with("stop1")
+        req = c.submit_order.call_args[0][0]
+        self.assertEqual(req.order_class, OrderClass.OCO)
+        self.assertEqual(req.take_profit.limit_price, round(98.50 * 1.03, 2))
+        self.assertEqual(req.stop_loss.stop_price, 97.0)
+        self.assertEqual(req.qty, 2)
+        self.assertEqual(upd, [{"stop_stage": "fixed_tp", "target1": round(98.50 * 1.03, 2)}])
+        self.assertEqual(res["tp"], round(98.50 * 1.03, 2))
+
+    def test_a_refused_pair_puts_the_stop_straight_back(self):
+        c, stop = self._client([], oco_raises=RuntimeError("oco rejected"))
+        c.get_orders.side_effect = [[stop]]
+        res, upd = self._run(c)
+        self.assertEqual(c.submit_order.call_count, 2)
+        self.assertEqual(c.submit_order.call_args[0][0].stop_price, 97.0)
+        self.assertIn("stop put back", res["msg"])
+        self.assertEqual(res["tp"], 0.0)
+        self.assertEqual(upd, [])
+
+    def test_never_on_the_day_of_the_fill(self):
+        c, stop = self._client([])
+        c.get_orders.side_effect = [[stop]]
+        res, _ = self._run(c, bought_today=True)
+        self.assertIsNone(res)
+        c.submit_order.assert_not_called()
+
+    def test_an_existing_take_profit_is_tracked_not_duplicated(self):
+        from alpaca.trading.enums import OrderType, OrderSide
+        lim = SimpleNamespace(id="lim", side=OrderSide.SELL, order_type=OrderType.LIMIT,
+                              status="new", limit_price=101.5)
+        c, stop = self._client([])
+        c.get_orders.side_effect = [[stop, lim]]
+        res, upd = self._run(c)
+        c.submit_order.assert_not_called()
+        c.cancel_order_by_id.assert_not_called()
+        self.assertEqual(upd, [{"stop_stage": "fixed_tp", "target1": 101.5}])
+
+    def test_no_live_stop_leaves_it_to_the_coverage_guard(self):
+        c, _stop = self._client([])
+        c.get_orders.side_effect = [[]]
+        res, _ = self._run(c)
+        self.assertIsNone(res)
+        c.submit_order.assert_not_called()
+
+    def test_position_check_arms_it_and_stops_there(self):
+        sent = []
+        with patch.object(a, "_swing_tp_due", return_value=True), \
+             patch.object(a, "_arm_swing_take_profit",
+                          return_value={"msg": "take-profit armed", "tp": 101.46, "stop": 97.0}), \
+             patch.object(a, "_progress_equity_stop_to_trailing") as prog, \
+             patch.object(a, "send_telegram", side_effect=sent.append):
+            a._check_equity_position_target(self._pos(), cur_price=110.0)   # above T1
+        prog.assert_not_called()
+        self.assertEqual(len(sent), 1)
+        self.assertIn("Swing take-profit", sent[0])

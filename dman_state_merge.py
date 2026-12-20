@@ -44,6 +44,8 @@ KEYED_ROW_FILES = {
     "dman_dip_basket.json": ("order_id",),
     "dman_play_log.json":   ("ticker", "posted"),
     "dman_put_spreads.json": ("order_id",),
+    # Both writers enroll and score alerts here (2026-12-19); "closed" wins.
+    "dman_live_outcomes_tp.json": ("ticker", "entry_date"),
 }
 _STATUS_RANK = {"pending": 0, "open": 1, "expired": 2, "closed": 2}
 

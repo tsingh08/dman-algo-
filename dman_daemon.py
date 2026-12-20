@@ -184,6 +184,9 @@ STATE_FILES = [
     "dman_stocktwits_seen.json", "dman_play_log.json",
     # SPY put-spread sleeve ledger, written by scan_loop (2026-12-10).
     "dman_put_spreads.json",
+    # Alerts scored on the in-force +take-profit exit -- the kill switch's
+    # input from 2026-12-19. Written by run_pro_scanner on both writers.
+    "dman_live_outcomes_tp.json",
 ]
 
 EARNINGS_LOOP_TRIGGER_HHMM = 1445   # 2:45 PM ET — ~45 min buffer before the 4 PM close

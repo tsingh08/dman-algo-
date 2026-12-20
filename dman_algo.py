@@ -851,7 +851,7 @@ NL_COMMAND_MODEL   = "claude-haiku-4-5-20251001"
 # the purpose without making anything safer. /buy and /enter stay, because
 # they submit immediately.
 NL_CONFIRM_REQUIRED = {"buy", "enter", "close", "halt", "resume", "probation", "endprobation",
-                       "setupprobation", "endsetupprobation", "restart", "flags"}
+                       "setupprobation", "endsetupprobation", "revive", "restart", "flags"}
 _TELEGRAM_KEEP = (
     "auto-exec", "order placed", "order submitted", "filled", "fill",
     "bought", "sold", "entered", "closed", "exit", "stop hit", "stopped",
@@ -2909,6 +2909,7 @@ TELEGRAM_COMMANDS: list[tuple[str, str]] = [
     ("endprobation", "End probation, restore normal circuit breakers"),
     ("setupprobation", "Manually restrict a weak setup — /setupprobation SETUP NAME"),
     ("endsetupprobation", "Clear a setup's restriction — /endsetupprobation SETUP NAME"),
+    ("revive",    "Let a kill-switched setup trade again once its new-exit record earns it — /revive [SETUP NAME]"),
     ("spread",    "Build a debit spread on demand — /spread TICKER [call|put]"),
     ("enter",     "Open a SHARE position — /enter TICKER [stop%] [limit]"),
     ("close",     "Close a position now — /close TICKER"),
@@ -3163,6 +3164,10 @@ TOGGLEABLE_FLAGS = {
     "spreadsonly":("OPTIONS_SPREADS_ONLY",
                 "option buys are debit spreads only: no single calls/puts, "
                 "strangles advisory only. OFF restores single contracts."),
+    "swingtp": ("ENABLE_SWING_TAKE_PROFIT",
+                "swing (PDT-saving) share entries get the +3% take-profit from "
+                "the session after the fill (stop + target, one cancels the "
+                "other). OFF leaves them stop-only."),
     "shadow":  ("ENABLE_SHADOW_REVIEW",
                 "second-opinion reviewer on alerted signals and DMan plays. "
                 "Records a verdict only — never blocks a trade."),
@@ -3717,6 +3722,284 @@ def resolve_live_outcomes(verbose: bool = True) -> int:
     if verbose and resolved_count:
         print(f"\n  {resolved_count} trade(s) resolved → {LIVE_OUTCOMES_FILE}")
     return resolved_count
+
+
+# ---- Outcome scoring under the exit the bot actually uses (2026-12-19) -------
+# resolve_live_outcomes() settles every alert on DAILY bars with the old plan
+# exit (breakeven at +1R, T1/T2) and skips the entry day. Since 937326de the
+# bot exits shares at a +SHARE_TAKE_PROFIT_PCT take-profit with the original
+# stop -- the exit a minute-bar replay of 165 live signals measured best
+# (-0.57%/76% win vs -2.77%/12% for the plan exit). The kill switch kept
+# judging setups on the exit nobody uses any more: the one live setup could be
+# killed on it, and a killed setup could never come back. Each alert dated on
+# or after TP_SCORING_START is now ALSO scored on 1-minute RTH bars, from the
+# alert minute, entry day included, at the in-force exit; _setup_live_record()
+# counts those rows instead of the daily-bar ones for the same signals.
+#
+# Rows live in their own JSON list (row-merged by dman_state_merge on
+# ticker+entry_date, "open" < "closed"), not in the CSV: the two exits resolve
+# on different days, and the CSV row drops the alert timestamp.
+LIVE_OUTCOMES_TP_FILE      = "dman_live_outcomes_tp.json"
+TP_SCORING_START           = "2026-12-19"
+TP_SCORING_MAX_SESSIONS    = 15       # the horizon the exit study replayed
+TP_SCORING_RESOLVE_EVERY_S = 1800     # bar fetches at most every 30 min per process
+TP_SCORING_MAX_PER_RUN     = 20
+TP_SCORING_STALE_DAYS      = 10       # no bars this long: stopped trading, close it out
+_TP_RESOLVE_LAST = [0.0]
+
+
+def _load_tp_outcomes() -> list:
+    try:
+        with open(LIVE_OUTCOMES_TP_FILE, encoding="utf-8") as f:
+            d = json.load(f)
+        return d if isinstance(d, list) else []
+    except (FileNotFoundError, json.JSONDecodeError, OSError):
+        return []
+
+
+def _save_tp_outcomes(rows: list) -> None:
+    _write_json_atomic(LIVE_OUTCOMES_TP_FILE, rows, indent=1)
+
+
+def _enroll_tp_outcomes(rows: list) -> int:
+    """Add every alert dated >= TP_SCORING_START that `rows` lacks, from the
+    pending list (has the alert time) and the resolved CSV (does not; scored
+    from the open). No API calls. Returns the number added."""
+    _have = {(r.get("ticker"), r.get("entry_date")) for r in rows}
+    _new = 0
+
+    def _add(tk, setup, bias, d, ts, entry, stop, score):
+        nonlocal _new
+        if not tk or not d or str(d) < TP_SCORING_START or (tk, d) in _have:
+            return
+        try:
+            _e, _s = float(entry), float(stop)
+        except (TypeError, ValueError):
+            return
+        _have.add((tk, d))
+        rows.append({"ticker": tk, "setup": setup or "", "bias": bias or "LONG",
+                     "entry_date": d, "alert_ts": ts or "", "entry": _e, "stop": _s,
+                     "score": score or 0, "status": "open"})
+        _new += 1
+
+    try:
+        with open(LIVE_SIGNALS_FILE) as f:
+            for p in (json.load(f) or {}).get("pending", []):
+                _add(p.get("ticker"), p.get("setup"), p.get("bias"), p.get("date"),
+                     p.get("timestamp"), p.get("entry"), p.get("stop"), p.get("score"))
+    except Exception as exc:
+        _log_swallowed("tp scoring enroll (pending)", exc)
+    try:
+        with open(LIVE_OUTCOMES_FILE, newline="") as f:
+            for r in csv.DictReader(f):
+                _add((r.get("ticker") or "").strip(), (r.get("setup") or "").strip(),
+                     (r.get("bias") or "").strip(), (r.get("entry_date") or "").strip(),
+                     "", r.get("entry"), r.get("stop"), r.get("score"))
+    except FileNotFoundError:
+        pass
+    except Exception as exc:
+        _log_swallowed("tp scoring enroll (csv)", exc)
+    return _new
+
+
+def _minute_bars_raw(ticker: str, start: date, end: datetime) -> Optional[list]:
+    """[(ET datetime, o, h, l, c)] regular-session 1-min bars, RAW prices (the
+    levels they are compared with were recorded raw). None if the fetch
+    failed, [] if it answered with nothing."""
+    dc = get_alpaca_data_client()
+    if dc is None:
+        return None
+    try:
+        from datetime import timezone as _tz
+        from alpaca.data.enums import Adjustment as _Adj
+        _resp = dc.get_stock_bars(StockBarsRequest(
+            symbol_or_symbols=ticker, timeframe=TimeFrame.Minute, adjustment=_Adj.RAW,
+            start=datetime(start.year, start.month, start.day, 13, 0, tzinfo=_tz.utc),
+            end=end.astimezone(_tz.utc), feed=DataFeed(_resolve_stock_feed())))
+        _out = []
+        for b in _resp.data.get(ticker, []):
+            _t = b.timestamp.astimezone(ET)
+            if (9, 30) <= (_t.hour, _t.minute) < (16, 0):
+                _out.append((_t, float(b.open), float(b.high), float(b.low), float(b.close)))
+        return _out
+    except Exception as exc:
+        _log_swallowed(f"tp scoring minute bars {ticker}", exc)
+        return None
+
+
+def _score_tp_exit(row: dict, bars: list, tp_pct: float, today: date,
+                   max_sessions: int = TP_SCORING_MAX_SESSIONS) -> Optional[dict]:
+    """Replay one alert on minute bars at the in-force share exit. Pure.
+
+    Fill: the first bar at/after the alert minute on the entry date that
+    trades through the entry (a buy limit there fills at min(open, entry)).
+    Then the ORIGINAL stop, checked before the take-profit inside a bar
+    (conservative), and a time exit at the close of session `max_sessions`.
+    Cost 0.30% round trip under $10, 0.10% otherwise (the study's). Bars must
+    be complete through their last date -- call it with the market closed.
+    Returns None while still open; pnl_pct None for rows that never filled."""
+    _long = str(row.get("bias", "LONG")).upper() != "SHORT"
+    e, s = float(row["entry"]), float(row["stop"])
+    d0 = date.fromisoformat(row["entry_date"])
+    if e <= 0 or s <= 0 or (_long and s >= e) or (not _long and s <= e):
+        return {"exit_reason": "BAD_LEVELS", "pnl_pct": None}
+    try:
+        _a = datetime.fromisoformat(row.get("alert_ts") or "").astimezone(ET)
+        _alert = _a.replace(second=0, microsecond=0) if _a.date() == d0 else None
+    except (TypeError, ValueError):
+        _alert = None
+    _day0 = [i for i, b in enumerate(bars) if b[0].date() == d0]
+    if not _day0:
+        if (today - d0).days >= 5:
+            return {"exit_reason": "NO_DATA", "pnl_pct": None}
+        return None
+    i0 = fill = None
+    for i in _day0:
+        _t, o, h, l, c = bars[i]
+        if _alert is not None and _t < _alert:
+            continue
+        if _long and l <= e:
+            i0, fill = i, min(o, e)
+            break
+        if not _long and h >= e:
+            i0, fill = i, max(o, e)
+            break
+    if i0 is None:
+        return {"exit_reason": "NO_FILL", "pnl_pct": None}
+    tp = fill * (1 + tp_pct / 100) if _long else fill * (1 - tp_pct / 100)
+    _days: list = []
+    px = reason = None
+    _last = bars[i0]
+    for j in range(i0, len(bars)):
+        _t, o, h, l, c = bars[j]
+        if not _days or _days[-1] != _t.date():
+            if len(_days) >= max_sessions:
+                break
+            _days.append(_t.date())
+        _first = j == i0
+        if (_long and l <= s) or (not _long and h >= s):
+            px = s if _first else (min(o, s) if _long else max(o, s))
+            reason = "STOP"
+        elif (_long and h >= tp) or (not _long and l <= tp):
+            px = tp if _first else (max(o, tp) if _long else min(o, tp))
+            reason = "TP"
+        _last = bars[j]
+        if reason:
+            break
+    if reason is None:
+        if len(_days) >= max_sessions:
+            reason = "TIME"
+        elif (today - _last[0].date()).days >= TP_SCORING_STALE_DAYS:
+            reason = "STALE"
+        else:
+            return None
+        px = _last[4]
+    _cost = 0.30 if fill < 10 else 0.10
+    _raw = (px / fill - 1) * 100 if _long else (fill / px - 1) * 100
+    return {"fill_px": round(fill, 4), "exit_date": _last[0].date().isoformat(),
+            "exit_px": round(px, 4), "exit_reason": reason,
+            "pnl_pct": round(_raw - _cost, 2), "hold_sessions": len(_days)}
+
+
+def resolve_live_outcomes_tp(verbose: bool = False, force: bool = False) -> int:
+    """Enroll new alerts (every call, no API) and, with the market closed and
+    at most every TP_SCORING_RESOLVE_EVERY_S, score the open ones on minute
+    bars. Returns the number closed this call."""
+    rows = _load_tp_outcomes()
+    _added = _enroll_tp_outcomes(rows)
+    _closed = 0
+    if force or (not is_market_open()
+                 and time.time() - _TP_RESOLVE_LAST[0] >= TP_SCORING_RESOLVE_EVERY_S):
+        _TP_RESOLVE_LAST[0] = time.time()
+        _today = _et_today()
+        _tp = float(SHARE_TAKE_PROFIT_PCT or 0) or 3.0
+        _now = datetime.now(ET)
+        for r in [r for r in rows if r.get("status") == "open"][:TP_SCORING_MAX_PER_RUN]:
+            try:
+                _d0 = date.fromisoformat(r["entry_date"])
+                _end = min(_now, datetime.combine(_d0 + timedelta(days=35),
+                                                  datetime.min.time(), tzinfo=ET))
+                _bars = _minute_bars_raw(r["ticker"], _d0, _end)
+                if _bars is None:
+                    continue
+                _res = _score_tp_exit(r, _bars, _tp, _today)
+            except Exception as exc:
+                _log_swallowed(f"tp scoring {r.get('ticker')}", exc)
+                continue
+            if _res is None:
+                continue
+            r.update(_res)
+            r["status"] = "closed"
+            _closed += 1
+            if verbose:
+                _p = r.get("pnl_pct")
+                print(f"  +{_tp:g}% exit  {r['ticker']:6} {r.get('setup',''):<22} "
+                      f"{r['exit_reason']:<9} {'' if _p is None else f'{_p:+.2f}%'}")
+    if _added or _closed:
+        try:
+            _save_tp_outcomes(rows)
+        except Exception as exc:
+            _log_swallowed("tp scoring save", exc)
+    if _closed:
+        try:
+            _notify_revival_candidates()
+        except Exception as exc:
+            _log_swallowed("revival notify", exc)
+    return _closed
+
+
+def _tp_scored_rows() -> list:
+    """Closed, filled in-force-exit rows dated >= TP_SCORING_START, one per
+    (ticker, entry_date)."""
+    _seen: set = set()
+    _out = []
+    for r in _load_tp_outcomes():
+        if r.get("status") != "closed" or r.get("pnl_pct") is None:
+            continue
+        if str(r.get("entry_date", "")) < TP_SCORING_START:
+            continue
+        _k = (r.get("ticker"), r.get("entry_date"))
+        if _k in _seen:
+            continue
+        _seen.add(_k)
+        _out.append(r)
+    return _out
+
+
+def _exit_scoring_lines() -> list:
+    """Per-setup old-exit vs in-force-exit comparison for the weekly journal,
+    over the alerts both have settled since TP_SCORING_START. [] if none."""
+    _tp = {(r["ticker"], r["entry_date"]): r for r in _tp_scored_rows()}
+    if not _tp:
+        return []
+    _old: dict = {}
+    try:
+        with open(LIVE_OUTCOMES_FILE, newline="") as f:
+            for r in csv.DictReader(f):
+                _k = ((r.get("ticker") or "").strip(), (r.get("entry_date") or "").strip())
+                if _k in _tp and _k not in _old:
+                    try:
+                        _old[_k] = _float_strict(r.get("pnl_pct"))
+                    except (TypeError, ValueError):
+                        pass
+    except Exception as exc:
+        _log_swallowed("exit scoring lines", exc)
+    _wl = {str(t).upper() for t in WATCHLIST}
+    _by: dict = {}
+    for _k, r in _tp.items():
+        _by.setdefault(r.get("setup") or "?", []).append((_k, r))
+    _lines = [f"<b>Exit scoring since {TP_SCORING_START}</b> (every alert, "
+              f"+{float(SHARE_TAKE_PROFIT_PCT or 3):g}% take-profit on minute bars vs "
+              f"the old plan exit; the kill switch now judges the first)"]
+    for _setup, _rs in sorted(_by.items()):
+        _p = [r["pnl_pct"] for _, r in _rs]
+        _o = [_old[k] for k, _ in _rs if k in _old]
+        _on = sum(1 for k, _ in _rs if k[0].upper() in _wl)
+        _lines.append(
+            f"{_setup}: n={len(_p)} ({_on} tradeable) · +TP {sum(_p)/len(_p):+.2f}%/signal, "
+            f"{sum(1 for x in _p if x > 0)}W"
+            + (f" · old exit {sum(_o)/len(_o):+.2f}% (n={len(_o)})" if _o else " · old exit: open"))
+    return _lines
 
 
 def _weekend_tape_lines(now_et: Optional[datetime] = None) -> list[str]:
@@ -4503,8 +4786,11 @@ def _is_event_option_setup(setup: str) -> bool:
     return "Strangle" in setup or setup.startswith("Earnings")
 
 
-def _setup_live_record() -> dict:
+def _setup_live_record(include_forward: bool = True) -> dict:
     """{setup: {n, wins, cum_pct, cum_judged}} per setup from LIVE_OUTCOMES_FILE.
+
+    include_forward=False is the record as it stood before TP_SCORING_START
+    (old-exit rows only): what a setup was killed on.
 
     cum_judged sums _judged_pct() per row (the worse of raw and over-SPY), so
     the kill switch asks "did this beat zero AND the market", not just zero.
@@ -4530,6 +4816,12 @@ def _setup_live_record() -> dict:
     Switching this to the fill-based ledger (or blending both) is a policy
     decision — the fill sample is much smaller — so it stays as-is until a
     human decides; just don't quote its totals as money the account lost.
+
+    From TP_SCORING_START (2026-12-19, operator decision) a signal is judged
+    on the exit the bot actually uses: CSV rows dated on/after it are skipped
+    and the minute-bar +take-profit rows (resolve_live_outcomes_tp) counted
+    instead. Older rows keep their old-exit result -- the history that killed
+    a setup stays; only new signals are scored the new way.
     """
     _rec: dict = {}
     _seen: set[tuple[str, str]] = set()
@@ -4540,6 +4832,8 @@ def _setup_live_record() -> dict:
                 _setup = (_row.get("setup") or "").strip()
                 if not _setup:
                     continue
+                if (_row.get("entry_date") or "").strip() >= TP_SCORING_START:
+                    continue     # judged on the in-force exit, below
                 # resolve_live_outcomes() dedups its own appends by
                 # (ticker, entry_date), but two resolvers racing in separate
                 # processes (or the state merge unioning their CSVs) can still
@@ -4569,9 +4863,39 @@ def _setup_live_record() -> dict:
                 if _pnl > 0:
                     _e["wins"] += 1
     except FileNotFoundError:
-        return {}
+        pass
     except Exception:
         return {}
+    if include_forward:
+        for _r in _tp_scored_rows():
+            _setup_record_add(_rec, _r)
+    return _rec
+
+
+def _setup_record_add(rec: dict, r: dict) -> None:
+    """Count one in-force-exit row into a {setup: {n, wins, cum_pct,
+    cum_judged}} record."""
+    _setup = str(r.get("setup") or "").strip()
+    if not _setup:
+        return
+    _pnl = float(r["pnl_pct"])
+    _e = rec.setdefault(_setup, {"n": 0, "wins": 0, "cum_pct": 0.0, "cum_judged": 0.0})
+    _e["n"] += 1
+    _e["cum_pct"] += _pnl
+    _e["cum_judged"] += _judged_pct(_pnl, r.get("bias") or "LONG",
+                                    _spy_return_pct(r.get("entry_date"), r.get("exit_date")))
+    if _pnl > 0:
+        _e["wins"] += 1
+
+
+def _setup_forward_record() -> dict:
+    """The record a killed setup earns its way back on: in-force-exit rows
+    since TP_SCORING_START, WATCHLIST (auto-tradeable) names only."""
+    _wl = {str(t).upper() for t in WATCHLIST}
+    _rec: dict = {}
+    for _r in _tp_scored_rows():
+        if str(_r.get("ticker", "")).upper() in _wl:
+            _setup_record_add(_rec, _r)
     return _rec
 
 
@@ -4825,10 +5149,145 @@ def _setup_cannot_trade(setup: str) -> bool:
 
 
 def _setup_is_disabled(setup: str) -> tuple[bool, str]:
-    """(True, reason) if the live record says stop trading this setup."""
+    """(True, reason) if the live record says stop trading this setup.
+
+    A setup killed on its record from before TP_SCORING_START stays killed
+    however well its new signals do -- only the operator brings it back
+    (/revive, SETUP_REVIVED_<name> flag). Without this, good new-exit rows
+    could lift the combined total over the bar and re-enable it unasked.
+    A revived setup is judged on its forward record alone -- the signals that
+    earned it back and every one after -- so the old history cannot re-kill it
+    on sight, and the same bars still stop it if the new record turns bad.
+    Any other setup is judged on old rows + new-exit rows together."""
     if not flag("ENABLE_SETUP_KILL", ENABLE_SETUP_KILL):
         return False, ""
-    _e = _setup_live_record().get((setup or "").strip())
+    _name = (setup or "").strip()
+    if _setup_revived(_name):
+        _dis, _why = _setup_kill_verdict(_setup_forward_record().get(_name))
+        return _dis, (f"{_why} since its revival (+take-profit exit, tradeable names)"
+                      if _dis else "")
+    _hist = _setup_kill_verdict(_setup_live_record(include_forward=False).get(_name))
+    if _hist[0]:
+        return _hist
+    return _setup_kill_verdict(_setup_live_record().get(_name))
+
+
+# A killed setup may trade again only after its FORWARD record -- signals since
+# TP_SCORING_START, scored on the in-force exit, WATCHLIST names only -- has at
+# least this many and a judged cumulative (worse of raw and over-SPY) above
+# zero, AND the operator says so (/revive). Decided 2026-12-19: the kills were
+# made on an exit the bot no longer uses, but a replay on the signals the new
+# exit was chosen from is in-sample, so only new signals count.
+SETUP_REVIVE_MIN_TRADES = 8
+
+
+def _setup_revive_flag_name(setup: str) -> str:
+    return "SETUP_REVIVED_" + (re.sub(r"[^A-Z0-9]+", "_", str(setup or "").upper()).strip("_")
+                               or "UNKNOWN")
+
+
+def _setup_revived(setup: str) -> bool:
+    """True only if the operator's /revive flag is literally stored True.
+    Read from the flags file, not flag(): a revival changes which record
+    judges the setup, so nothing but an explicit stored True may switch it."""
+    return _load_flags().get(_setup_revive_flag_name(setup)) is True
+
+
+def _setup_revival_status(setup: str) -> tuple[bool, str]:
+    """(True, evidence) when a kill-switched setup has earned a /revive."""
+    _name = (setup or "").strip()
+    if _setup_retired(_name):
+        return False, f"{_name} is retired (RETIRED_SETUPS), not kill-switched"
+    if _setup_revived(_name):
+        return False, f"{_name} is already revived"
+    if not _setup_is_disabled(_name)[0]:
+        return False, f"{_name} is not kill-switched"
+    _f = _setup_forward_record().get(_name) or {"n": 0, "wins": 0, "cum_pct": 0.0,
+                                                 "cum_judged": 0.0}
+    _j = min(_f["cum_pct"], _f.get("cum_judged", _f["cum_pct"]))
+    _ev = (f"{_f['n']} tradeable signal(s) since {TP_SCORING_START} on the "
+           f"+{float(SHARE_TAKE_PROFIT_PCT or 3):g}% exit, {_f['wins']}W, "
+           f"{_f['cum_pct']:+.1f}% cumulative, {_j:+.1f}% judged vs SPY")
+    if _f["n"] < SETUP_REVIVE_MIN_TRADES:
+        return False, f"{_ev} — needs {SETUP_REVIVE_MIN_TRADES}"
+    if _j <= 0:
+        return False, f"{_ev} — needs to be above zero"
+    return True, _ev
+
+
+def _notify_revival_candidates() -> int:
+    """Telegram once per (setup, forward n) when a killed setup qualifies for
+    /revive. Never revives anything itself. Returns messages sent."""
+    _sent = 0
+    for _name in sorted(_setup_live_record()):
+        _ok, _ev = _setup_revival_status(_name)
+        if not _ok:
+            continue
+        _n = (_setup_forward_record().get(_name) or {}).get("n", 0)
+        _key = f"__REVIVE_ELIGIBLE__:{_name}:{_n}"
+        if _is_duplicate_alert(_key, 30 * 24 * 60):
+            continue
+        send_telegram(
+            f"🔁 <b>Setup can come back — awaiting your approval</b>: {_name}\n"
+            f"Kill-switched on the old exit. On the exit the bot uses now: {_ev}.\n"
+            f"Send <b>/revive {_name}</b> to let it trade again — from then on it is "
+            f"judged on its new signals only, and the kill switch stops it again "
+            f"if they turn bad. Ignore this to keep it off.")
+        _save_last_alert(_key)
+        _sent += 1
+    return _sent
+
+
+def _tg_cmd_revive(_parts):
+    """/revive [off] SETUP NAME -- let a kill-switched setup trade again once
+    _setup_revival_status() says its forward record earned it. No name: list
+    the kill-switched setups and where each stands."""
+    _arg = " ".join(_parts[1:]).strip()
+    _off = _arg.lower().startswith("off ")
+    if _off:
+        _arg = _arg[4:].strip()
+    try:
+        _known = sorted(set(_setup_live_record()) | set(_setup_forward_record()))
+        if not _arg:
+            _lines = ["🔁 <b>Kill-switched setups</b> — new signals are judged on the "
+                      f"+{float(SHARE_TAKE_PROFIT_PCT or 3):g}% exit since {TP_SCORING_START}"]
+            for _s in _known:
+                if _setup_retired(_s):
+                    continue
+                if _setup_revived(_s):
+                    _lines.append(f"🟢 {_s}: revived (judged on new signals)")
+                elif _setup_is_disabled(_s)[0]:
+                    _ok, _ev = _setup_revival_status(_s)
+                    _lines.append(f"{'✅' if _ok else '⛔'} {_s}: {_ev}")
+            if len(_lines) == 1:
+                _lines.append("none")
+            _lines.append("Send <b>/revive SETUP NAME</b> when one shows ✅.")
+            send_telegram("\n".join(_lines))
+            return
+        _want = _arg.replace("SWING — ", "").strip().lower()
+        _name = next((s for s in _known if s.lower() == _want), None)
+        if _name is None:
+            send_telegram(f"❓ No setup named <b>{_arg}</b>. Known: {', '.join(_known) or 'none'}")
+            return
+        if _off:
+            set_flag(_setup_revive_flag_name(_name), False)
+            send_telegram(f"⛔ <b>{_name}</b> revival withdrawn — its full record "
+                          f"judges it again.")
+            return
+        _ok, _ev = _setup_revival_status(_name)
+        if not _ok:
+            send_telegram(f"🚫 <b>{_name}</b> not revived: {_ev}.")
+            return
+        set_flag(_setup_revive_flag_name(_name), True)
+        send_telegram(f"🟢 <b>{_name} REVIVED</b> — {_ev}.\nIt can open positions again "
+                      f"from the next scan, judged on its new signals only. "
+                      f"Undo: /revive off {_name}")
+    except Exception as _e:
+        send_telegram(f"❌ /revive failed: {_e}")
+
+
+def _setup_kill_verdict(_e: Optional[dict]) -> tuple[bool, str]:
+    """The kill switch's bars applied to one {n, wins, cum_pct, cum_judged}."""
     if not _e or _e["n"] < SETUP_KILL_HARD_MIN_TRADES:
         return False, ""
     _wr = _e["wins"] / _e["n"]
@@ -5788,6 +6247,9 @@ def _handle_telegram_command_inner(text: str) -> None:
 
     elif _cmd == "endsetupprobation":
         _tg_cmd_endsetupprobation(_parts)
+
+    elif _cmd == "revive":
+        _tg_cmd_revive(_parts)
 
     elif _cmd == "status":
         _tg_cmd_status()
@@ -13936,6 +14398,123 @@ def _tighten_equity_trail(pos: "OpenPosition", cur_price: float) -> Optional[str
         print(f"  ⚠️  {_t}: trail tighten failed — {exc}")
         return None
 
+# Swing (OTO) entries -- taken when the PDT budget is down to 1 -- carry a stop
+# and NO take-profit, so they missed the measured +SHARE_TAKE_PROFIT_PCT exit
+# (2026-12-19). From the session after the fill (a sell then is never a same-
+# day round trip) the stop is swapped for a one-cancels-other pair: limit at
+# avg fill +N%, same stop. /flags swingtp off restores stop-only swings.
+ENABLE_SWING_TAKE_PROFIT = True
+_SWING_TP_COOLDOWN_KEY_FMT = "{ticker}_SWING_TP_ATTEMPT"
+
+
+def _swing_tp_due(pos: dict, today: date) -> bool:
+    """Cheap, local gate: a long SWING share position still on its initial
+    stop, opened before today, with the take-profit exit switched on."""
+    return (float(SHARE_TAKE_PROFIT_PCT or 0) > 0
+            and flag("ENABLE_SWING_TAKE_PROFIT", ENABLE_SWING_TAKE_PROFIT)
+            and str(pos.get("setup", "")).startswith("SWING — ")
+            and str(pos.get("stop_stage") or "initial") == "initial"
+            and str(pos.get("bias", "LONG")).upper() == "LONG"
+            and float(pos.get("shares") or 0) > 0
+            and str(pos.get("entry_date") or "9999") < today.isoformat())
+
+
+def _bought_today(client, ticker: str) -> bool:
+    """True if a BUY of `ticker` filled today (ET). Fails closed (True): a
+    take-profit that fills the same session as the entry is a day trade."""
+    try:
+        from datetime import timezone as _tz
+        _midnight = datetime.combine(_et_today(), datetime.min.time(), tzinfo=ET)
+        for o in client.get_orders(filter=GetOrdersRequest(
+                status=QueryOrderStatus.CLOSED, symbols=[ticker],
+                after=_midnight.astimezone(_tz.utc), limit=50)):
+            _fa = getattr(o, "filled_at", None)
+            if (_fa is not None and str(getattr(o.side, "value", o.side)).lower() == "buy"
+                    and _fa.astimezone(ET).date() == _et_today()):
+                return True
+        return False
+    except Exception as exc:
+        _log_swallowed("bought today", exc)
+        return True
+
+
+def _arm_swing_take_profit(pos: dict, cur_price: float) -> Optional[dict]:
+    """Swap a swing position's lone stop for stop + take-profit (OCO).
+
+    Returns {"msg", "tp", "stop"} when armed (or when a take-profit already
+    rests), None when not due or not possible yet; one attempt per ticker per
+    ALERT_COOLDOWN_MIN. If the OCO is refused the stop is put straight back."""
+    if not _swing_tp_due(pos, _et_today()) or not is_market_open():
+        return None
+    t = str(pos.get("ticker", ""))
+    _key = _SWING_TP_COOLDOWN_KEY_FMT.format(ticker=t)
+    if not t or _is_duplicate_alert(_key):
+        return None
+    _save_last_alert(_key)
+    client = get_alpaca_client()
+    if client is None or _bought_today(client, t):
+        return None
+    from alpaca.trading.requests import StopOrderRequest as _StopReq
+    from alpaca.trading.enums import OrderType as _OType
+    _pct = float(SHARE_TAKE_PROFIT_PCT)
+    try:
+        _bp = client.get_open_position(t)
+        _qty = int(float(_bp.qty))
+        _avg = float(_bp.avg_entry_price)
+    except Exception as exc:
+        _log_swallowed(f"swing tp position {t}", exc)
+        return None
+    if _qty <= 0 or _avg <= 0:
+        return None
+    _open = client.get_orders(filter=GetOrdersRequest(
+        symbols=[t], status=QueryOrderStatus.OPEN, limit=20))
+    _sells = [o for o in _open if str(getattr(o.side, "value", o.side)).lower() == "sell"
+              and _order_status_str(o) not in _ORDER_IN_FLIGHT_STATUSES]
+    _stops = [o for o in _sells if o.order_type in (_OType.STOP, _OType.STOP_LIMIT)]
+    _limits = [o for o in _sells if o.order_type == _OType.LIMIT]
+    _tp = round(_avg * (1 + _pct / 100), 2)
+    if _limits:
+        # A take-profit already rests (placed by hand, or by an earlier pass
+        # whose tracker write was lost): record it, change nothing.
+        _have = float(getattr(_limits[0], "limit_price", 0) or 0) or _tp
+        _update_position_field(t, stop_stage="fixed_tp", target1=_have)
+        return {"msg": f"a take-profit already rests at ${_have:.2f} — tracking it",
+                "tp": _have, "stop": float(pos.get("stop") or 0)}
+    if not _stops:
+        return None          # the stop-coverage guard restores the stop first
+    _stop = round(max(_order_stop_price(o) for o in _stops), 2)
+    if _stop <= 0 or cur_price <= _stop:
+        return None
+    for o in _stops:
+        try:
+            client.cancel_order_by_id(o.id)
+        except Exception as exc:
+            _log_swallowed(f"swing tp cancel {t}", exc)
+    if not _wait_for_orders_clear(client, t):
+        return None          # cancel never settled: the old stop may still be live
+    try:
+        _o = client.submit_order(LimitOrderRequest(
+            symbol=t, qty=_qty, side=OrderSide.SELL, time_in_force=TimeInForce.GTC,
+            order_class=OrderClass.OCO,
+            take_profit=TakeProfitRequest(limit_price=_tp),
+            stop_loss=StopLossRequest(stop_price=_stop)))
+    except Exception as exc:
+        try:
+            client.submit_order(_StopReq(symbol=t, qty=_qty, side=OrderSide.SELL,
+                                         time_in_force=TimeInForce.GTC, stop_price=_stop))
+            return {"msg": f"⚠️ take-profit refused ({exc}); stop put back at ${_stop:.2f}",
+                    "tp": 0.0, "stop": _stop}
+        except Exception as exc2:
+            return {"msg": (f"🚨 take-profit refused ({exc}) AND the stop could not be "
+                            f"put back ({exc2}) — position UNPROTECTED; the stop-coverage "
+                            f"guard retries, check the broker now"),
+                    "tp": 0.0, "stop": 0.0}
+    _update_position_field(t, stop_stage="fixed_tp", target1=_tp)
+    return {"msg": (f"take-profit armed: sell ${_tp:.2f} (+{_pct:g}% on ${_avg:.2f} avg) "
+                    f"or stop ${_stop:.2f}, whichever comes first (id {str(_o.id)[:8]}…)"),
+            "tp": _tp, "stop": _stop}
+
+
 def _check_equity_position_target(pos: dict, cur_price: Optional[float] = None) -> None:
     """
     T1/T2 exit alerts + automated stop progression for one equity
@@ -13968,6 +14547,16 @@ def _check_equity_position_target(pos: dict, cur_price: Optional[float] = None) 
     _cur_eq = cur_price if cur_price is not None else get_live_price(t)
     if _cur_eq is None:
         return
+    if _swing_tp_due(pos, _et_today()):
+        _sw = None
+        try:
+            _sw = _arm_swing_take_profit(pos, _cur_eq)
+        except Exception as _se:
+            print(f"  ⚠️  {t}: swing take-profit failed — {_se}")
+        if _sw:
+            send_telegram(f"🎯 <b>Swing take-profit</b> — {t} position\n{_sw['msg']}")
+            if _sw.get("tp"):
+                return       # the broker pair owns the exit from here
     _t1e = float(pos.get("target1", 0))
     _t2e = float(pos.get("target2", 0))
     _pnle = round((_cur_eq - e) / e * 100, 1) if e > 0 else 0
@@ -30156,6 +30745,15 @@ def run_pro_scanner(tickers: list[str] = WATCHLIST,
     min_score  = min_score or tracker.adaptive_min_score()
 
     # Resolve any pending live signals whose bars are now available
+    # The same alerts on the exit the bot actually uses -- what the kill
+    # switch judges from TP_SCORING_START. Enrolls every call; fetches minute
+    # bars only with the market closed, at most every 30 min. BEFORE the
+    # daily-bar resolver, which drops a settled alert from pending and with
+    # it the alert time this scorer fills from.
+    try:
+        resolve_live_outcomes_tp(verbose=False)
+    except Exception as _tpe:
+        _log_swallowed("tp outcome scoring", _tpe)
     resolved = resolve_live_outcomes(verbose=False)
     # Label what the older logged signals would have done, a few per scan so
     # the dataset fills itself without a separate job or any attention --
@@ -34008,7 +34606,14 @@ def _maybe_send_weekly_journal(tc, equity: float, today: Optional[date] = None) 
         _after = max(_subs)
     _orders = list(_by_id.values())
     _ws = _d - timedelta(days=_d.weekday())
-    send_telegram(_journal_message(_journal_round_trips(_orders), _ws, equity))
+    _msg = _journal_message(_journal_round_trips(_orders), _ws, equity)
+    try:
+        _ex = _exit_scoring_lines()
+        if _ex:
+            _msg += "\n\n" + "\n".join(_ex)
+    except Exception as exc:
+        _log_swallowed("journal exit scoring", exc)
+    send_telegram(_msg)
     _save_last_alert(_key)
     return True
 
@@ -37769,6 +38374,7 @@ def main():
         print(f"  Resolving pending live signals...")
         print(f"{'─'*60}")
         n = resolve_live_outcomes(verbose=True)
+        n += resolve_live_outcomes_tp(verbose=True, force=True)
         if not n:
             print("  Nothing new to resolve — all signals are still open or already resolved.")
         print(f"{'═'*60}\n")

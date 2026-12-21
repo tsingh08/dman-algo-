@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-18T14:58:41.285789-05:00",
-    "symbols": [
-      "DKNG"
-    ],
-    "headline": "Rep. Jim McGovern Says New House Rules Will Ban Members And Staff From Prediction Markets, Punchbowl&#39;s Jake Sherman Reports On X",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T14:58:45.954188-05:00",
-    "symbols": [
-      "BULL"
-    ],
-    "headline": "Rep. Jim McGovern Says New House Rules Will Ban Members And Staff From Prediction Markets, Punchbowl&#39;s Jake Sherman Reports On X",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T15:02:40.017897-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon Partners with Zipline for Drone Delivery",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T15:02:40.024351-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "Family of Late UnitedHealthcare CEO Brian Thompson Speaks at Sentencing Hearing",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T15:02:40.035183-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Citi Maintains Buy Rating and $450 Price Target for Cloudflare",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T15:02:40.038254-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX to Donate Shares to Trump Accounts Incrementally",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T15:02:40.043098-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Prepares for Starship Launch and Double-Catch Attempt",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T15:02:40.047316-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Hess Midstream to Rebrand as Rockcrest Infrastructure Following Chevron Acquisition",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T15:02:49.789621-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "What&#39;s Going On With Apple Stock Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-18T15:02:49.798237-05:00",
     "symbols": [
       "AMD"
@@ -4998,5 +4908,95 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T10:25:34.845514-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "UK MHRA Approves AbbVie&#39;s Boey, A Type E Botulinum Toxin, For Moderate To Severe Frown Lines",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T10:25:36.140131-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "US House To Vote Monday On Export Controls Modernization Act Targeting Chinese Access To AI Chips And Chipmaking Equipment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-21T10:25:36.202404-05:00",
+    "symbols": [
+      "BIDU"
+    ],
+    "headline": "US House To Vote Monday On Export Controls Modernization Act Targeting Chinese Access To AI Chips And Chipmaking Equipment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T10:25:36.280418-05:00",
+    "symbols": [
+      "JD"
+    ],
+    "headline": "US House To Vote Monday On Export Controls Modernization Act Targeting Chinese Access To AI Chips And Chipmaking Equipment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-21T10:25:37.252142-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "US House To Vote Monday On Export Controls Modernization Act Targeting Chinese Access To AI Chips And Chipmaking Equipment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T10:25:39.084931-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "XLY Vs. RSPD: Why ETF Weighting Matters for Consumer Discretionary Investors",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-21T10:25:39.250353-05:00",
+    "symbols": [
+      "WOOF"
+    ],
+    "headline": "XLY Vs. RSPD: Why ETF Weighting Matters for Consumer Discretionary Investors",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T10:25:39.825234-05:00",
+    "symbols": [
+      "ASTS"
+    ],
+    "headline": "AST SpaceMobile Stock Soars Monday: Here&#39;s Why",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T10:25:40.313671-05:00",
+    "symbols": [
+      "JAGX"
+    ],
+    "headline": "Jaguar Health Enters PIPE Financing For 262,398 Shares And Pre-Funded Warrants At $7.622/Share",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

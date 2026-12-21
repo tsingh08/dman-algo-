@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-21T11:13:00.845273-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Qualcomm Snapdragon 8 Elite Gen 6 Chip Pricing Reported",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T11:13:00.900546-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Elon Musk&#39;s Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T11:13:02.016203-05:00",
-    "symbols": [
-      "RIOT"
-    ],
-    "headline": "Cantor Fitzgerald Maintains Overweight on Riot Platforms, Lowers Price Target to $33",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T11:13:02.064907-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Cantor Fitzgerald Maintains Overweight on Robinhood Markets, Lowers Price Target to $105",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-21T11:13:02.127807-05:00",
     "symbols": [
       "RIVN"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T15:24:40.778859-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Warren Buffett Said Elon Musk Was Dedicated to \u2018Solving the Impossible\u2019 but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T15:24:42.668775-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Warren Buffett Said Elon Musk Was Dedicated to \u2018Solving the Impossible\u2019 but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T15:24:43.177824-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Warren Buffett Said Elon Musk Was Dedicated to \u2018Solving the Impossible\u2019 but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T15:25:12.221554-05:00",
+    "symbols": [
+      "AGLT"
+    ],
+    "headline": "Agility Robotics Stock Hits New High as Morgan Stanley Puts Humanoids in Focus: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

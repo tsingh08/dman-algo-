@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-21T11:02:46.991911-05:00",
-    "symbols": [
-      "JOB"
-    ],
-    "headline": "12 Industrials Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T11:02:47.096539-05:00",
-    "symbols": [
-      "VHUB"
-    ],
-    "headline": "VenHub Global Announces First Smart Store Deployment in Texas",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T11:02:47.158294-05:00",
-    "symbols": [
-      "CSAI"
-    ],
-    "headline": "Law Firms Investigate Cloudastructure, Inc. Regarding Merger with Paramount Helium, LLC",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T11:02:47.208806-05:00",
-    "symbols": [
-      "HSAI"
-    ],
-    "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T11:02:47.266770-05:00",
-    "symbols": [
-      "PDYN"
-    ],
-    "headline": "Chardan Capital Initiates Coverage On Palladyne AI with Buy Rating, Announces Price Target of $5",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T11:03:40.049479-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Evercore ISI Adjusts Moderna Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T11:03:40.053768-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla Receives Swiss Regulatory Approval for Assisted Driving System",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T11:04:39.993576-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Expands Instagram Affiliate and WhatsApp Payment Initiatives in India",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-21T11:12:59.681532-05:00",
     "symbols": [
       "AAPL"
@@ -4998,5 +4918,85 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T14:58:22.835542-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Cantor Fitzgerald Downgrades Nebius Group to Neutral, Lowers Price Target to $125",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T14:58:25.495069-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Stifel Maintains Buy Rating and $425 Price Target for Snowflake",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T14:58:29.475721-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Santa Rally Watchlist: 5 Nasdaq 100 Stocks Primed for a Holiday Bounce",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T14:58:30.286874-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Intuitive Machines Stock Is Gaining Monday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T14:58:31.690157-05:00",
+    "symbols": [
+      "DDOG"
+    ],
+    "headline": "Datadog Joins OpenAI's Voyager Program for Early Access to GPT-Ada Model",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T14:58:32.095275-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Santa Rally Watchlist: 5 Nasdaq 100 Stocks Primed for a Holiday Bounce",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T14:58:50.110085-05:00",
+    "symbols": [
+      "JOB"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T14:58:53.732127-05:00",
+    "symbols": [
+      "HSAI"
+    ],
+    "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

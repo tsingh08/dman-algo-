@@ -58461,7 +58461,13 @@
 "seen": 44,
 "last_ts": "2026-12-18T16:02:45.265164-05:00",
 "entry_min": 31.1,
-"entry_max": 31.45
+"entry_max": 31.45,
+"label_fill": 31.24,
+"label_exit_reason": "horizon",
+"label_pnl_pct": -0.48,
+"label_outcome": "SCRATCH",
+"label_mfe_pct": 1.46,
+"label_mae_pct": -0.93
 },
 {
 "ts": "2026-12-18T11:51:19.309694-05:00",
@@ -58527,7 +58533,13 @@
 "seen": 5,
 "last_ts": "2026-12-18T16:02:44.202860-05:00",
 "entry_min": 60.25,
-"entry_max": 61.2
+"entry_max": 61.2,
+"label_fill": 60.07,
+"label_exit_reason": "horizon",
+"label_pnl_pct": -1.91,
+"label_outcome": "LOSS",
+"label_mfe_pct": 1.24,
+"label_mae_pct": -2.48
 },
 {
 "ts": "2026-12-21T09:25:36.394543-05:00",
@@ -58986,8 +58998,8 @@
 "ai_score": 2,
 "ai_v": 2,
 "ai_p": 0.17,
-"seen": 38,
-"last_ts": "2026-12-21T15:58:27.847600-05:00",
+"seen": 40,
+"last_ts": "2026-12-21T16:02:31.538439-05:00",
 "entry_min": 32.08,
 "entry_max": 33.99
 },
@@ -59049,9 +59061,12 @@
 "Gap Size": 5,
 "News Catalyst": 5
 },
-"seen": 4,
-"last_ts": "2026-12-21T15:58:28.304371-05:00",
+"seen": 5,
+"last_ts": "2026-12-21T16:02:31.986933-05:00",
 "entry_min": 15.84,
-"entry_max": 15.84
+"entry_max": 15.84,
+"ai_score": 2,
+"ai_v": 2,
+"ai_p": 0.15
 }
 ]

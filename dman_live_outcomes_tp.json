@@ -8,7 +8,13 @@
   "entry": 2.024,
   "stop": 1.6192,
   "score": 100,
-  "status": "open"
+  "status": "closed",
+  "fill_px": 1.9835,
+  "exit_date": "2026-12-21",
+  "exit_px": 2.043,
+  "exit_reason": "TP",
+  "pnl_pct": 2.7,
+  "hold_sessions": 1
  },
  {
   "ticker": "IMCC",
@@ -19,7 +25,13 @@
   "entry": 0.3977,
   "stop": 0.3182,
   "score": 100,
-  "status": "open"
+  "status": "closed",
+  "fill_px": 0.3897,
+  "exit_date": "2026-12-21",
+  "exit_px": 0.4014,
+  "exit_reason": "TP",
+  "pnl_pct": 2.7,
+  "hold_sessions": 1
  },
  {
   "ticker": "ATPC",
@@ -30,7 +42,13 @@
   "entry": 1.6934,
   "stop": 1.3547,
   "score": 100,
-  "status": "open"
+  "status": "closed",
+  "fill_px": 1.6595,
+  "exit_date": "2026-12-21",
+  "exit_px": 1.7093,
+  "exit_reason": "TP",
+  "pnl_pct": 2.7,
+  "hold_sessions": 1
  },
  {
   "ticker": "AGLT",
@@ -41,6 +59,8 @@
   "entry": 15.84,
   "stop": 14.07,
   "score": 100,
-  "status": "open"
+  "status": "closed",
+  "exit_reason": "NO_FILL",
+  "pnl_pct": null
  }
 ]

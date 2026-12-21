@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-21T09:50:45.028728-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Michael Burry Says Oracle \u2018Could Fail\u2019 If OpenAI Falters",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-21T09:50:45.111033-05:00",
     "symbols": [
       "GOOGL"
@@ -4995,6 +4985,16 @@
       "RIOT"
     ],
     "headline": "Cantor Fitzgerald Adjusts Riot Platforms Price Target to $33",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T14:04:40.309843-05:00",
+    "symbols": [
+      "BTE"
+    ],
+    "headline": "Baytex Energy Completes $253 Million Sale of Viking Assets and Updates Guidance",
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null

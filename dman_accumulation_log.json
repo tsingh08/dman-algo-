@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-02T14:51:13.036283-04:00",
-  "ticker": "SPGM",
-  "price": 87.16,
-  "rvol": 3.05,
-  "drift_pct": 0.17,
-  "range_ratio": 0.54,
-  "near_high": 0.983
- },
- {
   "ts": "2026-10-02T15:51:38.303609-04:00",
   "ticker": "DUSB",
   "price": 50.52,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.31,
   "range_ratio": 0.61,
   "near_high": 0.981
+ },
+ {
+  "ts": "2026-12-21T09:39:31.902235-05:00",
+  "ticker": "AERO",
+  "price": 17.725,
+  "rvol": 1.61,
+  "drift_pct": 0.31,
+  "range_ratio": 0.45,
+  "near_high": 0.989
  }
 ]

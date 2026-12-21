@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-18T20:02:40.700784-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft 365 Copilot Paid Seat Growth Slows in September Quarter",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T20:02:40.704699-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft Accelerates Post-Quantum Cryptography Transition to 2027",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-18T20:03:40.168259-05:00",
     "symbols": [
       "LICN"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T10:56:37.444922-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Intuitive Machines Stock Is Gaining Monday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T10:56:38.420023-05:00",
+    "symbols": [
+      "LUNR"
+    ],
+    "headline": "Intuitive Machines Stock Is Gaining Monday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

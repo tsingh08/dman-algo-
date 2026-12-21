@@ -3538,5 +3538,105 @@
 "extension_pct": 32.3,
 "fresh_base": false,
 "weak_band": false
+},
+{
+"ticker": "CSBR",
+"date": "2026-12-21",
+"close": 13.1,
+"base_days": 296,
+"above_low_pct": 201.8,
+"extension_pct": 158.5,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "CARS",
+"date": "2026-12-21",
+"close": 16.93,
+"base_days": 296,
+"above_low_pct": 123.4,
+"extension_pct": 32.0,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "PAYS",
+"date": "2026-12-21",
+"close": 16.55,
+"base_days": 49,
+"above_low_pct": 420.4,
+"extension_pct": 32.5,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "RLAY",
+"date": "2026-12-21",
+"close": 25.37,
+"base_days": 1,
+"above_low_pct": 245.2,
+"extension_pct": 28.2,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "SAIL",
+"date": "2026-12-21",
+"close": 28.73,
+"base_days": 11,
+"above_low_pct": 173.9,
+"extension_pct": 18.9,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "NET",
+"date": "2026-12-21",
+"close": 398.0,
+"base_days": 11,
+"above_low_pct": 148.5,
+"extension_pct": 19.6,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "CMBT",
+"date": "2026-12-21",
+"close": 20.07,
+"base_days": 48,
+"above_low_pct": 137.4,
+"extension_pct": 11.4,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "LILAK",
+"date": "2026-12-21",
+"close": 10.9,
+"base_days": 26,
+"above_low_pct": 132.0,
+"extension_pct": 11.0,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "IRWD",
+"date": "2026-12-21",
+"close": 6.5,
+"base_days": 12,
+"above_low_pct": 113.7,
+"extension_pct": 14.1,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "RAL",
+"date": "2026-12-21",
+"close": 79.77,
+"base_days": 0,
+"above_low_pct": 108.5,
+"extension_pct": 12.4,
+"fresh_base": false,
+"weak_band": false
 }
 ]

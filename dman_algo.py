@@ -3934,7 +3934,12 @@ def _score_tp_exit(row: dict, bars: list, tp_pct: float, today: date,
             return None
         px = _last[4]
     _cost = 0.30 if fill < 10 else 0.10
-    _raw = (px / fill - 1) * 100 if _long else (fill / px - 1) * 100
+    # Short P&L on the entry notional, (fill - px) / fill, the convention
+    # everywhere else (_simulate_trade_outcome, MFE labelling). The previous
+    # (fill / px - 1) put the EXIT price in the denominator: a short that
+    # doubled against the trade scored -50% instead of -100%, and one that
+    # collapsed to pennies scored a many-hundreds-% win.
+    _raw = (px / fill - 1) * 100 if _long else (fill - px) / fill * 100
     return {"fill_px": round(fill, 4), "exit_date": _last[0].date().isoformat(),
             "exit_px": round(px, 4), "exit_reason": reason,
             "pnl_pct": round(_raw - _cost, 2), "hold_sessions": len(_days)}

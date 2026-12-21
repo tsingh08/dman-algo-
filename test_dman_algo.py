@@ -36058,3 +36058,47 @@ class TestPdtRuleRetired(unittest.TestCase):
                                         "equity": 2100.0, "retired": True}):
             self.assertIsNone(a._spread_close_would_violate_pdt(
                 {"entry_date": a.datetime.now(a.ET).date().isoformat()}))
+
+
+class TestTakeProfitScoringShortPnl(unittest.TestCase):
+    """2026-12-21: _score_tp_exit measured a short's P&L as (fill / px - 1),
+    putting the EXIT price in the denominator. A short that doubled against
+    the trade scored -50% instead of -100%; one that collapsed to pennies
+    scored a many-hundreds-percent win. The convention everywhere else
+    (_simulate_trade_outcome) is (entry - exit) / entry."""
+
+    D0 = date(2026, 12, 21)
+
+    def _row(self, **kw):
+        r = {"ticker": "AMD", "setup": "Bear Gap Hold", "bias": "SHORT",
+             "entry_date": self.D0.isoformat(),
+             "alert_ts": datetime(2026, 12, 21, 10, 5, tzinfo=a.ET).isoformat(),
+             "entry": 100.0, "stop": 103.0, "score": 100, "status": "open"}
+        r.update(kw)
+        return r
+
+    def _bar(self, hh, mm, o, h, l, c):
+        return (datetime(self.D0.year, self.D0.month, self.D0.day, hh, mm,
+                         tzinfo=a.ET), o, h, l, c)
+
+    def test_short_loss_is_measured_on_the_entry_price(self):
+        # The 3% pullback limit (103.0) sits at the stop, so the order rests
+        # at the signal price 100.0 and fills on the first bar through it.
+        # The next bar gaps to 150: stop exit at the open, down 50 on a 100
+        # entry = -50%. The old formula said (100/150 - 1) = -33.3%.
+        bars = [self._bar(10, 5, 99.8, 100.1, 99.5, 100.0),
+                self._bar(10, 6, 150.0, 151.0, 149.0, 150.0)]
+        r = a._score_tp_exit(self._row(), bars, 3.0, date(2026, 12, 22))
+        self.assertEqual(r["exit_reason"], "STOP")
+        self.assertEqual(r["fill_px"], 100.0)
+        self.assertEqual(r["exit_px"], 150.0)
+        self.assertAlmostEqual(r["pnl_pct"], -50.0 - 0.10, places=2)
+
+    def test_short_take_profit_is_measured_on_the_entry_price(self):
+        bars = [self._bar(10, 5, 99.8, 100.1, 99.5, 100.0),
+                self._bar(10, 6, 99.0, 99.5, 96.5, 97.0)]
+        r = a._score_tp_exit(self._row(), bars, 3.0, date(2026, 12, 22))
+        self.assertEqual(r["exit_reason"], "TP")
+        self.assertEqual(r["fill_px"], 100.0)
+        self.assertAlmostEqual(r["exit_px"], 97.0, places=4)
+        self.assertAlmostEqual(r["pnl_pct"], 3.0 - 0.10, places=2)

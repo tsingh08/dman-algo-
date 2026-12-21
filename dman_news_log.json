@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-21T09:36:51.695260-05:00",
-    "symbols": [
-      "LNG"
-    ],
-    "headline": "Cheniere Energy to Ring the Opening Bell at the New York Stock Exchange",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:51.841831-05:00",
-    "symbols": [
-      "ARE"
-    ],
-    "headline": "RBC Capital Maintains Sector Perform on Alexandria Real Estate, Lowers Price Target to $43",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:51.892035-05:00",
-    "symbols": [
-      "LTH"
-    ],
-    "headline": "Lithium Ionic Receives Environmental License Approval for Bandeira Lithium Project",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:52.010738-05:00",
-    "symbols": [
-      "PWP"
-    ],
-    "headline": "Darden To Rally Over 12%? Here Are 10 Top Analyst Forecasts For Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:52.015424-05:00",
-    "symbols": [
-      "PWP"
-    ],
-    "headline": "Keefe, Bruyette &amp; Woods Downgrades Perella Weinberg to Market Perform, Lowers Price Target to $9",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:52.019890-05:00",
-    "symbols": [
-      "PWP"
-    ],
-    "headline": "Reported December 18, &#39;Perella Weinberg shares plunge as rainmakers set to depart for rival; Wall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year&#39; - FT Exclusive",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:52.073366-05:00",
-    "symbols": [
-      "EBS"
-    ],
-    "headline": "Emergent BioSolutions Receives Saudi FDA Approval For ANTHRASIL To Treat Inhalational Anthrax In Adult And Pediatric Patients",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:52.124365-05:00",
-    "symbols": [
-      "ADRX"
-    ],
-    "headline": "ADARx Pharmaceuticals Comletes Enrollment In Its Phase 3 STOP-HAE Clinical Trial; Expects Topline Data In H2 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T09:36:52.173177-05:00",
-    "symbols": [
-      "FIGR"
-    ],
-    "headline": "Figure Technology Solutions Appoints Former Pagaya CFO Evangelos Perros As CFO Effective January 1, 2027; Reaffirms Q4 2026 Outlook",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-21T09:36:52.225438-05:00",
     "symbols": [
       "PSQL"
@@ -4995,6 +4905,96 @@
       "AMTX"
     ],
     "headline": "Aemetis Praises Congressional Passage of Farm Bill Including Nationwide Year-Round E15 Blending",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T11:33:44.003872-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Data Tiles Launches Latttice Data Product Workbench on Snowflake Marketplace",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T11:33:44.976776-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Gilead Sciences Exercises Option to Acquire Immuno-Oncology Program from Tentarix",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T11:33:45.076129-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Oppenheimer Adjusts Roblox Price Target to $84 From $55",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T11:33:45.433492-05:00",
+    "symbols": [
+      "DDOG"
+    ],
+    "headline": "Oliver AI Reports Performance Benchmark Results Against Datadog",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T11:33:46.250480-05:00",
+    "symbols": [
+      "TLN"
+    ],
+    "headline": "BofA Securities Adjusts Talen Energy Price Target to $460 From $430, Maintains Buy Rating",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T11:33:46.391932-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "US Pressing Belgium's Caretaker Government to Approve F-35 Purchase",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T11:33:46.641383-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Billionaire Anthropic Co-Founder Jack Clark Says \u2018Get Some Sleep over Christmas\u2019 as He Warns AI Will Make 2027 &#39;Feel Like 10 Times This Year&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T11:33:47.113548-05:00",
+    "symbols": [
+      "ADBE"
+    ],
+    "headline": "Adobe Launches New Tools for Retailers to Manage AI Shopping Agents",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T11:33:49.344346-05:00",
+    "symbols": [
+      "ALT"
+    ],
+    "headline": "Altimmune Shares Surge After FDA Designation for Alcohol Use Disorder Drug",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

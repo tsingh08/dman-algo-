@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-21T11:13:04.984843-05:00",
-    "symbols": [
-      "AMC"
-    ],
-    "headline": "Why Is AMC Entertainment Stock Falling Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T11:13:06.787515-05:00",
-    "symbols": [
-      "UWMC"
-    ],
-    "headline": "Piper Sandler Initiates Coverage On UWM Holdings with Neutral Rating, Announces Price Target of $1.1",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T11:14:39.144605-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Consumer Staples Only Sector Lower In Monday Trading As Consumer Staples Falls 1.02%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T11:14:39.203155-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Consumer Staples Only Sector Lower In Monday Trading As Consumer Staples Falls 1.02%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T11:14:39.252353-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Consumer Staples Only Sector Lower In Monday Trading As Consumer Staples Falls 1.02%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T11:14:39.346354-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "What Is Going on With AMD Stock on Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-21T11:14:39.392083-05:00",
     "symbols": [
       "META"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T15:47:07.648446-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Santa Claus Rally: Will 2026 Break 3-Year Losing Streak? Historical Data Suggests Midterm Year Could Mean Yes",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T15:47:08.280196-05:00",
+    "symbols": [
+      "AMC"
+    ],
+    "headline": "Why Is AMC Entertainment Stock Falling Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T15:47:15.594631-05:00",
+    "symbols": [
+      "UWMC"
+    ],
+    "headline": "Piper Sandler Initiates Coverage On UWM Holdings with Neutral Rating, Announces Price Target of $1.1",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T15:47:22.913659-05:00",
+    "symbols": [
+      "PS"
+    ],
+    "headline": "Pershing Square shares are trading higher after Citigroup upgraded the stock from Sell to Buy and announced a $45 price target.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T15:47:23.714165-05:00",
+    "symbols": [
+      "U"
+    ],
+    "headline": "Anthropic Erases $147 Billion in Nasdaq 100 Debut, 10-Year Yield Tops 5%: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T15:47:23.717314-05:00",
+    "symbols": [
+      "U"
+    ],
+    "headline": "Unity Stock Nears 52-Week High: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

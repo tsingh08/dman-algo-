@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-02T15:51:38.303632-04:00",
-  "ticker": "SPAB",
-  "price": 24.265,
-  "rvol": 1.7,
-  "drift_pct": 0.55,
-  "range_ratio": 0.33,
-  "near_high": 0.958
- },
- {
   "ts": "2026-10-02T15:51:38.303634-04:00",
   "ticker": "RECS",
   "price": 45.455,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.42,
   "range_ratio": 0.63,
   "near_high": 0.996
+ },
+ {
+  "ts": "2026-12-21T11:13:13.350641-05:00",
+  "ticker": "GE",
+  "price": 339.44,
+  "rvol": 1.73,
+  "drift_pct": 0.31,
+  "range_ratio": 0.61,
+  "near_high": 0.981
  }
 ]

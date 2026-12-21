@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-02T15:51:38.303640-04:00",
-  "ticker": "UITB",
-  "price": 44.635,
-  "rvol": 1.75,
-  "drift_pct": 0.28,
-  "range_ratio": 0.24,
-  "near_high": 0.96
- },
- {
   "ts": "2026-10-05T13:21:55.012296-04:00",
   "ticker": "DBCA",
   "price": 10.04,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.31,
   "range_ratio": 0.61,
   "near_high": 0.981
+ },
+ {
+  "ts": "2026-12-21T11:54:36.868455-05:00",
+  "ticker": "SMXT",
+  "price": 8.35,
+  "rvol": 2.16,
+  "drift_pct": 0.42,
+  "range_ratio": 0.63,
+  "near_high": 0.996
  }
 ]

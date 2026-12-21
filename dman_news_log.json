@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-21T09:36:57.935801-05:00",
-    "symbols": [
-      "HTLD"
-    ],
-    "headline": "Heartland Express Continues Partnership with Wreaths Across America",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-21T09:36:57.987531-05:00",
     "symbols": [
       "MO"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T13:30:25.813367-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Citrini Spooked Wall Street With Its AI Doomsday Scenario. Now It\u2019s Betting on Zero Rates",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

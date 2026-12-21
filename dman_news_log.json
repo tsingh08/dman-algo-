@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-18T15:02:49.798237-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "&#39;Nvidia is making AI cloud providers police their customers\u2019 customer, documents show&#39; - CNBC",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T15:02:49.930285-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "What&#39;s Going On with Tesla Stock Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T15:02:49.933913-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Bill Ackman Says Stocks Are &#39;Stupid Cheap&#39;: The Last 4 Market Bottoms Came Within 6 Trading Days of His Calls, This Chart Shows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T15:13:20.711007-05:00",
-    "symbols": [
-      "LAES"
-    ],
-    "headline": "SEALSQ shares are trading higher after WISeSat.Space Holdings announced plans for new post-quantum hardened satellite launches in 2027 incorporating advanced PQC technologies developed by SEALSQ.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T15:25:11.562801-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Moderna Shares Rise Over 8% After Key Trading Signal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-18T15:25:16.612096-05:00",
     "symbols": [
       "GE"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T10:35:53.404944-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "What&#39;s Going On With NVIDIA Stock Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T10:35:54.851488-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "How Lilly Stacks Up Against Johnson &amp; Johnson, Merck And The Rest Of The Pharmaceuticals Sector",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T10:35:55.799123-05:00",
+    "symbols": [
+      "VST"
+    ],
+    "headline": "Bernstein Reiterates Outperform on Vistra, Maintains $182 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T10:35:56.928791-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Stock Rises: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T10:35:57.431687-05:00",
+    "symbols": [
+      "AUR"
+    ],
+    "headline": "Evercore ISI Group Maintains In-Line on Aurora Innovation, Lowers Price Target to $6",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

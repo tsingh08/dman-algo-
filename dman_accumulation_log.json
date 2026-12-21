@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-05T14:58:44.490744-04:00",
-  "ticker": "CGUI",
-  "price": 25.204,
-  "rvol": 2.68,
-  "drift_pct": 0.06,
-  "range_ratio": 0.18,
-  "near_high": 0.993
- },
- {
   "ts": "2026-10-05T14:58:44.490748-04:00",
   "ticker": "UITB",
   "price": 44.615,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.42,
   "range_ratio": 0.63,
   "near_high": 0.996
+ },
+ {
+  "ts": "2026-12-21T12:46:31.941699-05:00",
+  "ticker": "GE",
+  "price": 339.44,
+  "rvol": 1.73,
+  "drift_pct": 0.31,
+  "range_ratio": 0.61,
+  "near_high": 0.981
  }
 ]

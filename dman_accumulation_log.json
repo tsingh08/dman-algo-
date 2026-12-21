@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-02T15:51:38.303629-04:00",
-  "ticker": "SPGM",
-  "price": 87.255,
-  "rvol": 3.1,
-  "drift_pct": 0.28,
-  "range_ratio": 0.54,
-  "near_high": 0.984
- },
- {
   "ts": "2026-10-02T15:51:38.303632-04:00",
   "ticker": "SPAB",
   "price": 24.265,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.31,
   "range_ratio": 0.61,
   "near_high": 0.981
+ },
+ {
+  "ts": "2026-12-21T10:46:28.966968-05:00",
+  "ticker": "SMXT",
+  "price": 8.35,
+  "rvol": 2.16,
+  "drift_pct": 0.42,
+  "range_ratio": 0.63,
+  "near_high": 0.996
  }
 ]

@@ -1,205 +1,5 @@
 [
   {
-    "ts": "2026-12-18T15:25:16.612096-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "The Air Current Reports Emirates Removes Boeing 777-9 From 2027 Flying Program After GE Aerospace Engine Setback",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T15:25:25.488220-05:00",
-    "symbols": [
-      "XPRO"
-    ],
-    "headline": "Expro Insider Purchases Shares Worth $257,625",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T15:25:26.613828-05:00",
-    "symbols": [
-      "NCLH"
-    ],
-    "headline": "Shares of cruise companies are trading higher amid sympathy with Carnival after that company reported better-than-expected Q4 financial results and raised its quarterly dividend by 33% To $0.20 per share.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T15:35:51.813453-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Texas Governor Abbott Announces $40M Grant To Tesla For Chip Research, Fabrication Facility In $8B Gigafactory Texas Expansion",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T15:35:52.268441-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "EU Says &#39;ENISA, the EU CSIRTs Network and Europol note the continued evolution of the cybersecurity threat landscape across the European Union, including the increased number of cyber incidents and vulnerability exploitations, as well as developments in the use of artificial intelligence to support and automate malicious cyber activities.&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-18T15:35:52.589735-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Why Is Broadcom Stock Trading Lower Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T15:46:39.668573-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Culper Highlighted China Problems for Nvidia in May, Here\u2019s Why They\u2019re Still Short After 38% Drop",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T15:46:40.417788-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Culper Highlighted China Problems for Nvidia in May, Here\u2019s Why They\u2019re Still Short After 38% Drop",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T15:46:49.621536-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Culper Highlighted China Problems for Nvidia in May, Here\u2019s Why They\u2019re Still Short After 38% Drop",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T15:46:55.440826-05:00",
-    "symbols": [
-      "DIT"
-    ],
-    "headline": "AMCON Distributing Company Declares Special Cash Dividend",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T15:46:56.790747-05:00",
-    "symbols": [
-      "DRK"
-    ],
-    "headline": "DarkHorse Technologies Receives Local Approval For Its First Site Plan; Intends To Redevelop Property For 2027 Delivery",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-18T15:51:26.284686-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Micron, BlackBerry, Progress Software And Other Big Stocks Moving Lower In Friday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T15:51:26.291484-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Why Is Sandisk Stock Falling on Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T15:51:26.445580-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "Why Is SK hynix Stock Falling Friday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T15:51:26.451150-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "Micron, BlackBerry, Progress Software And Other Big Stocks Moving Lower In Friday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T16:02:32.221873-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Elon Musk\u2019s SpaceX Aims for a Historic Starship Double Catch. Traders See Sunday\u2019s Launch as a Coin Flip",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T16:02:34.790747-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-18T20:02:40.206596-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Schedules Fourth-Quarter and Full-Year 2026 Earnings Call",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-18T20:02:40.373257-05:00",
-    "symbols": [
-      "WRD"
-    ],
-    "headline": "WeRide Unveils World's First Mass-Produced Right-Hand-Drive Robotaxi",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-18T20:02:40.537630-05:00",
-    "symbols": [
-      "PONY"
-    ],
-    "headline": "Pony.ai and Verne Expand Robotaxi Testing in Zagreb",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-18T20:02:40.700784-05:00",
     "symbols": [
       "MSFT"
@@ -4998,5 +4798,205 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-21T10:46:15.644297-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T10:46:16.011298-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Here&#39;s How Much $1,000 Invested In Broadcom 5 Years Ago Would Be Worth Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T10:46:16.157974-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "EXCLUSIVE: The AI Boom Isn\u2019t A Bubble, But Its Next Winners May Not Be Chipmakers, Analyst Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T10:46:16.549614-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T10:46:16.620390-05:00",
+    "symbols": [
+      "ABBV"
+    ],
+    "headline": "Viking Therapeutics Stock Plunges: What&#39;s Driving the Sell-Off?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T10:46:17.470808-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Tom Lee\u2019s BitMine Adds 6,548 ETH, Reaches 5% Supply Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T10:46:17.695610-05:00",
+    "symbols": [
+      "VST"
+    ],
+    "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T10:46:18.650198-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Visa Retains Exclusive PriceSmart Payment Network Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T10:46:18.654085-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Visa, PriceSmart Renew Co-Branded Card Partnership",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T10:46:18.985143-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "EXCLUSIVE: The AI Boom Isn\u2019t A Bubble, But Its Next Winners May Not Be Chipmakers, Analyst Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T10:46:20.238903-05:00",
+    "symbols": [
+      "JUNS"
+    ],
+    "headline": "Jupiter Neurosciences shares are trading lower after the company announced that it has terminated its strategic asset license agreement with PharmAla Biotech Holding and reverted all U.S. rights to ALA-002 to PharmAla.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T10:46:20.517074-05:00",
+    "symbols": [
+      "ONDS"
+    ],
+    "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T10:46:20.803238-05:00",
+    "symbols": [
+      "SANA"
+    ],
+    "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T10:46:21.208283-05:00",
+    "symbols": [
+      "WOOF"
+    ],
+    "headline": "Evercore ISI Group Maintains In-Line on Petco Health and Wellness, Lowers Price Target to $2",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T10:46:21.485022-05:00",
+    "symbols": [
+      "CARS"
+    ],
+    "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T10:46:21.782748-05:00",
+    "symbols": [
+      "KNOP"
+    ],
+    "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T10:46:21.855750-05:00",
+    "symbols": [
+      "ASTS"
+    ],
+    "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T10:46:22.155850-05:00",
+    "symbols": [
+      "XE"
+    ],
+    "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T10:46:22.598763-05:00",
+    "symbols": [
+      "LTBR"
+    ],
+    "headline": "Oklo Stock Is Trending Today: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T10:46:22.671673-05:00",
+    "symbols": [
+      "BLNK"
+    ],
+    "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

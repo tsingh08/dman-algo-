@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-02T15:51:38.303634-04:00",
-  "ticker": "RECS",
-  "price": 45.455,
-  "rvol": 1.51,
-  "drift_pct": 0.25,
-  "range_ratio": 0.53,
-  "near_high": 0.991
- },
- {
   "ts": "2026-10-02T15:51:38.303637-04:00",
   "ticker": "NFLT",
   "price": 22.09,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.31,
   "range_ratio": 0.61,
   "near_high": 0.981
+ },
+ {
+  "ts": "2026-12-21T11:23:36.403351-05:00",
+  "ticker": "SMXT",
+  "price": 8.35,
+  "rvol": 2.16,
+  "drift_pct": 0.42,
+  "range_ratio": 0.63,
+  "near_high": 0.996
  }
 ]

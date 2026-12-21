@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-21T09:25:25.231472-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "\u2018It\u2019s Obvious Why They\u2019re Doing This\u2019: Anthropic\u2019s AI Restrictions Are \u2018Just Game Theory,\u2019 Says Researcher, Predicting OpenAI, Google Will Follow",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T09:25:25.234767-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "\u2018Call Me Radical\u2026\u2019: Bernie Sanders Wants to Ban Superintelligent AI, Says Humanity Faces a \u2018Scary Moment\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T09:25:25.316252-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "&#39;Immediately Contact&#39;: Trump Pitches 3 States as Data Center Hubs, Says They Have &#39;Everything Going&#39;and Want Business",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-21T09:25:25.319723-05:00",
     "symbols": [
       "GOOGL"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T11:03:40.049479-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Evercore ISI Adjusts Moderna Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T11:03:40.053768-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Receives Swiss Regulatory Approval for Assisted Driving System",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T11:04:39.993576-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Expands Instagram Affiliate and WhatsApp Payment Initiatives in India",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

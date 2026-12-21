@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-21T09:36:54.529054-05:00",
-    "symbols": [
-      "AMGN"
-    ],
-    "headline": "Amgen To Pay Souffl\u00e9 Therapeutics $500M Upfront, Up To $7.1B In Total Potential Value For siRNA Drug Development Collaboration",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-21T09:36:54.575956-05:00",
     "symbols": [
       "FOXA"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:25:32.317975-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "EXCLUSIVE: As the Chinese Robot Invasion Looms, This CEO Sees a Bigger Opportunity in Software",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

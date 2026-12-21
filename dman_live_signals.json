@@ -71,6 +71,30 @@
       "score": 100,
       "date": "2026-12-18",
       "timestamp": "2026-12-18T11:51:21.431352-05:00"
+    },
+    {
+      "ticker": "VBIO",
+      "setup": "Low Float Catalyst",
+      "bias": "LONG",
+      "entry": 2.024,
+      "stop": 1.6192,
+      "target1": 3.04,
+      "target2": 5.06,
+      "score": 100,
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T09:44:35.608100-05:00"
+    },
+    {
+      "ticker": "IMCC",
+      "setup": "Low Float Catalyst",
+      "bias": "LONG",
+      "entry": 0.3977,
+      "stop": 0.3182,
+      "target1": 0.6,
+      "target2": 0.99,
+      "score": 100,
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T09:44:35.610884-05:00"
     }
   ]
 }

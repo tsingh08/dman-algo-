@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-02T15:51:38.303609-04:00",
-  "ticker": "DUSB",
-  "price": 50.52,
-  "rvol": 7.25,
-  "drift_pct": 0.14,
-  "range_ratio": 0.38,
-  "near_high": 0.993
- },
- {
   "ts": "2026-10-02T15:51:38.303620-04:00",
   "ticker": "BSJQ",
   "price": 22.825,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.31,
   "range_ratio": 0.45,
   "near_high": 0.989
+ },
+ {
+  "ts": "2026-12-21T09:44:35.613727-05:00",
+  "ticker": "SMXT",
+  "price": 8.35,
+  "rvol": 2.16,
+  "drift_pct": 0.42,
+  "range_ratio": 0.63,
+  "near_high": 0.996
  }
 ]

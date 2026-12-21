@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-21T09:50:45.111033-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Michael Burry Says Oracle \u2018Could Fail\u2019 If OpenAI Falters",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T09:50:45.114931-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Here&#39;s How Much $1,000 Invested In Alphabet 20 Years Ago Would Be Worth Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T09:50:45.634393-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Argus Research Maintains Buy on Micron Technology, Lowers Price Target to $1200",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T09:50:47.885839-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Michael Burry Says Oracle \u2018Could Fail\u2019 If OpenAI Falters",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T10:01:06.559774-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "This Nebius Group Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T10:01:07.641907-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Broadcom to Backstop Bulk of OpenAI&#39;s Custom AI Chip Financing: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-21T10:01:08.159678-05:00",
     "symbols": [
       "ABBV"
@@ -4998,5 +4938,65 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T14:14:07.214942-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Watching Apple; Traders Circulating Rumor That Ransomware Group SafePay Claims It Accessed Apple Engineering Diagrams, Specifications, And Over 5,000 Internal Bug Tracker Reports",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T14:14:12.437175-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "Rivian Stock Surges After Strong Profit Forecast",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T14:14:15.389473-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Citizens Maintains Market Outperform on Palo Alto Networks, Raises Price Target to $525",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T14:14:18.044101-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "Why Is Alibaba Stock Surging Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-21T14:14:23.182051-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Michael Burry Says Oracle \u2018Could Fail\u2019 If OpenAI Falters",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T14:14:38.929901-05:00",
+    "symbols": [
+      "NTHI"
+    ],
+    "headline": "NeOnc Technologies Says FDA Meeting Minutes Outline Potential Accelerated Approval Pathway And 300-Patient Phase 2 Trial For NEO212 In Recurrent Glioblastoma",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

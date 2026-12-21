@@ -1,305 +1,5 @@
 [
   {
-    "ts": "2026-12-21T09:36:53.255411-05:00",
-    "symbols": [
-      "ULS"
-    ],
-    "headline": "Samsung Display's QD-OLED Technology Receives UL Solutions 'QuantumChroma\u2122' Verification",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:53.304525-05:00",
-    "symbols": [
-      "DD"
-    ],
-    "headline": "Wells Fargo Maintains Overweight on DuPont de Nemours, Raises Price Target to $180",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:53.309070-05:00",
-    "symbols": [
-      "DD"
-    ],
-    "headline": "DuPont Expands Medical Packaging Business With $1.625 Billion Acquisition",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:53.313436-05:00",
-    "symbols": [
-      "DD"
-    ],
-    "headline": "DuPont To Acquire Medical Packaging Maker Nelipak From Kohlberg For $1.625B In Cash",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:53.366438-05:00",
-    "symbols": [
-      "TMUS"
-    ],
-    "headline": "AT&amp;T, T-Mobile, And Verizon JV Selects AST SpaceMobile As First Direct-To-Device Satellite Partner; Subject To Definitive Agreements",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T09:36:53.416054-05:00",
-    "symbols": [
-      "WMT"
-    ],
-    "headline": "SellCord Announces Partnership with Vibe.co for Walmart Connect CTV Advertising",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T09:36:53.464524-05:00",
-    "symbols": [
-      "WES"
-    ],
-    "headline": "RBC Cuts Price Target on Western Midstream Partners to $44 From $47, Keeps Sector Perform Rating",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:53.521725-05:00",
-    "symbols": [
-      "SSNC"
-    ],
-    "headline": "SS&C GlobeOp Forward Redemption Indicator for December 2026",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:53.568841-05:00",
-    "symbols": [
-      "NRIM"
-    ],
-    "headline": "Northrim BanCorp Receives All Regulatory Approvals For Acquisition Of PBCO Financial, Expects Deal To Close Around January 1, 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:53.619202-05:00",
-    "symbols": [
-      "RGLD"
-    ],
-    "headline": "BofA Securities Adjusts Price Target on Royal Gold to $240",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:53.667777-05:00",
-    "symbols": [
-      "TSAT"
-    ],
-    "headline": "Telesat Files Disclosure Statement Regarding GEO Lender Negotiations",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-21T09:36:53.716700-05:00",
-    "symbols": [
-      "LAND"
-    ],
-    "headline": "Gladstone Land Corporation Dividend Announcement",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:53.769657-05:00",
-    "symbols": [
-      "DLR"
-    ],
-    "headline": "Cantor Fitzgerald Maintains Overweight on Digital Realty Trust, Lowers Price Target to $205",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T09:36:53.817488-05:00",
-    "symbols": [
-      "BLKB"
-    ],
-    "headline": "Blackbaud Announces 2026 Corporate Social Responsibility Highlights",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:53.864525-05:00",
-    "symbols": [
-      "GEHC"
-    ],
-    "headline": "GE HealthCare Says FDA Cleared Its Carestation 850 Anesthesia Delivery System",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:53.911474-05:00",
-    "symbols": [
-      "IDCC"
-    ],
-    "headline": "InterDigital Secures Another Brazilian Court Injunction Against Disney Over Dolby Vision, HDR10+ Patent Infringement",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:53.974168-05:00",
-    "symbols": [
-      "VTR"
-    ],
-    "headline": "Mizuho Securities Adjusts Ventas Price Target to $99",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:54.025207-05:00",
-    "symbols": [
-      "DRI"
-    ],
-    "headline": "Morgan Stanley Maintains Overweight on Darden Restaurants, Raises Price Target to $275",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T09:36:54.029674-05:00",
-    "symbols": [
-      "DRI"
-    ],
-    "headline": "Darden To Rally Over 12%? Here Are 10 Top Analyst Forecasts For Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T09:36:54.034070-05:00",
-    "symbols": [
-      "DRI"
-    ],
-    "headline": "Baird Maintains Outperform on Darden Restaurants, Raises Price Target to $275",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T09:36:54.081208-05:00",
-    "symbols": [
-      "SCSC"
-    ],
-    "headline": "Northcoast Upgrades ScanSource to Buy From Neutral",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:54.127775-05:00",
-    "symbols": [
-      "EPAC"
-    ],
-    "headline": "Roth MKM Maintains Buy Rating and Raises Price Target for Enerpac Tool Group",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:54.174554-05:00",
-    "symbols": [
-      "WELL"
-    ],
-    "headline": "Mizuho Adjusts Price Target on Welltower to $285 From $270",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:54.220986-05:00",
-    "symbols": [
-      "AIR"
-    ],
-    "headline": "JetSMART Secures $88 Million Airbus Pre-Delivery Payment Financing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:54.225471-05:00",
-    "symbols": [
-      "AIR"
-    ],
-    "headline": "Vietjet Air Takes Delivery of First Airbus A330neo",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:54.275087-05:00",
-    "symbols": [
-      "DUOT"
-    ],
-    "headline": "Cantor Fitzgerald Maintains Overweight on Duos Technologies Group, Lowers Price Target to $5",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-21T09:36:54.322343-05:00",
-    "symbols": [
-      "MTG"
-    ],
-    "headline": "Ahlsell Announces Preliminary Final Results of Public Tender Offer for Meier Tobler Group AG",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:54.370300-05:00",
-    "symbols": [
-      "ADM"
-    ],
-    "headline": "JB Pritzker Cheers Farm Bill Passage as Year-Round E15 Gas Moves Closer, but Analysts Warn Widespread Adoption Could Take Years",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:54.474797-05:00",
-    "symbols": [
-      "JBGS"
-    ],
-    "headline": "JBG SMITH Properties Faces Enforceable $118.7M Wardman Tower Judgment Pending Appeal, With $237.4M Treble Damages Still Stayed",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T09:36:54.524589-05:00",
-    "symbols": [
-      "AMGN"
-    ],
-    "headline": "Amgen And Souffl\u00e9 Therapeutics Announce Strategic Research Collaboration And License Agreement To Discover And Develop Targeted Small Interfering RNA Medicines; Amgen To Pay $500m Upfront  And Plans $150m Equity Investment In Souffl\u00e9",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-21T09:36:54.529054-05:00",
     "symbols": [
       "AMGN"
@@ -4995,6 +4695,306 @@
       "JAGU"
     ],
     "headline": "Shares of nuclear and uranium-related companies are trading higher alongside peer X-Energy after it entered a joint development agreement with Vistra and Amazon to use 12 Xe-100 small modular reactors. Also, the U.S. State Department will expand civil nuclear cooperation with Kazakhstan and Uzbekistan, which may also bolster the sector\u2019s outlook for more commercial deployment.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:07.788183-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Nebius Stock Tumbles: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:07.934047-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Nebius Stock Tumbles: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T12:15:08.094922-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Shares of semiconductor companies are trading lower amid concerns over market fragmentation and possible restricted sales of U.S. AI hardware after Congress sent legislation that would tighten foreign nations\u2019 access to AI-related technology to President Trump for signature. China\u2019s government said it will take \u201cresolute measures\u201d to protect its business interests as it accuses the U.S. of \"overstretching the concept of national security.\"",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T12:15:08.250784-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Nebius Stock Tumbles: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T12:15:08.919307-05:00",
+    "symbols": [
+      "AMAT"
+    ],
+    "headline": "Shares of semiconductor companies are trading lower amid concerns over market fragmentation and possible restricted sales of U.S. AI hardware after Congress sent legislation that would tighten foreign nations\u2019 access to AI-related technology to President Trump for signature. China\u2019s government said it will take \u201cresolute measures\u201d to protect its business interests as it accuses the U.S. of \"overstretching the concept of national security.\"",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T12:15:09.119652-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Shares of memory and storage-related companies are trading lower after amid concerns over market fragmentation and possible restricted sales of U.S. AI hardware after Congress sent legislation that would tighten foreign nations\u2019 access to AI-related technology to President Trump for signature. China\u2019s government said it will take \u201cresolute measures\u201d to protect its business interests as it accuses the U.S. of \"overstretching the concept of national security.\"",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T12:15:09.174195-05:00",
+    "symbols": [
+      "SKHY"
+    ],
+    "headline": "Shares of memory and storage-related companies are trading lower after amid concerns over market fragmentation and possible restricted sales of U.S. AI hardware after Congress sent legislation that would tighten foreign nations\u2019 access to AI-related technology to President Trump for signature. China\u2019s government said it will take \u201cresolute measures\u201d to protect its business interests as it accuses the U.S. of \"overstretching the concept of national security.\"",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:09.255867-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Shares of semiconductor companies are trading lower amid concerns over market fragmentation and possible restricted sales of U.S. AI hardware after Congress sent legislation that would tighten foreign nations\u2019 access to AI-related technology to President Trump for signature. China\u2019s government said it will take \u201cresolute measures\u201d to protect its business interests as it accuses the U.S. of \"overstretching the concept of national security.\"",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T12:15:09.433723-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "Shares of semiconductor companies are trading lower amid concerns over market fragmentation and possible restricted sales of U.S. AI hardware after Congress sent legislation that would tighten foreign nations\u2019 access to AI-related technology to President Trump for signature. China\u2019s government said it will take \u201cresolute measures\u201d to protect its business interests as it accuses the U.S. of \"overstretching the concept of national security.\"",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T12:15:10.007844-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Roblox shares are trading higher after Oppenheimer reiterated its Outperform rating on the stock and raised its price target from $55 to $84.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:10.011754-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Oppenheimer Reiterates Outperform on Roblox, Raises Price Target to $84",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:10.733742-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Darden Analysts See Olive Garden Momentum, Uber Eats Expansion Supporting Growth",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T12:15:13.673616-05:00",
+    "symbols": [
+      "EZGO"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:13.859382-05:00",
+    "symbols": [
+      "JUNS"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:14.534369-05:00",
+    "symbols": [
+      "SKIL"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:14.590827-05:00",
+    "symbols": [
+      "SMX"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:14.900584-05:00",
+    "symbols": [
+      "YAAS"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:14.963079-05:00",
+    "symbols": [
+      "CSBR"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:15.141071-05:00",
+    "symbols": [
+      "ATPC"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:15.326252-05:00",
+    "symbols": [
+      "TROO"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:15.447514-05:00",
+    "symbols": [
+      "EUDA"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:15.741929-05:00",
+    "symbols": [
+      "JOB"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:15.848403-05:00",
+    "symbols": [
+      "DOGZ"
+    ],
+    "headline": "12 Consumer Discretionary Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:16.159126-05:00",
+    "symbols": [
+      "IPDN"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:16.211544-05:00",
+    "symbols": [
+      "KITT"
+    ],
+    "headline": "12 Industrials Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:16.360927-05:00",
+    "symbols": [
+      "JAGX"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:16.432394-05:00",
+    "symbols": [
+      "CSAI"
+    ],
+    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T12:15:16.481643-05:00",
+    "symbols": [
+      "VRXA"
+    ],
+    "headline": "Johnson &amp; Johnson Taps VERAXA to Develop Next-Generation Therapies",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:16.485331-05:00",
+    "symbols": [
+      "VRXA"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-21T12:15:16.862220-05:00",
+    "symbols": [
+      "MODD"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s Intraday Session",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

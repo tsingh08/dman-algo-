@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-22T09:37:15.351473-05:00",
-    "symbols": [
-      "TD"
-    ],
-    "headline": "TD Asset Management Announces December Cash Distributions for TD ETFs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:37:15.355341-05:00",
-    "symbols": [
-      "TD"
-    ],
-    "headline": "TD Asset Management Announces Final Annual Reinvested Distributions for TD ETFs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T09:37:15.358965-05:00",
     "symbols": [
       "TD"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T12:46:38.696988-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Why Is Bloom Energy Stock Falling on Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T12:46:38.987014-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Amazon Stock Edges Higher Tuesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

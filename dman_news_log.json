@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-22T09:37:18.600054-05:00",
-    "symbols": [
-      "COCO"
-    ],
-    "headline": "Coast Copper Corp. Announces Grant of 1,550,000 Stock Options",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:37:19.003651-05:00",
-    "symbols": [
-      "RY"
-    ],
-    "headline": "RBC Global Asset Management Announces Revised Estimated Annual Distributions for RBC ETFs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:37:19.007471-05:00",
-    "symbols": [
-      "RY"
-    ],
-    "headline": "RBC Global Asset Management Announces Estimated December 2026 Cash Distributions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:37:19.011130-05:00",
-    "symbols": [
-      "RY"
-    ],
-    "headline": "RBC CEO Dave McKay Scheduled to Speak at Canadian Bank CEO Conference",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:37:19.203995-05:00",
-    "symbols": [
-      "IMRX"
-    ],
-    "headline": "12 Health Care Stocks Moving In Monday&#39;s After-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:37:19.413251-05:00",
-    "symbols": [
-      "BLNK"
-    ],
-    "headline": "Blink Energy CEO Shares Reflections on 2026 and Vision for 2027 in Letter to Shareholders",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:37:19.622332-05:00",
-    "symbols": [
-      "PMAX"
-    ],
-    "headline": "Powell Max shares are trading higher after the company announced it will acquire 100% of Class B units of Blackrod Holdings.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:37:19.626113-05:00",
-    "symbols": [
-      "PMAX"
-    ],
-    "headline": "Powell Max To Acquire 100% Of Class B Units Of Remington Firearms Parent Blackrod Holdings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:37:20.250144-05:00",
-    "symbols": [
-      "WYY"
-    ],
-    "headline": "WidePoint shares are trading higher after the company announced it was selected for the Department of Homeland Security's Cellular Wireless Managed Services 3.0 contract.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T09:37:20.254210-05:00",
     "symbols": [
       "WYY"
@@ -4995,6 +4905,96 @@
       "GOOGL"
     ],
     "headline": "What&#39;s Going On With Alphabet Stock Today?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T13:07:07.219307-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "CNBC Halftime Report Final Trades: Netflix, Union Pacific, XPO, Caseys General Stores",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T13:07:08.804953-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Circle Backs Hyperliquid Rival Variational in $300M Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T13:07:09.008907-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Uber, WeRide Expand Autonomous Vehicle Partnership To London; WeRide To Begin Mapping And Testing In Coming Weeks",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T13:07:10.856009-05:00",
+    "symbols": [
+      "CRML"
+    ],
+    "headline": "Critical Metals Stock Climbs: What&#39;s Behind the Move?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-22T13:07:12.411892-05:00",
+    "symbols": [
+      "WRD"
+    ],
+    "headline": "Uber, WeRide Expand Autonomous Vehicle Partnership To London; WeRide To Begin Mapping And Testing In Coming Weeks",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T13:07:13.160851-05:00",
+    "symbols": [
+      "BTGO"
+    ],
+    "headline": "Galaxy Stock Plummets After Delaware Court Ruling",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T13:07:13.210889-05:00",
+    "symbols": [
+      "MP"
+    ],
+    "headline": "Critical Metals Stock Climbs: What&#39;s Behind the Move?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T13:07:13.826608-05:00",
+    "symbols": [
+      "OPRA"
+    ],
+    "headline": "What&#39;s Going On With Alphabet Stock Today?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T13:07:13.925942-05:00",
+    "symbols": [
+      "USAR"
+    ],
+    "headline": "Critical Metals Stock Climbs: What&#39;s Behind the Move?",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"

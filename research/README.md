@@ -48,6 +48,42 @@ def rule(open_: pd.DataFrame, close: pd.DataFrame, dv: pd.DataFrame) -> pd.DataF
 Data available: split-adjusted daily open, close, dollar volume for every US
 listing incl. delisted names (no high/low, no fundamentals, no news).
 
+## Non-price data (added 2026-12-22, operator request)
+
+Declare `rule(open_, close, dv, x)` and `x` is a dict of date x symbol frames
+on the same session index (columns = the symbols each source covers; use
+`x[k].reindex_like(close)`). NaN = no data, never zero. `x` is cut exactly like
+the bars: train mode never shows holdout rows, and the lookahead check
+recomputes with `x` cut short too. Built by `tools/research_data.py`.
+
+| key | source | from | known at |
+|---|---|---|---|
+| `short_ratio` | FINRA Reg SHO daily short volume / total (off-exchange prints only, so ~0.3-0.6 is normal; market makers' hedging is in it) | 2022-01 | that day's close (posted ~18:00 ET) |
+| `ins_buyers`, `ins_officer_buyers`, `ins_buy_usd`, `ins_sellers`, `ins_sell_usd` | SEC Form 4 structured data, open-market P and S codes only (grants, exercises, gifts excluded), joint filings counted once | 2022-01 (needs the SEC_EDGAR_USER_AGENT secret; absent until set) | FILING date, weekend/holiday filings rolled to the next session. Sparse event counts: most cells NaN |
+| `opt_call_vol`, `opt_put_vol`, `opt_call_prem`, `opt_put_prem`, `opt_otm_call_vol`, `opt_otm_put_vol`, `opt_call_oi`, `opt_put_oi`, `opt_atm_iv`, `opt_iv_put95`, `opt_iv_call105`, `opt_n_contracts`, `opt_spot` | Alpaca option-chain snapshot after each close, ~116 liquid underlyings (`data/optflow_universe.txt`) | 2026-12-22 ONLY | that day's close |
+
+Insider data arrives in SEC's quarterly sets, so the newest quarter fills in
+late: forward rows appear weeks after the filings. That delays a forward
+verdict; it does not leak, because every row is dated by its filing.
+
+**Options flow has no history.** Alpaca option bars begin mid-2024 and are
+sparse, and the data plan has no historical option aggregates. A rule that
+reads `opt_*` sets `FORWARD_ONLY = True`: it skips the holdout and is judged
+on forward paper trades at 60 trades (not 30) and 15 days. Registration
+REFUSES `FORWARD_ONLY` on a rule that would have traded before today -- it is
+for data with no past, not a way around the holdout. Expect the first
+options-flow verdicts no earlier than spring 2027.
+
+Published evidence worth testing (not results): insider open-market purchase
+clusters, especially several officers buying at once (Lakonishok-Lee 2001,
+Cohen-Malloy-Pomorski 2012 "opportunistic" vs routine); short-selling flow
+predicting LOWER returns (Diether-Lee-Werner 2009, Boehmer-Jones-Zhang) --
+this desk is long-only, so the usable side is "unusually little shorting";
+options: implied-vol skew (Xing-Zhang-Zhao 2010: steep put skew -> lower
+returns), option/stock volume ratio (Johnson-So 2012: high O/S -> lower
+returns), call-put IV spread (Cremers-Weinbaum 2010). Several of these are
+short-side effects; long-only versions are weaker.
+
 ## Already tested in this repo -- do not re-run these as "new"
 
 All FAILED the bar unless noted (see tools/pit_harness.py and the studies in

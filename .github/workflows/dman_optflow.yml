@@ -1,0 +1,51 @@
+name: DMan Options Flow Log
+
+# Daily, after the close: one row per underlying (research/data/optflow_universe.txt)
+# of call/put volume and premium, OTM volume, open interest and implied vol,
+# appended to research/data/optflow.csv for the research desk
+# (tools/research_data.py optflow). Read-only market data; no orders.
+#
+# Must land the SAME evening: contracts that expired at the close leave
+# Alpaca's snapshot ~04:00 ET, and the script refuses a session after 03:30 ET
+# the next day. Three crons because GitHub's scheduler runs late; each run is
+# idempotent (symbols already logged for the session are skipped). A cloud
+# scheduled task also dispatches this at 17:45 ET as the reliable timer.
+
+on:
+  schedule:
+    - cron: '40 21 * * 1-5'   # 16:40 EST / 17:40 EDT
+    - cron: '10 23 * * 1-5'   # 18:10 EST
+    - cron: '10 1 * * 2-6'    # 20:10 EST, previous ET day
+  workflow_dispatch:
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  PYTHONUNBUFFERED: "1"
+
+concurrency:
+  group: dman-optflow
+  cancel-in-progress: false
+
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q requests pandas
+      - name: Snapshot option chains
+        env:
+          APCA_API_KEY_ID:     ${{ secrets.APCA_API_KEY_ID }}
+          APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
+          PYTHONIOENCODING:    utf-8
+        run: python tools/research_data.py optflow
+      - name: Persist
+        uses: ./.github/actions/persist-state
+        with:
+          files: research/data/optflow.csv
+          commit_message: "chore: options flow log [skip ci]"

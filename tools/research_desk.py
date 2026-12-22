@@ -29,8 +29,16 @@ Integrity, by construction rather than instruction:
   * registering stores the module's sha256; a changed module is TAMPERED
   * holdout and forward verdicts are written once and never recomputed
 
+Non-price data (added 2026-12-22, tools/research_data.py): a rule declared
+rule(open_, close, dv, x) also gets x = {name: date x symbol frame} --
+short_ratio (FINRA), ins_* (SEC Form 4, by filing date), opt_* (options flow,
+logged from 2026-12-22). x is cut exactly like the bars (train mode, lookahead
+cuts). A rule that sets FORWARD_ONLY = True skips the holdout -- allowed only
+when it has no entries before registration -- and needs
+FORWARD_ONLY_MIN_TRADES forward trades instead.
+
 Usage:
-  python tools/research_desk.py fetch                 # bars -> research_bars.pkl
+  python tools/research_desk.py fetch                # bars -> research_bars.pkl
   python tools/research_desk.py train <id>            # train-window stats only
   python tools/research_desk.py register <id> "<title>" "<hypothesis>"
   python tools/research_desk.py gate <base_registry.json>
@@ -75,6 +83,11 @@ MAX_REGISTRATIONS_PER_WEEK = 1
 FORWARD_MIN_TRADES = 30
 FORWARD_MIN_DAYS = 15
 FORWARD_MIN_T = 2.0
+# A rule whose data has no history before registration (options flow, logged
+# from 2026-12-22) cannot be judged on a holdout. It skips straight to forward
+# paper trading and must clear a doubled trade count there instead.
+FORWARD_ONLY_MIN_TRADES = 60
+EXTRA_DIR = os.environ.get("RESEARCH_EXTRA_DIR") or os.path.join(ROOT, "research_extra")
 CHILD_TIMEOUT_S = 900
 ID_RE = re.compile(r"^[a-z][a-z0-9_]{2,40}$")
 
@@ -116,15 +129,64 @@ def load_bars():
     return ph.load_bars()
 
 
+def _roll_events(df: pd.DataFrame, index) -> pd.DataFrame:
+    """Event counts dated on any calendar day -> the first session on or after
+    it (a Saturday filing is known by Monday's close), summed per session."""
+    sess = sorted(index)
+    pos = pd.Index(sess).searchsorted(list(df.index), side="left")
+    keep = pos < len(sess)
+    out = df[keep].copy()
+    out.index = [sess[p] for p in pos[keep]]
+    return out.groupby(level=0).sum(min_count=1)
+
+
+def load_extra(like: pd.DataFrame) -> dict:
+    """Non-price frames (tools/research_data.py) on `like`'s session index,
+    columns = the symbols they cover (a subset: align with reindex_like).
+    Missing sources are simply absent. NaN means no data, never zero."""
+    sys.path.insert(0, HERE)
+    import research_data as rdata
+    out = {}
+
+    def load(name):
+        try:
+            with open(os.path.join(EXTRA_DIR, name), "rb") as f:
+                return pickle.load(f)
+        except (OSError, EOFError, pickle.UnpicklingError):
+            return None
+
+    sv = load("shortvol.pkl")
+    if sv is not None and len(sv.get("short_ratio", [])):
+        out["short_ratio"] = sv["short_ratio"]
+    ins = load("insider.pkl")
+    for k, v in rdata.insider_frames(ins).items():
+        out[k] = _roll_events(v, like.index)
+    out.update(rdata.optflow_frames())
+    cols = set(like.columns)
+    return {k: v.reindex(index=like.index, columns=[c for c in v.columns if c in cols])
+             .astype("float32") for k, v in out.items()}
+
+
+def _cut_extra(x: dict, keep_dates) -> dict:
+    keep = set(keep_dates)
+    return {k: v.loc[[d in keep for d in v.index]] for k, v in x.items()}
+
+
 # ------------------------------------------------------------- child process
 def _load_rule(path: str):
     import importlib.util
+    import inspect
     spec = importlib.util.spec_from_file_location("research_rule", path)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     hold = int(getattr(mod, "HOLD"))
     fn = getattr(mod, "rule")
-    return fn, hold
+    wants_x = len(inspect.signature(fn).parameters) >= 4
+    return fn, hold, wants_x, bool(getattr(mod, "FORWARD_ONLY", False))
+
+
+def _call(fn, wants_x, o, c, dv, x):
+    return fn(o, c, dv, x) if wants_x else fn(o, c, dv)
 
 
 def _train_frames(frames):
@@ -144,15 +206,17 @@ def _child_entries(path: str, mode: str, out: str) -> None:
     frames = load_bars()
     if mode == "train":
         frames = _train_frames(frames)
-    fn, hold = _load_rule(path)
+    fn, hold, wants_x, fwd_only = _load_rule(path)
     o, c, dv = frames
-    full = fn(o, c, dv)
+    x = load_extra(o) if wants_x else {}
+    x = _cut_extra(x, o.index)          # train mode: the holdout rows go too
+    full = _call(fn, wants_x, o, c, dv, x)
     cuts = []
     for d in _cut_dates(o.index):
-        k = [x <= d for x in o.index]
-        cuts.append((d, fn(o[k], c[k], dv[k])))
+        k = [i <= d for i in o.index]
+        cuts.append((d, _call(fn, wants_x, o[k], c[k], dv[k], _cut_extra(x, o.index[k]))))
     with open(out, "wb") as f:
-        pickle.dump({"hold": hold, "full": full, "cuts": cuts}, f)
+        pickle.dump({"hold": hold, "full": full, "cuts": cuts, "forward_only": fwd_only}, f)
 
 
 def run_rule(path: str, mode: str) -> dict:
@@ -163,6 +227,9 @@ def run_rule(path: str, mode: str) -> dict:
            if k in os.environ}
     env["PYTHONIOENCODING"] = "utf-8"
     env["RESEARCH_BARS_CACHE"] = CACHE
+    env["RESEARCH_EXTRA_DIR"] = EXTRA_DIR
+    if os.environ.get("RESEARCH_OPTFLOW_CSV"):
+        env["RESEARCH_OPTFLOW_CSV"] = os.environ["RESEARCH_OPTFLOW_CSV"]
     try:
         r = subprocess.run([sys.executable, os.path.abspath(__file__), "_entries", path, mode, out],
                            env=env, cwd=ROOT, capture_output=True, text=True,
@@ -325,10 +392,24 @@ def cmd_register(rid: str, title: str, hypothesis: str) -> int:
     if la:
         print("LOOKAHEAD -- not registered: " + " | ".join(la))
         return 2
+    if out.get("forward_only"):
+        # FORWARD_ONLY skips the holdout, so it is only for data that has no
+        # past. A rule that would have traded before today has history and
+        # must face the holdout like everything else.
+        allf = load_bars()
+        past = _as_entries(run_rule(path, "full")["full"], allf[0]) & executable(*allf)
+        n_past = int(_window(past, hi=today - dt.timedelta(days=1)).to_numpy().sum())
+        if n_past:
+            print(f"FORWARD_ONLY refused: {n_past} entries before {today}. This rule has "
+                  "history -- drop FORWARD_ONLY and let the holdout judge it.")
+            return 2
     s = score(full, frames, out["hold"])
-    reg.append({"id": rid, "title": title[:120], "hypothesis": hypothesis[:600],
-                "hold": out["hold"], "registered": today.isoformat(),
-                "sha256": _sha(path), "train_runs": runs, "train": s})
+    entry = {"id": rid, "title": title[:120], "hypothesis": hypothesis[:600],
+             "hold": out["hold"], "registered": today.isoformat(),
+             "sha256": _sha(path), "train_runs": runs, "train": s}
+    if out.get("forward_only"):
+        entry["forward_only"] = True
+    reg.append(entry)
     _save_json(REGISTRY, reg)
     print(f"REGISTERED {rid} on {today} -- frozen. Holdout is judged after this session ends.")
     return 0
@@ -390,11 +471,16 @@ def judge_entry(e: dict, prev: dict, frames, run=run_rule) -> dict:
     if res.get("status", "").startswith("RETIRED") or res.get("status") == "CANDIDATE":
         return res
     reg = dt.date.fromisoformat(e["registered"])
+    fwd_only = bool(e.get("forward_only"))
     need_holdout = "holdout" not in res
     out = run(path, "full")
     o = frames[0]
     full = _as_entries(out["full"], o)
-    if need_holdout:
+    if need_holdout and fwd_only:
+        res["holdout"] = {"stats": {"n": 0}, "judged": _today_et().isoformat(),
+                          "verdict": f"SKIPPED: forward-only data; forward bar is "
+                                     f"{FORWARD_ONLY_MIN_TRADES} trades"}
+    elif need_holdout:
         s = score(full, frames, e["hold"], lo=HOLDOUT_START, hi=reg)
         ok, why = holdout_verdict(s)
         res["holdout"] = {"stats": s, "verdict": why, "judged": _today_et().isoformat()}
@@ -403,14 +489,15 @@ def judge_entry(e: dict, prev: dict, frames, run=run_rule) -> dict:
             return res
     s = score(full, frames, e["hold"], lo=reg + dt.timedelta(days=1))
     res["forward"] = {"stats": s, "as_of": str(o.index.max())}
-    if s.get("n", 0) >= FORWARD_MIN_TRADES and s.get("days", 0) >= FORWARD_MIN_DAYS:
+    need = FORWARD_ONLY_MIN_TRADES if fwd_only else FORWARD_MIN_TRADES
+    if s.get("n", 0) >= need and s.get("days", 0) >= FORWARD_MIN_DAYS:
         ok, why = forward_verdict(s)
         res["forward"]["verdict"] = why
         res["forward"]["judged"] = _today_et().isoformat()
         res["status"] = "CANDIDATE" if ok else "RETIRED (forward)"
         res["changed"] = True
     else:
-        res["status"] = f"SHADOW ({s.get('n', 0)}/{FORWARD_MIN_TRADES} trades)"
+        res["status"] = f"SHADOW ({s.get('n', 0)}/{need} trades)"
     return res
 
 

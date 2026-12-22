@@ -85,6 +85,32 @@ jobs:
 
       # The only step with data keys. Market data, not trading: it writes
       # research_bars.pkl (gitignored) and nothing else.
+      # Non-price data (tools/research_data.py, added 2026-12-22): FINRA short
+      # volume + SEC Form 4, built incrementally on a cache so each week only
+      # downloads what is new. Options flow is committed (research/data/).
+      - name: Restore non-price data cache
+        if: steps.once.outputs.go == 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: research_extra
+          key: research-extra-${{ github.run_id }}
+          restore-keys: research-extra-
+
+      - name: Build non-price data
+        if: steps.once.outputs.go == 'true'
+        continue-on-error: true     # stale or missing extra data never blocks the desk
+        env:
+          SEC_EDGAR_USER_AGENT: ${{ secrets.SEC_EDGAR_USER_AGENT }}
+          PYTHONIOENCODING: utf-8
+        run: python tools/research_data.py all
+
+      - name: Save non-price data cache
+        if: steps.once.outputs.go == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: research_extra
+          key: research-extra-${{ github.run_id }}
+
       - name: Fetch bars
         if: steps.once.outputs.go == 'true'
         env:
@@ -154,6 +180,14 @@ jobs:
           desk judges the holdout after you exit and you will see it next week.
           Ideas that died in train go into the README already-tested list with their
           numbers, so no future week repeats them.
+          NEW DATA (2026-12-22, see the README section 'Non-price data'): a rule
+          written rule(open_, close, dv, x) also receives x['short_ratio'] (FINRA
+          daily short volume), x['ins_*'] (SEC Form 4 open-market insider buys and
+          sells by filing date, if built this week) and x['opt_*'] (options flow,
+          logged daily only since 2026-12-22, so FORWARD_ONLY). The operator asked
+          for these to be tested: prefer an idea that uses them until each source
+          has had a fair test. Check python tools/research_desk.py status output and
+          the README for which sources are present.
 
           STEP 3 -- add an entry at the TOP of research/journal.md (under the
           heading): date, live-week summary, idea + rationale, train numbers quoted
@@ -191,6 +225,13 @@ jobs:
             rm -f -- "$f" && note "removed $f (outside research/)"
           done
           # 2. Registered rule modules and desk-written files are not the agent's.
+          #    Nor is the logged options data a rule is judged on.
+          for f in $(git diff --name-only HEAD -- research/data || true); do
+            git checkout HEAD -- "$f" && note "restored $f (logged data)"
+          done
+          for f in $(git ls-files --others --exclude-standard research/data || true); do
+            rm -f -- "$f" && note "removed $f (not logged data)"
+          done
           for f in $(git diff --name-only HEAD -- research/rules research/registry.json || true); do
             case "$f" in research/registry.json) continue ;; esac
             git checkout HEAD -- "$f" && note "restored $f (frozen rule)"

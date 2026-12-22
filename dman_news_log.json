@@ -1,185 +1,5 @@
 [
   {
-    "ts": "2026-12-21T15:35:42.241508-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Microsoft CEO Says AI Could Impose &#39;Permanent&#39; Tax On Businesses Defending Against Cyberattacks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-21T15:35:42.752043-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Launches Muse Network With Enhanced Privacy And Security Controls",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T15:36:08.900990-05:00",
-    "symbols": [
-      "ASTS"
-    ],
-    "headline": "Firefly Aerospace Stock Rises: What&#39;s Happening?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T15:47:07.648446-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Santa Claus Rally: Will 2026 Break 3-Year Losing Streak? Historical Data Suggests Midterm Year Could Mean Yes",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T15:47:08.280196-05:00",
-    "symbols": [
-      "AMC"
-    ],
-    "headline": "Why Is AMC Entertainment Stock Falling Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T15:47:15.594631-05:00",
-    "symbols": [
-      "UWMC"
-    ],
-    "headline": "Piper Sandler Initiates Coverage On UWM Holdings with Neutral Rating, Announces Price Target of $1.1",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T15:47:22.913659-05:00",
-    "symbols": [
-      "PS"
-    ],
-    "headline": "Pershing Square shares are trading higher after Citigroup upgraded the stock from Sell to Buy and announced a $45 price target.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T15:47:23.714165-05:00",
-    "symbols": [
-      "U"
-    ],
-    "headline": "Anthropic Erases $147 Billion in Nasdaq 100 Debut, 10-Year Yield Tops 5%: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T15:47:23.717314-05:00",
-    "symbols": [
-      "U"
-    ],
-    "headline": "Unity Stock Nears 52-Week High: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T15:57:49.908813-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Consumer Staples Only Sector Lower In Monday Trading As Consumer Staples Falls 1.02%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T15:57:50.679861-05:00",
-    "symbols": [
-      "AMD"
-    ],
-    "headline": "What Is Going on With AMD Stock on Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T16:02:26.674349-05:00",
-    "symbols": [
-      "BBD"
-    ],
-    "headline": "Bradesco Receives Financial Security Certification",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T16:02:26.875619-05:00",
-    "symbols": [
-      "BSBR"
-    ],
-    "headline": "Santander Brasil Receives Anti-Fraud Seal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T16:02:27.134906-05:00",
-    "symbols": [
-      "CHGG"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Monday&#39;s Intraday Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T16:02:27.339261-05:00",
-    "symbols": [
-      "KRMN"
-    ],
-    "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T16:02:27.342431-05:00",
-    "symbols": [
-      "KRMN"
-    ],
-    "headline": "Karman Holdings shares are trading higher after the company announced that it has secured four significant long-term agreements in 2026 representing an aggregate value of approximately $950 million.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T16:02:27.345506-05:00",
-    "symbols": [
-      "KRMN"
-    ],
-    "headline": "Karman Awarded Four Significant Long-Term Agreements In 2026 Worth ~$950M; Expects Aggregate Value Of These Agreements To Increase In 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T16:02:27.553485-05:00",
-    "symbols": [
-      "BXBL"
-    ],
-    "headline": "This Ionic Digital Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-21T16:02:27.556635-05:00",
     "symbols": [
       "BXBL"
@@ -4995,6 +4815,186 @@
       "RFIL"
     ],
     "headline": "B. Riley Securities Maintains Buy on RF Industries, Lowers Price Target to $10.5",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:13:00.290265-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Why Is Applied Digital Stock Falling on Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T11:13:00.543514-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T11:13:00.838686-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T11:13:01.233967-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T11:13:01.385463-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Sandisk Stock Tumbles as Congress Passes AI Chip Export Bill",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T11:13:01.452554-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Sandisk Stock Tumbles as Congress Passes AI Chip Export Bill",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T11:13:02.606893-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "What&#39;s Going On With ExxonMobil Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T11:13:02.611229-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T11:13:03.117634-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Peter Schiff to Michael Saylor: &#39;Sell Enough Bitcoin Now&#39; to &#39;Avoid Bankruptcy Later&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:13:04.221326-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T11:13:04.284775-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T11:13:04.772563-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T11:13:04.846783-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T11:13:04.916184-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T11:13:05.003926-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T11:13:05.067162-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T11:13:06.404941-05:00",
+    "symbols": [
+      "HIVE"
+    ],
+    "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on HIVE Digital Technologies, Lowers Price Target to $2",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:13:06.672172-05:00",
+    "symbols": [
+      "KEEL"
+    ],
+    "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on Keel Infrastructure, Lowers Price Target to $2",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

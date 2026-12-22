@@ -1,125 +1,5 @@
 [
   {
-    "ts": "2026-12-21T11:14:39.625360-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "Ackman\u2019s Pershing Square on Track for Worst Performance in 10 Years as Key Stocks Plunge",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T11:14:39.708152-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Anthropic&#39;s Nasdaq 100 Debut: What Tesla, SpaceX And Palantir Teach Us About Day One",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T11:14:39.711271-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T11:14:39.714243-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Tom Lee Calls Tesla a \u2018Granny Shot\u2019 After Elon Musk Predicts Used Model S, X Could Outprice New Ones",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T11:14:39.805827-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Analysts Slash Nvidia Price Targets and Turn Bullish on Broadcom as a Safer AI Bet",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T11:14:39.890691-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Why Is Palo Alto Networks Stock Gaining Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T11:14:39.893877-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "What&#39;s Going On With Micron Technology Stock Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T11:14:39.933896-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "What&#39;s Going On With Micron Technology Stock Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T11:14:39.937388-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "MU Stock Flashes Death Cross After 2026 Rally: Analyst Warns of a Potential 40% Drop in Micron Shares",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T11:14:39.999479-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Qualcomm Snapdragon 8 Elite Gen 6 Chip Pricing Reported",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T11:14:40.042957-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Elon Musk&#39;s Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T11:14:40.128149-05:00",
-    "symbols": [
-      "RIOT"
-    ],
-    "headline": "Cantor Fitzgerald Maintains Overweight on Riot Platforms, Lowers Price Target to $33",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-21T11:14:40.171016-05:00",
     "symbols": [
       "HOOD"
@@ -4998,5 +4878,125 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-21T19:02:40.275525-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Accelerates Transition to Post-Quantum Cryptography",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T19:02:40.535484-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T19:02:40.794377-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX Successfully Launches and Recovers Super Heavy Booster in Starship Flight 16",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T19:02:41.002060-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Truist Securities Lowers Uber Technologies Price Target",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T19:02:41.213137-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "CrowdStrike CEO George Kurtz Files to Sell 74,700 Shares",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T19:02:41.415104-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "U.S. Approves Potential $1.8 Billion Black Hawk Helicopter Sale to Canada",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T19:03:40.234619-05:00",
+    "symbols": [
+      "RTX"
+    ],
+    "headline": "RTX Awarded $692.4 Million Army Contract Modification",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T20:02:40.272419-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Expands FSD (Supervised) Availability to 25 Countries",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T20:02:40.536542-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Releases macOS Security Updates",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T20:02:40.539944-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Siri Settlement Claims Open for iPhone Owners",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-21T20:03:40.223689-05:00",
+    "symbols": [
+      "BTDR"
+    ],
+    "headline": "Cantor Fitzgerald Downgrades Bitdeer Technologies to Neutral",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-21T20:03:40.227184-05:00",
+    "symbols": [
+      "BTDR"
+    ],
+    "headline": "Bitdeer Expands U.S. Power Portfolio with Texas Site Acquisition",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

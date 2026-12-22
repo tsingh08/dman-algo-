@@ -34949,6 +34949,30 @@ class TestPutSpreadSleeve(unittest.TestCase):
         self.cl.submit_order.assert_not_called()
         self.assertIn("max loss", out["skip"])
 
+    def _stale_core_spread(self, quoted=True):
+        """2026-12-21: Alpaca marked the AMD 610/620 long leg at its bid and the
+        short at its ask (-$15 net) while the mids said +$280."""
+        lg, sh = "AMD270716C00610000", "AMD270716C00620000"
+        self.cl.get_all_positions.return_value = [
+            SimpleNamespace(symbol=lg, qty="1", market_value="5595"),
+            SimpleNamespace(symbol=sh, qty="-1", market_value="-5610")]
+        if quoted:
+            self.snaps[lg] = {"bid": 55.95, "ask": 58.90, "mid": 57.425}
+            self.snaps[sh] = {"bid": 53.15, "ask": 56.10, "mid": 54.625}
+        # $1,838 * 8% = $147 < the $149 max loss of the one set (0.51 credit)
+        self.cl.get_account.return_value = SimpleNamespace(equity="1838", options_buying_power="1270")
+
+    def test_the_cap_reads_equity_at_quote_mids_not_stale_marks(self):
+        self._stale_core_spread()
+        out, _tg, _rd = self._run()
+        self.cl.submit_order.assert_called_once()     # ~$2,133 at mids -> cap $171
+
+    def test_a_leg_with_no_quote_leaves_alpacas_equity(self):
+        self._stale_core_spread(quoted=False)
+        out, _tg, _rd = self._run()
+        self.cl.submit_order.assert_not_called()
+        self.assertIn("max loss", out["skip"])
+
     def test_a_thin_credit_is_not_sold(self):
         self.snaps[self.L] = {"bid": 9.10, "ask": 9.20, "mid": 9.15}   # credit 0.10 < 15% of $2
         out, _tg, _rd = self._run()

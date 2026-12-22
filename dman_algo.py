@@ -28664,6 +28664,32 @@ def run_put_spread_sleeve(now: Optional[datetime] = None) -> dict:
     return out
 
 
+def _equity_at_quote_mids(client, equity: float) -> float:
+    """`equity` with every option leg revalued at its live quote mid instead
+    of Alpaca's mark; `equity` unchanged when any leg lacks a two-sided quote
+    or anything fails.
+
+    2026-12-21: Alpaca marked the operator's AMD Jul-27 610/620 spread long leg
+    at its bid and short leg at its ask (-$15 for a spread worth ~$280 at the
+    mid), so account equity read $1,838 against ~$2,168 real. The sleeve's 8%
+    cap then came to $147 -- under the $162 max loss of the one set it sells
+    (716/714P, $0.38 credit) -- and it would have refused its first trade the
+    day SPY got back over its 200-day on a mark, not a loss.
+    """
+    try:
+        _pos = client.get_all_positions()
+        if not isinstance(_pos, (list, tuple)):
+            return equity
+        _mv = _option_marks_vs_mids(_pos)
+        if not _mv:
+            return equity
+        _adj = equity + (_mv[1] - _mv[0])
+        return _adj if _adj > 0 else equity
+    except Exception as exc:
+        _log_swallowed("equity at quote mids", exc)
+        return equity
+
+
 def _putspread_open(client, rows: list, today: date, now: datetime) -> dict:
     """Pick, price, size and submit one spread. Writes the pending row first
     thing after the broker accepts it."""
@@ -28681,7 +28707,7 @@ def _putspread_open(client, rows: list, today: date, now: datetime) -> dict:
         if _credit < PUTSPREAD_WIDTH * PUTSPREAD_MIN_CREDIT_PCT / 100.0:
             return {"skip": f"credit ${_credit:.2f} under {PUTSPREAD_MIN_CREDIT_PCT:.0f}% of width"}
         _acct = client.get_account()
-        _equity = _float_strict(_acct.equity)
+        _equity = _equity_at_quote_mids(client, _float_strict(_acct.equity))
         _per = (PUTSPREAD_WIDTH - _credit) * 100
         _qty = int((_equity * PUTSPREAD_MAX_LOSS_PCT) // _per) if _per > 0 else 0
         if _qty < 1:

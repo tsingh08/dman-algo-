@@ -3,6 +3,23 @@
 Newest week first. One entry per Saturday run: what the live bot did, which
 idea was tested and why, its train result, and what to try next.
 
+## 2026-12-22 — operator session (not a desk run): group-rotation "demand" model, DEAD
+
+Do not retest without a genuinely new input. Pre-registered before results:
+28 sector/theme ETFs (SPY QQQ IWM, 11 SPDR sectors, SMH IGV XBI ITA KRE XHB
+IYT GDX URA TAN KWEB GLD TLT ARKK IBB), month-end score = mean percentile
+rank of 12-1 momentum, 3m momentum, 20d/120d dollar-volume surge, close vs
+SMA200; top 3 equal weight, monthly, 5bp/side. Train 2017-22: composite
++0.07%/mo vs SPY (t 0.14), IC +0.04 (t 0.97); 12-1 momentum alone best
++0.65%/mo (t 1.21); volume surge IC NEGATIVE (-0.047, t -1.56: a surge is
+late, matches volume_shock_quiet). HOLDOUT 2023-01..2026-11, run once:
+composite -0.33%/mo (t -0.49), IC -0.013; 12-1 momentum -0.12%/mo, IC
+-0.008, years 2023 +9.7 vs SPY +20.6, 2024 +8.8 vs +26.2, 2025 +59.8 vs
++16.3, 2026 -12.7 vs +6.9 (boom then bust). 2026 monthly leaders rotated
+almost every month (URA Jan, GDX Feb, XLE Mar, SMH Apr, TAN May, XBI Jun,
+KWEB Jul, GDX Aug, SMH Sep, XLE Oct, XLY Nov, ARKK Dec). Scripts were in the
+operator's local scratchpad (demand/study.py), not committed.
+
 ## 2026-12-19 — desk week 1: three ideas tried, none registered
 
 > CORRECTION (operator session, same day): the "live week" below is WRONG.

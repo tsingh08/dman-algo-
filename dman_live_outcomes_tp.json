@@ -62,5 +62,16 @@
   "status": "closed",
   "exit_reason": "NO_FILL",
   "pnl_pct": null
+ },
+ {
+  "ticker": "VBIO",
+  "setup": "Low Float Catalyst",
+  "bias": "LONG",
+  "entry_date": "2026-12-22",
+  "alert_ts": "2026-12-22T09:42:23.496146-05:00",
+  "entry": 2.2645,
+  "stop": 1.8116,
+  "score": 100,
+  "status": "open"
  }
 ]

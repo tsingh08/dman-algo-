@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-22T09:41:22.504598-05:00",
-    "symbols": [
-      "TD"
-    ],
-    "headline": "TD Asset Management Announces December Cash Distributions for TD ETFs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:41:22.548816-05:00",
-    "symbols": [
-      "TD"
-    ],
-    "headline": "TD Asset Management Announces Final Annual Reinvested Distributions for TD ETFs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:41:22.553714-05:00",
-    "symbols": [
-      "TD"
-    ],
-    "headline": "The Toronto-Dominion Bank Faces Regulatory Hurdle in Data-Center Loan Risk Transfer Deal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:41:22.770662-05:00",
-    "symbols": [
-      "PICS"
-    ],
-    "headline": "PicPay Receives Industry Security Certification",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T09:41:23.195665-05:00",
-    "symbols": [
-      "LPL"
-    ],
-    "headline": "Reported Earlier, LG Display To Unveil World&#39;s Largest 97-Inch OLED TV Panel At CES 2027, Featuring 140% Brightness Improvement Over Predecessor",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:41:23.412041-05:00",
-    "symbols": [
-      "NRXP"
-    ],
-    "headline": "NRx Pharmaceuticals Hosts GeNeuro Science Day to Advance ALS Research",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:41:23.628284-05:00",
-    "symbols": [
-      "VIST"
-    ],
-    "headline": "Vista Energy Secures Tax Incentives for Vaca Muerta Project",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:41:23.846291-05:00",
-    "symbols": [
-      "BIOA"
-    ],
-    "headline": "BioAge Announces Topline Phase 2 QUELL-CV Results For BGE-102; All Three Doses Met Primary Endpoint, With Median hsCRP Reductions Of 71\u201378% At Week 12 Versus 10% With Placebo",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T09:41:23.850797-05:00",
-    "symbols": [
-      "BIOA"
-    ],
-    "headline": "BioAge Labs&#39; BGE-102 Meets Primary Endpoint Across All Three Doses In Phase 2 QUELL-CV Trial, Reducing hsCRP By Up To 78%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-22T09:41:24.278398-05:00",
     "symbols": [
       "NSIT"
@@ -4995,6 +4905,96 @@
       "SOC"
     ],
     "headline": "Sable Offshore Stock Surges 50% Tuesday: Here&#39;s Why",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T13:38:12.653105-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "How Broadcom Stacks Up Against Nvidia And Micron Technology",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T13:38:13.545078-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Gilead\u2019s Newly FDA-Approved Blood Cancer Cell Therapy Enters Crowded Race With Earlier-Line Rivals",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T13:38:13.691509-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "Activist Investor Smells Opportunity in Battered Bread Maker Flowers Foods, Stock Jumps",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-22T13:38:16.092220-05:00",
+    "symbols": [
+      "FLO"
+    ],
+    "headline": "Activist Investor Smells Opportunity in Battered Bread Maker Flowers Foods, Stock Jumps",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T13:38:18.227214-05:00",
+    "symbols": [
+      "DOUG"
+    ],
+    "headline": "The Heileson Team Departs Douglas Elliman for Christie's International Real Estate",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T13:38:18.324212-05:00",
+    "symbols": [
+      "IRTC"
+    ],
+    "headline": "iRhythm to Record $31.6 Million Reserve for Preliminary DOJ Settlement",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T13:38:18.455733-05:00",
+    "symbols": [
+      "BLSH"
+    ],
+    "headline": "Why This Analyst Prefers Bullish to Coinbase",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T13:38:18.460512-05:00",
+    "symbols": [
+      "BLSH"
+    ],
+    "headline": "This Kemper Analyst Turns Bullish; Here Are Top 5 Upgrades For Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T13:38:18.465011-05:00",
+    "symbols": [
+      "BLSH"
+    ],
+    "headline": "Keefe, Bruyette &amp; Woods Upgrades Bullish to Outperform, Maintains Price Target to $30",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

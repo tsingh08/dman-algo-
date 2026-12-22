@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-05T15:37:33.653006-04:00",
-  "ticker": "TAFI",
-  "price": 24.635,
-  "rvol": 1.87,
-  "drift_pct": 0.59,
-  "range_ratio": 0.52,
-  "near_high": 0.979
- },
- {
   "ts": "2026-10-05T15:37:33.653010-04:00",
   "ticker": "UITB",
   "price": 44.645,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.78,
   "range_ratio": 0.23,
   "near_high": 0.979
+ },
+ {
+  "ts": "2026-12-22T11:13:01.501796-05:00",
+  "ticker": "NTWO",
+  "price": 11.03,
+  "rvol": 2.72,
+  "drift_pct": 1.29,
+  "range_ratio": 0.62,
+  "near_high": 0.997
  }
 ]

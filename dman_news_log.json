@@ -1,195 +1,5 @@
 [
   {
-    "ts": "2026-12-22T11:13:00.838686-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:13:01.233967-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T11:13:01.385463-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Sandisk Stock Tumbles as Congress Passes AI Chip Export Bill",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T11:13:01.452554-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Sandisk Stock Tumbles as Congress Passes AI Chip Export Bill",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T11:13:02.606893-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "What&#39;s Going On With ExxonMobil Stock Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T11:13:02.611229-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T11:13:03.117634-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Peter Schiff to Michael Saylor: &#39;Sell Enough Bitcoin Now&#39; to &#39;Avoid Bankruptcy Later&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T11:13:04.221326-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:13:04.284775-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:13:04.772563-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:13:04.846783-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T11:13:04.916184-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:13:05.003926-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:13:05.067162-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T11:13:06.404941-05:00",
-    "symbols": [
-      "HIVE"
-    ],
-    "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on HIVE Digital Technologies, Lowers Price Target to $2",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T11:13:06.672172-05:00",
-    "symbols": [
-      "KEEL"
-    ],
-    "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on Keel Infrastructure, Lowers Price Target to $2",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T11:23:24.896492-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "\u2018A Good Day in a Dark Storm\u2019: Analyst Dan Ives Puts Jensen Huang\u2019s Odds of Keeping His Nvidia Job Above 90%, but Warns \u2018the Knives Are Going to Be Sharper\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:23:26.114637-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Tigress Financial Maintains Buy on Qualcomm, Raises Price Target to $285",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T11:23:26.186528-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Marvell Shares Fall as Export Bill Pressures Chip Stocks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T11:23:26.435606-05:00",
     "symbols": [
       "RIOT"
@@ -4995,6 +4805,196 @@
       "YSS"
     ],
     "headline": "Shares of space-related companies are trading lower as tech-adjacent stocks drop alongside the Invesco QQQ Trust.\u00a0 The sector may be facing competitive pressure from SpaceX after the company achieved its first full booster-and-ship recovery on Starship Flight 16.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T15:54:28.445536-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Why Is Applied Digital Stock Falling on Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T15:54:28.978474-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Former Hedge Fund Manager Removes Tesla Stock From \u2018Stinky Six\u2019 List After Robotaxi Ride: \u2018I Felt Like I Saw the Future\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T15:54:29.097201-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Former Hedge Fund Manager Removes Tesla Stock From \u2018Stinky Six\u2019 List After Robotaxi Ride: \u2018I Felt Like I Saw the Future\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T15:54:29.663566-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T15:54:29.850614-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Sandisk Stock Tumbles as Congress Passes AI Chip Export Bill",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T15:54:29.906766-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Sandisk Stock Tumbles as Congress Passes AI Chip Export Bill",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T15:54:31.047732-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "What&#39;s Going On With ExxonMobil Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T15:54:31.053486-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T15:54:31.500102-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Peter Schiff to Michael Saylor: &#39;Sell Enough Bitcoin Now&#39; to &#39;Avoid Bankruptcy Later&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-22T15:54:32.464232-05:00",
+    "symbols": [
+      "GE"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T15:54:32.520260-05:00",
+    "symbols": [
+      "CAT"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T15:54:32.920111-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T15:54:32.981090-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T15:54:33.086647-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T15:54:33.143870-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T15:54:33.202417-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T15:54:33.937736-05:00",
+    "symbols": [
+      "HIVE"
+    ],
+    "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on HIVE Digital Technologies, Lowers Price Target to $2",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T15:54:34.124576-05:00",
+    "symbols": [
+      "KEEL"
+    ],
+    "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on Keel Infrastructure, Lowers Price Target to $2",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T15:54:35.504881-05:00",
+    "symbols": [
+      "FLD"
+    ],
+    "headline": "Why Amrize Shares Are Trading Higher By Around 5%; Here Are 20 Stocks Moving Premarket",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

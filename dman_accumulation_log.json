@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-06T11:33:28.756433-04:00",
-  "ticker": "BSCT",
-  "price": 18.265,
-  "rvol": 1.67,
-  "drift_pct": 0.36,
-  "range_ratio": 0.27,
-  "near_high": 0.983
- },
- {
   "ts": "2026-10-06T12:25:15.516149-04:00",
   "ticker": "IWX",
   "price": 110.92,
@@ -4496,6 +4487,15 @@
   "price": 11.0478,
   "rvol": 3.07,
   "drift_pct": 1.45,
+  "range_ratio": 0.62,
+  "near_high": 0.999
+ },
+ {
+  "ts": "2026-12-22T15:43:00.418490-05:00",
+  "ticker": "NTWO",
+  "price": 11.045,
+  "rvol": 3.11,
+  "drift_pct": 1.42,
   "range_ratio": 0.62,
   "near_high": 0.999
  }

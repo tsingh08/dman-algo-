@@ -1,155 +1,5 @@
 [
   {
-    "ts": "2026-12-21T16:02:27.556635-05:00",
-    "symbols": [
-      "BXBL"
-    ],
-    "headline": "HC Wainwright &amp; Co. Initiates Coverage On BOXABL with Buy Rating, Announces Price Target of $1.5",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T16:02:27.766148-05:00",
-    "symbols": [
-      "WGO"
-    ],
-    "headline": "Darden To Rally Over 12%? Here Are 10 Top Analyst Forecasts For Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-21T16:02:27.769225-05:00",
-    "symbols": [
-      "WGO"
-    ],
-    "headline": "Wall Street&#39;s Most Accurate Analysts Give Their Take On 3 Consumer Stocks Delivering High-Dividend Yields",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-21T16:02:27.772165-05:00",
-    "symbols": [
-      "WGO"
-    ],
-    "headline": "Baird Maintains Neutral on Winnebago Industries, Lowers Price Target to $28",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-21T19:02:40.275525-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Accelerates Transition to Post-Quantum Cryptography",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T19:02:40.535484-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T19:02:40.794377-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Successfully Launches and Recovers Super Heavy Booster in Starship Flight 16",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T19:02:41.002060-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "Truist Securities Lowers Uber Technologies Price Target",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T19:02:41.213137-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "CrowdStrike CEO George Kurtz Files to Sell 74,700 Shares",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T19:02:41.415104-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "U.S. Approves Potential $1.8 Billion Black Hawk Helicopter Sale to Canada",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T19:03:40.234619-05:00",
-    "symbols": [
-      "RTX"
-    ],
-    "headline": "RTX Awarded $692.4 Million Army Contract Modification",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T20:02:40.272419-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla Expands FSD (Supervised) Availability to 25 Countries",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T20:02:40.536542-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple Releases macOS Security Updates",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T20:02:40.539944-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple Siri Settlement Claims Open for iPhone Owners",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T20:03:40.223689-05:00",
-    "symbols": [
-      "BTDR"
-    ],
-    "headline": "Cantor Fitzgerald Downgrades Bitdeer Technologies to Neutral",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-21T20:03:40.227184-05:00",
     "symbols": [
       "BTDR"
@@ -4995,6 +4845,156 @@
       "KEEL"
     ],
     "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on Keel Infrastructure, Lowers Price Target to $2",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:23:24.896492-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "\u2018A Good Day in a Dark Storm\u2019: Analyst Dan Ives Puts Jensen Huang\u2019s Odds of Keeping His Nvidia Job Above 90%, but Warns \u2018the Knives Are Going to Be Sharper\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T11:23:26.114637-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Tigress Financial Maintains Buy on Qualcomm, Raises Price Target to $285",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T11:23:26.186528-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Marvell Shares Fall as Export Bill Pressures Chip Stocks",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:23:26.435606-05:00",
+    "symbols": [
+      "RIOT"
+    ],
+    "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on Riot Platforms, Lowers Price Target to $22.5",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:23:26.645569-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "First mRNA Cancer Therapy? Merck, Moderna Score FDA Priority Review",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T11:23:30.010709-05:00",
+    "symbols": [
+      "BBD"
+    ],
+    "headline": "Bradesco Receives Financial Security Certification",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:23:30.150241-05:00",
+    "symbols": [
+      "BSBR"
+    ],
+    "headline": "Santander Brasil Receives Anti-Fraud Seal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:23:32.574620-05:00",
+    "symbols": [
+      "WYY"
+    ],
+    "headline": "Why Is WidePoint Stock Surging Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:23:33.676557-05:00",
+    "symbols": [
+      "PAYX"
+    ],
+    "headline": "Paychex Raises Profit Outlook As HR Outsourcing Business Booms",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:23:33.680328-05:00",
+    "symbols": [
+      "PAYX"
+    ],
+    "headline": "Nasdaq Down 300 Points; Paychex Shares Gain After Upbeat Earnings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:23:33.684288-05:00",
+    "symbols": [
+      "PAYX"
+    ],
+    "headline": "Paychex Raises FY2027 PEO And Insurance Solutions Revenue Growth Outlook To 8.5%-9.5% From 7%-8%; Cuts Management Solutions Growth Outlook To 4%-4.5% From 5%-6%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:23:33.688019-05:00",
+    "symbols": [
+      "PAYX"
+    ],
+    "headline": "Paychex Q2 Adj. EPS $1.30 Beats $1.27 Estimate, Sales $1.626B Miss $1.627B Estimate",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:23:33.691784-05:00",
+    "symbols": [
+      "PAYX"
+    ],
+    "headline": "CORRECTION: Paychex Raises FY2027 Adj EPS Guidance from $5.90-$6.01 to $5.95-$6.01 vs $5.95 Est; Affirms FY2027 Sales Guidance of $6.838B-$6.903B vs $6.863B Est",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:23:34.012057-05:00",
+    "symbols": [
+      "UNG"
+    ],
+    "headline": "Yemen&#39;s Houthis Say They Attacked Saudi Arabia&#39;s Uthmaniyah Gas Plant, Jazan Port And Aramco Facilities In Riyadh; Saudi Government Yet To Comment: Reuters",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:23:34.130472-05:00",
+    "symbols": [
+      "DDL"
+    ],
+    "headline": "Flowers Foods, SIFCO Industries, WidePoint And Other Big Stocks Moving Higher On Tuesday",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

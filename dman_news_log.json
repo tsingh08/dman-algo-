@@ -1,175 +1,5 @@
 [
   {
-    "ts": "2026-12-22T11:02:40.062328-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Congress Passes Export Controls Modernization Act of 2026",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T11:02:48.969490-05:00",
-    "symbols": [
-      "GLSI"
-    ],
-    "headline": "Greenwich LifeSciences Announces $1 Million Private Placement With Chairman At $16.05 Per Share",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:03:40.005621-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Tigress Financial Raises Price Target on Qualcomm to $285",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T11:03:40.009940-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Issues Sell Rating for SSP Group plc",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:04:39.993042-05:00",
-    "symbols": [
-      "KLAC"
-    ],
-    "headline": "U.S. Congress Passes Export Controls Modernization Act of 2026",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T11:12:13.447471-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:12:13.734072-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:12:14.166148-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T11:12:14.507248-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Sandisk Stock Tumbles as Congress Passes AI Chip Export Bill",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T11:12:14.588873-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Sandisk Stock Tumbles as Congress Passes AI Chip Export Bill",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T11:12:15.527818-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "What&#39;s Going On With ExxonMobil Stock Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T11:12:15.532764-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T11:12:16.043828-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Peter Schiff to Michael Saylor: &#39;Sell Enough Bitcoin Now&#39; to &#39;Avoid Bankruptcy Later&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T11:12:16.997865-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Airpower Foundation Named Two-Star Sponsor for Lockheed Martin Armed Forces Bowl",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:12:17.099045-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:12:17.152403-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:12:17.558751-05:00",
-    "symbols": [
-      "COST"
-    ],
-    "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-22T11:12:17.614427-05:00",
     "symbols": [
       "ORCL"
@@ -4998,5 +4828,175 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T15:13:00.112350-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Opera Renews Google Pact, Looks to Cash In on AI-Powered Search",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T15:13:02.845307-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Strategy Stock Rises With Bitcoin: What to Know",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-22T15:13:02.952355-05:00",
+    "symbols": [
+      "CLSK"
+    ],
+    "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on Cleanspark, Lowers Price Target to $7.5",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T15:13:03.763263-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "Xerox Stock Soars Tuesday: What&#39;s Behind the Jump?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T15:13:03.867928-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Xerox Stock Soars Tuesday: What&#39;s Behind the Jump?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T15:13:03.920870-05:00",
+    "symbols": [
+      "MA"
+    ],
+    "headline": "Xerox Stock Soars Tuesday: What&#39;s Behind the Jump?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T15:13:06.457895-05:00",
+    "symbols": [
+      "SIF"
+    ],
+    "headline": "China Pharma Holding Rockets 63%; Huachen AI Parking Mgmt Drops 58%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T15:13:06.617992-05:00",
+    "symbols": [
+      "SRFM"
+    ],
+    "headline": "China Pharma Holding Rockets 63%; Huachen AI Parking Mgmt Drops 58%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T15:13:06.671658-05:00",
+    "symbols": [
+      "JDZG"
+    ],
+    "headline": "China Pharma Holding Rockets 63%; Huachen AI Parking Mgmt Drops 58%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T15:13:06.726591-05:00",
+    "symbols": [
+      "NAMI"
+    ],
+    "headline": "China Pharma Holding Rockets 63%; Huachen AI Parking Mgmt Drops 58%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T15:13:06.868268-05:00",
+    "symbols": [
+      "XRX"
+    ],
+    "headline": "Xerox Stock Soars Tuesday: What&#39;s Behind the Jump?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T15:13:07.018323-05:00",
+    "symbols": [
+      "AIMD"
+    ],
+    "headline": "China Pharma Holding Rockets 63%; Huachen AI Parking Mgmt Drops 58%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T15:13:07.230904-05:00",
+    "symbols": [
+      "CPHI"
+    ],
+    "headline": "China Pharma Holding Rockets 63%; Huachen AI Parking Mgmt Drops 58%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T15:13:07.334802-05:00",
+    "symbols": [
+      "GLSI"
+    ],
+    "headline": "Greenwich LifeSciences Announces $1 Million Private Placement With Chairman At $16.05 Per Share",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T15:13:07.385416-05:00",
+    "symbols": [
+      "DAVA"
+    ],
+    "headline": "China Pharma Holding Rockets 63%; Huachen AI Parking Mgmt Drops 58%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T15:13:07.529478-05:00",
+    "symbols": [
+      "KMPR"
+    ],
+    "headline": "This Kemper Analyst Turns Bullish; Here Are Top 5 Upgrades For Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T15:13:07.535220-05:00",
+    "symbols": [
+      "KMPR"
+    ],
+    "headline": "Raymond James Upgrades Kemper to Outperform, Announces $32 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

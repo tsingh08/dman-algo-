@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-22T10:46:42.306358-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "Xerox Stock Soars Tuesday: What&#39;s Behind the Jump?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T10:46:42.379087-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "Xerox Stock Soars Tuesday: What&#39;s Behind the Jump?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T10:46:46.407622-05:00",
-    "symbols": [
-      "XRX"
-    ],
-    "headline": "Xerox Stock Soars Tuesday: What&#39;s Behind the Jump?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T10:46:47.105272-05:00",
     "symbols": [
       "USO"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T15:03:39.990049-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase & Co. Discloses Major Holding in Burberry Group PLC",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T15:03:39.996014-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T15:03:40.001818-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Uber to Bring WeRide Autonomous Vehicles to London",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

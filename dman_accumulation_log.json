@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-05T15:37:33.653014-04:00",
-  "ticker": "HYEM",
-  "price": 19.305,
-  "rvol": 1.64,
-  "drift_pct": 0.95,
-  "range_ratio": 0.64,
-  "near_high": 0.959
- },
- {
   "ts": "2026-10-05T15:37:33.653017-04:00",
   "ticker": "CAM",
   "price": 24.115,
@@ -4495,6 +4486,15 @@
   "ticker": "NTWO",
   "price": 11.03,
   "rvol": 2.92,
+  "drift_pct": 1.29,
+  "range_ratio": 0.62,
+  "near_high": 0.997
+ },
+ {
+  "ts": "2026-12-22T12:58:34.170765-05:00",
+  "ticker": "NTWO",
+  "price": 11.03,
+  "rvol": 2.97,
   "drift_pct": 1.29,
   "range_ratio": 0.62,
   "near_high": 0.997

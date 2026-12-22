@@ -1,525 +1,5 @@
 [
   {
-    "ts": "2026-12-21T13:52:18.983950-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Unanimous Senate Vote Threatens Nvidia\u2019s China Rebound Hopes; OpenAI\u2019s AI Agents Going Off-Script Triggers Concerns",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T13:52:20.063246-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Nvidia\u2019s AI Customers Are Becoming Its Biggest Competitors: Here\u2019s Why Investors Should Care",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T13:52:22.371690-05:00",
-    "symbols": [
-      "NIO"
-    ],
-    "headline": "Nio Stock Jumps: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T13:52:32.410478-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Unanimous Senate Vote Threatens Nvidia\u2019s China Rebound Hopes; OpenAI\u2019s AI Agents Going Off-Script Triggers Concerns",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T13:52:32.623631-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Unanimous Senate Vote Threatens Nvidia\u2019s China Rebound Hopes; OpenAI\u2019s AI Agents Going Off-Script Triggers Concerns",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T14:02:40.271323-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "NLRB Complaint Alleges Amazon is Joint Employer of Delivery Drivers",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T14:02:40.276598-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon Reaches $8.25 Million Settlement in D.C. Prime Delivery Lawsuit",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T14:02:40.484931-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "ExxonMobil and partners win Brazilian oil cargo auction",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T14:02:40.691884-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "GE Vernova Signs Agreement to Supply SF6-Free Circuit Breakers in Poland",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T14:03:08.202209-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "IPO Market Heads Into 2027 With a Big Pipeline \u2014 but Investors Remain Selective",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T14:03:09.125506-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Anthropic\u2019s Nasdaq-100 Debut Backfires: This ETF Trade Is Winning Big",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T14:03:09.380998-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Anthropic\u2019s Nasdaq-100 Debut Backfires: This ETF Trade Is Winning Big",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-21T14:03:10.147195-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Anthropic\u2019s Nasdaq-100 Debut Backfires: This ETF Trade Is Winning Big",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T14:03:23.664939-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "An Intraday Trading Strategy For The S&amp;P 500 Using VWAP And Moving Averages",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T14:03:23.896280-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Anthropic\u2019s Nasdaq-100 Debut Backfires: This ETF Trade Is Winning Big",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T14:03:32.099574-05:00",
-    "symbols": [
-      "CSBR"
-    ],
-    "headline": "Nano-Cap Champions Oncology Stock Hits 52-Week High - Here&#39;s Why",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:32.103546-05:00",
-    "symbols": [
-      "CSBR"
-    ],
-    "headline": "12 Health Care Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:32.307403-05:00",
-    "symbols": [
-      "CLDI"
-    ],
-    "headline": "Calidi Biotherapeutics shares are trading higher after the company announced it raised $20 million in PIPE financing. Also, the company announced it entered into a license agreement with BioGenCell to obtain an exclusive, worldwide, royalty-bearing license to develop, manufacture and commercialize BGC101.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:32.310792-05:00",
-    "symbols": [
-      "CLDI"
-    ],
-    "headline": "Calidi Biotherapeutics Raises $20M In PIPE Financing, Licenses CLD-001 Worldwide From BioGenCell To Fund Phase 3 Development",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:32.515852-05:00",
-    "symbols": [
-      "FLD"
-    ],
-    "headline": "Fold Holdings shares are trading higher after the company announced a 1-for-25 reverse stock split that will take effect on December 23.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:32.519383-05:00",
-    "symbols": [
-      "FLD"
-    ],
-    "headline": "Sealsq, RF Industries And 3 Stocks To Watch Heading Into Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:33.126966-05:00",
-    "symbols": [
-      "DXLG"
-    ],
-    "headline": "12 Consumer Discretionary Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-21T14:03:33.130327-05:00",
-    "symbols": [
-      "DXLG"
-    ],
-    "headline": "Why Red Cat Shares Are Trading Higher By 6%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-21T14:03:33.133677-05:00",
-    "symbols": [
-      "DXLG"
-    ],
-    "headline": "Destination XL shares are trading higher after FullBeauty Brands' senior lenders announced a $20 million cash tender offer for up to 23.5 million of the company's shares at $0.85 per share.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-21T14:03:33.136698-05:00",
-    "symbols": [
-      "DXLG"
-    ],
-    "headline": "FullBeauty Investors To Launch $20M Tender Offer For Up To 23.5M DXL Shares At $0.85/Share, 113% Premium",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-21T14:03:34.552828-05:00",
-    "symbols": [
-      "VBIO"
-    ],
-    "headline": "Valion Bio Advances Velocity Bioworks Divestiture Process, Schedules On-Site Evaluation With Prospective Strategic Buyer For January 2027",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:35.633023-05:00",
-    "symbols": [
-      "IMCC"
-    ],
-    "headline": "IM Cannabis Completes Acquisition Of 51% Stake In Polish Defense Drone Company SDI For $3.27M, Provides Up To \u20ac2.3M Credit Line",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:36.035398-05:00",
-    "symbols": [
-      "CNSP"
-    ],
-    "headline": "CNS Pharmaceuticals to Acquire FoldLogic Bio Assets and Appoints New CEO",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:38.060995-05:00",
-    "symbols": [
-      "VRXA"
-    ],
-    "headline": "VERAXA Biotech Enters Strategic Collaboration Agreement With Johnson &amp; Johnson To Develop Multiple Differentiated T-Cell Engagers; Includes $35M Upfront Payment And Potential Milestones Of Up To $1.112B",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:38.064365-05:00",
-    "symbols": [
-      "VRXA"
-    ],
-    "headline": "VERAXA Biotech Signs $1.112B Collaboration With Johnson &amp; Johnson To Develop Multiple T-Cell Engagers, Receives $35M Upfront Plus Royalties",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:38.265692-05:00",
-    "symbols": [
-      "PETS"
-    ],
-    "headline": "SilverCape Requests PetMed Express Board Response By December 30, Says Merger Agreement Could Be Signed Within Three Weeks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:38.269396-05:00",
-    "symbols": [
-      "PETS"
-    ],
-    "headline": "SilverCape Proposes 45-Day Go-Shop Period In PetMed Express Buyout Deal, Allows Board To Seek Higher Offers",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:38.272486-05:00",
-    "symbols": [
-      "PETS"
-    ],
-    "headline": "SilverCape Says PetMed Express Buyout Offer Is Not Subject To Financing Or Further Due Diligence Conditions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:38.275495-05:00",
-    "symbols": [
-      "PETS"
-    ],
-    "headline": "SilverCape Investments Offers To Acquire PetMed Express For $1.50/Share In Cash, A 66.4% Premium",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:38.886097-05:00",
-    "symbols": [
-      "ANTY"
-    ],
-    "headline": "Anthropic\u2019s Nasdaq-100 Debut Backfires: This ETF Trade Is Winning Big",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:40.020659-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Robinhood Director Meyer Malka Acquires 222,000 Shares",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T14:03:40.228615-05:00",
-    "symbols": [
-      "ON"
-    ],
-    "headline": "Lumotive and onsemi Introduce 3D Sensing Evaluation Kit for Autonomous Robots",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:40.232228-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Provides $559 Million Loan for Brooklyn Waterfront Project",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T14:03:40.681362-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "AppLovin Director Maynard G. Webb Jr. Files Notice of Proposed Stock Sale",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T14:03:40.685314-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Coinbase CEO Brian Armstrong Comments on Future of Crypto Tokens",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:03:40.688781-05:00",
-    "symbols": [
-      "NVO"
-    ],
-    "headline": "Novo Nordisk Files ITC Complaint Against 32 Companies Over Semaglutide Imports",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T14:03:40.692203-05:00",
-    "symbols": [
-      "RIOT"
-    ],
-    "headline": "Cantor Fitzgerald Adjusts Riot Platforms Price Target to $33",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:04:40.309843-05:00",
-    "symbols": [
-      "BTE"
-    ],
-    "headline": "Baytex Energy Completes $253 Million Sale of Viking Assets and Updates Guidance",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T14:14:07.214942-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Watching Apple; Traders Circulating Rumor That Ransomware Group SafePay Claims It Accessed Apple Engineering Diagrams, Specifications, And Over 5,000 Internal Bug Tracker Reports",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T14:14:12.437175-05:00",
-    "symbols": [
-      "RIVN"
-    ],
-    "headline": "Rivian Stock Surges After Strong Profit Forecast",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T14:14:15.389473-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "Citizens Maintains Market Outperform on Palo Alto Networks, Raises Price Target to $525",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T14:14:18.044101-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "Why Is Alibaba Stock Surging Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-21T14:14:23.182051-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Michael Burry Says Oracle \u2018Could Fail\u2019 If OpenAI Falters",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T14:14:38.929901-05:00",
-    "symbols": [
-      "NTHI"
-    ],
-    "headline": "NeOnc Technologies Says FDA Meeting Minutes Outline Potential Accelerated Approval Pathway And 300-Patient Phase 2 Trial For NEO212 In Recurrent Glioblastoma",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T14:25:13.872678-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "This Nebius Group Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T14:25:17.183243-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Broadcom to Backstop Bulk of OpenAI&#39;s Custom AI Chip Financing: Report",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T14:25:17.647418-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Argus Research Maintains Buy on Micron Technology, Lowers Price Target to $1200",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-21T14:25:20.078636-05:00",
     "symbols": [
       "ABBV"
@@ -4995,6 +4475,526 @@
       "STLA"
     ],
     "headline": "Stellantis to Temporarily Halt Production at French Assembly Plant",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T09:41:06.815728-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "How Broadcom Stacks Up Against Nvidia And Micron Technology",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T09:41:10.206156-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Gilead\u2019s Newly FDA-Approved Blood Cancer Cell Therapy Enters Crowded Race With Earlier-Line Rivals",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T09:41:19.676182-05:00",
+    "symbols": [
+      "MIAX"
+    ],
+    "headline": "Miami International Holdings, Inc. Added to S&P SmallCap 600 Index",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:19.895992-05:00",
+    "symbols": [
+      "SSNC"
+    ],
+    "headline": "SS&amp;C Technologies Joins S&amp;P MidCap 400 Index As Part Of December Rebalance",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:20.114388-05:00",
+    "symbols": [
+      "RFIL"
+    ],
+    "headline": "RF Industries shares are trading lower after the company reported Q4 financial results. CEO, Rob Dawson, said the company's evolving revenue mix resulted in lower gross margin.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:20.119141-05:00",
+    "symbols": [
+      "RFIL"
+    ],
+    "headline": "RF Industries, PowerFleet And Other Big Stocks Moving Lower In Tuesday\u2019s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:20.123673-05:00",
+    "symbols": [
+      "RFIL"
+    ],
+    "headline": "Why Amrize Shares Are Trading Higher By Around 5%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:20.128142-05:00",
+    "symbols": [
+      "RFIL"
+    ],
+    "headline": "Paychex, KB Home And 3 Stocks To Watch Heading Into Tuesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:20.346288-05:00",
+    "symbols": [
+      "VKTX"
+    ],
+    "headline": "SpaceX, Vistra, AST SpaceMobile, Viking Therapeutics and Roblox: Why These 5 Stocks Are on Investors&#39; Radar Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T09:41:20.559725-05:00",
+    "symbols": [
+      "QSR"
+    ],
+    "headline": "Tim Hortons Names Shai Gilgeous-Alexander as Brand Ambassador",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:21.425596-05:00",
+    "symbols": [
+      "BMO"
+    ],
+    "headline": "BMO Announces Annual Reinvested Distributions for BMO ETFs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:21.854976-05:00",
+    "symbols": [
+      "DIN"
+    ],
+    "headline": "Dine Brands Faces Activist Investor Pressure to Consider Sale",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:22.076565-05:00",
+    "symbols": [
+      "SMWB"
+    ],
+    "headline": "Similarweb Insider Sold Shares Worth $783,666",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:22.504598-05:00",
+    "symbols": [
+      "TD"
+    ],
+    "headline": "TD Asset Management Announces December Cash Distributions for TD ETFs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:22.548816-05:00",
+    "symbols": [
+      "TD"
+    ],
+    "headline": "TD Asset Management Announces Final Annual Reinvested Distributions for TD ETFs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:22.553714-05:00",
+    "symbols": [
+      "TD"
+    ],
+    "headline": "The Toronto-Dominion Bank Faces Regulatory Hurdle in Data-Center Loan Risk Transfer Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:22.770662-05:00",
+    "symbols": [
+      "PICS"
+    ],
+    "headline": "PicPay Receives Industry Security Certification",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T09:41:23.195665-05:00",
+    "symbols": [
+      "LPL"
+    ],
+    "headline": "Reported Earlier, LG Display To Unveil World&#39;s Largest 97-Inch OLED TV Panel At CES 2027, Featuring 140% Brightness Improvement Over Predecessor",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:23.412041-05:00",
+    "symbols": [
+      "NRXP"
+    ],
+    "headline": "NRx Pharmaceuticals Hosts GeNeuro Science Day to Advance ALS Research",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:23.628284-05:00",
+    "symbols": [
+      "VIST"
+    ],
+    "headline": "Vista Energy Secures Tax Incentives for Vaca Muerta Project",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:23.846291-05:00",
+    "symbols": [
+      "BIOA"
+    ],
+    "headline": "BioAge Announces Topline Phase 2 QUELL-CV Results For BGE-102; All Three Doses Met Primary Endpoint, With Median hsCRP Reductions Of 71\u201378% At Week 12 Versus 10% With Placebo",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T09:41:23.850797-05:00",
+    "symbols": [
+      "BIOA"
+    ],
+    "headline": "BioAge Labs&#39; BGE-102 Meets Primary Endpoint Across All Three Doses In Phase 2 QUELL-CV Trial, Reducing hsCRP By Up To 78%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T09:41:24.278398-05:00",
+    "symbols": [
+      "NSIT"
+    ],
+    "headline": "Insight Enterprises Appoints Casey Wells as President of North American Business",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:24.716038-05:00",
+    "symbols": [
+      "TFII"
+    ],
+    "headline": "TFI International Recognized in 2026 Decisiv Service Excellence Awards",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T09:41:24.944124-05:00",
+    "symbols": [
+      "BRW"
+    ],
+    "headline": "Reported Earlier, Saba Capital Income &amp; Opportunities Fund Declares $0.1603 Per Share Special Dividend, Payable January 29, 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:25.593964-05:00",
+    "symbols": [
+      "AURA"
+    ],
+    "headline": "Aura Biosciences Appoints Anthony Daniels, M.D., as Chief Medical Officer",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T09:41:25.808744-05:00",
+    "symbols": [
+      "CM"
+    ],
+    "headline": "CIBC President and CEO Harry Culham to Speak at 2027 RBC Capital Markets Canadian Bank CEO Conference",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:25.813359-05:00",
+    "symbols": [
+      "CM"
+    ],
+    "headline": "CIBC Reports AI Engine Success in Driving Account Openings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:25.817705-05:00",
+    "symbols": [
+      "CM"
+    ],
+    "headline": "CIBC Participates in Hemlo Mining Corp. US$250 Million Credit Facility",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:25.822192-05:00",
+    "symbols": [
+      "CM"
+    ],
+    "headline": "CIBC Joins Lending Syndicate for Saturn Oil & Gas",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:26.038843-05:00",
+    "symbols": [
+      "COCO"
+    ],
+    "headline": "Coast Copper Corp. Announces Grant of 1,550,000 Stock Options",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:26.469416-05:00",
+    "symbols": [
+      "RY"
+    ],
+    "headline": "RBC Global Asset Management Announces Revised Estimated Annual Distributions for RBC ETFs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:26.474064-05:00",
+    "symbols": [
+      "RY"
+    ],
+    "headline": "RBC Global Asset Management Announces Estimated December 2026 Cash Distributions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:26.478449-05:00",
+    "symbols": [
+      "RY"
+    ],
+    "headline": "RBC CEO Dave McKay Scheduled to Speak at Canadian Bank CEO Conference",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:26.694623-05:00",
+    "symbols": [
+      "IMRX"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s After-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:26.909315-05:00",
+    "symbols": [
+      "BLNK"
+    ],
+    "headline": "Blink Energy CEO Shares Reflections on 2026 and Vision for 2027 in Letter to Shareholders",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:27.124501-05:00",
+    "symbols": [
+      "PMAX"
+    ],
+    "headline": "Powell Max shares are trading higher after the company announced it will acquire 100% of Class B units of Blackrod Holdings.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:27.129126-05:00",
+    "symbols": [
+      "PMAX"
+    ],
+    "headline": "Powell Max To Acquire 100% Of Class B Units Of Remington Firearms Parent Blackrod Holdings",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:27.766060-05:00",
+    "symbols": [
+      "WYY"
+    ],
+    "headline": "WidePoint shares are trading higher after the company announced it was selected for the Department of Homeland Security's Cellular Wireless Managed Services 3.0 contract.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:27.770765-05:00",
+    "symbols": [
+      "WYY"
+    ],
+    "headline": "WidePoint Selected For DHS $3.1 Billion Cellular Wireless Managed Services Contract With 10-Year Term",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:27.987742-05:00",
+    "symbols": [
+      "SOC"
+    ],
+    "headline": "Sable Offshore Receives NYSE Noncompliance Notice Over $1 Minimum Share Price, Has Six Months To Regain Compliance",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:27.992445-05:00",
+    "symbols": [
+      "SOC"
+    ],
+    "headline": "Sable Offshore In Talks With Lenders On Near-Term Debt Relief; Expects $265M Total Liquidity Enhancement Including Equity, Debt Service Relief, Accelerated Payments",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:27.998693-05:00",
+    "symbols": [
+      "SOC"
+    ],
+    "headline": "Sable Offshore Says It Received Administrative Approval To Restart Platform Hondo; Selling Oil To All Four Major Los Angeles Area Refineries",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:28.003313-05:00",
+    "symbols": [
+      "SOC"
+    ],
+    "headline": "Sable Offshore Prices $102M Private Placement At 52% Premium To Prior Close; Directors And Executives Subscribe For $35M",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:28.224641-05:00",
+    "symbols": [
+      "SRFM"
+    ],
+    "headline": "Why Is Surf Air Mobility Stock Gaining Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:28.229779-05:00",
+    "symbols": [
+      "SRFM"
+    ],
+    "headline": "Surf Air Mobility shares are trading higher after the company signed an agreement worth up to $51 million over five years with Flexjet parent Directional Aviation to deploy its SurfOS AI-enabled data platform across a portfolio of companies.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:28.235039-05:00",
+    "symbols": [
+      "SRFM"
+    ],
+    "headline": "Surf Air Mobility Signs Up To $27 Million SurfOS Enterprise Software Agreement With Flexjet Parent, Powered By Palantir",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:29.537186-05:00",
+    "symbols": [
+      "PCSA"
+    ],
+    "headline": "12 Health Care Stocks Moving In Monday&#39;s After-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:29.753270-05:00",
+    "symbols": [
+      "DAVA"
+    ],
+    "headline": "Endava Lenders Commit To Extend \u00a3287.7M Credit Facility To June 2028; Targets Net Cut Of At Least 1,300 Jobs By End-FY27",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:29.757910-05:00",
+    "symbols": [
+      "DAVA"
+    ],
+    "headline": "Endava Reports Progress On Business Optimization Plan, Concludes Audit Investigation And Substantially Completes FY26 Financial Restatement",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:30.185677-05:00",
+    "symbols": [
+      "UZX"
+    ],
+    "headline": "Linkage Global Begins Assessment Of U.S. Market Entry For AI-Enabled Acoustic Wellness Solutions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T09:41:30.410579-05:00",
+    "symbols": [
+      "CIGL"
+    ],
+    "headline": "Concorde International Group Regains Nasdaq Minimum Bid Price Compliance; Nasdaq Listing Matter Closed",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"

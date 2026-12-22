@@ -1,0 +1,40 @@
+name: DMan Market Check
+
+# One-shot read-only market check -> Telegram (tools/market_check.py).
+# No schedule on purpose: GitHub cron runs hours late (see the degraded
+# scheduler notes), so a "look again at 9:45" is dispatched by a one-time
+# Claude cloud routine at the asked time. Places no orders, writes no state.
+
+on:
+  workflow_dispatch:
+    inputs:
+      symbols:
+        description: "Comma-separated tickers"
+        required: false
+        default: "NVDA,AMD,SMH,AVGO,TSM,MU,QQQ,SPY"
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Market check
+        env:
+          APCA_API_KEY_ID:     ${{ secrets.APCA_API_KEY_ID }}
+          APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
+          TELEGRAM_TOKEN:      ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID:    ${{ secrets.TELEGRAM_CHAT_ID }}
+          PYTHONIOENCODING:    utf-8
+          SYMBOLS:             ${{ inputs.symbols }}
+        run: python tools/market_check.py "$SYMBOLS"

@@ -67,6 +67,10 @@ INTENDED_ET = {
     # Saturday, any hour: no market session to land around, and a cloud
     # scheduled task dispatches it as a backstop.
     "dman_research.yml": None,
+    # Options-flow snapshot: must land the SAME evening, after the close and
+    # before expired contracts leave Alpaca's snapshot (~04:00 ET). A cloud
+    # scheduled task at 17:45 ET is the reliable timer; these are backups.
+    "dman_optflow.yml": ("point", 16, 21),
     "ci.yml": None,
 }
 

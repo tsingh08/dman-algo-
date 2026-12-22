@@ -120,6 +120,16 @@ tools/ for numbers):
   <= -2.5%, hold 5, desk 2026-12-19): train n=9483 mean -0.31% vs SPY,
   t -2.00, 2022 +0.17 / 2023 -2.09 / 2024 -0.31. Works only in true
   deleveraging regimes; in bull years the beta-adjusted losers had real news.
+* FINRA short volume, first three ideas (operator session 2026-12-22, Fridays,
+  $5+/$25M+ names, top 5%, hold 5, train 2022-24): lowest 20d short ratio
+  (low_short_ratio) n=9584 -0.10% vs SPY t -0.99; largest 5d-vs-60d DROP
+  (short_covering_drop) -0.30% t -2.80; largest RISE (short_ratio_spike,
+  sign flipped after seeing the drop) -0.27% t -2.31. Both extremes lose:
+  the change in short ratio just selects volatile names. Untried: short
+  ratio as a FILTER on another signal, or the level on hard-to-borrow names.
+* Group rotation "demand" model (28 sector/theme ETFs, 12-1 + 3m momentum +
+  volume surge + vs SMA200, top 3 monthly, operator session 2026-12-22):
+  holdout 2023-26 -0.33%/mo vs SPY, IC -0.01; momentum alone -0.12%/mo. Dead.
 * Down-gap absorbed intraday on deep-liquidity names (open gap <= -3%,
   close > open, ADV >= $100M, hold 3, desk 2026-12-19): train n=4844 mean
   -0.19% vs SPY, t -1.01, all years negative.

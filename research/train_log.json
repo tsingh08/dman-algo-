@@ -1,5 +1,8 @@
 {
   "downgap_absorbed_largecap": 1,
+  "low_short_ratio": 1,
   "shock_day_residual_reversal": 1,
+  "short_covering_drop": 1,
+  "short_ratio_spike": 1,
   "volume_shock_quiet": 1
 }

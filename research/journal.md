@@ -3,6 +3,29 @@
 Newest week first. One entry per Saturday run: what the live bot did, which
 idea was tested and why, its train result, and what to try next.
 
+## 2026-12-22 — operator session: NEW DATA for the desk + first short-volume tests
+
+Operator: "set up the options flow and insider research, do everything
+possible". Built tools/research_data.py; rules can now be
+rule(open_, close, dv, x) -- see the README "Non-price data" section.
+- FINRA short volume: built, 2022-01..today. First three ideas all died in
+  train (README already-tested list): low level -0.10% (t -0.99), big drop
+  -0.30% (t -2.80), big rise -0.27% (t -2.31). Both extremes lose = the
+  change selects volatile names, no information in the sign.
+- SEC Form 4 insider data: code ready and tested, NOT BUILT -- SEC refuses
+  requests without a contact in the User-Agent, and the operator must set
+  the SEC_EDGAR_USER_AGENT secret. Once present, the desk builds it every
+  Saturday. Insider purchase clusters are the best-documented of the new
+  ideas: try first (several officers/directors buying, open market, >$X).
+- Options flow: logged daily from 2026-12-22 evening (dman_optflow.yml +
+  cloud timer). No history, so rules are FORWARD_ONLY (60 forward trades).
+  Register one early so its forward clock starts; candidates: steep put
+  skew (iv_put95 - atm_iv) as an AVOID filter, call/put premium surge.
+
+NEXT for the desk: (1) insider clusters as soon as ins_* exists; (2) one
+FORWARD_ONLY options-flow rule registered early; (3) short ratio only as a
+filter on another signal, not alone.
+
 ## 2026-12-22 — operator session (not a desk run): group-rotation "demand" model, DEAD
 
 Do not retest without a genuinely new input. Pre-registered before results:

@@ -83,6 +83,12 @@
   "entry": 0.9889,
   "stop": 0.7911,
   "score": 100,
-  "status": "open"
+  "status": "closed",
+  "fill_px": 0.9691,
+  "exit_date": "2026-12-22",
+  "exit_px": 0.9982,
+  "exit_reason": "TP",
+  "pnl_pct": 2.7,
+  "hold_sessions": 1
  }
 ]

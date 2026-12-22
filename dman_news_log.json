@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-22T11:23:26.435606-05:00",
-    "symbols": [
-      "RIOT"
-    ],
-    "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on Riot Platforms, Lowers Price Target to $22.5",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T11:23:26.645569-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "First mRNA Cancer Therapy? Merck, Moderna Score FDA Priority Review",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T11:23:30.010709-05:00",
-    "symbols": [
-      "BBD"
-    ],
-    "headline": "Bradesco Receives Financial Security Certification",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T11:23:30.150241-05:00",
-    "symbols": [
-      "BSBR"
-    ],
-    "headline": "Santander Brasil Receives Anti-Fraud Seal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T11:23:32.574620-05:00",
     "symbols": [
       "WYY"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T16:04:49.584562-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Tigress Financial Maintains Buy on Qualcomm, Raises Price Target to $285",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T16:04:49.634967-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Marvell Shares Fall as Export Bill Pressures Chip Stocks",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T16:04:49.772588-05:00",
+    "symbols": [
+      "RIOT"
+    ],
+    "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on Riot Platforms, Lowers Price Target to $22.5",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T16:04:50.007440-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "First mRNA Cancer Therapy? Merck, Moderna Score FDA Priority Review",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

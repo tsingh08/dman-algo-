@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-12-21T14:58:53.732127-05:00",
-    "symbols": [
-      "HSAI"
-    ],
-    "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T15:02:40.020858-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple Expands AirPods Hearing Aid Support to Mexico",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T15:02:40.025959-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Stifel Maintains Buy Rating and $765 Price Target for Meta Platforms",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T15:02:40.035156-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Chevron Secures Contract Area 106 in Libya's Sirte Basin",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-21T15:03:06.135729-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Evercore ISI Adjusts Moderna Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-21T15:03:06.422166-05:00",
-    "symbols": [
-      "AMOD"
-    ],
-    "headline": "Nasdaq Gains Over 200 Points; US Chicago Fed Activity Index Drops In November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T15:03:06.425573-05:00",
-    "symbols": [
-      "AMOD"
-    ],
-    "headline": "12 Information Technology Stocks Moving In Monday&#39;s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T15:03:06.428702-05:00",
-    "symbols": [
-      "AMOD"
-    ],
-    "headline": "Alpha Modus Discloses Gross Cash Exercise Proceeds Of $225.1M From The Exercise Of All 51.6M Warrants At An Exercise Price Of $4.36 Per Share",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T15:03:06.431849-05:00",
-    "symbols": [
-      "AMOD"
-    ],
-    "headline": "Why Red Cat Shares Are Trading Higher By 6%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-21T15:03:40.017362-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Adjusts Price Target on Carnival Corporation",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-21T15:12:46.901571-05:00",
     "symbols": [
       "CRWD"
@@ -4997,6 +4897,106 @@
     "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on Cleanspark, Lowers Price Target to $7.5",
     "source": "scan-prefetch",
     "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:02:39.997300-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "FP Markets Extends Trading Hours for Tesla Share CFDs",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T11:02:40.006292-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "CEO Jensen Huang Confirms Succession Plan for NVIDIA",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:02:40.023797-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Airpower Foundation Named Two-Star Sponsor for Lockheed Martin Armed Forces Bowl",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T11:02:40.032609-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "Roth Capital Partners Maintains Sell Rating on Costco Wholesale",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T11:02:40.051601-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Marvell LiquidSecurity 2 Hardware Security Module Receives NIST Certification for Post-quantum Cryptography Algorithms",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:02:40.062328-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Congress Passes Export Controls Modernization Act of 2026",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T11:02:48.969490-05:00",
+    "symbols": [
+      "GLSI"
+    ],
+    "headline": "Greenwich LifeSciences Announces $1 Million Private Placement With Chairman At $16.05 Per Share",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T11:03:40.005621-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Tigress Financial Raises Price Target on Qualcomm to $285",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T11:03:40.009940-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Issues Sell Rating for SSP Group plc",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T11:04:39.993042-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "U.S. Congress Passes Export Controls Modernization Act of 2026",
+    "source": "fiscal.ai",
+    "tag": "macro",
     "sentiment": null
   }
 ]

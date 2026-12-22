@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-22T09:41:30.185677-05:00",
-    "symbols": [
-      "UZX"
-    ],
-    "headline": "Linkage Global Begins Assessment Of U.S. Market Entry For AI-Enabled Acoustic Wellness Solutions",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:41:30.410579-05:00",
-    "symbols": [
-      "CIGL"
-    ],
-    "headline": "Concorde International Group Regains Nasdaq Minimum Bid Price Compliance; Nasdaq Listing Matter Closed",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-22T09:44:24.991948-05:00",
     "symbols": [
       "DAVA"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T14:12:57.598165-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Stock Rises Despite Price Target Cut on Muse AI Costs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T14:12:59.506456-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Coinbase CEO Says Most Tokens Were &#39;Noise&#39;: XRP Could Benefit From That",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-22T09:41:21.425596-05:00",
-    "symbols": [
-      "BMO"
-    ],
-    "headline": "BMO Announces Annual Reinvested Distributions for BMO ETFs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:41:21.854976-05:00",
-    "symbols": [
-      "DIN"
-    ],
-    "headline": "Dine Brands Faces Activist Investor Pressure to Consider Sale",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T09:41:22.076565-05:00",
-    "symbols": [
-      "SMWB"
-    ],
-    "headline": "Similarweb Insider Sold Shares Worth $783,666",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T09:41:22.504598-05:00",
     "symbols": [
       "TD"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-22T13:27:53.774011-05:00",
+    "symbols": [
+      "EZGO"
+    ],
+    "headline": "EZGO Technologies Prices $3M Registered Direct Offering Of 1.5M Shares And Warrants At $2 Per Share",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-22T13:27:54.915917-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "Stellantis to Temporarily Halt Production at French Assembly Plant",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-22T13:27:55.558653-05:00",
+    "symbols": [
+      "SOC"
+    ],
+    "headline": "Sable Offshore Stock Surges 50% Tuesday: Here&#39;s Why",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-22T17:32:41.689787-05:00",
-    "symbols": [
-      "COUR"
-    ],
-    "headline": "Coursera and Google Partner with Missouri to Expand AI Workforce Pipeline",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-22T17:32:41.864763-05:00",
-    "symbols": [
-      "ADBE"
-    ],
-    "headline": "DBS Bank Downgrades Adobe Inc. to Neutral",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-22T17:32:42.007864-05:00",
     "symbols": [
       "STUB"
@@ -4995,6 +4975,26 @@
       "XNDU"
     ],
     "headline": "Shares of quantum computing companies are trading lower amid possible profit-taking after the industry recently rallied due to AI-related cyber threats and PQC technology. Concerns that China may restrict rare earth element and critical mineral exports may contribute to today\u2019s selloff, since the metals are key components for building and operating quantum computers.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T16:02:40.122801-05:00",
+    "symbols": [
+      "SBS"
+    ],
+    "headline": "SABESP Reports Exceeding Universalization Targets for 2024-2026 Cycle",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T16:03:54.866406-05:00",
+    "symbols": [
+      "BLIN"
+    ],
+    "headline": "Bridgeline Digital, Inc. Announces Fourth Quarter Fiscal 2026 Earnings Release Date",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

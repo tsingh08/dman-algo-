@@ -100,7 +100,13 @@
   "entry": 0.4639,
   "stop": 0.3711,
   "score": 100,
-  "status": "open"
+  "status": "closed",
+  "fill_px": 0.4546,
+  "exit_date": "2026-12-23",
+  "exit_px": 0.4683,
+  "exit_reason": "TP",
+  "pnl_pct": 2.7,
+  "hold_sessions": 1
  },
  {
   "ticker": "MP",
@@ -111,7 +117,13 @@
   "entry": 43.91,
   "stop": 41.87,
   "score": 100,
-  "status": "open"
+  "status": "closed",
+  "fill_px": 43.91,
+  "exit_date": "2026-12-23",
+  "exit_px": 45.2273,
+  "exit_reason": "TP",
+  "pnl_pct": 2.9,
+  "hold_sessions": 1
  },
  {
   "ticker": "ALM",

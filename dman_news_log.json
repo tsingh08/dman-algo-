@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-22T14:33:42.319951-05:00",
-    "symbols": [
-      "XNDU"
-    ],
-    "headline": "Shares of software companies are trading lower, possibly alongside weakness in the tech-weighted Invesco QQQ Trust, after Congress approved export-control legislation that aims to prevent foreign countries from acquiring U.S. AI hardware. OpenAI\u2019s GPT-6.2 Cyber may create competition for software vendors.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T14:33:42.410947-05:00",
     "symbols": [
       "PMAX"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T12:03:40.043590-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "AlphaValue/Baader Europe Downgrades Stellantis to Sell",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

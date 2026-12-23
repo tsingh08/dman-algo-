@@ -1,4 +1,5 @@
 name: DMan Research Desk
+run-name: ${{ inputs.data_only == 'true' && 'Research data only' || 'DMan Research Desk' }}
 
 # Weekly, unattended: a Claude session reviews the live bot's week and tests
 # ONE new trading idea under a protocol it cannot bend (operator request
@@ -30,6 +31,10 @@ on:
         description: 'Run even if a desk run already succeeded in the last 20h'
         required: false
         default: 'false'
+      data_only:
+        description: 'Only build and cache the non-price data (short volume, insider), no desk session'
+        required: false
+        default: 'false'
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
@@ -59,12 +64,20 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           FORCE: ${{ inputs.force }}
+          DATA_ONLY: ${{ inputs.data_only }}
         run: |
+          # data_only (added 2026-12-23): build + cache the non-price data and
+          # stop -- tests a new secret and warms the cache without a desk run.
+          if [ "$DATA_ONLY" = "true" ]; then
+            echo "go=true" >> "$GITHUB_OUTPUT"; echo "desk=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          echo "desk=true" >> "$GITHUB_OUTPUT"
           if [ "$FORCE" = "true" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           SINCE=$(date -u -d '20 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          # A data-only run is not a desk run: it must not make the next one skip.
           DONE=$(gh run list -R "$GITHUB_REPOSITORY" --workflow dman_research.yml --limit 20 \
-                   --json databaseId,createdAt,conclusion \
-                   -q ".[] | select(.conclusion == \"success\" and .createdAt >= \"$SINCE\") | .databaseId" \
+                   --json databaseId,createdAt,conclusion,displayTitle \
+                   -q ".[] | select(.conclusion == \"success\" and .createdAt >= \"$SINCE\" and .displayTitle != \"Research data only\") | .databaseId" \
                    | head -1)
           if [ -n "$DONE" ]; then
             echo "Desk already ran (run $DONE) -- nothing to do."
@@ -112,14 +125,14 @@ jobs:
           key: research-extra-${{ github.run_id }}
 
       - name: Fetch bars
-        if: steps.once.outputs.go == 'true'
+        if: steps.once.outputs.go == 'true' && steps.once.outputs.desk == 'true'
         env:
           APCA_API_KEY_ID:     ${{ secrets.APCA_API_KEY_ID }}
           APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
         run: python tools/research_desk.py fetch
 
       - name: Judge (forward shadow update)
-        if: steps.once.outputs.go == 'true'
+        if: steps.once.outputs.go == 'true' && steps.once.outputs.desk == 'true'
         run: |
           python tools/research_desk.py judge
           git show HEAD:research/registry.json > "$RUNNER_TEMP/base_registry.json"
@@ -127,16 +140,16 @@ jobs:
           python tools/research_desk.py status > "$RUNNER_TEMP/status_before.txt"
 
       - uses: actions/setup-node@v4
-        if: steps.once.outputs.go == 'true'
+        if: steps.once.outputs.go == 'true' && steps.once.outputs.desk == 'true'
         with:
           node-version: '22'
 
       - name: Install Claude Code CLI
-        if: steps.once.outputs.go == 'true'
+        if: steps.once.outputs.go == 'true' && steps.once.outputs.desk == 'true'
         run: npm install -g @anthropic-ai/claude-code
 
       - name: Research session
-        if: steps.once.outputs.go == 'true'
+        if: steps.once.outputs.go == 'true' && steps.once.outputs.desk == 'true'
         id: agent
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -213,7 +226,7 @@ jobs:
           tail -c 3000 "$RUNNER_TEMP/agent.txt"
 
       - name: Gate
-        if: always() && steps.once.outputs.go == 'true'
+        if: always() && steps.once.outputs.go == 'true' && steps.once.outputs.desk == 'true'
         run: |
           : > "$RUNNER_TEMP/gate.txt"
           note() { echo "$1" | tee -a "$RUNNER_TEMP/gate.txt"; }
@@ -243,11 +256,11 @@ jobs:
           python tools/research_desk.py gate "$RUNNER_TEMP/base_registry.json" | tee -a "$RUNNER_TEMP/gate.txt"
 
       - name: Judge (holdout of anything registered today)
-        if: always() && steps.once.outputs.go == 'true'
+        if: always() && steps.once.outputs.go == 'true' && steps.once.outputs.desk == 'true'
         run: python tools/research_desk.py judge | tee "$RUNNER_TEMP/judge.txt"
 
       - name: Commit research/
-        if: always() && steps.once.outputs.go == 'true'
+        if: always() && steps.once.outputs.go == 'true' && steps.once.outputs.desk == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -264,7 +277,7 @@ jobs:
           echo "push failed after 5 tries"; exit 1
 
       - name: Post report
-        if: always() && steps.once.outputs.go == 'true'
+        if: always() && steps.once.outputs.go == 'true' && steps.once.outputs.desk == 'true'
         env:
           TELEGRAM_TOKEN:   ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

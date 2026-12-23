@@ -101,5 +101,16 @@
   "stop": 0.3711,
   "score": 100,
   "status": "open"
+ },
+ {
+  "ticker": "MP",
+  "setup": "Gap & Hold",
+  "bias": "LONG",
+  "entry_date": "2026-12-23",
+  "alert_ts": "2026-12-23T11:04:23.190932-05:00",
+  "entry": 43.91,
+  "stop": 41.87,
+  "score": 100,
+  "status": "open"
  }
 ]

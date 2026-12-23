@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-22T14:02:40.221953-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "IonQ Files Prospectus Supplement for Resale of Common Stock",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T14:02:44.851025-05:00",
-    "symbols": [
-      "PMAX"
-    ],
-    "headline": "Powell Max shares are trading higher after the company announced it will acquire 100% of Class B units of Blackrod Holdings.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:02:44.856279-05:00",
-    "symbols": [
-      "PMAX"
-    ],
-    "headline": "Powell Max To Acquire 100% Of Class B Units Of Remington Firearms Parent Blackrod Holdings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:02:44.870526-05:00",
-    "symbols": [
-      "WYY"
-    ],
-    "headline": "WidePoint shares are trading higher after the company announced it was selected for the Department of Homeland Security's Cellular Wireless Managed Services 3.0 contract.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:02:44.877489-05:00",
-    "symbols": [
-      "WYY"
-    ],
-    "headline": "WidePoint Selected For DHS $3.1 Billion Cellular Wireless Managed Services Contract With 10-Year Term",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T14:02:44.883802-05:00",
     "symbols": [
       "SOC"
@@ -4998,5 +4948,55 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T11:13:51.796773-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Gemini Joins Robinhood, DraftKings In Prediction Market Revenue Race",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-23T11:13:54.791232-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Strategy Stock Slips: What&#39;s Happening?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T11:13:56.082452-05:00",
+    "symbols": [
+      "DKNG"
+    ],
+    "headline": "Gemini Joins Robinhood, DraftKings In Prediction Market Revenue Race",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T11:14:06.685599-05:00",
+    "symbols": [
+      "ONDS"
+    ],
+    "headline": "Why Is Ondas Stock Rising Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T11:14:10.094131-05:00",
+    "symbols": [
+      "DXST"
+    ],
+    "headline": "Decent Holding shares are trading higher after the company announced plans to launch $800-$2,000 senior care packages featuring anti-aging services and AI-powered health monitoring across 827 community centers and 180 partner hospitals.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

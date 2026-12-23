@@ -1,23 +1,5 @@
 [
  {
-  "ts": "2026-10-06T12:25:15.516149-04:00",
-  "ticker": "IWX",
-  "price": 110.92,
-  "rvol": 1.94,
-  "drift_pct": 1.27,
-  "range_ratio": 0.48,
-  "near_high": 0.975
- },
- {
-  "ts": "2026-10-06T12:25:15.516163-04:00",
-  "ticker": "WBD",
-  "price": 30.95,
-  "rvol": 3.23,
-  "drift_pct": 0.32,
-  "range_ratio": 0.06,
-  "near_high": 1.0
- },
- {
   "ts": "2026-10-06T12:25:15.516168-04:00",
   "ticker": "BSCT",
   "price": 18.255,
@@ -4498,5 +4480,23 @@
   "drift_pct": 1.42,
   "range_ratio": 0.62,
   "near_high": 0.999
+ },
+ {
+  "ts": "2026-12-23T09:39:07.838543-05:00",
+  "ticker": "NTWO",
+  "price": 11.0419,
+  "rvol": 3.17,
+  "drift_pct": 1.02,
+  "range_ratio": 0.55,
+  "near_high": 0.998
+ },
+ {
+  "ts": "2026-12-23T09:39:07.838567-05:00",
+  "ticker": "FPF",
+  "price": 15.325,
+  "rvol": 1.74,
+  "drift_pct": 0.62,
+  "range_ratio": 0.47,
+  "near_high": 0.957
  }
 ]

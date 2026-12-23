@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-22T15:44:07.925965-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "Shares of space-related companies are trading lower as tech-adjacent stocks drop alongside the Invesco QQQ Trust.\u00a0 The sector may be facing competitive pressure from SpaceX after the company achieved its first full booster-and-ship recovery on Starship Flight 16.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T15:44:08.755981-05:00",
-    "symbols": [
-      "LUNR"
-    ],
-    "headline": "Shares of space-related companies are trading lower as tech-adjacent stocks drop alongside the Invesco QQQ Trust.\u00a0 The sector may be facing competitive pressure from SpaceX after the company achieved its first full booster-and-ship recovery on Starship Flight 16.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-22T15:44:11.643458-05:00",
-    "symbols": [
-      "YSS"
-    ],
-    "headline": "Shares of space-related companies are trading lower as tech-adjacent stocks drop alongside the Invesco QQQ Trust.\u00a0 The sector may be facing competitive pressure from SpaceX after the company achieved its first full booster-and-ship recovery on Starship Flight 16.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T15:54:28.445536-05:00",
     "symbols": [
       "APLD"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T14:50:17.115519-05:00",
+    "symbols": [
+      "GILD"
+    ],
+    "headline": "Jefferies Adjusts Price Target on Gilead Sciences",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T14:50:17.289277-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Texas AG Pax\u00adton Secured $75M Set\u00adtle\u00adment With Roblox To Pro\u00adtect Chil\u00addren From Online Exploita\u00adtion By Requir\u00ading Sweep\u00ading Child Safe\u00adty Reforms",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T14:50:17.294486-05:00",
+    "symbols": [
+      "RBLX"
+    ],
+    "headline": "Roblox Reaches $75M Settlement With Texas Over Child Safety Claims, Payable Through 2030; Denies Allegations",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

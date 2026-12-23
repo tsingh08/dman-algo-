@@ -3638,5 +3638,55 @@
 "extension_pct": 12.4,
 "fresh_base": false,
 "weak_band": false
+},
+{
+"ticker": "XERS",
+"date": "2026-12-22",
+"close": 20.93,
+"base_days": 2,
+"above_low_pct": 295.7,
+"extension_pct": 10.9,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "RBRK",
+"date": "2026-12-22",
+"close": 140.37,
+"base_days": 39,
+"above_low_pct": 220.4,
+"extension_pct": 23.9,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "CMBT",
+"date": "2026-12-22",
+"close": 20.41,
+"base_days": 0,
+"above_low_pct": 141.4,
+"extension_pct": 11.9,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "LILAK",
+"date": "2026-12-22",
+"close": 10.92,
+"base_days": 0,
+"above_low_pct": 132.4,
+"extension_pct": 10.3,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "GTN",
+"date": "2026-12-22",
+"close": 8.01,
+"base_days": 2,
+"above_low_pct": 130.0,
+"extension_pct": 17.9,
+"fresh_base": false,
+"weak_band": false
 }
 ]

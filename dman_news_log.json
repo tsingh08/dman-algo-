@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-22T14:33:42.410947-05:00",
-    "symbols": [
-      "PMAX"
-    ],
-    "headline": "Nasdaq Down 300 Points; Paychex Shares Gain After Upbeat Earnings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:33:42.458950-05:00",
-    "symbols": [
-      "VBIO"
-    ],
-    "headline": "Nasdaq Down 300 Points; Paychex Shares Gain After Upbeat Earnings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:33:42.513797-05:00",
-    "symbols": [
-      "SIF"
-    ],
-    "headline": "Nasdaq Down 300 Points; Paychex Shares Gain After Upbeat Earnings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:43:58.065434-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Piper Sandler Maintains Overweight on Tesla, Raises Price Target to $490",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T14:43:59.055738-05:00",
-    "symbols": [
-      "BIIB"
-    ],
-    "headline": "Piper Sandler Maintains Overweight on Biogen, Raises Price Target to $383",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:44:01.058703-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "USA CB Consumer Confidence For December 92.2 Vs 102.4 (Revised) Prior.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T14:44:02.394715-05:00",
-    "symbols": [
-      "FLO"
-    ],
-    "headline": "Flowers Foods, SIFCO Industries, WidePoint And Other Big Stocks Moving Higher On Tuesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-22T14:44:02.456821-05:00",
-    "symbols": [
-      "FMC"
-    ],
-    "headline": "Jefferies Maintains Hold on FMC, Lowers Price Target to $4",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-22T14:44:02.993820-05:00",
-    "symbols": [
-      "KOS"
-    ],
-    "headline": "Flowers Foods, SIFCO Industries, WidePoint And Other Big Stocks Moving Higher On Tuesday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T14:44:03.135530-05:00",
     "symbols": [
       "PEPG"
@@ -4996,6 +4906,96 @@
     ],
     "headline": "AlphaValue/Baader Europe Downgrades Stellantis to Sell",
     "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T12:09:41.413259-05:00",
+    "symbols": [
+      "WOLF"
+    ],
+    "headline": "Grey Wolf Health Corp. Announces New Credit Agreement with National Bank of Canada",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T12:09:51.348770-05:00",
+    "symbols": [
+      "LAC"
+    ],
+    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher amid concerns that China may restrict exports before the trade truce set to expire on January 10, 2027, after Congress passed the Export Controls Modernization Act. Investors may be adding exposure to the sector ahead of an expected January 1, 2027, Pentagon ban on China-linked rare earth magnets.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T12:09:55.736451-05:00",
+    "symbols": [
+      "MDXG"
+    ],
+    "headline": "MiMedx Must Relinquish Surgical Wound Care Rights To Win FTC Clearance For Sanara Deal",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T12:09:57.031368-05:00",
+    "symbols": [
+      "NB"
+    ],
+    "headline": "Rare Earth Stocks Jump on Fears of a Total China Export Ban",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T12:09:57.451237-05:00",
+    "symbols": [
+      "UUUU"
+    ],
+    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher amid concerns that China may restrict exports before the trade truce set to expire on January 10, 2027, after Congress passed the Export Controls Modernization Act. Investors may be adding exposure to the sector ahead of an expected January 1, 2027, Pentagon ban on China-linked rare earth magnets.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-23T12:09:57.664255-05:00",
+    "symbols": [
+      "GRML"
+    ],
+    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher amid concerns that China may restrict exports before the trade truce set to expire on January 10, 2027, after Congress passed the Export Controls Modernization Act. Investors may be adding exposure to the sector ahead of an expected January 1, 2027, Pentagon ban on China-linked rare earth magnets.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T12:09:58.729359-05:00",
+    "symbols": [
+      "SA"
+    ],
+    "headline": "Why Is Seabridge Gold Stock Surging Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T12:09:59.150406-05:00",
+    "symbols": [
+      "ATCX"
+    ],
+    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher amid concerns that China may restrict exports before the trade truce set to expire on January 10, 2027, after Congress passed the Export Controls Modernization Act. Investors may be adding exposure to the sector ahead of an expected January 1, 2027, Pentagon ban on China-linked rare earth magnets.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T12:09:59.363148-05:00",
+    "symbols": [
+      "SMTI"
+    ],
+    "headline": "MiMedx Must Relinquish Surgical Wound Care Rights To Win FTC Clearance For Sanara Deal",
+    "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
   }

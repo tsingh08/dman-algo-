@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-22T14:23:24.175514-05:00",
-    "symbols": [
-      "AMRZ"
-    ],
-    "headline": "Amrize shares are trading higher after activist investor Elliott Investment Management disclosed a significant investment in the company.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:33:38.278686-05:00",
-    "symbols": [
-      "ENPH"
-    ],
-    "headline": "Goldman, JPMorgan Bet on Solar Comeback. TAN ETF Has $201M in Their Top Picks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T14:33:38.328091-05:00",
     "symbols": [
       "FSLR"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-23T11:47:30.703623-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Canada Summons Russian Ambassador After Drone Strike On Kyiv Damaged Building Housing Canadian Government Personnel: The Canadian Press",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T11:47:43.863345-05:00",
+    "symbols": [
+      "MRP"
+    ],
+    "headline": "Millrose Properties Declares Q4 Dividend Of $0.80/Share; To Prioritize Excess Earnings For Buybacks Under $250M Program",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

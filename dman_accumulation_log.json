@@ -1,23 +1,5 @@
 [
  {
-  "ts": "2026-10-06T15:16:04.487690-04:00",
-  "ticker": "BSCT",
-  "price": 18.2557,
-  "rvol": 1.78,
-  "drift_pct": 0.31,
-  "range_ratio": 0.27,
-  "near_high": 0.982
- },
- {
-  "ts": "2026-10-06T15:16:04.487694-04:00",
-  "ticker": "BSCY",
-  "price": 19.595,
-  "rvol": 4.75,
-  "drift_pct": 0.4,
-  "range_ratio": 0.29,
-  "near_high": 0.953
- },
- {
   "ts": "2026-10-06T15:16:04.487697-04:00",
   "ticker": "TAFI",
   "price": 24.585,
@@ -4498,5 +4480,23 @@
   "drift_pct": 1.41,
   "range_ratio": 0.3,
   "near_high": 1.0
+ },
+ {
+  "ts": "2026-12-23T15:23:41.346644-05:00",
+  "ticker": "GIW",
+  "price": 10.3,
+  "rvol": 5.64,
+  "drift_pct": 0.0,
+  "range_ratio": 0.31,
+  "near_high": 0.997
+ },
+ {
+  "ts": "2026-12-23T15:23:41.346654-05:00",
+  "ticker": "FPF",
+  "price": 15.375,
+  "rvol": 2.22,
+  "drift_pct": 0.95,
+  "range_ratio": 0.47,
+  "near_high": 0.96
  }
 ]

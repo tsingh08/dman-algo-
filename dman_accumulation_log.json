@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-06T15:16:04.487676-04:00",
-  "ticker": "WBD",
-  "price": 30.95,
-  "rvol": 3.23,
-  "drift_pct": 0.32,
-  "range_ratio": 0.06,
-  "near_high": 1.0
- },
- {
   "ts": "2026-10-06T15:16:04.487690-04:00",
   "ticker": "BSCT",
   "price": 18.2557,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.79,
   "range_ratio": 0.47,
   "near_high": 0.958
+ },
+ {
+  "ts": "2026-12-23T15:01:14.033920-05:00",
+  "ticker": "DMRA",
+  "price": 34.44,
+  "rvol": 1.67,
+  "drift_pct": 1.41,
+  "range_ratio": 0.3,
+  "near_high": 1.0
  }
 ]

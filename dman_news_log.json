@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-22T12:36:18.578576-05:00",
-    "symbols": [
-      "BTDR"
-    ],
-    "headline": "Keefe, Bruyette &amp; Woods Maintains Market Perform on Bitdeer Techs, Lowers Price Target to $3.5",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T12:36:18.661792-05:00",
-    "symbols": [
-      "BW"
-    ],
-    "headline": "Babcock &amp; Wilcox Receives U.S. Utility Project Orders And Notices To Proceed Exceeding $138 Million, With Potential Value Of $300 Million",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T12:36:18.788508-05:00",
-    "symbols": [
-      "DCH"
-    ],
-    "headline": "Dauch Corporation Applies for London Bourse Delisting",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T12:36:18.845872-05:00",
-    "symbols": [
-      "EOSE"
-    ],
-    "headline": "Eos Energy Enterprises shares are trading higher after the company it will sell a portion of 2027 Section 45X advanced manufacturing production tax credits.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T12:36:18.849784-05:00",
-    "symbols": [
-      "EOSE"
-    ],
-    "headline": "Eos Energy To Sell Up To $165M Of Section 45X Production Tax Credits For Up To $148.5M In Net Proceeds; Installments Beginning In December 2026",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T12:36:18.971994-05:00",
     "symbols": [
       "FLO"
@@ -4996,6 +4946,56 @@
     ],
     "headline": "Stock Market Today: Dow, S&amp;P 500 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus",
     "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T09:32:40.024659-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Palantir Faces Increasing Resistance in European Government Adoption",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T09:32:40.087994-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Cloudflare Publishes Sixth Annual Impact Report",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T09:33:40.085403-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Palo Alto Networks to Acquire Terra Security",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T09:33:40.090584-05:00",
+    "symbols": [
+      "ONDS"
+    ],
+    "headline": "Ondas Inc. Awarded \u20ac55 Million Contract for Special Mission Aircraft Systems",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T09:33:40.101820-05:00",
+    "symbols": [
+      "RIOT"
+    ],
+    "headline": "Cantor Fitzgerald Adjusts Price Targets for Riot Platforms and Other Cloud and Mining Firms",
+    "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
   }

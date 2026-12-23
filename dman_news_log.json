@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-22T15:08:33.276270-05:00",
-    "symbols": [
-      "RIVN"
-    ],
-    "headline": "Jeff Bezos-Backed Slate Auto Nears Competition With Tesla and Ford: &#39;Production Is Rolling&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T15:08:37.288908-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "Shares of semiconductor companies are trading lower after Congress approved export-control legislation which aims to prevent foreign countries from acquiring U.S. AI hardware. The new compliance requirements that companies must enforce could restrict sales, squeeze profit margins, and lead to customers such as China to develop domestic alternatives.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T15:08:37.428972-05:00",
-    "symbols": [
-      "WOLF"
-    ],
-    "headline": "Shares of foundry, fabricator and IDM chip companies are trading lower after Congress approved export-control legislation which aims to prevent foreign countries from acquiring U.S. AI hardware. The new compliance requirements that companies must enforce could restrict sales, squeeze profit margins, and lead to customers such as China to develop domestic alternatives.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T15:08:40.690256-05:00",
-    "symbols": [
-      "WYY"
-    ],
-    "headline": "China Pharma Holding Rockets 63%; Huachen AI Parking Mgmt Drops 58%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T15:08:41.357367-05:00",
-    "symbols": [
-      "BIOA"
-    ],
-    "headline": "BioAge Announces Topline Phase 2 QUELL-CV Results For BGE-102; All Three Doses Met Primary Endpoint, With Median hsCRP Reductions Of 71\u201378% At Week 12 Versus 10% With Placebo",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T15:08:41.603789-05:00",
-    "symbols": [
-      "RFIL"
-    ],
-    "headline": "RF Industries shares are trading lower after the company reported Q4 financial results. CEO, Rob Dawson, said the company's evolving revenue mix resulted in lower gross margin.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-22T15:08:41.607657-05:00",
     "symbols": [
       "RFIL"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T13:41:48.535552-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Tigress Financial Maintains Strong Buy on NVIDIA, Lowers Price Target to $360",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T13:41:52.897755-05:00",
+    "symbols": [
+      "GME"
+    ],
+    "headline": "GameStop Stock Is Trending: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T13:41:53.857942-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "US Treasury Issues Final GENIUS Act Rule On State Stablecoin Regimes; Existing State-Licensed Issuers Can Keep Operating For Up To 12 Months During Certification",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T13:41:58.995127-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Atlanta Fed GDPNow Model Estimates Q4 GDP Growth At 0.8% Vs 1.5% Prior",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T13:42:08.046121-05:00",
+    "symbols": [
+      "EMAT"
+    ],
+    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher amid concerns that China may restrict exports before the trade truce set to expire on January 10, 2027, after Congress passed the Export Controls Modernization Act. Investors may be adding exposure to the sector ahead of an expected January 1, 2027, Pentagon ban on China-linked rare earth magnets.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T13:42:08.203543-05:00",
+    "symbols": [
+      "BWB"
+    ],
+    "headline": "KB Home, BWX Technologies And 3 Stocks To Watch Heading Into Wednesday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

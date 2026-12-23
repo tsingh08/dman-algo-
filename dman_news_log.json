@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-22T14:57:40.242336-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Shares of fabless chip companies are trading lower after Congress approved export-control legislation which aims to prevent foreign countries from acquiring U.S. AI hardware. The new compliance requirements that companies must enforce could restrict sales, squeeze profit margins, and lead to customers such as China to develop domestic alternatives.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T14:57:40.295835-05:00",
-    "symbols": [
-      "KLAC"
-    ],
-    "headline": "Shares of wafer-fabrication-related chip companies are trading lower after Congress approved export-control legislation which aims to prevent foreign countries from acquiring U.S. AI hardware. The new compliance requirements that companies must enforce could restrict sales, squeeze profit margins, and lead to customers such as China to develop domestic alternatives.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T14:57:40.344939-05:00",
-    "symbols": [
-      "ON"
-    ],
-    "headline": "Shares of foundry, fabricator and IDM chip companies are trading lower after Congress approved export-control legislation which aims to prevent foreign countries from acquiring U.S. AI hardware. The new compliance requirements that companies must enforce could restrict sales, squeeze profit margins, and lead to customers such as China to develop domestic alternatives.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:57:41.238092-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "Shares of fabless chip companies are trading lower after Congress approved export-control legislation which aims to prevent foreign countries from acquiring U.S. AI hardware. The new compliance requirements that companies must enforce could restrict sales, squeeze profit margins, and lead to customers such as China to develop domestic alternatives.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-22T15:02:39.993157-05:00",
     "symbols": [
       "MSFT"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T12:50:55.340968-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Elon Musk Says Tesla Has Made First Cybercab Delivery To An External Customer",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T12:51:00.623339-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Coinbase Stock Steadies: What&#39;s Happening?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T12:51:02.585890-05:00",
+    "symbols": [
+      "DKNG"
+    ],
+    "headline": "StoneX Reiterates Buy on DraftKings, Maintains $30 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T12:51:11.109987-05:00",
+    "symbols": [
+      "WYY"
+    ],
+    "headline": "WidePoint Selected for $3.1 Billion DHS Cellular Wireless Managed Services 3.0 Contract",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

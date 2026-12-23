@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-22T14:02:44.883802-05:00",
-    "symbols": [
-      "SOC"
-    ],
-    "headline": "Sable Offshore Receives NYSE Noncompliance Notice Over $1 Minimum Share Price, Has Six Months To Regain Compliance",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:02:44.889388-05:00",
-    "symbols": [
-      "SOC"
-    ],
-    "headline": "Sable Offshore In Talks With Lenders On Near-Term Debt Relief; Expects $265M Total Liquidity Enhancement Including Equity, Debt Service Relief, Accelerated Payments",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:02:44.894605-05:00",
-    "symbols": [
-      "SOC"
-    ],
-    "headline": "Sable Offshore Says It Received Administrative Approval To Restart Platform Hondo; Selling Oil To All Four Major Los Angeles Area Refineries",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:02:44.900634-05:00",
-    "symbols": [
-      "SRFM"
-    ],
-    "headline": "Why Is Surf Air Mobility Stock Gaining Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:02:44.905433-05:00",
-    "symbols": [
-      "SRFM"
-    ],
-    "headline": "Surf Air Mobility shares are trading higher after the company signed an agreement worth up to $51 million over five years with Flexjet parent Directional Aviation to deploy its SurfOS AI-enabled data platform across a portfolio of companies.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:02:44.909844-05:00",
-    "symbols": [
-      "SRFM"
-    ],
-    "headline": "Surf Air Mobility Signs Up To $27 Million SurfOS Enterprise Software Agreement With Flexjet Parent, Powered By Palantir",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T14:12:57.598165-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta Stock Rises Despite Price Target Cut on Muse AI Costs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T14:12:59.506456-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Coinbase CEO Says Most Tokens Were &#39;Noise&#39;: XRP Could Benefit From That",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-22T14:23:17.831197-05:00",
     "symbols": [
       "SPCX"
@@ -4995,6 +4915,86 @@
       "DXST"
     ],
     "headline": "Decent Holding shares are trading higher after the company announced plans to launch $800-$2,000 senior care packages featuring anti-aging services and AI-powered health monitoring across 827 community centers and 180 partner hospitals.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T11:24:58.333973-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Watching FTAI Aviation; Traders Circulate Note Saying SpaceX Appears To Be Major FTAI Power Customer, Citing 50 Turbines In Texas Permit Application",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T11:25:04.014015-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "What&#39;s Going On With Robinhood Stock Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-23T11:25:09.798328-05:00",
+    "symbols": [
+      "RCAT"
+    ],
+    "headline": "Drone Stock Tracker: Ondas Lands Counter-Drone Mega Contract and More Sector News",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-23T11:25:19.416630-05:00",
+    "symbols": [
+      "ONDS"
+    ],
+    "headline": "Drone Stock Tracker: Ondas Lands Counter-Drone Mega Contract and More Sector News",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T11:25:22.632189-05:00",
+    "symbols": [
+      "CLRO"
+    ],
+    "headline": "ClearOne shares are trading higher after its merger partner, Vivani Medical's unit Cortigent, was awarded a new U.S. patent.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T11:25:24.348546-05:00",
+    "symbols": [
+      "TMQ"
+    ],
+    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher amid concerns that China may restrict exports before the trade truce set to expire on January 10, 2027, after Congress passed the Export Controls Modernization Act. Investors may be adding exposure to the sector ahead of an expected January 1, 2027, Pentagon ban on China-linked rare earth magnets.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T11:25:26.497559-05:00",
+    "symbols": [
+      "SA"
+    ],
+    "headline": "Reported Earlier, Seabridge Gold&#39;s KSM Mine Designation Faces New Legal Challenge From Tsetsaut Skii km Lax Ha Nation",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T11:25:27.246934-05:00",
+    "symbols": [
+      "TNXP"
+    ],
+    "headline": "Tonix Pharmaceuticals Secures Third Major Managed Medicare Payer Agreement For TONMYA, Expanding Coverage To 206M U.S. Lives",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

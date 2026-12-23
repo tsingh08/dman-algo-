@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-22T14:33:40.402817-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Shares of software companies are trading lower, possibly alongside weakness in the tech-weighted Invesco QQQ Trust, after Congress approved export-control legislation that aims to prevent foreign countries from acquiring U.S. AI hardware. OpenAI\u2019s GPT-6.2 Cyber may create competition for software vendors.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T14:33:40.910791-05:00",
-    "symbols": [
-      "BTDR"
-    ],
-    "headline": "Shares of software companies are trading lower, possibly alongside weakness in the tech-weighted Invesco QQQ Trust, after Congress approved export-control legislation that aims to prevent foreign countries from acquiring U.S. AI hardware. OpenAI\u2019s GPT-6.2 Cyber may create competition for software vendors.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T14:33:41.091876-05:00",
-    "symbols": [
-      "EZGO"
-    ],
-    "headline": "Nasdaq Down 300 Points; Paychex Shares Gain After Upbeat Earnings",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T14:33:42.319951-05:00",
     "symbols": [
       "XNDU"
@@ -4990,6 +4960,16 @@
     "sentiment": "neutral"
   },
   {
+    "ts": "2026-12-23T11:58:22.421628-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Watching FTAI Aviation; Traders Circulate Jeffries Note Saying SpaceX Appears To Be Major FTAI Power Customer, Citing 50 Turbines In Texas Permit Application",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
     "ts": "2026-12-23T11:58:25.308429-05:00",
     "symbols": [
       "NET"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T11:58:30.317625-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Cloudflare Says Calls To Its Cyberattack Response Team Have Jumped 3,000% Since Dec. 1, Citing AI-Powered Attacks: TechCrunch",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T11:58:40.109057-05:00",
+    "symbols": [
+      "HUBG"
+    ],
+    "headline": "Hub Group Stock Sinks to 52-Week Low - Here&#39;s Why",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

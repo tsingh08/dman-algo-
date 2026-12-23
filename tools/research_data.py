@@ -60,10 +60,10 @@ OPTFLOW_UNIVERSE = os.path.join(ROOT, "research", "data", "optflow_universe.txt"
 FINRA_URL = "https://cdn.finra.org/equity/regsho/daily/CNMSshvol{:%Y%m%d}.txt"
 # SEC moved these from .../form-345-data-sets/ to .../insider-transactions-
 # data-sets/: the old path 404'd for every quarter on the first real build
-# (2026-12-23, run 51300941853). data.gov lists the dcm.sec.gov host for the
-# same files, kept as the fallback; the first 200 wins.
-SEC_URLS = tuple(f"https://{h}/files/structureddata/data/insider-transactions-data-sets/"
-                 "{y}q{q}_form345.zip" for h in ("www.sec.gov", "dcm.sec.gov"))
+# (2026-12-23, run 51300941853). The new path served 2022q1..2026q1 on the
+# next run (51302015395).
+SEC_URL = ("https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/"
+           "{y}q{q}_form345.zip")
 OPTFLOW_COLS = ["date", "symbol", "spot", "call_vol", "put_vol", "call_prem", "put_prem",
                 "otm_call_vol", "otm_put_vol", "call_oi", "put_oi", "atm_iv",
                 "iv_put95", "iv_call105", "n_contracts"]
@@ -216,19 +216,26 @@ def cmd_insider(today: dt.date | None = None) -> int:
         if key in byq and (y, q) not in qs[-2:]:
             continue
         tried += 1
-        for url in SEC_URLS:
-            r = s.get(url.format(y=y, q=q), timeout=120)
+        try:
+            r = s.get(SEC_URL.format(y=y, q=q), timeout=120)
+        except requests.RequestException as exc:   # one quarter never loses the rest
+            print(f"  {key}: {type(exc).__name__} {str(exc)[:80]}")
+            continue
+        finally:
             time.sleep(0.2)                   # SEC asks for <= 10 requests/s
-            if r.status_code == 200:
-                break
         if r.status_code != 200:
-            print(f"  {key}: HTTP {r.status_code}"
-                  + (" (not published yet?)" if (y, q) in qs[-2:] else " -- a CLOSED quarter: URL or access is wrong"))
+            # SEC posts a quarter some weeks after it ends: a 404 on the newest
+            # ones is normal. Every quarter failing is not (exit 1 below).
+            print(f"  {key}: HTTP {r.status_code} (not published yet, or the URL moved)")
+            continue
+        try:
+            z = zipfile.ZipFile(io.BytesIO(r.content))
+            byq[key] = insider_rows(_read_tsv(z, "SUBMISSION.TSV"), _read_tsv(z, "NONDERIV_TRANS.TSV"),
+                                    _read_tsv(z, "REPORTINGOWNER.TSV"))
+        except (zipfile.BadZipFile, KeyError, ValueError) as exc:
+            print(f"  {key}: unreadable data set -- {type(exc).__name__} {str(exc)[:80]}")
             continue
         got += 1
-        z = zipfile.ZipFile(io.BytesIO(r.content))
-        byq[key] = insider_rows(_read_tsv(z, "SUBMISSION.TSV"), _read_tsv(z, "NONDERIV_TRANS.TSV"),
-                                _read_tsv(z, "REPORTINGOWNER.TSV"))
         print(f"  {key}: {len(byq[key])} (date, symbol) rows", flush=True)
     _save("insider.pkl", {"by_quarter": byq})
     print(f"insider: {sum(len(v) for v in byq.values())} (date, symbol) rows, "

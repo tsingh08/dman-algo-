@@ -321,6 +321,14 @@ class TestNonPriceData(DeskCase):
         self.assertEqual(out["AAA"].to_dict(), {dt.date(2026, 12, 18): 1.0, dt.date(2026, 12, 21): 5.0})
 
 
+def mock_resp(status, content=b""):
+    class _R:
+        pass
+    r = _R()
+    r.status_code, r.content = status, content
+    return r
+
+
 class TestResearchData(unittest.TestCase):
     def setUp(self):
         import research_data
@@ -351,6 +359,54 @@ class TestResearchData(unittest.TestCase):
         self.assertEqual(r["ins_officer_buyers"], 1)        # the director, not the 10% holder
         self.assertEqual(r["ins_sell_usd"], 200.0)          # grant (A) and the 4/A left out
         self.assertEqual(r["ins_sellers"], 1)
+
+    def _insider_build(self, responder, today=dt.date(2022, 12, 1)):
+        """Run cmd_insider against a fake SEC; returns (exit code, saved state)."""
+        import tempfile
+        from unittest import mock
+        tmp = tempfile.mkdtemp()
+        saved = {}
+        sess = mock.MagicMock()
+        sess.headers = {}
+        sess.get.side_effect = responder
+        with mock.patch.dict(os.environ, {"SEC_EDGAR_USER_AGENT": "Test test@example.com"}), \
+             mock.patch.object(self.d, "EXTRA_DIR", tmp), \
+             mock.patch.object(self.d.requests, "Session", return_value=sess), \
+             mock.patch.object(self.d.time, "sleep"), \
+             mock.patch.object(self.d, "_save", side_effect=lambda n, s: saved.update(s)), \
+             mock.patch("builtins.print"):
+            code = self.d.cmd_insider(today)
+        return code, saved, [c.args[0] for c in sess.get.call_args_list]
+
+    def test_insider_uses_the_insider_transactions_path(self):
+        code, _, urls = self._insider_build(lambda url, timeout: mock_resp(404))
+        self.assertTrue(urls and all("/insider-transactions-data-sets/" in u for u in urls), urls)
+        self.assertEqual(code, 1)          # every quarter 404 = failed, not an empty success
+
+    def test_insider_one_bad_quarter_never_loses_the_rest(self):
+        import io, zipfile
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w") as z:
+            z.writestr("SUBMISSION.tsv", "ACCESSION_NUMBER\tFILING_DATE\tDOCUMENT_TYPE\tISSUERTRADINGSYMBOL\n"
+                                         "a1\t15-MAR-2022\t4\tAAA\n")
+            z.writestr("NONDERIV_TRANS.tsv", "ACCESSION_NUMBER\tTRANS_CODE\tTRANS_SHARES\tTRANS_PRICEPERSHARE\n"
+                                             "a1\tP\t10\t5\n")
+            z.writestr("REPORTINGOWNER.tsv", "ACCESSION_NUMBER\tRPTOWNERCIK\tRPTOWNER_RELATIONSHIP\n"
+                                             "a1\tc1\tOfficer\n")
+        good = buf.getvalue()
+
+        def responder(url, timeout):
+            if "2022q1" in url:
+                return mock_resp(200, good)
+            if "2022q2" in url:
+                raise self.d.requests.ConnectionError("dns")
+            if "2022q3" in url:
+                return mock_resp(200, b"not a zip")
+            return mock_resp(404)
+        code, saved, _ = self._insider_build(responder)
+        self.assertEqual(code, 0)
+        self.assertEqual(sorted(saved["by_quarter"]), ["2022q1"])
+        self.assertEqual(saved["by_quarter"]["2022q1"]["ins_buy_usd"].tolist(), [50.0])
 
     def test_chain_summary_counts_only_this_sessions_volume(self):
         day = dt.date(2026, 12, 21)

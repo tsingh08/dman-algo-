@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-22T15:02:39.993157-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft Resolves Xbox Service Outage",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T15:02:40.004921-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Oracle Corporation Japan Reports First Half Fiscal Results",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T15:02:40.068744-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Salesforce Security Chief Recognized in CI50 AI Defense Ranking",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-22T15:02:45.076168-05:00",
     "symbols": [
       "IONQ"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T12:54:48.950508-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Elon Musk Says Tesla Has Made First Cybercab Delivery To An External Customer",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T12:54:54.597412-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Coinbase Stock Steadies: What&#39;s Happening?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T12:54:56.126500-05:00",
+    "symbols": [
+      "DKNG"
+    ],
+    "headline": "StoneX Reiterates Buy on DraftKings, Maintains $30 Price Target",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

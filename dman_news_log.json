@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-22T14:02:40.213744-05:00",
-    "symbols": [
-      "CAT"
-    ],
-    "headline": "Securities Class Action Lawsuit Filed Against Caterpillar Inc.",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-22T14:02:40.221953-05:00",
     "symbols": [
       "IONQ"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T11:03:40.039444-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

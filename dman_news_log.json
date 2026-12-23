@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-22T15:34:30.026484-05:00",
-    "symbols": [
-      "COHR"
-    ],
-    "headline": "Coherent Stock Tumbles Tuesday: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T15:34:30.030076-05:00",
-    "symbols": [
-      "COHR"
-    ],
-    "headline": "RF Industries, PowerFleet And Other Big Stocks Moving Lower In Tuesday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T15:42:05.840424-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "Shares of space-related companies are trading lower as tech-adjacent stocks drop alongside the Invesco QQQ Trust.\u00a0 The sector may be facing competitive pressure from SpaceX after the company achieved its first full booster-and-ship recovery on Starship Flight 16.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T15:42:07.764126-05:00",
-    "symbols": [
-      "LUNR"
-    ],
-    "headline": "Shares of space-related companies are trading lower as tech-adjacent stocks drop alongside the Invesco QQQ Trust.\u00a0 The sector may be facing competitive pressure from SpaceX after the company achieved its first full booster-and-ship recovery on Starship Flight 16.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-22T15:42:11.534693-05:00",
-    "symbols": [
-      "ZH"
-    ],
-    "headline": "Zhihu Inc. Reports Share Repurchases of 75,330 ADSs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T15:42:11.675537-05:00",
-    "symbols": [
-      "COHR"
-    ],
-    "headline": "Shares of fiber-optic connectivity companies are trading lower amid multiple catalysts including AI hardware sector softness after Congress approved export-control legislation, the threat of Chinese retaliation for tighter chip restrictions, and S&P's downgrade of Nvidia to AA- on governance issues.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T15:42:11.680374-05:00",
     "symbols": [
       "COHR"
@@ -4998,5 +4938,65 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T14:25:07.647366-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "Goldman Sachs Makes 3rd ETF Acquisition: $4.4B China ETF Is the Latest Prize",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-23T14:25:07.801657-05:00",
+    "symbols": [
+      "PDD"
+    ],
+    "headline": "Goldman Sachs Makes 3rd ETF Acquisition: $4.4B China ETF Is the Latest Prize",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T14:25:07.956759-05:00",
+    "symbols": [
+      "KWEB"
+    ],
+    "headline": "Reported Earlier, Goldman Sachs Agrees To Acquire Suite Of Thematic ETFs From KraneShares; To Join Goldman&#39;s $146B ETF Platform",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T14:25:07.962238-05:00",
+    "symbols": [
+      "KWEB"
+    ],
+    "headline": "Goldman Sachs Makes 3rd ETF Acquisition: $4.4B China ETF Is the Latest Prize",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T14:25:10.204182-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Reported Earlier, Goldman Sachs Agrees To Acquire Suite Of Thematic ETFs From KraneShares; To Join Goldman&#39;s $146B ETF Platform",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T14:25:11.835781-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Ukraine Privately Proposed Extending Holiday Ceasefire Past January 8 Into Longer Cessation Of Hostilities; Zelensky Skeptical Putin Will Agree: Axios",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

@@ -278,6 +278,21 @@ jobs:
           NVDA270115C00195000 (long) + NVDA270115C00205000 (short) is a
           Jan-15-2027 195/205 call debit spread, so the short 205C losing
           value is a gain on that leg, not a stressed position.
+          You have no option quotes, so do not put a dollar P&L on these
+          spreads: their thin legs mark off stale prints, and the sleeve
+          numbers in dman_day_start_equity.json are pre-market marks taken
+          to offset the loss breaker, not P&L (2026-12-22: the report called
+          the AMD spread "-$685" when it was about -$76 at quote mids). Say
+          "not quoted here"; the daemon'"'"'s own EOD summary prices them at
+          mids.
+
+          SETTLED QUESTIONS. Before recommending any change to scoring,
+          entries, exits, setups, sizing or limits, read research/README.md
+          (sections "Already tested in this repo" and "Live bot: questions
+          already settled"). Do not re-propose anything listed there unless
+          you have NEW evidence, and say what that evidence is (2026-12-22:
+          the report re-proposed splitting by the uncapped score, which the
+          2026-10-14 audit had already shown is anti-predictive).
 
           Keep your FINAL reply under 3500 characters -- it is posted
           directly to a phone via Telegram. Use plain text, no markdown

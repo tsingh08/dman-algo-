@@ -134,6 +134,36 @@ tools/ for numbers):
   close > open, ADV >= $100M, hold 3, desk 2026-12-19): train n=4844 mean
   -0.19% vs SPY, t -1.01, all years negative.
 
+## Live bot: questions already settled -- do not re-propose
+
+Read by the nightly review bot as well as the desk. Each was measured or
+decided; re-opening one needs NEW evidence, not the same idea again.
+
+* Confluence score: saturated (most signals sit at exactly 100, ties fall to
+  scan order), but uncapping it does not help -- within a setup the raw total
+  is ANTI-predictive of mean P/L (higher total = higher win rate, worse mean;
+  audit 2026-10-14). Do not propose ranking or splitting by the raw total.
+* Gap minimum stays 1.5% (2.0% removes the biggest winners). Gap & Hold
+  conditions are frozen: RSI caps and N-day-high gates remove winners; the
+  multi-timeframe hard gate is the fix that stayed.
+* Exit: +3% share take-profit with the original stop (2026-12-19, minute-bar
+  replay of 165 live signals); 3:1-style targets were among the worst.
+  Entry: stop-aware limit (2026-12-20). Both shipped -- tune only with a new
+  minute-bar study.
+* MAX_POSITIONS stays 5 (negative average in every bucket). Widening the
+  auto-trade WATCHLIST was tested and rejected (off-list as bad as on-list).
+* Kill switch: killed setups stay off until the operator sends /revive.
+  Flagging that "only Day 2 is live" is fine; recommending a re-enable is not
+  the bot's call.
+* AI/LLM scoring of signals: no better than chance as an entry filter; the
+  veto stays SHADOW. Any case for giving it authority must use the tradable
+  WATCHLIST subset, not the headline split (alert-only names dominate it).
+* Operator decisions (do not re-ask): idle cash stays cash (no SPY parking);
+  DMan auto-exec stays ON with real money (no shadow mode); option buys are
+  spreads only; CORE_HOLD positions are the operator's and are never stopped
+  or exited by the bot; sizing and the PDT floor use Alpaca's equity even
+  when its option marks are stale.
+
 ## Where an edge could still plausibly live (ideas, not results)
 
 Cross-sectional effects the repo has NOT tested on this universe: industry/sector momentum,

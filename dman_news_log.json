@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-22T17:32:40.448477-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple Posts Government-Mandated Notice on South Korean App Store Violations",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-22T17:32:40.604736-05:00",
     "symbols": [
       "PGEN"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T15:34:22.532906-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Bitcoin Faces First Back-To-Back Annual Losses: What\u2019s Different This Time?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

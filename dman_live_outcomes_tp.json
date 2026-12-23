@@ -90,5 +90,16 @@
   "exit_reason": "TP",
   "pnl_pct": 2.7,
   "hold_sessions": 1
+ },
+ {
+  "ticker": "KIDZ",
+  "setup": "Low Float Catalyst",
+  "bias": "LONG",
+  "entry_date": "2026-12-23",
+  "alert_ts": "2026-12-23T10:04:18.263419-05:00",
+  "entry": 0.4639,
+  "stop": 0.3711,
+  "score": 100,
+  "status": "open"
  }
 ]

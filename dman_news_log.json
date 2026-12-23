@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-22T17:32:40.604736-05:00",
-    "symbols": [
-      "PGEN"
-    ],
-    "headline": "Precigen Announces JAMA Otolaryngology Review for PAPZIMEOS",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T17:32:40.772320-05:00",
-    "symbols": [
-      "FLO"
-    ],
-    "headline": "Flowers Foods Responds to Hestia Capital Management's Open Letter",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-22T17:32:41.391551-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs CISO Recognized in CI50 Research",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T17:32:41.541186-05:00",
-    "symbols": [
-      "GILD"
-    ],
-    "headline": "Gilead Sciences to Present at J.P. Morgan 2027 Healthcare Conference",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T17:32:41.545067-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "Goldman Sachs Economics Team Review of 2026 Forecasts",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-22T17:32:41.689787-05:00",
     "symbols": [
       "COUR"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T15:44:58.597253-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "Inflation Hits 3-Year High as Oil Prices Slide. What It Means for Energy ETFs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T15:45:00.338330-05:00",
+    "symbols": [
+      "IONQ"
+    ],
+    "headline": "IonQ shares are trading lower after the company filed a prospectus for the resale of up to 3,450,179 shares by a selling stockholder.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T15:45:00.345240-05:00",
+    "symbols": [
+      "IONQ"
+    ],
+    "headline": "Reported December 22, IonQ Files Prospectus For Resale Of Up To 3,450,179 Shares By Unnamed Stockholder",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T15:45:03.376810-05:00",
+    "symbols": [
+      "CVX"
+    ],
+    "headline": "Inflation Hits 3-Year High as Oil Prices Slide. What It Means for Energy ETFs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T15:45:07.771885-05:00",
+    "symbols": [
+      "XNDU"
+    ],
+    "headline": "Shares of quantum computing companies are trading lower amid possible profit-taking after the industry recently rallied due to AI-related cyber threats and PQC technology. Concerns that China may restrict rare earth element and critical mineral exports may contribute to today\u2019s selloff, since the metals are key components for building and operating quantum computers.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

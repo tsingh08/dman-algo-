@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-22T15:02:45.158381-05:00",
-    "symbols": [
-      "LAES"
-    ],
-    "headline": "Shares of semiconductor companies are trading lower after Congress approved export-control legislation which aims to prevent foreign countries from acquiring U.S. AI hardware. The new compliance requirements that companies must enforce could restrict sales, squeeze profit margins, and lead to customers such as China to develop domestic alternatives.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T15:02:45.163733-05:00",
-    "symbols": [
-      "MOBX"
-    ],
-    "headline": "Shares of semiconductor companies are trading lower after Congress approved export-control legislation which aims to prevent foreign countries from acquiring U.S. AI hardware. The new compliance requirements that companies must enforce could restrict sales, squeeze profit margins, and lead to customers such as China to develop domestic alternatives.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T15:02:45.175502-05:00",
-    "symbols": [
-      "POET"
-    ],
-    "headline": "Shares of fabless chip companies are trading lower after Congress approved export-control legislation which aims to prevent foreign countries from acquiring U.S. AI hardware. The new compliance requirements that companies must enforce could restrict sales, squeeze profit margins, and lead to customers such as China to develop domestic alternatives.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T15:02:45.187920-05:00",
-    "symbols": [
-      "UROY"
-    ],
-    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher amid concerns over renewed U.S.-China punitive trade measures following Congressional passage of the Export Controls Modernization Act. Investors may be increasing exposure to the sector to hedge against possibly Chinese measures to restrict exports of rare earth magnets and other commodities used by U.S. manufacturers to retaliate for tighter access to AI hardware.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T15:02:45.223949-05:00",
-    "symbols": [
-      "VIVK"
-    ],
-    "headline": "Shares of oil and gas-related companies are trading higher as Houthi strikes on Saudi infrastructure and an Iranian strike on an LNG tanker raise concerns about further Gulf production and marine energy transport disruptions. Also, dollar retracement and reports suggesting Russian oil production reached a 23-year low in November are helping support energy prices.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-22T15:03:39.990049-05:00",
     "symbols": [
       "JPM"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T13:08:49.365138-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Intel Has a $22 Billion Opening in China. Can It Turn Nvidia&#39;s Setback Into a Win?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T13:08:49.557550-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Jim Cramer Says the CPU Boom Is Here: So Why Is AMD Stock Still Falling?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T13:08:51.996034-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Lumentum Stock Sits Nearly 45% Below Its High: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T13:08:55.727682-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "Intel Has a $22 Billion Opening in China. Can It Turn Nvidia&#39;s Setback Into a Win?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-23T13:08:59.876736-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Dallas Fed PCE For Nov. 2.40% Vs 2.80% Prior",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

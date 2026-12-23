@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-22T15:03:39.990049-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase & Co. Discloses Major Holding in Burberry Group PLC",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T15:03:39.996014-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-22T15:03:40.001818-05:00",
     "symbols": [
       "UBER"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T13:20:08.218090-05:00",
+    "symbols": [
+      "METC"
+    ],
+    "headline": "Rare Earth Stocks Jump on Fears of a Total China Export Ban",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T13:20:08.224293-05:00",
+    "symbols": [
+      "METC"
+    ],
+    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher amid concerns that China may restrict exports before the trade truce set to expire on January 10, 2027, after Congress passed the Export Controls Modernization Act. Investors may be adding exposure to the sector ahead of an expected January 1, 2027, Pentagon ban on China-linked rare earth magnets.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

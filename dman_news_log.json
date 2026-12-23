@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-22T14:57:39.164651-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Meta&#39;s Muse Shows Promise, but Growing AI Costs Squeeze Earnings Outlook, Analyst Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-22T14:57:39.343608-05:00",
     "symbols": [
       "GOOGL"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T12:32:40.071527-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Netcall plc Announces Ex-Dividend Date for December 24, 2026",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

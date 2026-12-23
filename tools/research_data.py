@@ -58,8 +58,12 @@ OPTFLOW_CSV = (os.environ.get("RESEARCH_OPTFLOW_CSV")
                or os.path.join(ROOT, "research", "data", "optflow.csv"))
 OPTFLOW_UNIVERSE = os.path.join(ROOT, "research", "data", "optflow_universe.txt")
 FINRA_URL = "https://cdn.finra.org/equity/regsho/daily/CNMSshvol{:%Y%m%d}.txt"
-SEC_URL = ("https://www.sec.gov/files/structureddata/data/form-345-data-sets/"
-           "{y}q{q}_form345.zip")
+# SEC moved these from .../form-345-data-sets/ to .../insider-transactions-
+# data-sets/: the old path 404'd for every quarter on the first real build
+# (2026-12-23, run 51300941853). data.gov lists the dcm.sec.gov host for the
+# same files, kept as the fallback; the first 200 wins.
+SEC_URLS = tuple(f"https://{h}/files/structureddata/data/insider-transactions-data-sets/"
+                 "{y}q{q}_form345.zip" for h in ("www.sec.gov", "dcm.sec.gov"))
 OPTFLOW_COLS = ["date", "symbol", "spot", "call_vol", "put_vol", "call_prem", "put_prem",
                 "otm_call_vol", "otm_put_vol", "call_oi", "put_oi", "atm_iv",
                 "iv_put95", "iv_call105", "n_contracts"]
@@ -204,17 +208,24 @@ def cmd_insider(today: dt.date | None = None) -> int:
     qs = _quarters(today)
     s = requests.Session()
     s.headers["User-Agent"] = ua
+    tried = got = 0
     for y, q in qs:
         key = f"{y}q{q}"
         # Closed quarters are final once fetched; the last two are re-read
         # because SEC publishes a quarter only after it ends and can revise.
         if key in byq and (y, q) not in qs[-2:]:
             continue
-        r = s.get(SEC_URL.format(y=y, q=q), timeout=120)
-        time.sleep(0.2)                       # SEC asks for <= 10 requests/s
+        tried += 1
+        for url in SEC_URLS:
+            r = s.get(url.format(y=y, q=q), timeout=120)
+            time.sleep(0.2)                   # SEC asks for <= 10 requests/s
+            if r.status_code == 200:
+                break
         if r.status_code != 200:
-            print(f"  {key}: HTTP {r.status_code} (not published yet?)")
+            print(f"  {key}: HTTP {r.status_code}"
+                  + (" (not published yet?)" if (y, q) in qs[-2:] else " -- a CLOSED quarter: URL or access is wrong"))
             continue
+        got += 1
         z = zipfile.ZipFile(io.BytesIO(r.content))
         byq[key] = insider_rows(_read_tsv(z, "SUBMISSION.TSV"), _read_tsv(z, "NONDERIV_TRANS.TSV"),
                                 _read_tsv(z, "REPORTINGOWNER.TSV"))
@@ -222,6 +233,11 @@ def cmd_insider(today: dt.date | None = None) -> int:
     _save("insider.pkl", {"by_quarter": byq})
     print(f"insider: {sum(len(v) for v in byq.values())} (date, symbol) rows, "
           f"quarters {sorted(byq)}")
+    if tried > 2 and got == 0:
+        # Not "nothing new": every closed quarter failed. Exit non-zero so the
+        # step shows as failed instead of reading as an empty success.
+        print("insider: FAILED -- no quarter could be downloaded")
+        return 1
     return 0
 
 

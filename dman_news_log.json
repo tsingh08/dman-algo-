@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-22T15:03:40.001818-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "Uber to Bring WeRide Autonomous Vehicles to London",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T15:08:30.567544-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Jeff Bezos-Backed Slate Auto Nears Competition With Tesla and Ford: &#39;Production Is Rolling&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T15:08:30.678816-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Jeff Bezos-Backed Slate Auto Nears Competition With Tesla and Ford: &#39;Production Is Rolling&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T15:08:30.961739-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Salesforce Security Chief Recognized in CI50 AI Defense Ranking",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-22T15:08:33.276270-05:00",
     "symbols": [
       "RIVN"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T13:30:47.822499-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "&#39;OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand&#39; - The Information",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T13:30:48.013010-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "&#39;OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand&#39; - The Information",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T13:30:48.847263-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "&#39;OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand&#39; - The Information",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T13:30:58.294398-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "&#39;OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand&#39; - The Information",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

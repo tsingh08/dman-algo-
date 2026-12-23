@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-22T13:25:32.823978-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Why Is ARM Stock Falling on Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T13:25:34.004136-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Roblox shares are trading lower after the FTC, Pennsylvania and Utah sued the company for allegedly violating federal and state laws protecting the safety and privacy of children.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T13:25:34.292826-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "Why Is ARM Stock Falling on Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T13:25:34.711737-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "Uber, WeRide Expand Autonomous Vehicle Partnership To London; WeRide To Begin Mapping And Testing In Coming Weeks: X",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T13:25:36.295592-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Why Is ARM Stock Falling on Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-22T13:27:53.774011-05:00",
-    "symbols": [
-      "EZGO"
-    ],
-    "headline": "EZGO Technologies Prices $3M Registered Direct Offering Of 1.5M Shares And Warrants At $2 Per Share",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T13:27:54.915917-05:00",
-    "symbols": [
-      "STLA"
-    ],
-    "headline": "Stellantis to Temporarily Halt Production at French Assembly Plant",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T13:27:55.558653-05:00",
-    "symbols": [
-      "SOC"
-    ],
-    "headline": "Sable Offshore Stock Surges 50% Tuesday: Here&#39;s Why",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T13:38:12.653105-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "How Broadcom Stacks Up Against Nvidia And Micron Technology",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-22T13:38:13.545078-05:00",
     "symbols": [
       "GILD"
@@ -4998,5 +4908,95 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T11:02:40.250888-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Lockheed Martin to Partner on New Australian Weapons Manufacturing Complex",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T11:02:40.258815-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "NVIDIA CEO Announces New Supply Chain Control Measures",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T11:02:40.264657-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Launches FSD (Supervised) in Germany",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T11:02:40.270528-05:00",
+    "symbols": [
+      "VST"
+    ],
+    "headline": "New Era Energy & Digital Announces $5.2 Billion AI Data Center Lease",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T11:02:40.275955-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "GE Vernova Receives Analyst Downgrade",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T11:03:13.445516-05:00",
+    "symbols": [
+      "NTHI"
+    ],
+    "headline": "NeOnc Technologies shares are trading higher after the company received an FDA comment letter outlining an accelerated approval pathway for its intranasal NEO100 treatment in recurrent or progressive IDH-mutant Grade 4 astrocytoma.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T11:03:13.451020-05:00",
+    "symbols": [
+      "NTHI"
+    ],
+    "headline": "Reported Earlier, NeOnc Technologies Receives FDA Comment Letter Outlining Pathway To Accelerated Approval For Intranasal NEO100 In Recurrent Or Progressive IDH-Mutant Grade 4 Astrocytoma",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T11:03:13.672828-05:00",
+    "symbols": [
+      "AVXL"
+    ],
+    "headline": "Anavex Life Sciences to Report Fiscal Fourth Quarter and Full Year 2026 Results on December 29, 2026",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T11:03:13.914378-05:00",
+    "symbols": [
+      "DAVA"
+    ],
+    "headline": "Endava plc Announces Business Optimization Plan and Financial Reporting Update",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

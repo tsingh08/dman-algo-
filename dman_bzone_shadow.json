@@ -3728,5 +3728,55 @@
 "extension_pct": 11.2,
 "fresh_base": false,
 "weak_band": false
+},
+{
+"ticker": "RPD",
+"date": "2026-12-24",
+"close": 21.83,
+"base_days": 3,
+"above_low_pct": 332.3,
+"extension_pct": 19.7,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "RBRK",
+"date": "2026-12-24",
+"close": 142.82,
+"base_days": 0,
+"above_low_pct": 226.0,
+"extension_pct": 23.0,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "FTNT",
+"date": "2026-12-24",
+"close": 202.14,
+"base_days": 0,
+"above_low_pct": 168.7,
+"extension_pct": 18.8,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "CMBT",
+"date": "2026-12-24",
+"close": 20.54,
+"base_days": 0,
+"above_low_pct": 143.0,
+"extension_pct": 10.4,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "ANET",
+"date": "2026-12-24",
+"close": 234.54,
+"base_days": 0,
+"above_low_pct": 102.0,
+"extension_pct": 17.6,
+"fresh_base": false,
+"weak_band": false
 }
 ]

@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-23T09:26:23.722498-05:00",
-    "symbols": [
-      "LGHL"
-    ],
-    "headline": "Why HeartCore Enterprises Shares Are Trading Higher By Over 92%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-23T09:26:23.727429-05:00",
-    "symbols": [
-      "LGHL"
-    ],
-    "headline": "Lion Group (LGHL) Stock Rises 37% in Overnight Trading: Here&#39;s Why",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-23T09:26:24.151352-05:00",
-    "symbols": [
-      "XRX"
-    ],
-    "headline": "Why HeartCore Enterprises Shares Are Trading Higher By Over 92%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-23T09:26:24.375878-05:00",
-    "symbols": [
-      "MDXG"
-    ],
-    "headline": "MiMedx Group shares are trading higher after the company announced that the FTC ended the Hart-Scott-Rodino Act waiting period for its proposed acquisition of Sanara, allowing the merger to advance.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-23T09:26:24.380458-05:00",
-    "symbols": [
-      "MDXG"
-    ],
-    "headline": "Reported Earlier, MIMEDX Clears Final Regulatory Hurdle To Acquire Sanara MedTech, Targets Closing Within The Next Few Business Days",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-23T09:26:24.592485-05:00",
     "symbols": [
       "MDXH"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-24T09:32:40.002775-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Micron Technology Completes $200 Million Equity Investment in Wolfspeed",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-24T09:32:40.142999-05:00",
+    "symbols": [
+      "GEV"
+    ],
+    "headline": "GE Vernova Receives Wall Street Downgrade",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-24T09:32:40.148790-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Robinhood Discloses Performance-Based Stock Incentive Package for CEO Vlad Tenev",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-24T09:32:40.154393-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Reports Detail Continued Chinese Contracts for Restricted NVIDIA Chips",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-24T09:33:39.992552-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Adjusts Price Target on Axon Enterprise",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

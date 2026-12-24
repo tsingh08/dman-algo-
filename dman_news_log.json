@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-23T10:26:02.842467-05:00",
-    "symbols": [
-      "MP"
-    ],
-    "headline": "China Is Tightening Its Grip on Rare Earths. Can America Close the Gap in Time?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-23T10:36:37.953754-05:00",
     "symbols": [
       "AMD"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-24T11:32:57.943038-05:00",
+    "symbols": [
+      "CRCL"
+    ],
+    "headline": "Ripple&#39;s RLUSD Supply Jumps 116% in 2026 as Tether, Circle Shrink",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

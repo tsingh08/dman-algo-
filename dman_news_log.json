@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-23T09:37:10.228111-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "How Micron Tech Stacks Up Against Nvidia And Broadcom",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-23T09:37:10.420263-05:00",
-    "symbols": [
-      "SNDK"
-    ],
-    "headline": "Why Is Sandisk Stock Falling Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-23T09:37:10.594330-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "Why Is Sandisk Stock Falling Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-23T09:37:17.053223-05:00",
-    "symbols": [
-      "GE"
-    ],
-    "headline": "Boeing\u2019s Dreamliner Gets $6.76 Billion Vote of Confidence From Taiwan\u2019s EVA Air",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-23T09:37:19.721325-05:00",
-    "symbols": [
-      "AIOT"
-    ],
-    "headline": "China Pharma Holding Rockets 63%; Huachen AI Parking Mgmt Drops 58%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-23T09:37:20.058987-05:00",
-    "symbols": [
-      "CYPH"
-    ],
-    "headline": "Shares of crypto-linked companies are trading higher amid a rise in Bitcoin after Anthropic published notes on GitHub that praised Zcash\u2019s cryptography. A separate note reviewed Bitcoin\u2019s proposed security overhaul.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-23T09:37:20.213045-05:00",
     "symbols": [
       "RFIL"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-24T09:37:53.630460-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Michael Burry Says In Substack Post Dated December 23 He Bought Broadcom Shares, Long-Dated Calls; Calls It &#39;A Natural Winner As Nvidia&#39;s Reign Fades&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-24T09:37:54.208876-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "Michael Burry Says In Substack Post Dated December 23 He Bought Broadcom Shares, Long-Dated Calls; Calls It &#39;A Natural Winner As Nvidia&#39;s Reign Fades&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-24T09:37:55.084979-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "How Exxonmobil Hldg Stacks Up Against Chevron And Imperial Oil",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-24T09:37:56.952138-05:00",
+    "symbols": [
+      "CRML"
+    ],
+    "headline": "Why Is MP Materials Stock Falling on Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-24T09:37:57.635832-05:00",
+    "symbols": [
+      "UAMY"
+    ],
+    "headline": "Why Is MP Materials Stock Falling on Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-24T09:37:58.966472-05:00",
+    "symbols": [
+      "USAR"
+    ],
+    "headline": "Why Is MP Materials Stock Falling on Thursday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

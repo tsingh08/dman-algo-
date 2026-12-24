@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-23T11:02:40.270528-05:00",
-    "symbols": [
-      "VST"
-    ],
-    "headline": "New Era Energy & Digital Announces $5.2 Billion AI Data Center Lease",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-23T11:02:40.275955-05:00",
-    "symbols": [
-      "GEV"
-    ],
-    "headline": "GE Vernova Receives Analyst Downgrade",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-23T11:03:13.445516-05:00",
     "symbols": [
       "NTHI"
@@ -4995,6 +4975,26 @@
       "AMC"
     ],
     "headline": "AMC Entertainment Stock Hits 52-Week High \u2014 What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-24T12:25:01.013690-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Stock Continues to Climb Despite Dutch Smart Glasses Ruling",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-24T12:25:06.812312-05:00",
+    "symbols": [
+      "WYFI"
+    ],
+    "headline": "WhiteFiber Falls After Cloud Revenue Warning, Potential $200 Million Share Sale",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

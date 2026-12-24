@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-23T10:04:09.240863-05:00",
-    "symbols": [
-      "MP"
-    ],
-    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher amid concerns that China may restrict exports before the trade truce set to expire on January 10, 2027, after Congress passed the Export Controls Modernization Act. Investors may be adding exposure to the sector ahead of an expected January 1, 2027, Pentagon ban on China-linked rare earth magnets.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-23T10:25:35.445895-05:00",
     "symbols": [
       "SPCX"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-24T11:02:40.023143-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "NVIDIA Joins Frontier Model Forum",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

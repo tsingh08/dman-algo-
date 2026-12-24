@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-23T11:02:40.258815-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "NVIDIA CEO Announces New Supply Chain Control Measures",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-23T11:02:40.264657-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla Launches FSD (Supervised) in Germany",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-23T11:02:40.270528-05:00",
     "symbols": [
       "VST"
@@ -4995,6 +4975,26 @@
       "MOVE"
     ],
     "headline": "Shares of companies within the broader technology sector are trading higher as an improved risk appetite sparks a rebound. Lighter session trading volume may also contribute to the sector\u2019s rally.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-24T12:24:26.263237-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Stock Continues to Climb Despite Dutch Smart Glasses Ruling",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-24T12:24:29.430912-05:00",
+    "symbols": [
+      "AMC"
+    ],
+    "headline": "AMC Entertainment Stock Hits 52-Week High \u2014 What&#39;s Going On?",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null

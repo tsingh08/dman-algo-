@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-23T10:25:35.445895-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX shares are trading higher after the company executed a \"double catch\" of both its Starship and Super Heavy booster yesterday in Texas. TD Cowen had previously called the move a major step for the company's economics if completed, and Stifel maintained its Buy rating and raised its price target from $190 to $225 after the event.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-23T10:25:37.780562-05:00",
     "symbols": [
       "TSLA"
@@ -4878,6 +4868,16 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-24T10:59:55.845653-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Shares of crypto-linked companies are trading higher as Bitcoin\u2019s price climbs, with an AI-fueled rebound lifting investor sentiment toward risk assets. Bitcoin rallied earlier this week after Anthropic\u2019s post-quantum notes included bullish comments about Zcash, a digital token.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   },
   {
     "ts": "2026-12-24T11:00:33.088950-05:00",

@@ -3688,5 +3688,45 @@
 "extension_pct": 17.9,
 "fresh_base": false,
 "weak_band": false
+},
+{
+"ticker": "RLAY",
+"date": "2026-12-23",
+"close": 25.95,
+"base_days": 1,
+"above_low_pct": 253.1,
+"extension_pct": 25.5,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "RBRK",
+"date": "2026-12-23",
+"close": 141.25,
+"base_days": 0,
+"above_low_pct": 222.4,
+"extension_pct": 23.2,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "FTNT",
+"date": "2026-12-23",
+"close": 199.41,
+"base_days": 51,
+"above_low_pct": 165.1,
+"extension_pct": 19.5,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "CMBT",
+"date": "2026-12-23",
+"close": 20.51,
+"base_days": 0,
+"above_low_pct": 142.6,
+"extension_pct": 11.2,
+"fresh_base": false,
+"weak_band": false
 }
 ]

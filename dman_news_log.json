@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-23T09:37:21.501747-05:00",
-    "symbols": [
-      "BN"
-    ],
-    "headline": "Brookfield Infrastructure Agrees to Sell Arc Infrastructure to Western Australia",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-23T09:37:21.505682-05:00",
     "symbols": [
       "BN"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-24T10:08:55.578262-05:00",
+    "symbols": [
+      "TLRY"
+    ],
+    "headline": "Farm Bill Winners and Losers: 10 Stocks Set to Move After Trump\u2019s Signature",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

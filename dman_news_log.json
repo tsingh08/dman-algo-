@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-23T11:03:30.039598-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "8 Of 11 Sectors Rise In Wednesday Trading As Defensive Sectors Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-23T11:03:30.112623-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "8 Of 11 Sectors Rise In Wednesday Trading As Defensive Sectors Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-23T11:03:30.507862-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "8 Of 11 Sectors Rise In Wednesday Trading As Defensive Sectors Lead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-23T11:03:30.590657-05:00",
     "symbols": [
       "TSLA"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-24T12:40:04.724140-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Kevin Simpson On CNBC Sells Covered Calls On Apple",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-24T12:40:09.950218-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna, Recordati Achieve Encouraging Clinical Firsts In Propionic Acidemia Trial",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-24T12:40:18.519167-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "UnitedHealth&#39;s UnitedHealthcare, Jefferson Health Announce Long-Term Network Agreement; Lehigh Valley Health Network To Return To Network January 1",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

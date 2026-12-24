@@ -1,95 +1,5 @@
 [
   {
-    "ts": "2026-12-22T17:32:42.007864-05:00",
-    "symbols": [
-      "STUB"
-    ],
-    "headline": "StoneX Initiates Coverage of StubHub Holdings, Inc. with Hold Rating",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T17:32:42.161460-05:00",
-    "symbols": [
-      "DNUT"
-    ],
-    "headline": "Krispy Kreme Closes Sale of Canadian Operations to Obelysk and Signs Franchise Development Agreement",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T17:32:42.294072-05:00",
-    "symbols": [
-      "WOLF"
-    ],
-    "headline": "US Court Stays Patent Litigation Between Wolfspeed and Navitas Semiconductor",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T17:33:40.175363-05:00",
-    "symbols": [
-      "INDI"
-    ],
-    "headline": "indie Semiconductor to Showcase Aptiv's Gen 8 Radar Family at CES 2027",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T18:03:40.208898-05:00",
-    "symbols": [
-      "RIOT"
-    ],
-    "headline": "KBW Maintains Hold Rating and $22.50 Price Target for Riot Platforms, Inc.",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T18:03:40.337537-05:00",
-    "symbols": [
-      "LUNR"
-    ],
-    "headline": "Intuitive Machines Appoints David Keffer to Board of Directors",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-22T19:02:40.238442-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon Web Services Awards Additional Grant Funding to Change Agents Corporation",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-22T20:03:40.168004-05:00",
-    "symbols": [
-      "EZGO"
-    ],
-    "headline": "EZGO Technologies Ltd. Announces Pricing of $3 Million Registered Direct Offering",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-22T20:03:40.315687-05:00",
-    "symbols": [
-      "WRD"
-    ],
-    "headline": "Uber to Bring WeRide Autonomous Vehicles to London",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-23T09:25:59.492592-05:00",
     "symbols": [
       "SPCX"
@@ -4998,5 +4908,95 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T17:33:40.235346-05:00",
+    "symbols": [
+      "TMC"
+    ],
+    "headline": "The Metals Company Featured on New to The Street Show #785",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T17:33:40.451718-05:00",
+    "symbols": [
+      "SATL"
+    ],
+    "headline": "Satellogic Inc. Appoints Kevin McDonnell as Chief Financial Officer",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T17:33:40.644180-05:00",
+    "symbols": [
+      "LCID"
+    ],
+    "headline": "Weiss Ratings Reiterates 'Sell' Rating on Lucid Group",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T17:33:40.919306-05:00",
+    "symbols": [
+      "CSIQ"
+    ],
+    "headline": "Freedom Capital Markets Downgrades Canadian Solar to Hold",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-23T17:33:41.128063-05:00",
+    "symbols": [
+      "YSS"
+    ],
+    "headline": "Bronstein, Gewirtz & Grossman, LLC Initiates Investigation into York Space Systems, Inc.",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-23T18:03:40.246564-05:00",
+    "symbols": [
+      "ELF"
+    ],
+    "headline": "e.l.f. Beauty Discloses First Earnout Milestone Payment for rhode Acquisition",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-23T19:02:40.356638-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX Targets January for Inaugural Starship Launch from Kennedy Space Center",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T19:02:40.555207-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Qualcomm and Skyted to Demonstrate Silent Call Technology at CES 2027",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-23T20:02:40.287149-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Officer Jonathan Mead Files Notice of Proposed Sale of Snowflake Common Stock",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

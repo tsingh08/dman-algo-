@@ -130,6 +130,16 @@ tools/ for numbers):
 * Group rotation "demand" model (28 sector/theme ETFs, 12-1 + 3m momentum +
   volume surge + vs SMA200, top 3 monthly, operator session 2026-12-22):
   holdout 2023-26 -0.33%/mo vs SPY, IC -0.01; momentum alone -0.12%/mo. Dead.
+* Insider purchase clusters, SEC Form 4 open-market buys (desk 2026-12-26):
+  2+ distinct buyers incl. an officer within 5 sessions, $100k+, zero insider
+  sellers, $5+/$10M+ names, enter on cluster completion. Hold 20: n=793 mean
+  -1.28% vs SPY, t -3.32, ALL years negative. Hold 60 (published horizon):
+  -0.53%, t -0.95. Officers >= 2 and $250k+ (conviction), hold 60: n=567
+  -0.06%, t 0.26, median -0.81%. The Lakonishok-Lee effect does not survive
+  the $10M+/day universe at <= 60-session horizons; each tightening improved
+  the mean monotonically, which is the overfit gradient -- stopped at 3 runs.
+  Untried and possibly real: small/illiquid names (outside this desk's
+  executability bar) or 6-12 month holds (outside MAX_HOLD).
 * Down-gap absorbed intraday on deep-liquidity names (open gap <= -3%,
   close > open, ADV >= $100M, hold 3, desk 2026-12-19): train n=4844 mean
   -0.19% vs SPY, t -1.01, all years negative.

@@ -3,6 +3,62 @@
 Newest week first. One entry per Saturday run: what the live bot did, which
 idea was tested and why, its train result, and what to try next.
 
+## 2026-12-26 — desk week 2: insider clusters dead in train; flat_put_skew registered FORWARD_ONLY
+
+**Live week (Dec 19–26):** ZERO real trades — no is_live rows in
+dman_win_rate.json after Dec 7 (that last one: "Adopted (orphan
+reconciliation)", -$0.49). December realized so far is just that -$0.49 plus
+the Dec 10 ABTS backfill (-0.71%). dman_positions.json empty — no open swing
+risk. Core holds per flags (operator's, not questioned): GOOGL, META, TSM,
+AVGO, NVDA Jun-27 160/170 calls, AMD Jul-27 610/620 calls. Alert outcomes
+(paper, NOT trades — Low Float Catalyst is kill-switched): ugly week, 8 LFC
+stops at ~-20% (BGLC, RETO, IMCC, ATPC, VBIO x2, NAMI, KIDZ) plus Gap & Hold
+MP -4.65 / ALM -9.74; only scratches on the other side. The kill switch is
+earning its keep. Infra: optflow logger healthy (Dec 22/23/24 logged; Dec 25
+holiday); insider build SUCCEEDED — research_extra/insider.pkl exists, the
+SEC data-sets path fix of 2026-12-23 worked, so ins_* is live for rules.
+Only one commit in 8 days (cache update); daily/monthly P&L logs empty after
+Dec 10, consistent with zero trades, not a tracking bug.
+
+**Idea 1 — insider_cluster_buy** (ins_* first fair test, the top item from
+last week). 2+ distinct open-market buyers incl. >= 1 officer within 5
+sessions, $100k+ total, zero insider sellers, $5+/$10M+ names, enter on
+cluster completion. Train, verbatim:
+run 1 (hold 20): "n=793 days=412 mean -1.28% vs SPY, median -1.53%, beats
+SPY 43%, t -3.32, halves -1.52/-0.99, years {'2022': -1.04, '2023': -1.17,
+'2024': -1.82}".
+run 2 (hold 60, published horizon is months): "n=769 days=395 mean -0.53%
+vs SPY, median -2.04%, beats SPY 46%, t -0.95, halves -0.67/-0.36, years
+{'2022': 1.17, '2023': -2.83, '2024': 0.2}".
+run 3 (officers >= 2, $250k+, hold 60 — Cohen-Malloy conviction subset):
+"n=567 days=325 mean -0.06% vs SPY, median -0.81%, beats SPY 48%, t 0.26,
+halves +0.48/-0.63, years {'2022': 1.55, '2023': -1.59, '2024': -0.61}".
+DEAD. Each tightening improved the mean monotonically (-1.28 → -0.53 →
+-0.06) — that is the overfit gradient, so stopped at 3 of 12 runs. On
+$10M+/day names at <= 60 sessions the insider-cluster premium is not there;
+the literature effect lives in small caps and 6-12 month holds, both
+outside this desk's bars. NOT registered. Added to README tested list.
+
+**Idea 2 — flat_put_skew, REGISTERED (the week's one registration),
+FORWARD_ONLY.** Xing-Zhang-Zhao 2010: steep OTM put skew (iv_put95 -
+atm_iv) predicts lower returns; long-only usable side = buy the FLATTEST
+quartile. Each Monday close, optioned liquid universe (~116 names), hold 5,
+START gated to 2026-12-28 so zero entries predate the freeze. Train shows
+"n=0 / no trades" by construction (opt_* exists only from 2026-12-22) —
+this is NOT evidence of anything; the rule is judged at 60 forward trades /
+15 days, expect a verdict no earlier than ~Feb 2027. Registered now exactly
+to start that clock, per last week's plan.
+
+**Decision:** insider_cluster_buy dead in train, README'd with numbers;
+flat_put_skew registered and frozen (train_runs 1, forward-only).
+
+**Next worth trying:** (1) short_ratio as a FILTER on another entry, not
+alone (still untried); (2) a second options-flow candidate for a future
+week once skew's forward clock runs — call-put IV spread (Cremers-Weinbaum)
+or O/S ratio (Johnson-So) low side; (3) from the price-only backlog:
+52-week-high proximity (George-Hwang) or sector momentum via liquid names.
+Remember quiet-volume-spike (t -5.8) stays available as a NEGATIVE filter.
+
 ## 2026-12-22 — operator session: NEW DATA for the desk + first short-volume tests
 
 Operator: "set up the options flow and insider research, do everything

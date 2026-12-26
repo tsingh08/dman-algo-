@@ -1,1 +1,19 @@
-{}
+{
+  "flat_put_skew": {
+    "forward": {
+      "as_of": "2026-12-24",
+      "stats": {
+        "n": 0
+      }
+    },
+    "holdout": {
+      "judged": "2026-12-26",
+      "stats": {
+        "n": 0
+      },
+      "verdict": "SKIPPED: forward-only data; forward bar is 60 trades"
+    },
+    "status": "SHADOW (0/60 trades)",
+    "title": "Flattest put skew, weekly (XZZ long side)"
+  }
+}

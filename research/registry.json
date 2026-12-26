@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "forward_only": true,
+    "hold": 5,
+    "hypothesis": "Steep OTM put skew marks informed demand for downside insurance and predicts lower returns (Xing-Zhang-Zhao 2010). Long-only side: each Monday close buy the flattest-skew quartile of the optioned liquid universe (opt_iv_put95 - opt_atm_iv), hold 5. FORWARD_ONLY: options flow logged daily only since 2026-12-22, judged at 60 forward trades.",
+    "id": "flat_put_skew",
+    "registered": "2026-12-26",
+    "sha256": "489586a197f5c0de7fbe4ca332c92853d890d2906e1ed39420c9c68ed4585533",
+    "title": "Flattest put skew, weekly (XZZ long side)",
+    "train": {
+      "n": 0
+    },
+    "train_runs": 1
+  }
+]

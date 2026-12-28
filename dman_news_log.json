@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-24T12:03:50.812731-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Coinbase&#39;s 2027 Outlook: Expect Weak Bitcoin Returns in the Next 90 Days",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T12:03:53.131200-05:00",
-    "symbols": [
-      "XNDU"
-    ],
-    "headline": "Shares of quantum computing companies are trading higher on tailwinds from a potential \u201cSanta Claus\u201d rally and a broader tech rebound supported by improved risk appetite.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T12:14:08.926157-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Kevin Simpson On CNBC Buys More Alphabet Shares",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T12:14:09.063896-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T12:14:09.586302-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-24T12:14:10.586105-05:00",
     "symbols": [
       "MSTR"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T16:05:32.271088-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Warren Buffett Inspired Trump Accounts, but Didn\u2019t Invest in Them \u2014 &#39;Wasn\u2019t Meant to Be&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T16:05:42.256089-05:00",
+    "symbols": [
+      "TCRT"
+    ],
+    "headline": "This Shell Analyst Begins Coverage On A Bullish Note; Here Are Top Initiations For Monday",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T16:05:42.261587-05:00",
+    "symbols": [
+      "TCRT"
+    ],
+    "headline": "Wedbush Initiates Coverage On Alaunos Therapeutics with Outperform Rating, Announces Price Target of $3.67",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T16:06:40.102707-05:00",
+    "symbols": [
+      "SBS"
+    ],
+    "headline": "Report highlights water quality concerns in SABESP-served municipalities",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T16:06:40.108027-05:00",
+    "symbols": [
+      "SBS"
+    ],
+    "headline": "SABESP manages water supply disruption in Baixada Santista",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

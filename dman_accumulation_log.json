@@ -1,14 +1,5 @@
 [
  {
-  "ts": "2026-10-06T15:16:04.487697-04:00",
-  "ticker": "TAFI",
-  "price": 24.585,
-  "rvol": 2.5,
-  "drift_pct": 0.02,
-  "range_ratio": 0.45,
-  "near_high": 0.977
- },
- {
   "ts": "2026-10-06T15:16:04.487700-04:00",
   "ticker": "VSDM",
   "price": 74.35,
@@ -4498,5 +4489,14 @@
   "drift_pct": 0.95,
   "range_ratio": 0.47,
   "near_high": 0.96
+ },
+ {
+  "ts": "2026-12-28T14:28:11.731415-05:00",
+  "ticker": "SMXT",
+  "price": 8.13,
+  "rvol": 3.85,
+  "drift_pct": 0.37,
+  "range_ratio": 0.55,
+  "near_high": 0.97
  }
 ]

@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-24T09:25:31.017713-05:00",
-    "symbols": [
-      "GILD"
-    ],
-    "headline": "Analysts Update Price Targets for Gilead Sciences",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T09:25:31.153180-05:00",
-    "symbols": [
-      "RBLX"
-    ],
-    "headline": "Roblox Strikes $75 Million Texas Settlement, Faces Sweeping Child Safety Overhaul",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T09:25:31.205240-05:00",
-    "symbols": [
-      "SPOT"
-    ],
-    "headline": "Spotify Resolves Playback Issues Across Multiple Platforms",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T09:25:31.385901-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "&#39;US Diesel Falls Below $5 a Gallon for First Time Since July&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T09:25:31.439666-05:00",
-    "symbols": [
-      "ANET"
-    ],
-    "headline": "Arista Networks Stock meets 52-Week High in Premarket, Trades 34% Above 200-Day Average",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T09:25:31.530783-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "What&#39;s Going On With CrowdStrike Stock Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-24T09:25:31.625425-05:00",
     "symbols": [
       "NET"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T10:53:20.622738-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "What&#39;s Going On With DraftKings Stock Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T10:53:21.359636-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "What&#39;s Going On With DraftKings Stock Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T10:53:21.431050-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Strategy Ends Bitcoin Buying Streak, Spends $243M on STRC Buybacks",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-28T10:53:21.638599-05:00",
+    "symbols": [
+      "DKNG"
+    ],
+    "headline": "What&#39;s Going On With DraftKings Stock Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T10:53:21.995222-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Lockheed Martin Rises As Turkey Moves to Clear the Biggest F-35 Roadblock",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T10:53:22.800019-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "What&#39;s Going On With DraftKings Stock Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

@@ -57,7 +57,7 @@
  },
  {
   "order_id": "0da734d2-972b-4007-bc95-1a1cdab1fba5",
-  "status": "pending",
+  "status": "expired",
   "setup": "SPY Put Spread",
   "submitted": "2026-12-28",
   "expiry": "2027-01-29",
@@ -68,5 +68,19 @@
   "qty": 1,
   "limit_credit": 0.38,
   "spot": 737.8
+ },
+ {
+  "order_id": "46a9e61b-106f-4bf2-b94a-8eac57ca49e1",
+  "status": "pending",
+  "setup": "SPY Put Spread",
+  "submitted": "2026-12-28",
+  "expiry": "2027-01-29",
+  "short_k": 723.0,
+  "long_k": 721.0,
+  "short_occ": "SPY270129P00723000",
+  "long_occ": "SPY270129P00721000",
+  "qty": 1,
+  "limit_credit": 0.37,
+  "spot": 738.09
  }
 ]

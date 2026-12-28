@@ -59181,7 +59181,13 @@
 "seen": 8,
 "last_ts": "2026-12-22T09:38:05.468795-05:00",
 "entry_min": 32.83,
-"entry_max": 32.83
+"entry_max": 32.83,
+"label_fill": 29.88,
+"label_exit_reason": "stop",
+"label_pnl_pct": -4.81,
+"label_outcome": "LOSS",
+"label_mfe_pct": 4.19,
+"label_mae_pct": -5.0
 },
 {
 "ts": "2026-12-22T09:44:29.289062-05:00",
@@ -59247,7 +59253,13 @@
 "seen": 64,
 "last_ts": "2026-12-22T14:54:32.297683-05:00",
 "entry_min": 45.22,
-"entry_max": 45.34
+"entry_max": 45.34,
+"label_fill": 45.87,
+"label_exit_reason": "horizon",
+"label_pnl_pct": -0.22,
+"label_outcome": "SCRATCH",
+"label_mfe_pct": 0.49,
+"label_mae_pct": -1.0
 },
 {
 "ts": "2026-12-22T13:25:40.841433-05:00",
@@ -59313,7 +59325,13 @@
 "seen": 18,
 "last_ts": "2026-12-22T16:04:59.902356-05:00",
 "entry_min": 40.74,
-"entry_max": 41.55
+"entry_max": 41.55,
+"label_fill": 43.0119,
+"label_exit_reason": "stop",
+"label_pnl_pct": -10.32,
+"label_outcome": "LOSS",
+"label_mfe_pct": 5.53,
+"label_mae_pct": -14.44
 },
 {
 "ts": "2026-12-23T09:26:37.397645-05:00",
@@ -59379,7 +59397,13 @@
 "entry_max": 40.83,
 "ai_score": 2,
 "ai_v": 2,
-"ai_p": 0.15
+"ai_p": 0.15,
+"label_fill": 37.65,
+"label_exit_reason": "horizon",
+"label_pnl_pct": 10.39,
+"label_outcome": "WIN",
+"label_mfe_pct": 11.29,
+"label_mae_pct": -2.25
 },
 {
 "ts": "2026-12-23T11:03:39.984823-05:00",
@@ -59445,7 +59469,13 @@
 "seen": 27,
 "last_ts": "2026-12-23T16:03:59.548509-05:00",
 "entry_min": 43.91,
-"entry_max": 45.29
+"entry_max": 45.29,
+"label_fill": 37.65,
+"label_exit_reason": "horizon",
+"label_pnl_pct": 10.39,
+"label_outcome": "WIN",
+"label_mfe_pct": 11.29,
+"label_mae_pct": -2.25
 },
 {
 "ts": "2026-12-23T11:58:47.643033-05:00",
@@ -59511,7 +59541,13 @@
 "seen": 26,
 "last_ts": "2026-12-23T16:03:58.836103-05:00",
 "entry_min": 9.51,
-"entry_max": 9.65
+"entry_max": 9.65,
+"label_fill": 8.9837,
+"label_exit_reason": "horizon",
+"label_pnl_pct": 4.08,
+"label_outcome": "WIN",
+"label_mfe_pct": 5.64,
+"label_mae_pct": -4.61
 },
 {
 "ts": "2026-12-23T12:57:06.677756-05:00",
@@ -59577,7 +59613,13 @@
 "entry_max": 6.92,
 "ai_score": 1,
 "ai_v": 2,
-"ai_p": 0.12
+"ai_p": 0.12,
+"label_fill": 6.2,
+"label_exit_reason": "horizon",
+"label_pnl_pct": 8.87,
+"label_outcome": "WIN",
+"label_mfe_pct": 10.48,
+"label_mae_pct": 0.0
 },
 {
 "ts": "2026-12-24T09:25:44.955682-05:00",

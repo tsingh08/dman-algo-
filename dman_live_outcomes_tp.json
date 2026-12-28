@@ -72,7 +72,13 @@
   "entry": 2.2645,
   "stop": 1.8116,
   "score": 100,
-  "status": "open"
+  "status": "closed",
+  "fill_px": 2.2192,
+  "exit_date": "2026-12-24",
+  "exit_px": 1.8116,
+  "exit_reason": "STOP",
+  "pnl_pct": -18.67,
+  "hold_sessions": 3
  },
  {
   "ticker": "NAMI",
@@ -134,6 +140,12 @@
   "entry": 9.65,
   "stop": 8.71,
   "score": 100,
-  "status": "open"
+  "status": "closed",
+  "fill_px": 9.457,
+  "exit_date": "2026-12-24",
+  "exit_px": 8.71,
+  "exit_reason": "STOP",
+  "pnl_pct": -8.2,
+  "hold_sessions": 2
  }
 ]

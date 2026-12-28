@@ -1,235 +1,5 @@
 [
   {
-    "ts": "2026-12-23T15:13:18.955092-05:00",
-    "symbols": [
-      "ALM"
-    ],
-    "headline": "Almonty Indus Stock Jumps as China Considers Export Restrictions Before Deadline",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-23T15:22:27.296431-05:00",
-    "symbols": [
-      "ALM"
-    ],
-    "headline": "Almonty Indus Stock Jumps as China Considers Export Restrictions Before Deadline",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-23T15:22:28.522677-05:00",
-    "symbols": [
-      "SIBN"
-    ],
-    "headline": "Piper Sandler Maintains Overweight on SI-BONE, Raises Price Target to $30",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-23T15:23:56.250597-05:00",
-    "symbols": [
-      "MDXH"
-    ],
-    "headline": "HeartCore Enterprises Soars 148%, MediciNova Sinks 56% In Wednesday&#39;s Biggest Moves",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-23T15:34:22.532906-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Bitcoin Faces First Back-To-Back Annual Losses: What\u2019s Different This Time?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-23T15:44:58.597253-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "Inflation Hits 3-Year High as Oil Prices Slide. What It Means for Energy ETFs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-23T15:45:00.338330-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "IonQ shares are trading lower after the company filed a prospectus for the resale of up to 3,450,179 shares by a selling stockholder.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-23T15:45:00.345240-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "Reported December 22, IonQ Files Prospectus For Resale Of Up To 3,450,179 Shares By Unnamed Stockholder",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-23T15:45:03.376810-05:00",
-    "symbols": [
-      "CVX"
-    ],
-    "headline": "Inflation Hits 3-Year High as Oil Prices Slide. What It Means for Energy ETFs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-23T15:45:07.771885-05:00",
-    "symbols": [
-      "XNDU"
-    ],
-    "headline": "Shares of quantum computing companies are trading lower amid possible profit-taking after the industry recently rallied due to AI-related cyber threats and PQC technology. Concerns that China may restrict rare earth element and critical mineral exports may contribute to today\u2019s selloff, since the metals are key components for building and operating quantum computers.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-23T16:02:40.122801-05:00",
-    "symbols": [
-      "SBS"
-    ],
-    "headline": "SABESP Reports Exceeding Universalization Targets for 2024-2026 Cycle",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-23T16:03:54.866406-05:00",
-    "symbols": [
-      "BLIN"
-    ],
-    "headline": "Bridgeline Digital, Inc. Announces Fourth Quarter Fiscal 2026 Earnings Release Date",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-23T17:33:40.235346-05:00",
-    "symbols": [
-      "TMC"
-    ],
-    "headline": "The Metals Company Featured on New to The Street Show #785",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-23T17:33:40.451718-05:00",
-    "symbols": [
-      "SATL"
-    ],
-    "headline": "Satellogic Inc. Appoints Kevin McDonnell as Chief Financial Officer",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-23T17:33:40.644180-05:00",
-    "symbols": [
-      "LCID"
-    ],
-    "headline": "Weiss Ratings Reiterates 'Sell' Rating on Lucid Group",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-23T17:33:40.919306-05:00",
-    "symbols": [
-      "CSIQ"
-    ],
-    "headline": "Freedom Capital Markets Downgrades Canadian Solar to Hold",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-23T17:33:41.128063-05:00",
-    "symbols": [
-      "YSS"
-    ],
-    "headline": "Bronstein, Gewirtz & Grossman, LLC Initiates Investigation into York Space Systems, Inc.",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-23T18:03:40.246564-05:00",
-    "symbols": [
-      "ELF"
-    ],
-    "headline": "e.l.f. Beauty Discloses First Earnout Milestone Payment for rhode Acquisition",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-23T19:02:40.356638-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Targets January for Inaugural Starship Launch from Kennedy Space Center",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-23T19:02:40.555207-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Qualcomm and Skyted to Demonstrate Silent Call Technology at CES 2027",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-23T20:02:40.287149-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Officer Jonathan Mead Files Notice of Proposed Sale of Snowflake Common Stock",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T09:25:29.338635-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Frontier Model Forum Developing AI Incident Reporting Framework, Likely To Launch Early Next Year: The Information",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T09:25:29.343552-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Frontier Model Forum Retains Simpson Thacher &amp; Bartlett After Trump Administration Asked It To Hire Outside Counsel: The Information",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-24T09:25:29.348016-05:00",
     "symbols": [
       "SPCX"
@@ -4998,5 +4768,235 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T09:36:37.190690-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Investors Are Quietly Betting Against an S&amp;P 500 Ruled by Giants",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T09:36:37.787490-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "How Meta Platforms Stacks Up Against Alphabet And Reddit",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T09:36:40.706685-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Strategy Buys No Bitcoin In Latest Week, Raises $300M From Share Sales, Repurchases $242.6M Of STRC Preferred",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-28T09:36:42.579760-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Investors Are Quietly Betting Against an S&amp;P 500 Ruled by Giants",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T09:36:42.584247-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "President Trump Says \u2018There Could Be More\u2019 U.S. Strikes Against Cuba",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T09:36:42.920301-05:00",
+    "symbols": [
+      "NUCL"
+    ],
+    "headline": "Eagle Nuclear Energy Signs Definitive All-Stock Deal To Acquire Noble Plains Uranium, Adds 5,965 Acres Across Wyoming\u2019s Powder River And Shirley Basins",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T09:36:43.179855-05:00",
+    "symbols": [
+      "WYFI"
+    ],
+    "headline": "Bilibili, Strive, Anthropic And Other Big Stocks Moving Lower In Monday\u2019s Pre-Market Session",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T09:36:43.329038-05:00",
+    "symbols": [
+      "VRNS"
+    ],
+    "headline": "Proofpoint Completes $6.3B Acquisition Of Varonis",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T09:36:43.469704-05:00",
+    "symbols": [
+      "COOT"
+    ],
+    "headline": "Why Cadeler Shares Are Trading Higher; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T09:36:43.553387-05:00",
+    "symbols": [
+      "EVRL"
+    ],
+    "headline": "Everli Global Holdings shares are trading higher after the company joined Anthropic's Claude partner program to expand AI tools to grocery retailers.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T09:36:43.558100-05:00",
+    "symbols": [
+      "EVRL"
+    ],
+    "headline": "Everli Global Holdings Joins Claude Partner Network, Partner Program Of Anthropic",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T09:36:43.653118-05:00",
+    "symbols": [
+      "SPPL"
+    ],
+    "headline": "SIMPPLE shares are trading higher after the company announced that it is commencing development of an artificial intelligence model-as-a-service platform through VectNex.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T09:36:43.657687-05:00",
+    "symbols": [
+      "SPPL"
+    ],
+    "headline": "SIMPPLE Launches AI Model-As-A-Service Platform Development, Plans Pivot To AI Business In Q2 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T09:36:43.784070-05:00",
+    "symbols": [
+      "NSPR"
+    ],
+    "headline": "InspireMD shares are trading higher after the company announced the FDA approval for its original CGuard Carotid Stent System for use in carotid artery stenting procedures.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T09:36:43.788658-05:00",
+    "symbols": [
+      "NSPR"
+    ],
+    "headline": "InspireMD Receives FDA Approval For Original CGuard Carotid Stent System, Reenters U.S. Transfemoral CAS Market",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T09:36:43.793125-05:00",
+    "symbols": [
+      "NSPR"
+    ],
+    "headline": "FDA Approves InspireMD\u2019s Original CGuard Carotid Stent System For Use In Carotid Artery Stenting Procedures",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T09:36:43.906682-05:00",
+    "symbols": [
+      "TMDE"
+    ],
+    "headline": "Why Cadeler Shares Are Trading Higher; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T09:36:44.027836-05:00",
+    "symbols": [
+      "MRNO"
+    ],
+    "headline": "Why Cadeler Shares Are Trading Higher; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T09:36:44.121765-05:00",
+    "symbols": [
+      "IMCC"
+    ],
+    "headline": "IM Cannabis shares are trading higher after the company announced that its majority-owned subsidiary Space Defense Innovations sp. z o.o. has entered into a non-binding Letter of Intent with a Polish company with established industrial and manufacturing capabilities in the defense sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T09:36:44.126281-05:00",
+    "symbols": [
+      "IMCC"
+    ],
+    "headline": "IM Cannabis Subsidiary SDI Signs Non-Binding LOI To Explore Electronic Fuze Technology Transfer And Local Manufacturing In Poland",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T09:36:44.250202-05:00",
+    "symbols": [
+      "BRLS"
+    ],
+    "headline": "Why Cadeler Shares Are Trading Higher; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T09:36:44.360131-05:00",
+    "symbols": [
+      "GRML"
+    ],
+    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher. The Congressional Export Controls Modernization Act has become law, which may lead to expectations of of future China export restrictions and increased investment in the sector to secure non-Chinese supplies. Also, President Trump's comments about the inevitability of a Taiwan invasion and reports suggesting that export controls may lead to WWIII may be spurring more interest in the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T09:36:44.458126-05:00",
+    "symbols": [
+      "ZEO"
+    ],
+    "headline": "Zeo Energy Says New Federal Grid And Permitting Law Could Boost Residential Battery Revenue Opportunities And Accelerate Solar And Storage Projects",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

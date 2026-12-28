@@ -4222,27 +4222,27 @@
 "ticker": "LLY",
 "entry": 1322.0,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": 1.51,
 "entry_lim": 1322.0,
-"pnl_lim_pct": null
+"pnl_lim_pct": 1.51
 },
 {
 "date": "2026-12-17",
 "ticker": "SPOT",
 "entry": 579.59,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": 6.76,
 "entry_lim": 579.59,
-"pnl_lim_pct": null
+"pnl_lim_pct": 6.76
 },
 {
 "date": "2026-12-17",
 "ticker": "RTX",
 "entry": 197.7,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": 7.58,
 "entry_lim": 197.5729,
-"pnl_lim_pct": null
+"pnl_lim_pct": 7.65
 },
 {
 "date": "2026-12-18",
@@ -4368,6 +4368,24 @@
 "rsi2": 0.0,
 "pnl_pct": null,
 "entry_lim": 183.95,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-24",
+"ticker": "DUOL",
+"entry": 167.35,
+"rsi2": 5.1,
+"pnl_pct": null,
+"entry_lim": 167.35,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-24",
+"ticker": "CELH",
+"entry": 34.0,
+"rsi2": 4.7,
+"pnl_pct": null,
+"entry_lim": 34.0,
 "pnl_lim_pct": null
 }
 ]

@@ -11720,7 +11720,12 @@ def run_premarket_early_scan() -> None:
                 _mark_signal_not_taken(_e["ticker"],
                                        "alert only: off-watchlist (pre-market)")
             for _e in [x for x in pm_auto_entries
-                       if _auto_trade_allowed(x["ticker"])[0]][:3]:   # max 3 concurrent pre-market entries
+                       if _auto_trade_allowed(x["ticker"])[0] and _core_hold_name_conflict(x["ticker"])]:
+                print(f"  🧺 {_e['ticker']} pre-market: {_core_hold_name_conflict(_e['ticker'])}")
+                _mark_signal_not_taken(_e["ticker"], "core-hold name (pre-market)")
+            for _e in [x for x in pm_auto_entries
+                       if _auto_trade_allowed(x["ticker"])[0]
+                       and not _core_hold_name_conflict(x["ticker"])][:3]:   # max 3 concurrent pre-market entries
                 try:
                     _ep        = round(_e["entry_px"], 2)
                     _fl_m      = _e["fl_m"]
@@ -33264,6 +33269,40 @@ def _is_core_hold(symbol: str) -> bool:
     return bool(flag(f"CORE_HOLD_{str(symbol or '').upper()}", False))
 
 
+def _core_hold_name_conflict(ticker: str, flags: Optional[dict] = None) -> str:
+    """Why an automatic entry in `ticker` must not be placed, or "".
+
+    The operator's core holds sit outside every cap the bot keeps, and Alpaca
+    keeps ONE position per symbol: a bot buy of META would merge into the
+    CORE_HOLD_META shares, and every management path skips a core-hold symbol
+    (_hands_off), so the bot's own shares would lose their trail/time exits and
+    a full close could sell the core hold with them. A core-hold OPTION leg
+    makes the underlying spoken for too: on 2026-12-18 the bot's Day 2 AMD
+    spread could stack on the operator's AMD Jul-27 spread (blocked that day by
+    hand with NO_SPREAD_AMD). Added 2026-12-28 with the Gap & Hold revival,
+    whose liquid-name signals include these exact tickers. Fails OPEN on a
+    flags read error -- the tracked-position duplicate guard still applies.
+    ENABLE_CORE_HOLD_NAME_BLOCK=false turns it off."""
+    try:
+        _f = flags if flags is not None else _load_flags()
+        if not _f.get("ENABLE_CORE_HOLD_NAME_BLOCK", True):
+            return ""
+        _t = str(ticker or "").upper().strip()
+        if not _t:
+            return ""
+        if _f.get(f"CORE_HOLD_{_t}") is True:
+            return f"you hold {_t} as a core hold"
+        for _k, _v in _f.items():
+            if _v is not True or not str(_k).startswith("CORE_HOLD_"):
+                continue
+            _occ = _parse_occ_symbol(str(_k)[len("CORE_HOLD_"):])
+            if _occ and _occ["underlying"] == _t:
+                return f"you hold a core-hold {_t} option position"
+    except Exception as exc:
+        _log_swallowed("core-hold name check", exc)
+    return ""
+
+
 # Days before expiry on which a hands-off option position is announced; from
 # CORE_HOLD_EXPIRY_DAILY_FROM days out it is announced every session.
 CORE_HOLD_EXPIRY_REMIND_DAYS = (30, 21, 14, 10, 7)
@@ -37463,6 +37502,14 @@ def _submit_signals_to_alpaca(signals: list[ProSignal], size_mult: float = 1.0) 
     for sig in signals:
         if sig.ticker in already_tracked:
             print(f"  ⏭️  {sig.ticker:<8} already in open positions — skipping duplicate")
+            continue
+
+        # Concentration: never add an automatic position on top of the
+        # operator's core hold in the same name (see _core_hold_name_conflict).
+        _core_why = _core_hold_name_conflict(sig.ticker)
+        if _core_why:
+            print(f"  🧺 {sig.ticker:<8} {sig.setup} — not auto-traded: {_core_why}")
+            _mark_signal_not_taken(sig.ticker, f"core-hold name: {_core_why}")
             continue
 
         # Per-SETUP kill, the sibling of the per-ticker bench below. Setup

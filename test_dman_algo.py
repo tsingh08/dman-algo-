@@ -2875,6 +2875,52 @@ class TestDay2WatchBriefingSection(unittest.TestCase):
             self.assertEqual(a._pmb_day2_watch_section(self.TODAY), "")
 
 
+class TestCoreHoldNameConflict(unittest.TestCase):
+    """2026-12-28: an automatic entry must not land on a name the operator
+    holds as a core hold (shares merge into one Alpaca position; option legs
+    make the underlying spoken for)."""
+
+    FLAGS = {"CORE_HOLD_META": True, "CORE_HOLD_NVDA270617C00160000": True,
+             "CORE_HOLD_NVDA270617C00170000": True, "CORE_HOLD_XYZ": False,
+             "CORE_HOLD_AMD270716C00610000": False}
+
+    def test_core_hold_shares_block_that_name(self):
+        self.assertIn("core hold", a._core_hold_name_conflict("META", flags=self.FLAGS))
+        self.assertIn("core hold", a._core_hold_name_conflict("meta", flags=self.FLAGS))
+
+    def test_core_hold_option_legs_block_the_underlying(self):
+        self.assertIn("option", a._core_hold_name_conflict("NVDA", flags=self.FLAGS))
+
+    def test_other_names_and_false_flags_pass(self):
+        for t in ("AAPL", "XYZ", "AMD", "NV", ""):
+            self.assertEqual(a._core_hold_name_conflict(t, flags=self.FLAGS), "", t)
+
+    def test_switch_off(self):
+        f = dict(self.FLAGS, ENABLE_CORE_HOLD_NAME_BLOCK=False)
+        self.assertEqual(a._core_hold_name_conflict("META", flags=f), "")
+
+    def test_flags_read_error_fails_open(self):
+        with patch.object(a, "_load_flags", side_effect=RuntimeError("boom")):
+            self.assertEqual(a._core_hold_name_conflict("META"), "")
+
+    def test_submit_loop_refuses_before_any_order_path(self):
+        sig = SimpleNamespace(ticker="META", setup="Gap & Hold")
+        with patch.object(a, "_load_flags", return_value=self.FLAGS), \
+             patch.object(a, "ALPACA_API_KEY", "k"), \
+             patch.object(a, "is_market_open", return_value=True), \
+             patch.object(a, "is_halted", return_value=False), \
+             patch.object(a, "_entry_circuit_breakers_ok", return_value=(True, "")), \
+             patch.object(a, "_live_mode_preflight", return_value=([sig], False, False)), \
+             patch.object(a, "PositionTracker", return_value=SimpleNamespace(positions=[])), \
+             patch.object(a, "get_alpaca_client", return_value=None), \
+             patch.object(a, "_setup_is_disabled", side_effect=AssertionError("reached")), \
+             patch.object(a, "_mark_signal_not_taken") as mk, \
+             patch.object(a, "_reconcile_offered_signals"):
+            a._submit_signals_to_alpaca([sig])
+        mk.assert_called_once()
+        self.assertIn("core-hold name", mk.call_args[0][1])
+
+
 class TestCoreHoldExpiryReminder(unittest.TestCase):
     """Hands-off option legs have no exit logic; the operator has to hear
     that they are about to expire."""
@@ -6007,8 +6053,10 @@ class TestMonitorOptionPositionTrailingExit(unittest.TestCase):
         # permanently unreachable (theta always read as 0). With a real
         # decaying theta pulled from the REST fallback, the alert must
         # fire exactly as it would on a pure-REST snapshot.
+        # Far expiry: on 2026-12-28 the old 2027-01-01 fixture was 4 days out and the
+        # DTE alert (checked first) took the message instead.
         pos = self._pos(target1=999.0,
-                        setup="Options Call SMCI270101C00034000 ($34C exp 2027-01-01)")
+                        setup="Options Call SMCI300118C00034000 ($34C exp 2030-01-18)")
         stream_snap = {"bid": 0.99, "ask": 1.01, "mid": 1.00}   # +0% pnl -- theta branch is reachable
         rest_snap = self._snap(1.00, theta=-0.08)   # 8% of premium/day -- well past the 5% threshold
         with patch.object(a, "_get_option_snapshot", return_value=rest_snap):
@@ -8962,7 +9010,8 @@ class TestWatchlistOnlyAutoExecution(unittest.TestCase):
 
     def test_premarket_path_filters_before_taking_its_three_slots(self):
         src = inspect.getsource(a.run_premarket_early_scan)
-        i_filter = src.index('if _auto_trade_allowed(x["ticker"])[0]][:3]')
+        i_filter = src.index('and not _core_hold_name_conflict(x["ticker"])][:3]')
+        self.assertIn('if _auto_trade_allowed(x["ticker"])[0]\n', src)
         i_order = src.index("_client.submit_order(")
         self.assertLess(i_filter, i_order)
 

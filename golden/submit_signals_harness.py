@@ -151,6 +151,10 @@ def run(name, over):
         patch.object(a, "_disabled_setup_split_lines", return_value=[]),
         patch.object(a, "_auto_trade_allowed", return_value=cfg["auto_allowed"]),
         patch.object(a, "_ticker_bench_reason", return_value=cfg["bench"]),
+        # The live dman_flags.json holds the operator's core holds (NVDA spread since
+        # 2026-12-18); the fixtures' NVDA must not depend on them. Covered by
+        # TestCoreHoldNameConflict.
+        patch.object(a, "_core_hold_name_conflict", return_value=""),
         # The 3:1 share gate (2026-12-12) would skip every 2:1 fixture here before the paths
         # these scenarios characterise; it is covered by TestSharesNeedThreeToOne.
         patch.object(a, "SHARE_MIN_REWARD_RISK", 0.0),

@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-12-24T09:48:19.594163-05:00",
-    "symbols": [
-      "RLMD"
-    ],
-    "headline": "Relmada Therapeutics Submits IND To FDA To Support To Initiate Phase 3 SPECTRUM Program For NDV-01",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T10:08:55.578262-05:00",
-    "symbols": [
-      "TLRY"
-    ],
-    "headline": "Farm Bill Winners and Losers: 10 Stocks Set to Move After Trump\u2019s Signature",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T10:19:12.428154-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Heico To Rally Over 24%? Here Are 10 Top Analyst Forecasts For Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T10:19:13.216028-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Shares of crypto-linked companies are trading higher as Bitcoin\u2019s price climbs, with an AI-fueled rebound lifting investor sentiment toward risk assets. Bitcoin rallied earlier this week after Anthropic\u2019s post-quantum notes included bullish comments about Zcash, a digital token.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T10:19:13.334125-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Shares of crypto-linked companies are trading higher as Bitcoin\u2019s price climbs, with an AI-fueled rebound lifting investor sentiment toward risk assets. Bitcoin rallied earlier this week after Anthropic\u2019s post-quantum notes included bullish comments about Zcash, a digital token.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T10:19:15.868266-05:00",
-    "symbols": [
-      "XIFR"
-    ],
-    "headline": "Dow Jumps Over 300 Points As US, China Extend Trade Truce",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T10:19:15.981743-05:00",
-    "symbols": [
-      "FOFO"
-    ],
-    "headline": "Dow Jumps Over 300 Points As US, China Extend Trade Truce",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T10:19:16.365887-05:00",
-    "symbols": [
-      "AXNX"
-    ],
-    "headline": "Dow Jumps Over 300 Points As US, China Extend Trade Truce",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T10:19:16.420404-05:00",
-    "symbols": [
-      "GPUS"
-    ],
-    "headline": "Hyperscale Data Pivots to Cash Buyback After Share Exchange Falls Short",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T10:19:16.576846-05:00",
-    "symbols": [
-      "AXG"
-    ],
-    "headline": "Dow Jumps Over 300 Points As US, China Extend Trade Truce",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-24T10:29:31.261195-05:00",
     "symbols": [
       "SPCX"
@@ -4998,5 +4898,105 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T14:02:40.023089-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Netflix Broadcasts Student-Created NFL Commercial",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T14:02:40.031677-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Netflix Cancels Original Series 'XO, Kitty' and 'Man on Fire'",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T14:02:40.038847-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Credit Default Swap Spreads Reach Record Highs",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T14:02:40.049353-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Defense Stocks React to U.S. Strike on Cuba",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T14:02:40.055403-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Consumer Protection Agency Issues Warning to Meta Over 'Muse' AI Assistant",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T14:02:40.124900-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Strategy Inc Pauses Bitcoin Accumulation and Repurchases Preferred Stock",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-28T14:02:40.138291-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "Pentagon Removes Chinese Competitor CXMT from Military-Support List",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T14:03:40.144331-05:00",
+    "symbols": [
+      "ARM"
+    ],
+    "headline": "Arm Holdings plc Shares Decline Amid New U.S. Legislation on AI Chip Exports",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T14:03:40.149517-05:00",
+    "symbols": [
+      "MRVL"
+    ],
+    "headline": "Marvell Technology Shares Decline Following President Trump's Stance on Export Control Legislation",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T14:03:40.155104-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "Super Micro Computer Announces Plan to Increase Shares",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

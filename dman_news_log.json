@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-23T15:02:40.007083-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-23T15:02:40.033364-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Implements Speed Limits on Starlink to Curb Unauthorized Drone Usage",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-23T15:12:10.534186-05:00",
-    "symbols": [
-      "ALM"
-    ],
-    "headline": "Almonty Indus Stock Jumps as China Considers Export Restrictions Before Deadline",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-23T15:12:11.151039-05:00",
-    "symbols": [
-      "SIBN"
-    ],
-    "headline": "Piper Sandler Maintains Overweight on SI-BONE, Raises Price Target to $30",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-23T15:13:18.955092-05:00",
     "symbols": [
       "ALM"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T09:32:40.001769-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "Surgery Partners Determines UnitedHealth Group's Unsolicited Bid Likely to Lead to Superior Proposal",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T09:32:40.012986-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "ExxonMobil Targets Final Investment Decision for Rovuma LNG Project in Early 2027",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-28T09:32:40.027238-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "President Trump Allows Legislation Restricting AI Chip Exports to China to Become Law",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T09:32:40.169610-05:00",
+    "symbols": [
+      "AMC"
+    ],
+    "headline": "AMC Entertainment Sets New All-Time Revenue Records Over Christmas Holiday",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

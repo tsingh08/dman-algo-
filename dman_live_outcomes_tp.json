@@ -158,5 +158,16 @@
   "stop": 0.2513,
   "score": 90,
   "status": "open"
+ },
+ {
+  "ticker": "UUUU",
+  "setup": "Gap & Hold",
+  "bias": "LONG",
+  "entry_date": "2026-12-28",
+  "alert_ts": "2026-12-28T10:28:01.326013-05:00",
+  "entry": 7.26,
+  "stop": 6.86,
+  "score": 100,
+  "status": "open"
  }
 ]

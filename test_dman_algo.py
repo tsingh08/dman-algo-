@@ -36225,3 +36225,86 @@ class TestTakeProfitScoringShortPnl(unittest.TestCase):
         self.assertEqual(r["fill_px"], 100.0)
         self.assertAlmostEqual(r["exit_px"], 97.0, places=4)
         self.assertAlmostEqual(r["pnl_pct"], 3.0 - 0.10, places=2)
+
+
+class TestDriftIgnoresPreRevivalRecordForRevivedSetups(unittest.TestCase):
+    """Regression for the 2026-12-28 09:25 live incident: Gap & Hold, freshly
+    revived by /revive (SETUP_REVIVED_GAP_HOLD), was put straight back on
+    setup probation by _enforce_setup_drift_restrictions() citing "33% WR
+    over last 3 live trades" — all three fills from August, BEFORE the
+    October kill that /revive had just pardoned. _setup_is_disabled()
+    documents that a revived setup is judged on its forward record alone
+    (rows since TP_SCORING_START); setup_performance_drift() must apply the
+    same cut, or the frozen pre-kill window re-restricts the setup every
+    SETUP_PROBATION_MAX_DAYS until a new live fill happens to land."""
+
+    def setUp(self):
+        self._tmp = tempfile.NamedTemporaryFile(suffix=".json", delete=False)
+        self._tmp.write(b"[]")
+        self._tmp.close()
+
+    def tearDown(self):
+        os.unlink(self._tmp.name)
+
+    def _record(self, tracker, outcome, date, setup="Gap & Hold", pnl_pct=None):
+        if pnl_pct is None:
+            pnl_pct = -10.0 if outcome == "LOSS" else 10.0
+        tracker.record(a.TradeRecord(
+            ticker="TESTX", date=date, bias="LONG", setup=setup,
+            entry=10.0, exit=9.0, outcome=outcome, pnl_pct=pnl_pct,
+            score=90, is_live=True,
+        ))
+
+    def _pre_revival_loss_dates(self):
+        # Three live fills strictly before TP_SCORING_START, mirroring the
+        # real FERG/LITX/NDSN window that triggered the incident.
+        return ["2026-08-06", "2026-08-18", "2026-08-27"]
+
+    def test_pre_revival_fills_do_not_flag_a_revived_setup(self):
+        tracker = a.WinRateTracker(filepath=self._tmp.name)
+        self._record(tracker, "WIN", "2026-08-06", pnl_pct=0.74)
+        self._record(tracker, "LOSS", "2026-08-18", pnl_pct=-16.83)
+        self._record(tracker, "LOSS", "2026-08-27", pnl_pct=-0.71)
+        # setUpModule() parks TP_SCORING_START at 9999-12-31 for the scanner
+        # fixtures; this check is about the real boundary, so restore it.
+        with patch.object(a, "TP_SCORING_START", "2026-12-19"), \
+             patch.object(a, "_load_flags",
+                          return_value={"SETUP_REVIVED_GAP_HOLD": True}):
+            drift = tracker.setup_performance_drift()
+        self.assertEqual(drift, [])
+
+    def test_without_the_revive_flag_the_same_record_still_flags(self):
+        tracker = a.WinRateTracker(filepath=self._tmp.name)
+        for d in self._pre_revival_loss_dates():
+            self._record(tracker, "LOSS", d)
+        with patch.object(a, "_load_flags", return_value={}):
+            drift = tracker.setup_performance_drift()
+        self.assertEqual(len(drift), 1)
+        self.assertEqual(drift[0]["setup"], "Gap & Hold")
+
+    def test_post_revival_losses_still_flag_a_revived_setup(self):
+        # The safety net must survive the revival: new live losses on or
+        # after TP_SCORING_START count in full.
+        tracker = a.WinRateTracker(filepath=self._tmp.name)
+        for d in self._pre_revival_loss_dates():
+            self._record(tracker, "LOSS", d)
+        for d in ("2026-12-19", "2026-12-22", "2026-12-23"):
+            self._record(tracker, "LOSS", d)
+        with patch.object(a, "TP_SCORING_START", "2026-12-19"), \
+             patch.object(a, "_load_flags",
+                          return_value={"SETUP_REVIVED_GAP_HOLD": True}):
+            drift = tracker.setup_performance_drift()
+        self.assertEqual(len(drift), 1)
+        self.assertEqual(drift[0]["setup"], "Gap & Hold")
+        # Only the forward rows count toward the drift record.
+        self.assertEqual(drift[0]["total"], 3)
+
+    def test_other_setups_are_untouched_by_someone_elses_revival(self):
+        tracker = a.WinRateTracker(filepath=self._tmp.name)
+        for d in self._pre_revival_loss_dates():
+            self._record(tracker, "LOSS", d, setup="Morning Runner")
+        with patch.object(a, "_load_flags",
+                          return_value={"SETUP_REVIVED_GAP_HOLD": True}):
+            drift = tracker.setup_performance_drift()
+        self.assertEqual(len(drift), 1)
+        self.assertEqual(drift[0]["setup"], "Morning Runner")

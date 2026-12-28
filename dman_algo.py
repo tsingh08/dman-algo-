@@ -23089,7 +23089,18 @@ class WinRateTracker:
         setups = sorted({_drift_key(r.setup) for r in live if r.setup})
         drifting = []
         for setup in setups:
-            recent = [r for r in live if _drift_key(r.setup) == setup][-30:]
+            pool = [r for r in live if _drift_key(r.setup) == setup]
+            # A revived setup is judged on its forward record alone (see
+            # _setup_is_disabled): without this cut, the first scan after
+            # /revive puts it straight back on probation off the same frozen
+            # fills the kill already acted on, and — the last-30 window not
+            # moving until a new live fill lands — re-restricts it every
+            # SETUP_PROBATION_MAX_DAYS in perpetuity. Live 2026-12-28: Gap &
+            # Hold, freshly revived, re-entered probation at 09:25 on its
+            # three August fills (1W/2L) from before the October kill.
+            if _setup_revived(setup):
+                pool = [r for r in pool if str(r.date) >= TP_SCORING_START]
+            recent = pool[-30:]
             if len(recent) < min_trades:
                 continue
             wins   = [r for r in recent if _classify_outcome(r.pnl_pct) == "WIN"]

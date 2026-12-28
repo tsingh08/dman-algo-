@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-24T09:25:34.876751-05:00",
-    "symbols": [
-      "PHAR"
-    ],
-    "headline": "HC Wainwright &amp; Co. Reiterates Buy on Pharming, Maintains $37 Price Target",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-24T09:25:34.923909-05:00",
     "symbols": [
       "HSHP"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-28T12:32:40.066244-05:00",
+    "symbols": [
+      "PDD"
+    ],
+    "headline": "PDD Holdings Inc. Insider Files Form 144",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

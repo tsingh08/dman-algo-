@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-24T10:29:31.261195-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "What&#39;s Going On With SpaceX Stock Today?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T10:29:31.561921-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Brad Gerstner Says Nvidia and CoreWeave Got \u2018Too Cheap to Ignore.\u2019 What if AI Chip Rents Keep Falling?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T10:29:31.567637-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Coinbase: Meta, OpenAI, Anthropic Draw Capital That Could&#39;ve Gone Into Crypto",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T10:29:31.634845-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Coinbase: Meta, OpenAI, Anthropic Draw Capital That Could&#39;ve Gone Into Crypto",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T10:29:32.927838-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Coinbase: Meta, OpenAI, Anthropic Draw Capital That Could&#39;ve Gone Into Crypto",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T10:29:32.988294-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Quantum X Labs, Canaan, Strategy And Other Big Stocks Moving Higher On Thursday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-24T10:29:32.993997-05:00",
     "symbols": [
       "MSTR"
@@ -4996,6 +4936,66 @@
     ],
     "headline": "Super Micro Computer Announces Plan to Increase Shares",
     "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T14:13:08.734346-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Alibaba Stock Falls as Trump Clears Path for Chip Curbs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-28T14:13:08.739532-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia \u2018Counted Every One\u2019 of Its GPUs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-28T14:13:11.477179-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Grant Cardone Hints at 2027 Bitcoin Rebound but Bloomberg Analyst Sticks to $10,000 Call",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-28T14:13:11.852210-05:00",
+    "symbols": [
+      "BABA"
+    ],
+    "headline": "Alibaba Stock Falls as Trump Clears Path for Chip Curbs",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-28T14:13:13.195692-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "QUICK SPARK: Oracle Stock Heads for Fifth Straight Quarterly Drop, Longest Losing Streak on Record",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T14:13:13.296436-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "QUICK SPARK: Oracle Stock Heads for Fifth Straight Quarterly Drop, Longest Losing Streak on Record",
+    "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
   }

@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-24T09:25:34.227707-05:00",
-    "symbols": [
-      "XIFR"
-    ],
-    "headline": "XPLR Infrastructure shares are trading higher after the company announced that it will be acquired by Ares at $11.00 per unit in cash.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T09:25:34.232372-05:00",
-    "symbols": [
-      "XIFR"
-    ],
-    "headline": "XLPR Infrastructure To Be Acquired By Ares For $11.00/Unit In Cash",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T09:25:34.289831-05:00",
-    "symbols": [
-      "CLRB"
-    ],
-    "headline": "Cellectar Biosciences (CLRB) Stock Jumps 32% Pre-Market: Here&#39;s What Is Driving the Rally",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T09:25:34.294752-05:00",
-    "symbols": [
-      "CLRB"
-    ],
-    "headline": "Why Commerce.com Shares Are Trading Higher By Over 25%; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-24T09:25:34.344948-05:00",
     "symbols": [
       "TAOP"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T11:44:03.315481-05:00",
+    "symbols": [
+      "NBIS"
+    ],
+    "headline": "Shares of AI cloud service companies are trading lower amid a broader risk-off tone driven by catalysts including continued reports suggesting OpenAI is behind on its Q4 revenue targets, new U.S. chip export rules that may elicit AI hardware-related trade restrictions from China, and President Trump's claim that China will invade Taiwan over chip restrictions.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-28T11:44:03.402936-05:00",
+    "symbols": [
+      "APLD"
+    ],
+    "headline": "Shares of AI cloud service companies are trading lower amid a broader risk-off tone driven by catalysts including continued reports suggesting OpenAI is behind on its Q4 revenue targets, new U.S. chip export rules that may elicit AI hardware-related trade restrictions from China, and President Trump's claim that China will invade Taiwan over chip restrictions.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T11:44:09.352158-05:00",
+    "symbols": [
+      "UUUU"
+    ],
+    "headline": "Energy Fuels Stock Gains as Investors Weigh Risks of Chinese Export Restrictions",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T11:44:09.459540-05:00",
+    "symbols": [
+      "BODI"
+    ],
+    "headline": "The Beachbody Company shares are trading higher after the company announced the launch of BODi 365.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-24T09:37:53.630460-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Michael Burry Says In Substack Post Dated December 23 He Bought Broadcom Shares, Long-Dated Calls; Calls It &#39;A Natural Winner As Nvidia&#39;s Reign Fades&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T09:37:54.208876-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "Michael Burry Says In Substack Post Dated December 23 He Bought Broadcom Shares, Long-Dated Calls; Calls It &#39;A Natural Winner As Nvidia&#39;s Reign Fades&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T09:37:55.084979-05:00",
-    "symbols": [
-      "XOM"
-    ],
-    "headline": "How Exxonmobil Hldg Stacks Up Against Chevron And Imperial Oil",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T09:37:56.952138-05:00",
-    "symbols": [
-      "CRML"
-    ],
-    "headline": "Why Is MP Materials Stock Falling on Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-24T09:37:57.635832-05:00",
     "symbols": [
       "UAMY"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T13:28:08.931124-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Why Is Meta Stock Falling Today? Tech Weakness Weighs On Shares",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T13:28:10.955605-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna shares are trading lower as investors take profits following a yearlong rally. The stock has surged approximately 641% over the past year, climbing from a low of $29.06 on Dec. 31, 2025, to a high of $282.50 on Dec. 16, prompting a pullback.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T13:28:12.500742-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Why Is Coinbase Stock Falling on Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T13:28:12.595506-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Why Is Coinbase Stock Falling on Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

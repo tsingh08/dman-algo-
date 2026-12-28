@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-24T09:25:34.777072-05:00",
-    "symbols": [
-      "FFR"
-    ],
-    "headline": "Heavily Short Faraday Future Wants Another Reverse Stock Split - Here\u2019s Why",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T09:25:34.825524-05:00",
-    "symbols": [
-      "NNOX"
-    ],
-    "headline": "HeartCore Enterprises Soars 148%, MediciNova Sinks 56% In Wednesday&#39;s Biggest Moves",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-24T09:25:34.876751-05:00",
     "symbols": [
       "PHAR"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T12:25:34.597556-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna Stock Moves Lower: What&#39;s Happening?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T12:25:35.224811-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Peter Schiff Says Michael Saylor\u2019s Bitcoin Strategy Is Backfiring. Here\u2019s Why",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

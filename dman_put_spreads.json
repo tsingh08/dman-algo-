@@ -40,5 +40,19 @@
   "qty": 1,
   "limit_credit": 0.34,
   "spot": 739.52
+ },
+ {
+  "order_id": "3f2c4b8a-b71b-4825-bc60-ac2e3359b9b4",
+  "status": "pending",
+  "setup": "SPY Put Spread",
+  "submitted": "2026-12-28",
+  "expiry": "2027-01-29",
+  "short_k": 722.0,
+  "long_k": 720.0,
+  "short_occ": "SPY270129P00722000",
+  "long_occ": "SPY270129P00720000",
+  "qty": 1,
+  "limit_credit": 0.38,
+  "spot": 737.44
  }
 ]

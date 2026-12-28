@@ -1,185 +1,5 @@
 [
   {
-    "ts": "2026-12-24T11:00:36.362310-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Thursday Trading As Communication Services Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T11:00:36.469402-05:00",
-    "symbols": [
-      "IWM"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Thursday Trading As Communication Services Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T11:00:38.363899-05:00",
-    "symbols": [
-      "GEMI"
-    ],
-    "headline": "Shares of crypto-linked companies are trading higher as Bitcoin\u2019s price climbs, with an AI-fueled rebound lifting investor sentiment toward risk assets. Bitcoin rallied earlier this week after Anthropic\u2019s post-quantum notes included bullish comments about Zcash, a digital token.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T11:00:38.630682-05:00",
-    "symbols": [
-      "GPRO"
-    ],
-    "headline": "GoPro Stock Extends Rally: What&#39;s Driving the Move?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T11:02:40.023143-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "NVIDIA Joins Frontier Model Forum",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T11:13:02.093347-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Moderna, Recordati Announced Paramount Study Results: Investigational mRNA-3927 Reduced Metabolic Decompensation Events 54% And PA-Related Hospitalizations 52% Vs. Pretreatment Period After About 12 Months of Treatment",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T11:13:03.546781-05:00",
-    "symbols": [
-      "V"
-    ],
-    "headline": "QUICK SPARK: Visa Stock Hits Record Highs, Heads For Best Quarter Vs. S&amp;P 500 Since 2008",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T11:13:03.596255-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "QUICK SPARK: Visa Stock Hits Record Highs, Heads For Best Quarter Vs. S&amp;P 500 Since 2008",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T11:13:03.601913-05:00",
-    "symbols": [
-      "MA"
-    ],
-    "headline": "What&#39;s Going On With Mastercard Stock On Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T11:13:03.997539-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "QUICK SPARK: Visa Stock Hits Record Highs, Heads For Best Quarter Vs. S&amp;P 500 Since 2008",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T11:13:04.199637-05:00",
-    "symbols": [
-      "AUR"
-    ],
-    "headline": "Masayoshi Son\u2019s $25 Trillion AI Bet: 2 Nasdaq Stocks in His Robotics Portfolio",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T11:13:05.925422-05:00",
-    "symbols": [
-      "XRX"
-    ],
-    "headline": "Xerox Stock Surges: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T11:13:06.083941-05:00",
-    "symbols": [
-      "BTGO"
-    ],
-    "headline": "Shares of crypto-linked companies are trading higher as Bitcoin\u2019s price climbs, with an AI-fueled rebound lifting investor sentiment toward risk assets. Bitcoin rallied earlier this week after Anthropic\u2019s post-quantum notes included bullish comments about Zcash, a digital token.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T11:23:19.903133-05:00",
-    "symbols": [
-      "RIOT"
-    ],
-    "headline": "China, Russia Target Bitcoin Mining: Is 30% Of Global Hashrate at Risk?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T11:23:20.733294-05:00",
-    "symbols": [
-      "MARA"
-    ],
-    "headline": "China, Russia Target Bitcoin Mining: Is 30% Of Global Hashrate at Risk?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T11:23:20.785319-05:00",
-    "symbols": [
-      "CLSK"
-    ],
-    "headline": "China, Russia Target Bitcoin Mining: Is 30% Of Global Hashrate at Risk?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-24T11:23:22.025148-05:00",
-    "symbols": [
-      "ABTC"
-    ],
-    "headline": "China, Russia Target Bitcoin Mining: Is 30% Of Global Hashrate at Risk?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-24T11:32:57.943038-05:00",
-    "symbols": [
-      "CRCL"
-    ],
-    "headline": "Ripple&#39;s RLUSD Supply Jumps 116% in 2026 as Tether, Circle Shrink",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-24T11:43:11.449748-05:00",
     "symbols": [
       "MU"
@@ -4993,6 +4813,186 @@
     "ts": "2026-12-28T15:02:52.250028-05:00",
     "symbols": [
       "FLX"
+    ],
+    "headline": "China SXT Pharmaceuticals Rockets 90% On 49,054x Normal Volume; CID Holdco Drops 55%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T15:13:07.259347-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Microsoft Stock Dips Amid SpaceX Spending Forecast: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T15:13:07.553521-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Nvidia&#39;s CUDA Moat Ended for AI Inference in 2026, SemiAnalysis Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T15:13:07.656690-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Microsoft Stock Dips Amid SpaceX Spending Forecast: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T15:13:07.785769-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia&#39;s CUDA Moat Ended for AI Inference in 2026, SemiAnalysis Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T15:13:07.937075-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "Nvidia&#39;s CUDA Moat Ended for AI Inference in 2026, SemiAnalysis Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T15:13:08.166014-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Microsoft Stock Dips Amid SpaceX Spending Forecast: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T15:13:08.172757-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Nvidia&#39;s CUDA Moat Ended for AI Inference in 2026, SemiAnalysis Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T15:13:08.284581-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Microsoft Stock Dips Amid SpaceX Spending Forecast: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T15:13:08.291213-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Nvidia&#39;s CUDA Moat Ended for AI Inference in 2026, SemiAnalysis Says",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T15:13:13.234402-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Cuban President Denies Seeking Talks With US After Strikes, Says Won&#39;t Enter Dialogue Under Coercion: Al Jazeera",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T15:13:14.037519-05:00",
+    "symbols": [
+      "CSAI"
+    ],
+    "headline": "China SXT Pharmaceuticals Rockets 90% On 49,054x Normal Volume; CID Holdco Drops 55%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T15:13:14.751601-05:00",
+    "symbols": [
+      "SKIL"
+    ],
+    "headline": "China SXT Pharmaceuticals Rockets 90% On 49,054x Normal Volume; CID Holdco Drops 55%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T15:13:15.201052-05:00",
+    "symbols": [
+      "XRX"
+    ],
+    "headline": "China SXT Pharmaceuticals Rockets 90% On 49,054x Normal Volume; CID Holdco Drops 55%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T15:13:15.540905-05:00",
+    "symbols": [
+      "SPPL"
+    ],
+    "headline": "China SXT Pharmaceuticals Rockets 90% On 49,054x Normal Volume; CID Holdco Drops 55%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T15:13:15.631161-05:00",
+    "symbols": [
+      "NSPR"
+    ],
+    "headline": "China SXT Pharmaceuticals Rockets 90% On 49,054x Normal Volume; CID Holdco Drops 55%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T15:13:16.160828-05:00",
+    "symbols": [
+      "GPRO"
+    ],
+    "headline": "China SXT Pharmaceuticals Rockets 90% On 49,054x Normal Volume; CID Holdco Drops 55%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T15:13:16.525846-05:00",
+    "symbols": [
+      "BODI"
+    ],
+    "headline": "China SXT Pharmaceuticals Rockets 90% On 49,054x Normal Volume; CID Holdco Drops 55%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T15:13:17.164347-05:00",
+    "symbols": [
+      "SXTC"
     ],
     "headline": "China SXT Pharmaceuticals Rockets 90% On 49,054x Normal Volume; CID Holdco Drops 55%",
     "source": "scan-prefetch",

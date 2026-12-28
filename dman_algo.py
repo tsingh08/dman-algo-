@@ -19836,18 +19836,37 @@ def _listed_weekly_expiry(friday: date) -> date:
     return d
 
 
+def _expiry_rank(dte: int, target_dte: int) -> tuple:
+    """Sort key for "the expiry nearest target_dte": smaller is better, and a
+    TIE goes to the LATER expiry (operator 2026-12-28).
+
+    Every picker here used to keep the first candidate on a tie, which is the
+    nearer one. Ties are rare on a weekly chain but the holiday shift makes
+    them: from Mon 2026-12-28 with a 7-day target, New Year's Friday lists on
+    Thu 12-31 (3 days out) and Fri 1-8 is 11 days out -- both 4 off -- so a
+    momentum spread would have bought an ATM spread expiring in 3 days, shorter
+    than anything its take-profit replay was run on. On SPY's daily chain (the
+    put sleeve) ties are routine (29 vs 31 days for a 30 target) and the winner
+    was whatever order the API listed them in. More time costs a little more
+    debit; it does not raise max loss, which is still the debit.
+    """
+    return (abs(dte - target_dte), -dte)
+
+
 def _atm_iv_expiry(target_dte: int) -> Optional[date]:
-    """The Friday expiry _get_atm_iv() reads for target_dte: the one nearest it."""
+    """The Friday expiry _get_atm_iv() reads for target_dte: the one nearest it
+    (ties later, as _find_spread_legs breaks them, so the IV read and the
+    spread price the same expiry)."""
     today = _et_today()
     target_expiry = None
-    best_diff = float("inf")
+    best_key = (float("inf"), 0)
     for offset in range(1, target_dte + 21):
         candidate = today + timedelta(days=offset)
         if candidate.weekday() == 4:   # Friday
             candidate = _listed_weekly_expiry(candidate)
-            diff = abs((candidate - today).days - target_dte)
-            if diff < best_diff:
-                best_diff = diff
+            key = _expiry_rank((candidate - today).days, target_dte)
+            if key < best_key:
+                best_key = key
                 target_expiry = candidate
     return target_expiry
 
@@ -25642,7 +25661,7 @@ def select_strangle_legs(ticker: str, current_price: float) -> Optional[dict]:
                       if STRANGLE_MIN_DTE <= _dte(e) <= STRANGLE_MAX_DTE]
         if not candidates:
             return None
-        best_exp, best_dte = min(candidates, key=lambda x: abs(x[1] - STRANGLE_TARGET_DTE))
+        best_exp, best_dte = min(candidates, key=lambda x: _expiry_rank(x[1], STRANGLE_TARGET_DTE))
         chain = tk.option_chain(best_exp)
 
         call_target = current_price * (1 + STRANGLE_OTM_PCT)
@@ -28266,7 +28285,7 @@ def _putspread_pick(client, spot: float, today: date) -> Optional[dict]:
         chain.setdefault(_e, {})[round(float(i.strike_price), 2)] = str(i.symbol)
     if not chain:
         return None
-    exp = min(chain, key=lambda e: abs((e - today).days - PUTSPREAD_DTE_TARGET))
+    exp = min(chain, key=lambda e: _expiry_rank((e - today).days, PUTSPREAD_DTE_TARGET))
     strikes = chain[exp]
     _cap = spot * (1 - PUTSPREAD_OTM_PCT / 100.0)
     shorts = sorted(k for k in strikes if k <= _cap)
@@ -35418,14 +35437,14 @@ def _target_friday_expiry(today=None):
     the user was shown still priced the old expiry.
     """
     today = today or _et_today()
-    best, best_diff = None, float("inf")
+    best, best_key = None, (float("inf"), 0)
     for offset in range(OPTIONS_DTE_MIN, OPTIONS_DTE_MAX + 8):
         candidate = today + timedelta(days=offset)
         if candidate.weekday() == 4:   # Friday
             candidate = _listed_weekly_expiry(candidate)
-            diff = abs((candidate - today).days - OPTIONS_TARGET_DTE)
-            if diff < best_diff:
-                best_diff, best = diff, candidate
+            key = _expiry_rank((candidate - today).days, OPTIONS_TARGET_DTE)
+            if key < best_key:   # ties go later (see _expiry_rank)
+                best_key, best = key, candidate
     return best
 
 
@@ -35834,14 +35853,14 @@ def _find_spread_legs(client, ticker: str, current_price: float, side: str,
 
     today = _et_today()
     target_expiry = None
-    best_diff = float("inf")
+    best_key = (float("inf"), 0)
     for offset in range(EARNINGS_SPREAD_MIN_DTE, EARNINGS_SPREAD_MAX_DTE + 8):
         candidate = today + timedelta(days=offset)
         if candidate.weekday() == 4:   # Friday
             candidate = _listed_weekly_expiry(candidate)
-            diff = abs((candidate - today).days - EARNINGS_SPREAD_TARGET_DTE)
-            if diff < best_diff:
-                best_diff = diff
+            key = _expiry_rank((candidate - today).days, EARNINGS_SPREAD_TARGET_DTE)
+            if key < best_key:   # ties go later (see _expiry_rank)
+                best_key = key
                 target_expiry = candidate
     if not target_expiry:
         return None

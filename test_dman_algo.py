@@ -2796,6 +2796,56 @@ class TestHolidayFridayExpiry(unittest.TestCase):
         self.assertEqual(seen["exp"], date(2026, 12, 24))
 
 
+class TestExpiryTieGoesLater(unittest.TestCase):
+    """Operator 2026-12-28: when two expiries are equally near the target, take
+    the LATER one. From Mon 12-28 (7-day target) New Year's lists on Thu 12-31
+    (3 days) and Fri 1-8 is 11 days -- both 4 off -- and the old first-wins rule
+    would have bought a 3-day ATM momentum spread."""
+
+    def test_rank_prefers_nearer_then_later(self):
+        self.assertLess(a._expiry_rank(8, 7), a._expiry_rank(10, 7))   # nearer wins
+        self.assertLess(a._expiry_rank(11, 7), a._expiry_rank(3, 7))   # tie -> later
+        self.assertLess(a._expiry_rank(31, 30), a._expiry_rank(29, 30))
+
+    def _spread_query(self, today):
+        seen = {}
+
+        class _C:
+            def get_option_contracts(self, req):
+                seen["exp"] = req.expiration_date
+                return SimpleNamespace(option_contracts=[])
+
+        fi = SimpleNamespace(three_month_average_volume=50_000_000)
+        with patch.object(a, "_et_today", return_value=today), \
+             patch.object(a.yf, "Ticker", return_value=SimpleNamespace(fast_info=fi)):
+            a._find_spread_legs(_C(), "AAPL", 344.0, "CALL", 300.0)
+        return seen["exp"]
+
+    def test_new_year_week_spread_takes_jan_8_not_dec_31(self):
+        self.assertEqual(self._spread_query(date(2026, 12, 28)), date(2027, 1, 8))
+
+    def test_non_tie_still_takes_the_nearest(self):
+        self.assertEqual(self._spread_query(date(2026, 12, 29)), date(2027, 1, 8))   # 10d vs 2d-out excluded
+        self.assertEqual(self._spread_query(date(2027, 1, 4)), date(2027, 1, 8))     # 4d (diff 3) beats 11d
+
+    def test_iv_read_prices_the_same_expiry_as_the_spread(self):
+        with patch.object(a, "_et_today", return_value=date(2026, 12, 28)):
+            self.assertEqual(a._atm_iv_expiry(a.EARNINGS_SPREAD_TARGET_DTE), date(2027, 1, 8))
+
+    def test_put_sleeve_tie_is_later_whatever_order_the_api_lists(self):
+        today = date(2027, 2, 1)
+        e29, e31 = today + timedelta(days=29), today + timedelta(days=31)
+        for order in ((e29, e31), (e31, e29)):
+            items = [SimpleNamespace(expiration_date=e, strike_price=k,
+                                     symbol=f"SPY{e:%y%m%d}P{int(k * 1000):08d}")
+                     for e in order for k in (680.0, 682.0, 684.0)]
+            client = MagicMock()
+            client.get_option_contracts.return_value = SimpleNamespace(option_contracts=items)
+            pick = a._putspread_pick(client, 700.0, today)
+            self.assertEqual(pick["expiry"], e31, f"API order {order}")
+            self.assertEqual((pick["short_k"], pick["long_k"]), (684.0, 682.0))
+
+
 class TestDay2WatchBriefingSection(unittest.TestCase):
     """Day 2 candidates in the pre-market briefing (informational only)."""
 
@@ -21967,7 +22017,7 @@ class TestDuplicationGuards(unittest.TestCase):
         the algo BUYS while the chain shown to the user still priced the old one.
         """
         src = inspect.getsource(a)
-        self.assertEqual(src.count("abs((candidate - today).days - OPTIONS_TARGET_DTE)"), 1)
+        self.assertEqual(src.count("_expiry_rank((candidate - today).days, OPTIONS_TARGET_DTE)"), 1)
         for fn in (a._find_best_call_contract, a._find_best_put_contract,
                    a._fetch_option_chain_for_display):
             self.assertIn("_target_friday_expiry", inspect.getsource(fn))

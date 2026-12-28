@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-24T09:25:35.665613-05:00",
-    "symbols": [
-      "ALM"
-    ],
-    "headline": "Shares of rare earth element and critical minerals-related companies are trading lower following a U.S. government extension of the U.S.-China trade truce until July 2027, which dims the prospects for higher investment and preferential terms for the sector to boost production outside of China. The Pentagon ban on rare earth magnets sourced from China, Russia, Iran, or North Korea is still set to enter force from January 1.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-24T09:32:40.002775-05:00",
     "symbols": [
       "MU"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T12:56:17.385926-05:00",
+    "symbols": [
+      "SXTC"
+    ],
+    "headline": "China SXT Pharmaceuticals shares are trading higher after the company announced an agreement to acquire Glory Intelligent Limited.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

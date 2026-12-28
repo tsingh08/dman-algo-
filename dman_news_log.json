@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-24T11:43:11.725816-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "What&#39;s Going On With Robinhood Markets Stock Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-24T11:43:12.393634-05:00",
     "symbols": [
       "COIN"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T15:44:35.120672-05:00",
+    "symbols": [
+      "HOOD"
+    ],
+    "headline": "Robinhood&#39;s AI Agents Make Over 100 Million Tool Calls A Day Across 250K+ Accounts",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

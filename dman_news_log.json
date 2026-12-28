@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-24T11:00:33.421623-05:00",
-    "symbols": [
-      "NFLX"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Thursday Trading As Communication Services Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T11:00:33.835016-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "Shares of crypto-linked companies are trading higher as Bitcoin\u2019s price climbs, with an AI-fueled rebound lifting investor sentiment toward risk assets. Bitcoin rallied earlier this week after Anthropic\u2019s post-quantum notes included bullish comments about Zcash, a digital token.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T11:00:34.012519-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Thursday Trading As Communication Services Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T11:00:35.872546-05:00",
-    "symbols": [
-      "SLB"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Thursday Trading As Communication Services Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T11:00:35.947210-05:00",
-    "symbols": [
-      "UNH"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Thursday Trading As Communication Services Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T11:00:36.236695-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "11 Of 11 Sectors Rise In Thursday Trading As Communication Services Leads",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-24T11:00:36.362310-05:00",
     "symbols": [
       "QQQ"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T15:02:40.154841-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Farah & Farah Renews New Year's Eve Safe Ride Home Program Featuring Uber Vouchers",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T15:02:40.160411-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Microsoft CEO Satya Nadella Calls for Shift in AI Industry Focus",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T15:02:40.270804-05:00",
+    "symbols": [
+      "KLAC"
+    ],
+    "headline": "KLA Corporation Impacted by New US Export Restrictions on AI Chips to China",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T15:02:40.277249-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "The Goldman Sachs Group, Inc. Reduces Stake in TPG RE Finance Trust, Inc.",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T15:02:52.114793-05:00",
+    "symbols": [
+      "TE"
+    ],
+    "headline": "What&#39;s Going On With T1 Energy Stock Monday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T15:02:52.250028-05:00",
+    "symbols": [
+      "FLX"
+    ],
+    "headline": "China SXT Pharmaceuticals Rockets 90% On 49,054x Normal Volume; CID Holdco Drops 55%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

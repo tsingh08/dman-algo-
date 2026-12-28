@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-24T12:14:10.586105-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T12:14:10.815584-05:00",
-    "symbols": [
-      "ELF"
-    ],
-    "headline": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-24T12:14:10.930199-05:00",
     "symbols": [
       "VST"
@@ -4998,5 +4978,25 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-28T16:32:40.116281-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Monness Crespi Hardt Analyst Issues Research Note on Apple's AI Strategy",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T16:32:40.215681-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Upcoming Bellwether Trial Set for Uber Passenger Sexual Assault Litigation",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

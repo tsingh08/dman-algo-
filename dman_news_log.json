@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-24T09:37:57.635832-05:00",
-    "symbols": [
-      "UAMY"
-    ],
-    "headline": "Why Is MP Materials Stock Falling on Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-24T09:37:58.966472-05:00",
-    "symbols": [
-      "USAR"
-    ],
-    "headline": "Why Is MP Materials Stock Falling on Thursday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-24T09:48:18.037202-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Forget Big Tech: Small Caps Own the Santa Rally in Midterm Years, History Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-24T09:48:18.094843-05:00",
     "symbols": [
       "IWM"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-28T13:49:08.232591-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "Rivian Stock Slides: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-28T13:49:09.623762-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Rivian Stock Slides: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-28T13:49:12.090584-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Cuban President Diaz-Canel Says Willing To Establish Constructive Dialogue With US &#39;Between Equals&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

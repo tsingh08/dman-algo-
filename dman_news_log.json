@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-28T14:55:02.838950-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Why New Export Controls Strengthen The Case For A Small, Long-Term China Allocation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T14:55:03.024495-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Why New Export Controls Strengthen The Case For A Small, Long-Term China Allocation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-28T14:55:05.764063-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "Why New Export Controls Strengthen The Case For A Small, Long-Term China Allocation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-28T14:55:07.526901-05:00",
     "symbols": [
       "SPY"
@@ -4998,5 +4968,35 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T15:13:24.995212-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "This Cybersecurity ETF Has More Than Doubled Its Best Year Ever: Ed Yardeni Calls AI a &#39;Protection Racket&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T15:13:25.151150-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "This Cybersecurity ETF Has More Than Doubled Its Best Year Ever: Ed Yardeni Calls AI a &#39;Protection Racket&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T15:13:25.868735-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "This Cybersecurity ETF Has More Than Doubled Its Best Year Ever: Ed Yardeni Calls AI a &#39;Protection Racket&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

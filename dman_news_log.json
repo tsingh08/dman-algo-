@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-28T11:17:05.368345-05:00",
-    "symbols": [
-      "BILI"
-    ],
-    "headline": "Shares of U.S.-traded Chinese AI companies are trading lower after new Congressional chip export control measures went into effect without President Trump's signature, which may sow concern about future access to U.S. AI chips and further hardware-focused trade escalation. Also, reports suggesting that Chinese LLM developers DeepSeek and Moonshot AI are switching to Huawei chips may indicate market fragmentation that could hurt the sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T11:33:41.223837-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "What&#39;s Going On With Apple Stock Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-28T11:33:41.370400-05:00",
     "symbols": [
       "MSFT"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T11:53:50.244192-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia Stock Lost Over 20% in a Year Only Four Times Before. Here&#39;s What Followed",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T11:53:54.091859-05:00",
+    "symbols": [
+      "NGL"
+    ],
+    "headline": "NGL Energy Partners shares are trading higher after the company announced that it has executed a definitive agreement to sell its Grand Mesa Pipeline and other associated assets to a strategic buyer. Also, the company expects its full-year guidance to remain unchanged as a result of these transactions.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

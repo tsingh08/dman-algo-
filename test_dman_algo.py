@@ -72,6 +72,7 @@ for _k in ("TELEGRAM_TOKEN", "TELEGRAM_CHAT_ID", "APCA_API_KEY_ID",
            "APCA_API_SECRET_KEY", "ANTHROPIC_API_KEY", "BENZINGA_API_KEY",
            "BENZINGA_EARNING_API_KEY", "MASSIVE_API_KEY"):
     os.environ[_k] = ""
+os.environ["SEC_EDGAR_USER_AGENT"] = "DManAlgo tests test@example.com"   # requests are mocked
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import dman_algo as a  # noqa: E402
@@ -20193,6 +20194,7 @@ class TestPlainEnglishCommands(unittest.TestCase):
     def test_a_read_only_command_runs_immediately(self):
         sent = []
         with patch.object(a, "_interpret_plain_english", return_value=("/pnl", "asked about p&l")), \
+             patch.object(a, "_tg_chat", return_value=False), \
              patch.object(a, "send_telegram", side_effect=lambda m, **k: sent.append(m)), \
              patch.object(a, "get_todays_loss", return_value=1.2), \
              patch.object(a, "get_this_month_loss", return_value=-9.5):
@@ -20208,6 +20210,258 @@ class TestPlainEnglishCommands(unittest.TestCase):
             a._handle_telegram_command("get me out of nvda")
         close.assert_not_called()
         self.assertTrue(any("Send it to run" in m for m in sent), sent)
+
+
+class TestNoPrivateContactInTheRepo(unittest.TestCase):
+    """The repo is public. The SEC contact address was written into two files
+    until 2026-12-29; it now comes from the SEC_EDGAR_USER_AGENT secret."""
+
+    ROOT = os.path.dirname(os.path.abspath(__file__))
+
+    def _files(self, *patterns):
+        import glob as _glob
+        return [f for p in patterns for f in _glob.glob(os.path.join(self.ROOT, *p.split("/")))]
+
+    def test_no_personal_mail_address_in_the_bots_files(self):
+        files = self._files("dman_*.py", "test_*.py", "tools/*.py", ".github/workflows/*.yml")
+        self.assertGreater(len(files), 20)
+        for f in files:
+            with open(f, encoding="utf-8") as fh:
+                hit = re.search(r"[\w.+-]+@(gmail|outlook|hotmail|yahoo|icloud|proton)\w*\.", fh.read(), re.I)
+            self.assertIsNone(hit, f"{os.path.basename(f)} holds a personal address")
+
+    def test_every_job_that_reads_news_is_given_the_secret(self):
+        """Without it the 8-K check goes quiet, and that looks like no news."""
+        for name, times in (("daemon", 1), ("scanner", 1), ("premarket", 1), ("stocktwits", 1), ("weekend", 4)):
+            (f,) = self._files(f".github/workflows/dman_{name}.yml")
+            with open(f, encoding="utf-8") as fh:
+                self.assertEqual(len(re.findall(r"SEC_EDGAR_USER_AGENT: +\$\{\{ secrets\.SEC_EDGAR_USER_AGENT \}\}",
+                                                fh.read())), times, name)
+
+
+class TestAskAnything(unittest.TestCase):
+    """2026-12-29: "whats the current state of the market?" got the command
+    menu. A question or remark now gets a written answer, and nothing more:
+    the reply is text, it can neither trade nor claim a price it was not given."""
+
+    def setUp(self):
+        self.sent, self.posts = [], []
+        a._chat_history.clear()
+        self.addCleanup(a._chat_history.clear)
+        self.reply = [self._resp([{"type": "text", "text": "Calm. SPY is up 0.3%."}])]
+
+        def _post(url, **kw):
+            self.posts.append(kw["json"])
+            return self.reply.pop(0) if len(self.reply) > 1 else self.reply[0]
+        for name, val in (("ANTHROPIC_API_KEY", "k"), ("_chat_facts", lambda q: f"SPY $738 (asked: {q})"),
+                          ("_interpret_plain_english", lambda t: ("", "")),
+                          ("send_telegram", lambda m, **k: self.sent.append(m) or True)):
+            p = patch.object(a, name, val)
+            p.start()
+            self.addCleanup(p.stop)
+        p = patch.object(a.requests, "post", side_effect=_post)
+        p.start()
+        self.addCleanup(p.stop)
+
+    def _resp(self, content, code=200, stop="end_turn"):
+        r = MagicMock(status_code=code, text="err")
+        r.json.return_value = {"content": content, "stop_reason": stop}
+        return r
+
+    def test_a_question_is_answered_from_the_facts(self):
+        self.assertTrue(a._handle_plain_text("whats the current state of the market?"))
+        self.assertEqual(self.sent, ["💬 Calm. SPY is up 0.3%."])
+        (body,) = self.posts
+        self.assertIn("SPY $738", body["messages"][-1]["content"])
+        self.assertIn("whats the current state of the market?", body["messages"][-1]["content"])
+        self.assertIn("place, change or cancel an order", body["system"])
+
+    def test_remarks_long_messages_and_ok_so_questions_are_answered_too(self):
+        for t in ("I feel like tesla is going to crash", "ok so how is the market?", "thanks", "word " * 80,
+                  "is the market bullish long term?", "what do you think about the market long term"):
+            self.sent.clear()
+            with patch.object(a, "_play_symbol", return_value=("", "no such stock")), \
+                 patch.object(a, "_tg_cmd_play", side_effect=AssertionError("not a play")):
+                self.assertTrue(a._handle_plain_text(t), t)
+            self.assertTrue(self.sent[0].startswith("💬"), t)
+
+    def test_a_bare_yes_or_no_is_never_chatted_with(self):
+        """It may be meant for a waiting trade; the caller says what it needs."""
+        for t in ("ok", "yeah do it", "no thanks", "sure"):
+            self.assertFalse(a._handle_plain_text(t), t)
+        self.assertEqual(self.sent, [])
+
+    def test_a_trading_command_is_echoed_not_chatted_or_run(self):
+        with patch.object(a, "_interpret_plain_english", return_value=("/close NVDA", "")), \
+             patch.object(a, "_tg_cmd_close") as close:
+            a._handle_plain_text("close my nvda")
+        close.assert_not_called()
+        self.assertIn("Send it to run", self.sent[0])
+        self.assertEqual(self.posts, [])
+        with patch.object(a, "_interpret_plain_english", return_value=("/close", "")):
+            a._handle_plain_text("sell my meta")
+        self.assertIn("<code>/close META</code>", self.sent[1])
+
+    def test_what_am_i_holding_uses_the_broker_not_the_trackers_list(self):
+        with patch.object(a, "_interpret_plain_english", return_value=("/positions", "")), \
+             patch.object(a, "_tg_cmd_positions") as pos:
+            a._handle_plain_text("what am i holding")
+        pos.assert_not_called()
+        self.assertTrue(self.sent[0].startswith("💬"))
+
+    def test_when_the_ai_is_down_a_matched_command_still_runs(self):
+        self.reply = [self._resp([], code=500)]
+        with patch.object(a, "_interpret_plain_english", return_value=("/positions", "")), \
+             patch.object(a, "_tg_cmd_positions") as pos, patch.object(a, "_log_swallowed"):
+            a._handle_plain_text("what am i holding")
+            pos.assert_called_once_with()
+            self.sent.clear()
+            with patch.object(a, "_interpret_plain_english", return_value=("", "")):
+                a._handle_plain_text("how is the market")
+        self.assertEqual(self.sent, [a.CHAT_DOWN])
+
+    def test_refused_model_falls_back_without_web_search(self):
+        self.reply = [self._resp([], code=404), self._resp([{"type": "text", "text": "Fine."}])]
+        with patch.object(a, "_log_swallowed"):
+            a._handle_plain_text("how is the market")
+        self.assertEqual([p["model"] for p in self.posts], [a.CHAT_MODEL, a.AI_SCORE_MODEL])
+        self.assertNotIn("tools", self.posts[1])
+        self.assertEqual(self.sent, ["💬 Fine."])
+
+    def test_only_the_text_after_the_last_search_is_the_answer(self):
+        self.reply = [self._resp([{"type": "server_tool_use"}], stop="pause_turn"),
+                      self._resp([{"type": "text", "text": "Let me look."}, {"type": "web_search_tool_result"},
+                                  {"type": "text", "text": "Chips fell "}, {"type": "text", "text": "1%."}])]
+        a._handle_plain_text("why did chips fall")
+        self.assertEqual(self.sent, ["💬 Chips fell 1%."])
+        self.assertEqual(self.posts[1]["messages"][-1]["role"], "assistant")
+
+    def test_a_refusal_is_not_sent_as_an_answer(self):
+        self.reply = [self._resp([{"type": "text", "text": "half"}], stop="refusal")]
+        a._handle_plain_text("how is the market")
+        self.assertEqual(self.sent, [a.CHAT_DOWN])
+
+    def test_a_follow_up_carries_the_conversation_until_it_is_old(self):
+        a._handle_plain_text("how is the market")
+        a._handle_plain_text("and tesla?")
+        self.assertEqual([m["role"] for m in self.posts[1]["messages"]], ["user", "assistant", "user"])
+        a._chat_history[:] = [(t - a.CHAT_MEMORY_MIN * 60 - 1, q, r) for t, q, r in a._chat_history]
+        a._handle_plain_text("and tesla?")
+        self.assertEqual(len(self.posts[2]["messages"]), 1)
+
+    def test_model_text_is_data_not_markup_and_fits_one_message(self):
+        self.assertEqual(a._chat_html("## Up\n**S&P** <b>x"), "Up\n<b>S&amp;P</b> &lt;b&gt;x")
+        self.assertEqual(a._chat_html("send `/halt`"), "send <code>/halt</code>")
+        self.assertLess(len(a._chat_html("word " * 2000)), a.TELEGRAM_CHUNK_LIMIT)
+
+    def test_the_answer_is_kept_out_of_the_public_log(self):
+        out = io.StringIO()
+        with patch.object(a, "TELEGRAM_TOKEN", "t"), contextlib.redirect_stdout(out):
+            self.assertTrue(a._telegram_post("💬 You have $991 in cash"))
+        self.assertNotIn("991", out.getvalue())
+        self.assertIn("(chat answer)", out.getvalue())
+
+    def test_switched_off_or_unknown_slash_shows_the_menu(self):
+        a._handle_telegram_command("/nonsense")
+        with patch.object(a, "ENABLE_TELEGRAM_CHAT", False), patch.object(a, "_load_flags", return_value={}):
+            a._handle_plain_text("how is the market")
+        self.assertEqual(self.posts, [])
+        self.assertEqual(len(self.sent), 2)
+        for m in self.sent:
+            self.assertIn("DMan commands", m)
+
+    def test_ask_works_as_a_command(self):
+        a._handle_telegram_command("/ask")
+        self.assertIn("type your question", self.sent[0])
+        a._handle_telegram_command("/ask how is the market?")
+        self.assertIn("message:\nhow is the market?", self.posts[0]["messages"][-1]["content"])
+
+    def test_stocks_named_in_a_message(self):
+        with patch.object(a, "_resolve_ticker_alias", side_effect=lambda t: t.upper()):
+            for text, want in (("is tesla cheap vs NVDA?", ["TSLA", "NVDA"]), ("whats your strategy", []),
+                               ("will the FED cut and is AI a bubble", []), ("$pltr?", ["PLTR"]),
+                               ("WHAT IS GOING ON", []), ("how is the market", [])):
+                self.assertEqual(a._chat_tickers(text), want, text)
+
+
+class TestChatFacts(unittest.TestCase):
+    """What the answer may rest on."""
+
+    SOURCES = ("_chat_prices", "_chat_futures", "_chat_regime", "_chat_calendar", "_chat_headlines",
+               "_chat_account", "_chat_bot")
+
+    def test_a_failed_or_slow_source_is_named_not_waited_for(self):
+        gate = a.threading.Event()
+        self.addCleanup(gate.set)
+        fakes = {n: MagicMock(return_value=f"{n} ok") for n in self.SOURCES}
+        fakes["_chat_account"].side_effect = OSError("down")
+        fakes["_chat_futures"].side_effect = lambda: gate.wait(20)
+        with patch.multiple(a, **fakes), patch.object(a, "CHAT_FACTS_BUDGET_S", 0.5), \
+             patch.object(a, "_log_swallowed"):
+            t0 = time.time()
+            out = a._chat_facts("how is the market")
+        self.assertLess(time.time() - t0, 5)
+        self.assertIn("US market now: _chat_prices ok", out)
+        self.assertIn("The owner's account: not available right now", out)
+        self.assertIn("Futures and other markets: not available right now", out)
+
+    def test_moves_are_measured_from_the_prior_close_before_and_during_the_day(self):
+        def snap(day):
+            bar = lambda c, d: SimpleNamespace(close=c, timestamp=datetime(2026, 12, d, 5, tzinfo=_dt_timezone.utc))
+            return SimpleNamespace(latest_trade=SimpleNamespace(price=110.0), daily_bar=bar(100.0, day),
+                                   previous_daily_bar=bar(55.0, day - 1))
+        cl = MagicMock()
+        for day, pct in ((28, "+10.00%"), (29, "+100.00%")):   # newest bar is yesterday's, then today's
+            cl.get_stock_snapshot.return_value = {"SPY": snap(day)}
+            with patch.object(a, "get_alpaca_data_client", return_value=cl), \
+                 patch.object(a, "_et_today", return_value=date(2026, 12, 29)):
+                self.assertIn(pct, a._chat_prices())
+
+    def test_holdings_say_who_manages_them_and_whether_close_works(self):
+        pos = lambda s: SimpleNamespace(symbol=s, qty="1", avg_entry_price="10", current_price="12",
+                                        unrealized_pl="2", cost_basis="10")
+        cl = MagicMock()
+        cl.get_account.return_value = SimpleNamespace(cash="991")
+        cl.get_all_positions.return_value = [pos("META"), pos("F"), pos("SPY270129P00723000")]
+        cl.get_orders.side_effect = [[], [
+            SimpleNamespace(filled_at=None),
+            SimpleNamespace(filled_at=datetime(2026, 12, 28, 15, 0, tzinfo=_dt_timezone.utc), side=None,
+                            filled_qty="1", symbol=None, filled_avg_price="-0.37")]]
+        with patch.object(a, "_alpaca_client_or_raise", return_value=cl), \
+             patch.object(a, "_play_equity", return_value=2132.0), \
+             patch.object(a, "get_todays_loss", return_value=0.0), \
+             patch.object(a, "get_this_month_loss", return_value=0.0), \
+             patch.object(a, "_option_marks_vs_mids", side_effect=lambda p: (0.0, 25.0) if len(p[0].symbol) > 5 else None), \
+             patch.object(a, "_is_core_hold", side_effect=lambda s: s == "META"), \
+             patch.object(a, "PositionTracker", return_value=SimpleNamespace(positions=[SimpleNamespace(ticker="F")])):
+            lines = a._chat_account().split("\n")
+        self.assertIn("$2,132.00", lines[1])
+        self.assertIn("/close does not work", lines[2])
+        self.assertIn("/close works", lines[3])
+        self.assertIn("open P&L $+15.00", lines[4])              # the quote mid, not Alpaca's mark
+        self.assertIn("closes this itself", lines[4])
+        self.assertIn("Dec 28 10:00 spread 1 option spread at -0.37", lines[5])
+
+    def test_an_expired_offer_is_not_called_waiting(self):
+        now = datetime.now(a.ET)
+        rows = [{"ticker": t, "status": "awaiting_approval", "expires_at": (now + timedelta(hours=h)).isoformat()}
+                for t, h in (("OLD", -1), ("NEW", 1))]
+        with tempfile.TemporaryDirectory() as d:
+            for n, v in (("s.json", [{"ts": "2026-12-28T10:00", "signal_tickers": ["UUUU"], "signals": 1}]),
+                         ("l.json", {"signals": [{"ticker": "UUUU", "setup": "Gap & Hold"}]})):
+                with open(os.path.join(d, n), "w") as f:
+                    json.dump(v, f)
+            with patch.object(a, "SCAN_LOG_FILE", os.path.join(d, "s.json")), \
+                 patch.object(a, "LIVE_SIGNALS_FILE", os.path.join(d, "l.json")), \
+                 patch.object(a, "_entry_circuit_breakers_ok", return_value=(False, "bot is halted")), \
+                 patch.object(a, "check_macro_safe", return_value=(True, 0)), \
+                 patch.object(a, "_setup_live_record", return_value={}), \
+                 patch.object(a, "_load_earnings_state", return_value=(rows, {})):
+                out = a._chat_bot()
+        self.assertIn("blocked, bot is halted", out)
+        self.assertIn("signals on UUUU", out)
+        self.assertIn("NEW", out)
+        self.assertNotIn("OLD", out)
 
 
 class TestMakeAPlay(unittest.TestCase):
@@ -28201,6 +28455,15 @@ class TestTheEightKCheckAsksTheCanonicalIndex(unittest.TestCase):
         self.assertEqual(sent, a.SEC_EDGAR_USER_AGENT)
         self.assertIn("@", sent)
         self.assertNotIn("dman.algo", sent)
+
+    def test_no_contact_means_no_request(self):
+        """SEC refuses an anonymous client, so nothing is sent without one."""
+        with patch.object(a, "SEC_EDGAR_USER_AGENT", ""), patch.object(a, "_log_swallowed") as log, \
+             patch.object(a, "_sec_cik_map", None), patch.object(a, "_SEC_CIK_MAP_FILE", "no_such_file.json"), \
+             patch.object(a.requests, "get", side_effect=AssertionError("must not call")):
+            self.assertEqual(a._sec_submissions("NOCONTACT"), {})
+            self.assertEqual(a._load_sec_cik_map(), {})
+        self.assertIn("SEC_EDGAR_USER_AGENT", str(log.call_args[0][1]))
 
     # --- the window -------------------------------------------------------
     def test_a_filing_inside_the_window_is_found(self):

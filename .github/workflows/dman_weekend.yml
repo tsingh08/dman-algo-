@@ -37,6 +37,7 @@ jobs:
           MASSIVE_EARNINGS_API_KEY: ${{ secrets.MASSIVE_EARNINGS_API_KEY }}
           BENZINGA_EARNING_API_KEY: ${{ secrets.BENZINGA_EARNING_API_KEY }}
           MASSIVE_BACKUP_API_KEY:   ${{ secrets.MASSIVE_BACKUP_API_KEY }}
+          SEC_EDGAR_USER_AGENT:     ${{ secrets.SEC_EDGAR_USER_AGENT }}
           NEWSCHECK_FAILURES_ONLY: '1'   # Telegram only when a source is red
         run: python dman_algo.py --mode newscheck
 
@@ -52,6 +53,7 @@ jobs:
         env:
           TELEGRAM_TOKEN:   ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SEC_EDGAR_USER_AGENT: ${{ secrets.SEC_EDGAR_USER_AGENT }}
         run: python tools/macro_calendar_check.py --alert
 
       # Same reasoning as the macro calendar above: a schedule nobody diffs
@@ -85,6 +87,7 @@ jobs:
           MASSIVE_EARNINGS_API_KEY: ${{ secrets.MASSIVE_EARNINGS_API_KEY }}
           BENZINGA_EARNING_API_KEY: ${{ secrets.BENZINGA_EARNING_API_KEY }}
           MASSIVE_BACKUP_API_KEY:   ${{ secrets.MASSIVE_BACKUP_API_KEY }}
+          SEC_EDGAR_USER_AGENT:     ${{ secrets.SEC_EDGAR_USER_AGENT }}
           ANTHROPIC_API_KEY:   ${{ secrets.ANTHROPIC_API_KEY }}
           ACCOUNT_SIZE:        ${{ secrets.ACCOUNT_SIZE }}
         run: python dman_algo.py --mode weekend
@@ -113,6 +116,7 @@ jobs:
           APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
           MASSIVE_API_KEY:          ${{ secrets.MASSIVE_API_KEY }}
           MASSIVE_BACKUP_API_KEY:   ${{ secrets.MASSIVE_BACKUP_API_KEY }}
+          SEC_EDGAR_USER_AGENT:     ${{ secrets.SEC_EDGAR_USER_AGENT }}
           ANTHROPIC_API_KEY:   ${{ secrets.ANTHROPIC_API_KEY }}
           ACCOUNT_SIZE:        ${{ secrets.ACCOUNT_SIZE }}
         run: python dman_algo.py --mode apicheck

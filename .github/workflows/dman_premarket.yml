@@ -87,6 +87,7 @@ jobs:
           MASSIVE_EARNINGS_API_KEY: ${{ secrets.MASSIVE_EARNINGS_API_KEY }}
           BENZINGA_EARNING_API_KEY: ${{ secrets.BENZINGA_EARNING_API_KEY }}
           MASSIVE_BACKUP_API_KEY:   ${{ secrets.MASSIVE_BACKUP_API_KEY }}
+          SEC_EDGAR_USER_AGENT:     ${{ secrets.SEC_EDGAR_USER_AGENT }}
           PYTHONIOENCODING:  utf-8
           EVENT_NAME:        ${{ github.event_name }}
           FORCE_BRIEFING:    ${{ inputs.force }}

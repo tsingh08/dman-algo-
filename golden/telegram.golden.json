@@ -41,6 +41,7 @@
   "_setup_revive_flag_name",
   "_setup_revived",
   "_submit_options_close",
+  "_tg_chat",
   "_trigger_workflow_restart",
   "_write_json_atomic",
   "build_earnings_spread_plan",
@@ -111,6 +112,11 @@
     [
      "flag",
      "('ENABLE_NL_COMMANDS', True)",
+     "[]"
+    ],
+    [
+     "flag",
+     "('ENABLE_TELEGRAM_CHAT', True)",
      "[]"
     ],
     [
@@ -232,6 +238,11 @@
     [
      "flag",
      "('ENABLE_NL_COMMANDS', True)",
+     "[]"
+    ],
+    [
+     "flag",
+     "('ENABLE_TELEGRAM_CHAT', True)",
      "[]"
     ],
     [
@@ -393,7 +404,7 @@
    "calls": [
     [
      "send_telegram",
-     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, dipauto, dmanauto, english, entryrule, market, mspread, options, pdtretired, putspread, quiet, ",
+     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, chat, dipauto, dmanauto, english, entryrule, market, mspread, options, pdtretired, putspread, q",
      "[]"
     ]
    ],
@@ -404,7 +415,7 @@
    "calls": [
     [
      "send_telegram",
-     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, dipauto, dmanauto, english, entryrule, market, mspread, options, pdtretired, putspread, quiet, ",
+     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, chat, dipauto, dmanauto, english, entryrule, market, mspread, options, pdtretired, putspread, q",
      "[]"
     ]
    ],

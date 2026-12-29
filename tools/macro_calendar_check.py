@@ -30,11 +30,14 @@ Only FORWARD dates are published, so past entries cannot be rechecked here --
 which is fine, because only future ones can still gate a trade.
 """
 import datetime as dt
+import os
 import re
 import sys
 import urllib.request
 
-UA = "DManAlgo research singh.tanveer2081@gmail.com"
+# "Name contact@address" from the GitHub secret; the repo is public, so the
+# address is not written here.
+UA = os.environ.get("SEC_EDGAR_USER_AGENT", "").strip() or "DManAlgo research"
 MON = {m: i + 1 for i, m in enumerate(
     "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split())}
 FULL = {m: i + 1 for i, m in enumerate(

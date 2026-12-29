@@ -69,6 +69,7 @@ jobs:
           APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
           ANTHROPIC_API_KEY:   ${{ secrets.ANTHROPIC_API_KEY }}   # shadow reviewer on DMan plays
           ACCOUNT_SIZE:        ${{ secrets.ACCOUNT_SIZE }}
+          SEC_EDGAR_USER_AGENT: ${{ secrets.SEC_EDGAR_USER_AGENT }}
           PYTHONIOENCODING:    utf-8
         run: |
           hm=$(python -c "from datetime import datetime; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo('America/New_York')).strftime('%H%M'))")

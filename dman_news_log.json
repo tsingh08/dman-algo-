@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-28T13:49:12.090584-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Cuban President Diaz-Canel Says Willing To Establish Constructive Dialogue With US &#39;Between Equals&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-28T13:59:35.678828-05:00",
     "symbols": [
       "SPCX"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T14:23:52.698547-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "&#39;FBI investigates theft of Google\u2019s state of the art AI model&#39;- Financial Times",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

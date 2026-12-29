@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-28T10:27:53.189853-05:00",
-    "symbols": [
-      "UUUU"
-    ],
-    "headline": "Alpha Tau Medical, Cadeler, Energy Fuels And Other Big Stocks Moving Higher On Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T10:27:53.194597-05:00",
-    "symbols": [
-      "UUUU"
-    ],
-    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher. The Congressional Export Controls Modernization Act has become law, which may lead to expectations of of future China export restrictions and increased investment in the sector to secure non-Chinese supplies. Also, President Trump's comments about the inevitability of a Taiwan invasion and reports suggesting that export controls may lead to WWIII may be spurring more interest in the sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T10:27:53.284172-05:00",
-    "symbols": [
-      "BODI"
-    ],
-    "headline": "BODi Launches BODi 365, Offering 365 Daily Workouts For 2027 To BODi Fitness Subscribers at No Additional Cost",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T10:27:53.357044-05:00",
-    "symbols": [
-      "TZOO"
-    ],
-    "headline": "Travelzoo Authorizes New Share Repurchase Program For Up To 1M Shares Of Common Stock",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T10:27:53.495332-05:00",
-    "symbols": [
-      "CDLR"
-    ],
-    "headline": "Alpha Tau Medical, Cadeler, Energy Fuels And Other Big Stocks Moving Higher On Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T10:27:53.685425-05:00",
-    "symbols": [
-      "DRTS"
-    ],
-    "headline": "Alpha Tau Medical, Cadeler, Energy Fuels And Other Big Stocks Moving Higher On Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T10:27:53.881571-05:00",
-    "symbols": [
-      "NRXP"
-    ],
-    "headline": "NRx Pharma\u2019s Subsidiary, NRx Defense Systems, Signs Cooperative Research And Development Agreement With US Government To Extend Work On One Day Treatment Evaluated In SPARC-TMS Trial To Leading Military Treatment Facilities",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-28T10:32:40.180941-05:00",
     "symbols": [
       "SPOT"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T11:02:40.111583-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "TRIP Calming Drinks Launches Nationally at Costco",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T11:02:40.118402-05:00",
+    "symbols": [
+      "LLY"
+    ],
+    "headline": "Eli Lilly and King Faisal Specialist Hospital (KFSH) Announce Radiopharmaceutical Manufacturing Agreement",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T11:02:44.904011-05:00",
+    "symbols": [
+      "UTI"
+    ],
+    "headline": "Why Is Universal Technical Institute Stock Gaining Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T11:02:44.954429-05:00",
+    "symbols": [
+      "AGLT"
+    ],
+    "headline": "Why IonQ Shares Are Trading Higher By Over 5%; Here Are 20 Stocks Moving Premarket",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T11:03:39.994108-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Lockheed Martin Awarded New Pentagon Contract",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T11:03:40.000052-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX CEO Elon Musk Scheduled to Testify Before House Panel",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T11:03:40.008123-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX CEO Elon Musk Denies Reports of Nvidia Chip Discounts",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
   }
 ]

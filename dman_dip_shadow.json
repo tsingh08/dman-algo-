@@ -4249,9 +4249,9 @@
 "ticker": "LLY",
 "entry": 1316.99,
 "rsi2": 0.0,
-"pnl_pct": null,
+"pnl_pct": 2.58,
 "entry_lim": 1316.99,
-"pnl_lim_pct": null
+"pnl_lim_pct": 2.58
 },
 {
 "date": "2026-12-21",
@@ -4386,6 +4386,60 @@
 "rsi2": 4.7,
 "pnl_pct": null,
 "entry_lim": 34.0,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-28",
+"ticker": "XBI",
+"entry": 154.95,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 154.95,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-28",
+"ticker": "TSLA",
+"entry": 385.59,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 385.59,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-28",
+"ticker": "AFRM",
+"entry": 68.33,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 68.33,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-28",
+"ticker": "MRNA",
+"entry": 235.3,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 235.3,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-28",
+"ticker": "CELH",
+"entry": 32.75,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 32.75,
+"pnl_lim_pct": null
+},
+{
+"date": "2026-12-28",
+"ticker": "CEG",
+"entry": 272.995,
+"rsi2": 0.0,
+"pnl_pct": null,
+"entry_lim": 272.995,
 "pnl_lim_pct": null
 }
 ]

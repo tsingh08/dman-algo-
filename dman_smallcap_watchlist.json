@@ -152,9 +152,11 @@
     "NXDR",
     "APUS",
     "RXT",
-    "APVO"
+    "APVO",
+    "DUO"
   ],
   "dman_calls": [
-    "APVO"
+    "APVO",
+    "DUO"
   ]
 }

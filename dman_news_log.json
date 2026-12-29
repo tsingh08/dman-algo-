@@ -1,125 +1,5 @@
 [
   {
-    "ts": "2026-12-28T14:13:08.734346-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Alibaba Stock Falls as Trump Clears Path for Chip Curbs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-28T14:13:08.739532-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia \u2018Counted Every One\u2019 of Its GPUs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-28T14:13:11.477179-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Grant Cardone Hints at 2027 Bitcoin Rebound but Bloomberg Analyst Sticks to $10,000 Call",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-28T14:13:11.852210-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "Alibaba Stock Falls as Trump Clears Path for Chip Curbs",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-28T14:13:13.195692-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "QUICK SPARK: Oracle Stock Heads for Fifth Straight Quarterly Drop, Longest Losing Streak on Record",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T14:13:13.296436-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "QUICK SPARK: Oracle Stock Heads for Fifth Straight Quarterly Drop, Longest Losing Streak on Record",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T14:34:10.346289-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Warren Buffett\u2019s Successor Added 5 New Stocks to Berkshire Hathaway in 2026, Here\u2019s How They Performed",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T14:44:40.645128-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Incoming House Speaker Hakeem Jeffries Says US House Democrats Will Immediately Advance A War Powers Resolution To Cease All Military Hostilities From Taking Place",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T14:55:02.037722-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Why New Export Controls Strengthen The Case For A Small, Long-Term China Allocation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T14:55:02.185763-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Why New Export Controls Strengthen The Case For A Small, Long-Term China Allocation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T14:55:02.292057-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Why New Export Controls Strengthen The Case For A Small, Long-Term China Allocation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-28T14:55:02.584333-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Why New Export Controls Strengthen The Case For A Small, Long-Term China Allocation",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-28T14:55:02.838950-05:00",
     "symbols": [
       "AMZN"
@@ -4998,5 +4878,125 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-29T15:02:40.003268-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Announces New Year's Promotion in Japan Featuring Limited-Edition AirTags",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T15:02:40.014924-05:00",
+    "symbols": [
+      "QCOM"
+    ],
+    "headline": "Qualcomm Faces New Export Restrictions Under Export Controls Modernization Act of 2026",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T15:02:40.154581-05:00",
+    "symbols": [
+      "APP"
+    ],
+    "headline": "Criteo Shareholders Approve Redomiciliation to the United States",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T15:02:58.306314-05:00",
+    "symbols": [
+      "CSAI"
+    ],
+    "headline": "ATIF Soars 78%, Nexera Techs Sinks 56% In Tuesday&#39;s Biggest Moves",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T15:02:58.462944-05:00",
+    "symbols": [
+      "DUO"
+    ],
+    "headline": "FangDD Announces US$96 Million Acquisition Agreement",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T15:02:58.623506-05:00",
+    "symbols": [
+      "EHGO"
+    ],
+    "headline": "ATIF Soars 78%, Nexera Techs Sinks 56% In Tuesday&#39;s Biggest Moves",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T15:02:58.939169-05:00",
+    "symbols": [
+      "YAAS"
+    ],
+    "headline": "ATIF Soars 78%, Nexera Techs Sinks 56% In Tuesday&#39;s Biggest Moves",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T15:02:58.942678-05:00",
+    "symbols": [
+      "SNTI"
+    ],
+    "headline": "ATIF Soars 78%, Nexera Techs Sinks 56% In Tuesday&#39;s Biggest Moves",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T15:02:58.946560-05:00",
+    "symbols": [
+      "TAOP"
+    ],
+    "headline": "ATIF Soars 78%, Nexera Techs Sinks 56% In Tuesday&#39;s Biggest Moves",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T15:02:58.949975-05:00",
+    "symbols": [
+      "FOFO"
+    ],
+    "headline": "ATIF Soars 78%, Nexera Techs Sinks 56% In Tuesday&#39;s Biggest Moves",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T15:02:59.111191-05:00",
+    "symbols": [
+      "AUC"
+    ],
+    "headline": "ATIF Soars 78%, Nexera Techs Sinks 56% In Tuesday&#39;s Biggest Moves",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T15:03:40.005313-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX Files for FCC Approval of Lunarlink Satellite Network",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-28T14:02:40.049353-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Defense Stocks React to U.S. Strike on Cuba",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T14:02:40.055403-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Consumer Protection Agency Issues Warning to Meta Over 'Muse' AI Assistant",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T14:02:40.124900-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Strategy Inc Pauses Bitcoin Accumulation and Repurchases Preferred Stock",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-28T14:02:40.138291-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Pentagon Removes Chinese Competitor CXMT from Military-Support List",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T14:03:40.144331-05:00",
-    "symbols": [
-      "ARM"
-    ],
-    "headline": "Arm Holdings plc Shares Decline Amid New U.S. Legislation on AI Chip Exports",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T14:03:40.149517-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "Marvell Technology Shares Decline Following President Trump's Stance on Export Control Legislation",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T14:03:40.155104-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Super Micro Computer Announces Plan to Increase Shares",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-28T14:13:08.734346-05:00",
     "symbols": [
       "NVDA"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T14:45:10.440382-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "EXCLUSIVE: Market Aficionado Jay Woods Makes His 2027 Magnificent Seven Stock Picks, Including the One to \u2018Avoid Volatility\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T14:45:10.597411-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "EXCLUSIVE: Market Aficionado Jay Woods Makes His 2027 Magnificent Seven Stock Picks, Including the One to \u2018Avoid Volatility\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T14:45:10.807375-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "EXCLUSIVE: Market Aficionado Jay Woods Makes His 2027 Magnificent Seven Stock Picks, Including the One to \u2018Avoid Volatility\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T14:45:11.526399-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "EXCLUSIVE: Market Aficionado Jay Woods Makes His 2027 Magnificent Seven Stock Picks, Including the One to \u2018Avoid Volatility\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T14:45:11.703345-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "EXCLUSIVE: Market Aficionado Jay Woods Makes His 2027 Magnificent Seven Stock Picks, Including the One to \u2018Avoid Volatility\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T14:45:11.893288-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "EXCLUSIVE: Market Aficionado Jay Woods Makes His 2027 Magnificent Seven Stock Picks, Including the One to \u2018Avoid Volatility\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T14:45:12.114815-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "EXCLUSIVE: Market Aficionado Jay Woods Makes His 2027 Magnificent Seven Stock Picks, Including the One to \u2018Avoid Volatility\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

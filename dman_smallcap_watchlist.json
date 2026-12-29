@@ -151,7 +151,10 @@
     "POM",
     "NXDR",
     "APUS",
-    "RXT"
+    "RXT",
+    "APVO"
   ],
-  "dman_calls": []
+  "dman_calls": [
+    "APVO"
+  ]
 }

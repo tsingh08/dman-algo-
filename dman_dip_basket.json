@@ -55,5 +55,25 @@
   "booked": "backfill:ABTS-20261210|1.0898",
   "pnl_usd": -14.99,
   "stop_slippage_pct": -7.26
+ },
+ {
+  "ticker": "APVO",
+  "order_id": "1621b819-03ef-4193-ae71-958b2a18ce1b",
+  "submitted": "2026-12-29",
+  "entry_date": "2026-12-29",
+  "status": "open",
+  "limit": "1.27",
+  "note": "DMan auto 20% stop",
+  "setup": "DMan Call",
+  "hold_sessions": 1,
+  "exit_hhmm": 1550,
+  "expire_hhmm": 1550,
+  "stop_pct": 0.2,
+  "trail_pct": 5.0,
+  "trail_arm_pct": 5.0,
+  "tight_at_pct": 15.0,
+  "tight_trail_pct": 3.0,
+  "post": "$APVO post RS float 500K \ud83e\udee3 if they want can run huge from here 1.20-1.25 right now .. good time to drop some news this w",
+  "fill_px": 1.258
  }
 ]

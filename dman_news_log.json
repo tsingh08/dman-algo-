@@ -1,125 +1,5 @@
 [
   {
-    "ts": "2026-12-28T10:32:40.180941-05:00",
-    "symbols": [
-      "SPOT"
-    ],
-    "headline": "Fast Moving Consumer Goods, Inc. Sponsors 'Behind The Bottle' Podcast Episode on Spotify",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T10:43:00.738033-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "How Alphabet Stacks Up Against Meta Platforms And Reddit",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T10:43:02.432381-05:00",
-    "symbols": [
-      "ANET"
-    ],
-    "headline": "Here&#39;s How Much $1,000 Invested In Arista Networks 10 Years Ago Would Be Worth Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T10:43:03.789161-05:00",
-    "symbols": [
-      "ORCL"
-    ],
-    "headline": "Cerebras Stock Slides 8% as OpenAI Worries, China Chip Curbs Weigh",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T10:43:03.861791-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Dallas Fed Mfg Business Index For December -1.9 Vs 6.8 Prior",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T10:43:05.220869-05:00",
-    "symbols": [
-      "EVRL"
-    ],
-    "headline": "Why Is Everli Global Stock Surging Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T10:43:05.950431-05:00",
-    "symbols": [
-      "NB"
-    ],
-    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher. The Congressional Export Controls Modernization Act has become law, which may lead to expectations of of future China export restrictions and increased investment in the sector to secure non-Chinese supplies. Also, President Trump's comments about the inevitability of a Taiwan invasion and reports suggesting that export controls may lead to WWIII may be spurring more interest in the sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T10:43:06.103210-05:00",
-    "symbols": [
-      "GFUZ"
-    ],
-    "headline": "Alpha Tau Medical, Cadeler, Energy Fuels And Other Big Stocks Moving Higher On Monday",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T10:43:06.293407-05:00",
-    "symbols": [
-      "ALM"
-    ],
-    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher. The Congressional Export Controls Modernization Act has become law, which may lead to expectations of of future China export restrictions and increased investment in the sector to secure non-Chinese supplies. Also, President Trump's comments about the inevitability of a Taiwan invasion and reports suggesting that export controls may lead to WWIII may be spurring more interest in the sector.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T10:53:20.622738-05:00",
-    "symbols": [
-      "HOOD"
-    ],
-    "headline": "What&#39;s Going On With DraftKings Stock Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T10:53:21.359636-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "What&#39;s Going On With DraftKings Stock Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T10:53:21.431050-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Strategy Ends Bitcoin Buying Streak, Spends $243M on STRC Buybacks",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-28T10:53:21.638599-05:00",
     "symbols": [
       "DKNG"
@@ -4997,6 +4877,126 @@
     "headline": "SpaceX CEO Elon Musk Denies Reports of Nvidia Chip Discounts",
     "source": "fiscal.ai",
     "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T11:12:53.493676-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "What&#39;s Going On With IREN Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T11:12:53.541476-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "What&#39;s Going On With IREN Stock Tuesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T11:12:53.692825-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Energy Only Sector Higher In Tuesday Trading As Materials Falls 0.07%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T11:12:53.840378-05:00",
+    "symbols": [
+      "NFLX"
+    ],
+    "headline": "Energy Only Sector Higher In Tuesday Trading As Materials Falls 0.07%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T11:12:54.561241-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "Energy Only Sector Higher In Tuesday Trading As Materials Falls 0.07%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T11:12:55.542274-05:00",
+    "symbols": [
+      "UNH"
+    ],
+    "headline": "Energy Only Sector Higher In Tuesday Trading As Materials Falls 0.07%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T11:12:55.584768-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "Energy Only Sector Higher In Tuesday Trading As Materials Falls 0.07%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T11:12:55.732914-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "&#34;Vance Meets Israeli Security Chief As Trump Weighs Next Move In Iran; President Trump Is Still Considering Resuming Major Combat Operations In Iran In The Next Few Weeks, The Sources Say&#34;- Axios",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T11:12:55.735875-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Energy Only Sector Higher In Tuesday Trading As Materials Falls 0.07%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T11:12:55.784325-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Energy Only Sector Higher In Tuesday Trading As Materials Falls 0.07%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T11:12:55.829570-05:00",
+    "symbols": [
+      "IWM"
+    ],
+    "headline": "Energy Only Sector Higher In Tuesday Trading As Materials Falls 0.07%",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T11:12:56.437555-05:00",
+    "symbols": [
+      "UAMY"
+    ],
+    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher amid multiple catalysts including the approaching Pentagon ban on rare earth magnets sourced from China, Russia, Iran, or North Korea set to enter force from January 1, the U.S. attack on Cuba that may underscore the need for supply-chain optionality, and rising December prices on rare earth oxides and alloys.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
     "sentiment": null
   }
 ]

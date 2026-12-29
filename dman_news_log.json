@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-28T12:43:01.556939-05:00",
-    "symbols": [
-      "IONQ"
-    ],
-    "headline": "IonQ Stock Slides on China Chip Law Pressure",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-28T12:43:01.562405-05:00",
     "symbols": [
       "IONQ"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T12:45:03.924299-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Shares of cybersecurity-related companies are trading higher. Catalysts including Google's disclosure of a cyber intrusion into its Gemini testing platform earlier this month and reports suggesting that Mizuho Securities called the sector rock solid heading into 2027 may be drawing investors to add to positions across the sector.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

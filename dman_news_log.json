@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-28T13:28:10.955605-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Moderna shares are trading lower as investors take profits following a yearlong rally. The stock has surged approximately 641% over the past year, climbing from a low of $29.06 on Dec. 31, 2025, to a high of $282.50 on Dec. 16, prompting a pullback.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T13:28:12.500742-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Why Is Coinbase Stock Falling on Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T13:28:12.595506-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Why Is Coinbase Stock Falling on Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
     "ts": "2026-12-28T13:49:08.232591-05:00",
     "symbols": [
       "RIVN"
@@ -4998,5 +4968,35 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T14:13:17.565199-05:00",
+    "symbols": [
+      "NEM"
+    ],
+    "headline": "Gold Stocks Slide: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T14:13:18.746426-05:00",
+    "symbols": [
+      "AMC"
+    ],
+    "headline": "AMC Stock Slips Despite Record Christmas Revenue: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T14:13:18.851913-05:00",
+    "symbols": [
+      "APVO"
+    ],
+    "headline": "Aptevo Therapeutics shares are trading lower after the company proposed an offering of up to 16.8 million shares and 50.4 million warrants at an assumed price of $0.357 per share.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-28T13:17:43.125772-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Congresswoman Bought and Sold Millions in Stocks Since 2019 and She\u2019s Only Just Now Sharing What She Traded",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T13:17:43.286745-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Amazon Stock Dips: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T13:17:43.409658-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Congresswoman Bought and Sold Millions in Stocks Since 2019 and She\u2019s Only Just Now Sharing What She Traded",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T13:17:43.414345-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Amazon Stock Dips: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T13:17:43.570404-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Congresswoman Bought and Sold Millions in Stocks Since 2019 and She\u2019s Only Just Now Sharing What She Traded",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-28T13:17:45.688033-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Amazon Stock Dips: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T13:28:08.931124-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Why Is Meta Stock Falling Today? Tech Weakness Weighs On Shares",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-28T13:28:10.955605-05:00",
     "symbols": [
       "MRNA"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-29T14:02:40.009871-05:00",
+    "symbols": [
+      "COST"
+    ],
+    "headline": "John Lee Hooker Legacy Spirits Launches Bourbon at Costco",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T14:02:40.020751-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "CrowdStrike CEO Comments on Anthropic Data Privacy Incident",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T14:03:40.155583-05:00",
+    "symbols": [
+      "FCX"
+    ],
+    "headline": "PT Freeport Indonesia Completes Redemption of $750 Million in Senior Notes",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T14:03:40.158814-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta CEO to Testify Before U.S. House Panel on AI",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T14:03:40.162353-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX Announces Lunarlink Communications System",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T14:03:40.165437-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T14:03:40.168531-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Federal Judge Halts Single-Stock Perpetuals Trading on Coinbase",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

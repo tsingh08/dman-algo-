@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-28T12:25:34.597556-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Moderna Stock Moves Lower: What&#39;s Happening?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T12:25:35.224811-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Peter Schiff Says Michael Saylor\u2019s Bitcoin Strategy Is Backfiring. Here\u2019s Why",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-28T12:32:40.066244-05:00",
-    "symbols": [
-      "PDD"
-    ],
-    "headline": "PDD Holdings Inc. Insider Files Form 144",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T12:42:59.043037-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tech Slips on Cuba Strike, China Chip Curbs; Natural Gas Sinks 15%: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-28T12:42:59.360480-05:00",
-    "symbols": [
-      "SMCI"
-    ],
-    "headline": "Shares of server companies are trading lower amid a risk-off tone for AI-hardware sectors driven by multiple catalysts including concern over Chinese retaliation after the U.S. adopted tougher AI chip export controls, continued reports suggesting that OpenAI is trailing its Q4 revenue targets, and President Trump's comments on the inevitability of a Chinese invasion of Taiwan.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T12:43:00.038340-05:00",
-    "symbols": [
-      "RIVN"
-    ],
-    "headline": "Tech Slips on Cuba Strike, China Chip Curbs; Natural Gas Sinks 15%: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T12:43:00.135833-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Tech Slips on Cuba Strike, China Chip Curbs; Natural Gas Sinks 15%: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T12:43:01.132525-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "Live On CNBC, Jason Snipe Announces Sold Uber Technologies",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-28T12:43:01.556939-05:00",
     "symbols": [
       "IONQ"
@@ -4991,6 +4911,86 @@
   },
   {
     "ts": "2026-12-29T12:34:48.354373-05:00",
+    "symbols": [
+      "LUNR"
+    ],
+    "headline": "SpaceX Wants to Build Starlink on the Moon. This Small-Cap Is Already Building Lunar Internet",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T12:38:01.990125-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX Wants to Build Starlink on the Moon. This Small-Cap Is Already Building Lunar Internet",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T12:38:02.400783-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Fortinet Stock Hits Another 52-Week High \u2014 What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T12:38:02.608209-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Alphabet Stock Slips After Cybersecurity Incident: What to Know",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T12:38:03.069051-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Alphabet Stock Slips After Cybersecurity Incident: What to Know",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T12:38:05.494214-05:00",
+    "symbols": [
+      "MRNA"
+    ],
+    "headline": "Moderna shares are trading higher after a U.S. appeals court ruled that the company is shielded from Arbutus Biopharma and Genevant Sciences\u2019 COVID-19 vaccine patent claims, eliminating an additional $1.3 billion payment under its settlement agreement. Rising COVID-19, influenza and RSV activity ahead of the holiday season could renew investor interest in vaccine demand, providing an additional tailwind for the stock.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T12:38:06.242585-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Fortinet Stock Hits Another 52-Week High \u2014 What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T12:38:07.179550-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "Fortinet Stock Hits Another 52-Week High \u2014 What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T12:38:08.244086-05:00",
     "symbols": [
       "LUNR"
     ],

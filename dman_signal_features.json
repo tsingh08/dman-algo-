@@ -60024,8 +60024,8 @@
 "ai_score": 2,
 "ai_v": 2,
 "ai_p": 0.12,
-"seen": 4,
-"last_ts": "2026-12-29T09:30:15.473300-05:00",
+"seen": 6,
+"last_ts": "2026-12-29T09:33:40.737249-05:00",
 "entry_min": 3.51,
 "entry_max": 3.51
 },
@@ -60048,9 +60048,9 @@
 "rvol": 3.55,
 "atr": 0.7606785714285714,
 "beta": 2.988,
-"catalyst_tier": "",
+"catalyst_tier": "C",
 "catalyst_headline": "",
-"news_boost": false,
+"news_boost": true,
 "regime": "BULL",
 "regime_score": 17,
 "mtf_ok": false,
@@ -60085,13 +60085,13 @@
 "Float/Short": 5,
 "RVOL Tier": 6,
 "Gap Size": 0,
-"News Catalyst": 0
+"News Catalyst": 5
 },
 "ai_score": 1,
 "ai_v": 2,
 "ai_p": 0.12,
-"seen": 4,
-"last_ts": "2026-12-29T09:30:16.169006-05:00",
+"seen": 6,
+"last_ts": "2026-12-29T09:33:41.402865-05:00",
 "entry_min": 6.89,
 "entry_max": 6.89
 }

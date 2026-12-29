@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-28T09:25:32.102937-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Fall After Trump Announces US Strike on Cuba\u2014 SMCI, RKLB, NVDA in Focus (UPDATED)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T09:25:32.107135-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "USA Wholesale Inventories (MoM) For Nov. 0.2% Vs 0.5% Est.; 1.1% Prior (Revised)",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T09:25:32.111169-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "USA Retail Inventories Ex Auto For Nov. -0.3% Vs. 0.6% Prior",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T09:25:32.187929-05:00",
-    "symbols": [
-      "QQQ"
-    ],
-    "headline": "Pentagon Moves To Delist ChangXin Memory Technologies/CXMT From The Section 1260H List Of Chinese Military Companies Operating In The U.S.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-28T09:25:32.192348-05:00",
     "symbols": [
       "QQQ"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T09:33:37.736403-05:00",
+    "symbols": [
+      "USAR"
+    ],
+    "headline": "Analyst Maintains Buy Rating and $10 Price Target for USA Rare Earth",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T09:33:40.136683-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T09:33:40.259468-05:00",
+    "symbols": [
+      "SNOW"
+    ],
+    "headline": "Snowflake Insider Sold Shares Worth $1,646,848, According to a Recent SEC Filing",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T09:33:40.270017-05:00",
+    "symbols": [
+      "RIVN"
+    ],
+    "headline": "Volkswagen to Utilize Rivian Software Architecture for Upcoming ID.Up EV",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

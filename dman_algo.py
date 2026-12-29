@@ -3188,6 +3188,9 @@ TOGGLEABLE_FLAGS = {
     "english": ("ENABLE_NL_COMMANDS",
                 "read plain-English messages as commands. OFF shows the menu "
                 "for anything that is not a /command."),
+    "fairsize": ("FAIR_SIZING",
+                "Size trades from the account's fair value (options at quote mids, "
+                "not Alpaca's marks)"),
     "chat":    ("ENABLE_TELEGRAM_CHAT",
                 "answer questions and remarks in plain words (AI, with web "
                 "search). It can never trade. OFF shows the menu instead."),
@@ -5902,7 +5905,7 @@ def _tg_cmd_spread(parts: list) -> None:
 
     # The per-trade ceiling, same rule the automatic path now enforces. A long
     # debit spread can lose the whole debit, and CRWD did exactly that.
-    _cap = get_effective_account() * MAX_TRADE_LOSS_PCT
+    _cap = get_sizing_equity() * MAX_TRADE_LOSS_PCT
     if float(_plan.get("max_loss", 0)) > _cap:
         send_telegram(f"\u26d4 <b>/spread {_tk} refused</b> — ${_plan['max_loss']:.0f} "
                       f"max loss is over the {MAX_TRADE_LOSS_PCT:.0%} single-trade "
@@ -5919,7 +5922,7 @@ def _tg_cmd_spread(parts: list) -> None:
 
     _lines = [f"\U0001f4ca <b>/spread {_tk}</b> — spot ${_spot:,.2f} · {_why}",
               f"cost ${_plan['total_cost']:.0f} · max loss ${_plan['max_loss']:.0f} "
-              f"({_plan['max_loss'] / max(get_effective_account(), 1) * 100:.1f}% of equity)"]
+              f"({_plan['max_loss'] / max(get_sizing_equity(), 1) * 100:.1f}% of equity)"]
     for _s in ("call", "put"):
         _L = _plan.get(_s)
         if _L:
@@ -6032,7 +6035,8 @@ def _tg_cmd_enter(parts: list, *, plan: Optional[dict] = None) -> Optional[str]:
         # A multi-leg (spread) order has symbol=None; its legs are OCC
         # symbols, so it can never match an equity ticker here anyway.
         _working = {o.symbol.upper() for o in _client.get_orders() if o.symbol}
-        _equity = _float_strict(_client.get_account().equity)
+        # The read stays: a broker that cannot be reached refuses the order.
+        _equity = get_sizing_equity(_float_strict(_client.get_account().equity))
         _cash = _float_strict(_client.get_account().cash)
         # /play sized the offer on equity at quote mids; a stale option mark
         # must not make the same share "too expensive" by the time of the YES.
@@ -6276,7 +6280,7 @@ def _play_options_live(now: Optional[datetime] = None) -> bool:
 
 
 def _play_equity(client) -> float:
-    return _equity_at_quote_mids(client, get_effective_account())
+    return get_sizing_equity()
 
 
 def _play_price(tk: str) -> float:
@@ -7894,7 +7898,7 @@ def format_earnings_spread_telegram(plan: dict, sector_overlap: Optional[list[st
         lines.append(f"📉 PUT debit spread    buy {p['long_strike']:.0f}P / sell {p['short_strike']:.0f}P   "
                      f"exp {date.fromisoformat(p['expiry']).strftime('%b %d')} ({p['dte']}d)")
 
-    eff_acct = get_effective_account()
+    eff_acct = get_sizing_equity()
     pct = (plan["total_cost"] / eff_acct * 100) if eff_acct > 0 else 0
     lines.append(f"Net debit: ${plan['total_cost']:.0f}  ({plan['sets']} set"
                  f"{'s' if plan['sets'] != 1 else ''})  =  {pct:.1f}% of ${eff_acct:,.2f} equity")
@@ -8229,7 +8233,7 @@ def _build_momentum_signal(offer: dict) -> ProSignal:
     )
     stats = WinRateTracker().setup_stats(MOMENTUM_DAY_ONLY_SETUP)
     vix = float(get_market_regime().get("details", {}).get("VIX", VIX_SIZE_BASE))
-    return size_position_kelly(sig, get_effective_account(), stats["win_rate"],
+    return size_position_kelly(sig, get_sizing_equity(), stats["win_rate"],
                                stats["avg_win_r"], stats["avg_loss_r"], vix)
 
 
@@ -12528,7 +12532,7 @@ def run_premarket_early_scan() -> None:
 
             from alpaca.trading.requests import LimitOrderRequest as _LimReq
             from alpaca.trading.enums   import OrderSide as _Side, TimeInForce as _TIF
-            _acct    = get_effective_account()
+            _acct    = get_sizing_equity()
             # SMALLCAP_RISK_PCT(0.02) * MOONSHOT_RISK_MULT(5.0) * risk_mult (up to
             # 1.30 in RISK-ON regimes) can reach 13% on a SINGLE trade, with up to
             # 3 concurrent pre-market entries below and no portfolio-heat check
@@ -17537,7 +17541,7 @@ def _bzone_exposure_room() -> tuple:
     so a skip is reportable instead of silent.
     """
     try:
-        _eq = float(get_effective_account() or 0.0)
+        _eq = float(get_sizing_equity() or 0.0)
         if _eq <= 0:
             return 0.0, "equity unknown — refusing to size"
         _cap = _eq * BZONE_MAX_EXPOSURE_PCT
@@ -21063,7 +21067,7 @@ def run_earnings_spread_scan() -> None:
                     send_telegram(f"\u23ed\ufe0f <b>{c['ticker']} earnings spread NOT "
                                   f"offered</b> — {_why_prem}")
                 continue
-            _per_trade_cap = get_effective_account() * MAX_TRADE_LOSS_PCT
+            _per_trade_cap = get_sizing_equity() * MAX_TRADE_LOSS_PCT
             if plan["max_loss"] > _per_trade_cap:
                 print(f"  \u23ed\ufe0f  {c['ticker']} earnings spread skipped — "
                       f"${plan['max_loss']:.0f} max loss exceeds the "
@@ -21080,7 +21084,7 @@ def run_earnings_spread_scan() -> None:
                         f"of it — CRWD did, exactly.")
                 continue
             _committed = _earnings_spread_committed_risk(pending)
-            _cap = (get_effective_account() * EARNINGS_SPREAD_MAX_AGGREGATE_RISK_PCT
+            _cap = (get_sizing_equity() * EARNINGS_SPREAD_MAX_AGGREGATE_RISK_PCT
                     * _strategy_size_mult(_is_event_option_setup))
             if _committed + plan["max_loss"] > _cap:
                 print(f"  ⏭️  {c['ticker']} earnings spread skipped — aggregate risk cap "
@@ -22836,6 +22840,62 @@ def get_effective_account() -> float:
     return max(adjusted, ACCOUNT_SIZE * 0.5)   # floor at 50% of configured size
 
 
+FAIR_SIZING = True                # /flags fairsize off -> size on Alpaca's raw equity again
+SIZING_EQUITY_TTL_S = 60
+_sizing_equity_cache: dict = {"value": 0.0, "base": 0.0, "ts": 0.0, "client": None}
+
+
+def get_sizing_equity(raw: Optional[float] = None) -> float:
+    """Account value that trade sizes and their caps are a percentage of:
+    Alpaca's equity with the option legs at live quote mids, not at its marks.
+    `raw` is what to use when that can't be worked out (default
+    get_effective_account()).
+
+    2026-12-29 (operator decision): pre-market the operator's AMD 610/620
+    spread was marked long-leg-at-bid, short-leg-at-ask, -$475 for a spread
+    paid $286. Equity read $1,341 against ~$2,120 real, so the 20% options cap
+    came to $268, under the $300 option budget, and every option entry would
+    have been refused over a mark.
+
+    Never loosens on a guess:
+      * account and positions are read back to back and must add up; marks jump
+        at the open and one side read before the jump would count it twice;
+      * a leg with no two-sided quote -> `raw`;
+      * above Alpaca's own figure the options count for at most what was paid
+        for them, so a junk wide quote cannot inflate a size.
+
+    Sizing only. The daily loss limit, its baseline and the P&L ledger stay on
+    broker equity (they correct for marks themselves, or must match fills)."""
+    _base = get_effective_account() if raw is None else raw
+    if not flag("FAIR_SIZING", FAIR_SIZING):
+        return _base
+    _c, _val, _client = _sizing_equity_cache, _base, None
+    try:
+        _client = get_alpaca_client()
+        if (_c["value"] > 0 and _c["base"] == _base and _c["client"] is _client
+                and time.time() - _c["ts"] <= SIZING_EQUITY_TTL_S):
+            return _c["value"]
+        if _client is not None:
+            _acct, _pos = _client.get_account(), _client.get_all_positions()
+            _eq = _equity_payload_float(getattr(_acct, "equity", 0) or 0)
+            _cash = _equity_payload_float(getattr(_acct, "cash", 0) or 0)
+            if _eq > 0 and isinstance(_pos, (list, tuple)):
+                _mv = sum(float(p.market_value or 0) for p in _pos)
+                _opt = _option_marks_vs_mids(_pos)
+                if _opt and abs(_cash + _mv - _eq) <= max(5.0, _eq * 0.01):
+                    _mark, _mid = _opt
+                    if _mid > _mark:
+                        _paid = sum(float(p.qty) * float(p.avg_entry_price) * 100
+                                    for p in _pos if _parse_occ_symbol(str(p.symbol)))
+                        _mid = min(_mid, max(_mark, _paid))
+                    if _eq + _mid - _mark > 0:
+                        _val = round(_eq + _mid - _mark, 2)
+    except Exception as exc:
+        _log_swallowed("sizing equity", exc)
+    _c.update(value=_val, base=_base, ts=time.time(), client=_client)
+    return _val
+
+
 def _elevated_size_reason(sig) -> Optional[str]:
     """Why `sig` qualifies for the larger ELEVATED budget, or None.
 
@@ -22963,7 +23023,7 @@ def _clamp_option_budget(raw: float) -> float:
     rather than this quietly sizing up into money that is not there.
     """
     try:
-        if get_effective_account() < OPTIONS_CONTRACT_BUDGET_MIN:
+        if get_sizing_equity() < OPTIONS_CONTRACT_BUDGET_MIN:
             return raw
     except Exception:
         return raw
@@ -22989,7 +23049,7 @@ def _options_aggregate_room(new_premium: float) -> Optional[str]:
     single-session loss underneath it makes that limit decorative.
     """
     try:
-        _eq = get_effective_account()
+        _eq = get_sizing_equity()
         if _eq <= 0:
             return None
         _cur = _open_options_premium_at_risk()
@@ -23006,15 +23066,15 @@ def _options_aggregate_room(new_premium: float) -> Optional[str]:
 def _options_position_budget(sig=None) -> float:
     """Target dollar budget for one options trade — see OPTIONS_MAX_POSITION_PCT's
     docstring for why this replaced a flat dollar constant. Computed fresh on
-    every call (not cached) so it always reflects get_effective_account()'s own
-    5-min-cached live equity, not a stale snapshot from whenever this was last read.
+    every call (not cached) so it always reflects get_sizing_equity(), not a
+    stale snapshot from whenever this was last read.
 
     Two tiers (see MAX_TRADE_LOSS_PCT). `sig`, when given and qualifying via
     _elevated_size_reason(), gets the larger one. Omitting `sig` always
     returns the BASE budget, so any caller that has not opted in explicitly
     cannot accidentally size up.
     """
-    _eq = get_effective_account()
+    _eq = get_sizing_equity()
     # min() with the loss ceiling, not a bare multiply: an option's max loss
     # IS its premium, so the budget and the worst case are the same number.
     # OPTIONS_MAX_POSITION_PCT stays the strategy target (what you'd want at
@@ -23528,7 +23588,7 @@ def build_earnings_spread_plan(client, ticker: str, current_price: float,
     nothing viable fits (never a degenerate 0-contract/0-cost plan — a skip
     is explicit, with a reason, not silent).
     """
-    budget = get_effective_account() * EARNINGS_SPREAD_RISK_PCT
+    budget = get_sizing_equity() * EARNINGS_SPREAD_RISK_PCT
 
     moves = _last_n_earnings_moves(ticker)
     go_single_sided = None   # None = double spread; "CALL" or "PUT" = single-sided
@@ -25947,7 +26007,7 @@ def score_signal(signal: ProSignal, df: pd.DataFrame,
     _vix_now = float(regime.get("details", {}).get("VIX", VIX_SIZE_BASE))
     signal = size_position_kelly(
         signal,
-        account    = get_effective_account(),
+        account    = get_sizing_equity(),
         win_rate   = max(0.5, setup_s["win_rate"]),
         avg_win_r  = max(1.5, setup_s["avg_win_r"]),
         avg_loss_r = max(1.0, setup_s["avg_loss_r"]),
@@ -26296,7 +26356,7 @@ def detect_low_float_catalyst(df: pd.DataFrame, ticker: str) -> Optional[ProSign
         )
 
         # Position sizing — Moon Shot tier gets MOONSHOT_RISK_MULT allocation; normal uses SMALLCAP_RISK_PCT.
-        acct      = get_effective_account()
+        acct      = get_sizing_equity()
         risk_pct  = SMALLCAP_RISK_PCT * (MOONSHOT_RISK_MULT if moonshot else 1.0)
         # SMALLCAP_RISK_PCT(0.02) * MOONSHOT_RISK_MULT(5.0) = 10% — bigger than
         # PORTFOLIO_HEAT_LIMIT (6% across ALL open positions combined), which
@@ -26644,7 +26704,7 @@ def strangle_budget() -> float:
     the flat $400 was 15.7% of a $2,542 account on one event. The advisory used
     to call this "1% acct risk". Unreadable equity -> the flat cap."""
     try:
-        _eq = float(get_effective_account())
+        _eq = float(get_sizing_equity())
         if _eq > 0:
             # Research size until event options prove an edge over SPY:
             # 11 live round trips lost ~$305 (tear sheet, 2026-10-31).
@@ -29979,7 +30039,7 @@ def _dip_candidates_notify(cands: list, n: int, mean: float, wr: float) -> None:
         print("  \U0001f4d0 dip candidates: MASSIVE_API_KEY unset, earnings "
               "unverifiable -- not offered")
         return
-    _budget = get_effective_account() * MANUAL_ENTRY_EQUITY_PCT
+    _budget = get_sizing_equity() * MANUAL_ENTRY_EQUITY_PCT
     _d0 = _et_today()
     _ok = []
     for c in sorted(cands, key=lambda c: c["rsi2"]):
@@ -32154,7 +32214,7 @@ def run_pro_scanner(tickers: list[str] = WATCHLIST,
     # in the common case (this runs well within that window of the earlier call).
     heat_capped: list[ProSignal] = []
     _heat_excluded: list[str] = []
-    eff_account = get_effective_account()
+    eff_account = get_sizing_equity()
     total_risk_pct = 0.0
     total_risk_pct = _scan_portfolio_heat(eff_account, total_risk_pct)
     if total_risk_pct > 0:
@@ -32229,7 +32289,7 @@ def run_pro_scanner(tickers: list[str] = WATCHLIST,
 
 def print_pro_signal(s: ProSignal):
     arrow  = "🟢 LONG " if s.bias == "LONG" else "🔴 SHORT"
-    pct    = round(s.cost / get_effective_account() * 100, 1)
+    pct    = round(s.cost / get_sizing_equity() * 100, 1)
     kelly  = round(s.kelly_frac * 100, 2)
     beta_str = f"  Beta: {s.beta:.1f}x" if s.beta != 1.0 else ""
     print(f"{arrow}  {s.ticker}  ─  {s.setup}")
@@ -32325,7 +32385,7 @@ class _PointInTimeData:
                    "setup probation", "defensive-rotation penalty", "AI score")
     _PATCH = ("fetch_df", "fetch_weekly", "get_beta", "check_insider_activity",
               "_get_short_float_data", "_check_earnings_already_reported",
-              "_fetch_massive_earnings", "get_effective_account", "_et_today",
+              "_fetch_massive_earnings", "get_effective_account", "get_sizing_equity", "_et_today",
               "datetime", "is_market_open")
 
     def __init__(self, equity: float = 10_000.0):
@@ -32360,6 +32420,7 @@ class _PointInTimeData:
         g["_check_earnings_already_reported"] = lambda ticker, hours_back=14: False
         g["_fetch_massive_earnings"] = self._earnings
         g["get_effective_account"] = lambda: self.equity
+        g["get_sizing_equity"] = lambda raw=None: self.equity
         g["_et_today"] = lambda: self.asof or self._saved["_et_today"]()
         g["is_market_open"] = lambda: False
         return self
@@ -38143,7 +38204,7 @@ def _submit_path_shares(_naked_open, _options_only_overnight, _options_was_attem
             if _naked_ok:
                 sig.no_stop_entry = True
                 sig.swing_mode    = True
-                sig.shares = _pdt_zero_share_size(sig.entry, get_effective_account())
+                sig.shares = _pdt_zero_share_size(sig.entry, get_sizing_equity())
                 sig.cost   = round(sig.shares * sig.entry, 2)
                 if sig.shares <= 0:
                     print(f"  \u23ed\ufe0f  {sig.ticker}: naked-share size rounds to 0 "
@@ -38160,7 +38221,7 @@ def _submit_path_shares(_naked_open, _options_only_overnight, _options_was_attem
                     "No options chain exists, so this could not be an option. No "
                     "stop today: a same-day stop fill would be day trade #4. Sized "
                     f"so a -{PDT_ZERO_SHARES_ASSUMED_GAP*100:.0f}% overnight gap "
-                    f"costs about ${get_effective_account()*MAX_TRADE_LOSS_PCT:,.0f}.\n"
+                    f"costs about ${get_sizing_equity()*MAX_TRADE_LOSS_PCT:,.0f}.\n"
                     "<b>Unprotected until a stop goes on next session.</b>")
                 oid, _submit_err = submit_alpaca_trade(sig)
             else:
@@ -38684,7 +38745,7 @@ def _submit_signals_to_alpaca(signals: list[ProSignal], size_mult: float = 1.0) 
         # exactly the situation it exists for. Re-derive it from the price
         # actually being submitted.
         if getattr(sig, "no_stop_entry", False):
-            _eq_now = get_effective_account()
+            _eq_now = get_sizing_equity()
             sig.shares = _pdt_zero_share_size(sig.entry, _eq_now)
             sig.cost   = round(sig.shares * sig.entry, 2)
             if sig.shares <= 0:

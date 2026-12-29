@@ -160,6 +160,7 @@ def run(name, over):
         patch.object(a, "SHARE_MIN_REWARD_RISK", 0.0),
         patch.object(a, "validate_entry_price", return_value=cfg["valid"]),
         patch.object(a, "get_effective_account", return_value=cfg["equity"]),
+        patch.object(a, "get_sizing_equity", return_value=cfg["equity"]),
         patch.object(a, "PositionTracker", return_value=pt),
         patch.object(a, "_pdt_zero_shares_active", return_value=(True, "armed")),
         patch.object(a, "_is_duplicate_alert", return_value=False),

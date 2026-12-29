@@ -51,7 +51,7 @@
   "flag",
   "get_alpaca_client",
   "get_alpaca_data_client",
-  "get_effective_account",
+  "get_sizing_equity",
   "get_this_month_loss",
   "get_todays_loss",
   "is_halted",
@@ -112,6 +112,11 @@
     [
      "flag",
      "('ENABLE_NL_COMMANDS', True)",
+     "[]"
+    ],
+    [
+     "flag",
+     "('FAIR_SIZING', True)",
      "[]"
     ],
     [
@@ -238,6 +243,11 @@
     [
      "flag",
      "('ENABLE_NL_COMMANDS', True)",
+     "[]"
+    ],
+    [
+     "flag",
+     "('FAIR_SIZING', True)",
      "[]"
     ],
     [
@@ -404,7 +414,7 @@
    "calls": [
     [
      "send_telegram",
-     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, chat, dipauto, dmanauto, english, entryrule, market, mspread, options, pdtretired, putspread, q",
+     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, chat, dipauto, dmanauto, english, entryrule, fairsize, market, mspread, options, pdtretired, pu",
      "[]"
     ]
    ],
@@ -415,7 +425,7 @@
    "calls": [
     [
      "send_telegram",
-     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, chat, dipauto, dmanauto, english, entryrule, market, mspread, options, pdtretired, putspread, q",
+     "('❓ Unknown flag <b>bogus</b>. Known: accum, automerge, beargap, chat, dipauto, dmanauto, english, entryrule, fairsize, market, mspread, options, pdtretired, pu",
      "[]"
     ]
    ],

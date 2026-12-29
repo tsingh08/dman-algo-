@@ -11589,6 +11589,7 @@ class TestTelegramOptionsBrowseAndBuy(unittest.TestCase):
             # coercion produces a near-zero budget, rejecting every test
             # trade as "over the per-trade cap" before it ever stages.
             patch.object(a, "get_effective_account", return_value=25_000.0),
+            patch.object(a, "get_sizing_equity", return_value=25_000.0),
             # is_on_probation() now also factors into the manual-buy cap
             # (2026-08-21 fix) -- without mocking this, tests read whatever
             # the REAL dman_probation.json on disk happens to say, the
@@ -32089,13 +32090,13 @@ class TestTwoCapsGovernedTheSameRisk(unittest.TestCase):
         """Order matters only for which message the operator gets, but the
         per-trade ceiling is the harder rule so it should speak first."""
         src = inspect.getsource(a)
-        _pt = src.index("_per_trade_cap = get_effective_account()")
-        _agg = src.index("_cap = (get_effective_account() * EARNINGS_SPREAD_MAX_AGGREGATE_RISK_PCT")
+        _pt = src.index("_per_trade_cap = get_sizing_equity()")
+        _agg = src.index("_cap = (get_sizing_equity() * EARNINGS_SPREAD_MAX_AGGREGATE_RISK_PCT")
         self.assertLess(_pt, _agg)
 
     def test_it_compares_max_loss_not_premium_paid(self):
         src = inspect.getsource(a)
-        i = src.index("_per_trade_cap = get_effective_account()")
+        i = src.index("_per_trade_cap = get_sizing_equity()")
         window = src[i:i + 400]
         self.assertIn('plan["max_loss"] > _per_trade_cap', window)
 
@@ -32105,7 +32106,7 @@ class TestTwoCapsGovernedTheSameRisk(unittest.TestCase):
         variable NAME, which the swap leaves alone. The ceiling has to be the
         10% one or the check silently becomes a no-op."""
         src = inspect.getsource(a)
-        i = src.index("_per_trade_cap = get_effective_account()")
+        i = src.index("_per_trade_cap = get_sizing_equity()")
         line = src[i:src.index(chr(10), i)]
         self.assertIn("MAX_TRADE_LOSS_PCT", line)
         self.assertNotIn("AGGREGATE", line)
@@ -34243,6 +34244,93 @@ class TestSpreadShortLegIsBeyondTheLong(unittest.TestCase):
         src = inspect.getsource(a._find_spread_legs)
         self.assertIn("float(c.strike_price) > long_strike if is_call", src)
         self.assertNotIn("if float(c.strike_price) != long_strike]", src)
+
+
+class TestSizingEquityIsFairValue(unittest.TestCase):
+    """2026-12-29: Alpaca marked the operator's AMD spread long leg at its bid
+    and short leg at its ask, so equity read $1,341 against ~$2,120 at quote
+    mids and the 20% options cap ($268) sat under the $300 option budget."""
+
+    LG, SH = "AMD270716C00610000", "AMD270716C00620000"
+
+    def setUp(self):
+        self._orig = dict(a._sizing_equity_cache)
+        a._sizing_equity_cache.update(value=0.0, base=0.0, ts=0.0, client=None)
+        self.addCleanup(lambda: a._sizing_equity_cache.update(self._orig))
+        self.cl = MagicMock()
+        self._account(1341.0)
+        self.snaps = {self.LG: {"bid": 43.10, "ask": 50.25, "mid": 46.68},
+                      self.SH: {"bid": 40.85, "ask": 47.85, "mid": 44.35}}
+
+    def _account(self, equity, cash=1000.0, long_mv=4310.0, short_mv=-4785.0, shares=816.0):
+        self.cl.get_account.return_value = SimpleNamespace(equity=str(equity), cash=str(cash))
+        self.cl.get_all_positions.return_value = [
+            SimpleNamespace(symbol="META", qty="1", avg_entry_price="700", market_value=str(shares)),
+            SimpleNamespace(symbol=self.LG, qty="1", avg_entry_price="59.63", market_value=str(long_mv)),
+            SimpleNamespace(symbol=self.SH, qty="-1", avg_entry_price="56.77", market_value=str(short_mv))]
+
+    def _run(self, base=1341.0, fn=None, on=True):
+        with patch.object(a, "get_effective_account", return_value=base), \
+             patch.object(a, "get_alpaca_client", return_value=self.cl), \
+             patch.object(a, "flag", side_effect=lambda n, d: on if n == "FAIR_SIZING" else d), \
+             patch.object(a, "_get_option_snapshot", side_effect=lambda s: self.snaps.get(s)):
+            return (fn or a.get_sizing_equity)()
+
+    def test_options_count_at_quote_mids(self):
+        # -$475 of marks -> +$233 at the mids
+        self.assertAlmostEqual(self._run(), 1341 + 475 + 233, places=2)
+
+    def test_an_option_entry_is_no_longer_refused_over_a_mark(self):
+        with patch.object(a, "_open_options_premium_at_risk", return_value=0.0):
+            self.assertIsNone(self._run(fn=lambda: a._options_aggregate_room(300.0)))
+            self.assertIn("aggregate cap", self._run(fn=lambda: a._options_aggregate_room(300.0), on=False))
+
+    def test_a_junk_wide_quote_counts_for_no_more_than_was_paid(self):
+        self.snaps[self.LG] = {"bid": 1.0, "ask": 199.0, "mid": 100.0}
+        self.assertAlmostEqual(self._run(), 1341 + 475 + 286, places=2)   # paid $286
+
+    def test_marks_above_the_mids_are_brought_down(self):
+        self._account(2816.0, long_mv=5785.0)                 # spread marked +$1,000
+        self.assertAlmostEqual(self._run(base=2816.0), 2816 - 1000 + 233, places=2)
+
+    def test_a_leg_without_a_quote_leaves_alpacas_figure(self):
+        del self.snaps[self.SH]
+        self.assertEqual(self._run(), 1341.0)
+
+    def test_account_and_positions_that_do_not_add_up_are_not_used(self):
+        """The marks jumped between the two reads: equity already recovered,
+        positions still low would count the recovery twice."""
+        self.cl.get_account.return_value = SimpleNamespace(equity="2050", cash="1000")
+        self.assertEqual(self._run(base=2050.0), 2050.0)
+
+    def test_a_broker_error_leaves_the_base(self):
+        self.cl.get_all_positions.side_effect = Exception("api")
+        self.assertEqual(self._run(), 1341.0)
+
+    def test_no_options_held_changes_nothing(self):
+        self.cl.get_all_positions.return_value = self.cl.get_all_positions.return_value[:1]
+        self.cl.get_account.return_value = SimpleNamespace(equity="1816", cash="1000")
+        self.assertEqual(self._run(base=1816.0), 1816.0)
+
+    def test_the_switch_turns_it_off(self):
+        self.assertEqual(self._run(on=False), 1341.0)
+
+    def test_quotes_are_not_refetched_for_every_signal(self):
+        self._run(); self._run()
+        self.assertEqual(self.cl.get_all_positions.call_count, 1)
+
+    def test_loss_limit_baseline_and_ledger_stay_on_broker_equity(self):
+        for fn in (a.get_todays_loss, a._live_equity_no_fallback, a._get_day_start_equity,
+                   a._close_pnl_acct_pct, a.get_effective_account):
+            self.assertNotIn("get_sizing_equity", inspect.getsource(fn), fn.__name__)
+        with open(os.path.join(os.path.dirname(os.path.abspath(a.__file__)), "dman_daemon.py"),
+                  encoding="utf-8") as f:
+            self.assertIn("_eq_now = algo.get_effective_account()", f.read())
+
+    def test_every_sizing_path_uses_it(self):
+        src = inspect.getsource(a)
+        self.assertNotRegex(src, r"get_effective_account\(\)\s*\*")
+        self.assertNotIn("account    = get_effective_account()", src)
 
 
 class TestMockEquityCannotPoisonTheCache(unittest.TestCase):

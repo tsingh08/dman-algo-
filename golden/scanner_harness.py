@@ -157,6 +157,7 @@ def run(name, over):
         patch.object(a, "ENABLE_SMALLCAP", False),
         patch.object(a, "_scan_portfolio_heat", return_value=cfg["heat"]),
         patch.object(a, "get_effective_account", return_value=cfg["equity"]),
+        patch.object(a, "get_sizing_equity", return_value=cfg["equity"]),
         patch.object(a, "_apply_sector_concentration_cap", side_effect=lambda s: s),
         patch.object(a, "_finalize_and_alert_signals",
                      side_effect=lambda s, *x: finalized.extend(getattr(z, "ticker", "?") for z in s)),

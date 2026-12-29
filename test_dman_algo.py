@@ -105,6 +105,7 @@ _wl_isolation = None
 _journal_isolation = None
 _spreads_only_isolation = None
 _halt_isolation = None
+_ps_view_isolation = None
 _probation_isolation = None
 _outcomes_isolation = None
 _state_write_isolation: list = []
@@ -167,6 +168,12 @@ def setUpModule():
         a, "LIVE_OUTCOMES_FILE",
         os.path.join(tempfile.gettempdir(), "dman_live_outcomes_test_isolation_absent.csv"))
     _outcomes_isolation.start()
+    # dman_put_spreads.json is live state too, and since 2026-12-28 it holds an
+    # open spread that breaker tests must not go looking for at a mock broker.
+    # TestPutSpreadInTheDailyBreaker runs the real function.
+    global _ps_view_isolation
+    _ps_view_isolation = patch.object(a, "_putspread_breaker_view", return_value=({}, 0.0))
+    _ps_view_isolation.start()
     global _halt_isolation
     _halt_isolation = patch.object(
         a, "_daily_loss_limit_hit",
@@ -18938,6 +18945,90 @@ class TestOperatorSleeveOutOfDailyLoss(unittest.TestCase):
                 self.assertEqual(a._day_start_sleeve(), {"OCC": -48.0})
                 a._get_day_start_equity(2260.0)          # already set: no re-read
                 self.assertEqual(m.call_count, 1)
+
+
+_REAL_PS_VIEW = a._putspread_breaker_view      # bound before setUpModule patches it
+
+
+class TestPutSpreadInTheDailyBreaker(unittest.TestCase):
+    """2026-12-29: the first morning that opens with a sleeve spread on the
+    books. A junk 09:25 mark on it must neither latch a halt nor hide a loss,
+    and a real loss on it must still count."""
+    S, L = "SPY270129P00723000", "SPY270129P00721000"
+    PRIOR = 2126.0                       # equity at the prior close, spread marked -$37
+
+    def setUp(self):
+        _td = tempfile.TemporaryDirectory()
+        self.addCleanup(_td.cleanup)
+        self.ps = os.path.join(_td.name, "ps.json")
+        self.dse = os.path.join(_td.name, "dse.json")
+        self._write([{"status": "open", "short_occ": self.S, "long_occ": self.L,
+                      "short_k": 723.0, "long_k": 721.0, "qty": 1, "credit": 0.37}])
+
+    def _write(self, rows):
+        with open(self.ps, "w") as f:
+            json.dump(rows, f)
+
+    def _at(self, mark, quote, held=True, other=0.0):
+        """Today's loss with the spread marked at `mark` dollars by Alpaca
+        (prior close -37) and the rest of the algo's book `other` on the day.
+        `quote` = (mid, natural width) or None. The first call of a test
+        writes the day's baseline."""
+        cl = MagicMock()
+        cl.get_all_positions.return_value = [
+            SimpleNamespace(symbol=self.S, market_value=str(mark - 500.0),
+                            unrealized_intraday_pl=str(mark + 37.0)),
+            SimpleNamespace(symbol=self.L, market_value="500.0", unrealized_intraday_pl="0"),
+        ] if held else []
+        q = None if quote is None else {"mid": quote[0], "open_natural": quote[0] - quote[1] / 2,
+                                        "close_natural": quote[0] + quote[1] / 2}
+        with patch.object(a, "PUTSPREAD_FILE", self.ps), \
+             patch.object(a, "_DAY_START_EQUITY_FILE", self.dse), \
+             patch.object(a, "_putspread_breaker_view", _REAL_PS_VIEW), \
+             patch.object(a, "_putspread_quote", return_value=q), \
+             patch.object(a, "get_alpaca_client", return_value=cl), \
+             patch.object(a, "_operator_sleeve_intraday_by_symbol", return_value={}), \
+             patch.object(a, "_period_pnl_total", return_value=0.0), \
+             patch.object(a, "_live_equity_no_fallback",
+                          return_value=self.PRIOR + mark + 37.0 + other):
+            return a.get_todays_loss()
+
+    def test_a_too_good_premarket_mark_is_not_a_false_halt(self):
+        self.assertAlmostEqual(self._at(60.0, None), 0.0, places=6)           # +$97 of junk at 09:25
+        self.assertAlmostEqual(self._at(-37.0, (0.37, 0.10)), 0.0, places=6)  # quotes back, nothing happened
+
+    def test_a_too_bad_premarket_mark_does_not_hide_a_loss(self):
+        self._at(-190.0, None)                                                # baseline $153 too low
+        v = self._at(-37.0, (0.37, 0.10), other=-80.0)
+        self.assertAlmostEqual(v, -80.0 / (self.PRIOR - 153.0) * 100, places=4)
+        self.assertLess(v, -(a.DAILY_LOSS_LIMIT * 100))
+
+    def test_a_real_loss_on_the_spread_counts(self):
+        self._at(-37.0, (0.37, 0.10))
+        self.assertAlmostEqual(self._at(-117.0, (1.17, 0.10)), -80.0 / self.PRIOR * 100, places=4)
+
+    def test_an_intraday_junk_mark_with_unusable_quotes_reads_as_no_move(self):
+        self._at(-37.0, (0.37, 0.10))
+        for quote in (None, (1.60, 3.00), (0.37, -0.20)):          # missing, absurdly wide, crossed
+            self.assertAlmostEqual(self._at(-300.0, quote), 0.0, places=6)
+
+    def test_value_is_held_inside_the_width(self):
+        self._at(-37.0, (0.37, 0.10))
+        self.assertAlmostEqual(self._at(-260.0, (2.60, 0.10)), -163.0 / self.PRIOR * 100, places=4)
+
+    def test_a_spread_closed_today_counts_from_the_prior_close(self):
+        self._at(-190.0, None)
+        # Bought back at 0.18: +$19 against the -$37 close, now cash in equity.
+        self._write([{"status": "closed", "short_occ": self.S, "long_occ": self.L}])
+        v = self._at(-18.0, None, held=False, other=-80.0)
+        self.assertAlmostEqual(v, (19.0 - 80.0) / (self.PRIOR - 153.0) * 100, places=4)
+
+    def test_a_broker_error_leaves_the_old_measure(self):
+        cl = MagicMock()
+        cl.get_all_positions.side_effect = RuntimeError("503")
+        with patch.object(a, "PUTSPREAD_FILE", self.ps), \
+             patch.object(a, "get_alpaca_client", return_value=cl):
+            self.assertEqual(_REAL_PS_VIEW(), ({}, 0.0))
 
 
 class TestDailyLossHaltLatches(unittest.TestCase):

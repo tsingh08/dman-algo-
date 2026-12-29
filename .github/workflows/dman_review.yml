@@ -266,6 +266,14 @@ jobs:
           If you are not sure whether something needs a human decision, say
           so explicitly rather than assuming an answer.
 
+          SPY PUT-SPREAD SLEEVE. The algo also trades SPY put credit spreads,
+          and they are NOT in dman_positions.json: read dman_put_spreads.json,
+          where a row with status "open" is a live algo position, "pending" a
+          working order and "expired" an order that never filled. Always
+          report open rows (strikes, expiry, credit, max loss) and entries or
+          closes dated today (2026-12-28: the report said "nothing open, no
+          live algo trades" two hours after the first spread filled).
+
           OPERATOR CORE HOLDS. Every symbol set CORE_HOLD_<SYM>: true in
           dman_flags.json is the operator'"'"'s own long-term position, not the
           algo'"'"'s: no stop on purpose, left out of the daily loss breaker and

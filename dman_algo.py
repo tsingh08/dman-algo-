@@ -21856,7 +21856,8 @@ def get_todays_loss() -> float:
             # is read fresh, so re-read equity fresh too when it applies:
             # the shared cache can be 5 minutes older than the positions.
             _sleeve = _operator_sleeve_intraday_by_symbol()
-            if _sleeve:
+            _ps_legs, _ps_gap = _putspread_breaker_view()
+            if _sleeve or _ps_legs:
                 _live_equity_cache["ts"] = 0.0
                 _eq = _live_equity_no_fallback() or _eq
             _base = _get_day_start_equity(_eq, sleeve=_sleeve)
@@ -21874,7 +21875,12 @@ def get_todays_loss() -> float:
                 # goes back to counting in full.
                 _at_base = _day_start_sleeve()
                 _adj = sum(_v - _at_base.get(_k, 0.0) for _k, _v in _sleeve.items())
-                return min(_recorded, (_eq - _adj - _base) / _base * 100.0)
+                # The bot's own SPY spread stays IN, at a fair price: _ps_gap
+                # corrects the mark now, and what the 09:25 mark had moved it
+                # by comes back out of the baseline -- also once it is closed,
+                # so its realized day counts from the prior close.
+                _move = _eq + _ps_gap - _adj - _base + sum(_day_start_putspread().values())
+                return min(_recorded, _move / _base * 100.0)
     except Exception:
         pass
     return _recorded
@@ -28225,6 +28231,7 @@ PUTSPREAD_ENTRY_END_HHMM  = 1500
 PUTSPREAD_EXPIRY_CLOSE_HHMM = 1500   # on expiry day: buy it back, never hold into settlement
 PUTSPREAD_ORDER_TTL_MIN   = 15       # an unfilled DAY limit is cancelled and repriced after this
 PUTSPREAD_MAX_ATTEMPTS_PER_DAY = 3
+PUTSPREAD_SANE_QUOTE_WIDTH = 0.50     # $/share between the natural credit and debit; wider = not a price
 _PUTSPREAD_LOCK = threading.RLock()
 
 
@@ -28316,6 +28323,51 @@ def _putspread_quote(short_occ: str, long_occ: str) -> Optional[dict]:
     return {"mid": round(_s["mid"] - _l["mid"], 2),
             "open_natural": round(_s["bid"] - _l["ask"], 2),     # credit if sold now
             "close_natural": round(_s["ask"] - _l["bid"], 2)}    # debit to buy back now
+
+
+def _putspread_breaker_view() -> tuple[dict, float]:
+    """(per-leg intraday P&L on Alpaca's marks, dollars to add to account
+    equity so each live spread counts at a fair price) for the daily breaker.
+
+    2026-12-29 is the first morning the account wakes up holding a sleeve
+    spread. The baseline is read ~09:25 ET, when option marks are junk: on
+    2026-12-28 the operator's AMD and NVDA spreads stood $685 under their
+    prior close at that moment. Core holds are netted out of the breaker; the
+    sleeve is the algo's own risk and is not, so one bad mark could latch a
+    false halt for the whole day, or hide a real loss of the same size.
+
+    Fair = the quote mid held inside [0, width], the only values a vertical
+    can have. Quotes too wide to be a price (or missing) read as "no move
+    since the prior close": the loss is capped by the width either way, and a
+    latched halt does not come back when the quote does."""
+    try:
+        _rows = [r for r in _putspread_load() if r.get("status") in ("pending", "open")]
+        if not _rows:
+            return {}, 0.0
+        _c = get_alpaca_client()
+        if _c is None:
+            return {}, 0.0
+        _pos = {str(getattr(p, "symbol", "") or "").upper(): p for p in _c.get_all_positions()}
+        _by: dict = {}
+        _gap = 0.0
+        for r in _rows:
+            _s, _l = str(r["short_occ"]).upper(), str(r["long_occ"]).upper()
+            if _s not in _pos or _l not in _pos:
+                continue                       # not filled yet, or legged out: Alpaca's number stands
+            _pl = {k: float(getattr(_pos[k], "unrealized_intraday_pl", 0) or 0) for k in (_s, _l)}
+            _mark = sum(float(getattr(_pos[k], "market_value", 0) or 0) for k in (_s, _l))
+            _by.update(_pl)
+            _q = _putspread_quote(r["short_occ"], r["long_occ"])
+            if _q and 0 <= _q["close_natural"] - _q["open_natural"] <= PUTSPREAD_SANE_QUOTE_WIDTH:
+                _width = float(r["short_k"]) - float(r["long_k"])
+                _fair = -min(max(_q["mid"], 0.0), _width) * 100 * int(r.get("qty") or 1)
+            else:
+                _fair = _mark - sum(_pl.values())
+            _gap += _fair - _mark
+        return _by, _gap
+    except Exception as exc:
+        _log_swallowed("put spread breaker view", exc)
+        return {}, 0.0
 
 
 def _putspread_submit(client, short_occ: str, long_occ: str, qty: int,
@@ -34550,15 +34602,25 @@ def _day_start_sleeve() -> dict:
     """The operator sleeve's per-symbol intraday P&L as it stood when today's
     baseline was written; {} when there is no baseline for today or it was
     written without one (then the whole sleeve move comes out, as before)."""
+    return _day_start_snapshot("sleeve")
+
+
+def _day_start_putspread() -> dict:
+    """The put-spread sleeve legs' intraday P&L (Alpaca's marks) inside
+    today's baseline; {} when none was held. See _putspread_breaker_view()."""
+    return _day_start_snapshot("putspread")
+
+
+def _day_start_snapshot(key: str) -> dict:
     try:
         with open(_DAY_START_EQUITY_FILE) as f:
             data = json.load(f)
         if data.get("date") == datetime.now(ET).date().isoformat():
-            return {str(k): float(v) for k, v in (data.get("sleeve") or {}).items()}
+            return {str(k): float(v) for k, v in (data.get(key) or {}).items()}
     except FileNotFoundError:
         pass
     except Exception as exc:
-        _log_swallowed("day-start sleeve snapshot", exc)
+        _log_swallowed(f"day-start {key} snapshot", exc)
     return {}
 
 
@@ -34599,6 +34661,9 @@ def _get_day_start_equity(current_equity: float, sleeve: Optional[dict] = None) 
     _row = {"date": today_str, "equity": current_equity}
     if sleeve:
         _row["sleeve"] = {str(k): round(float(v), 2) for k, v in sleeve.items()}
+    _ps_legs = _putspread_breaker_view()[0]
+    if _ps_legs:
+        _row["putspread"] = {str(k): round(float(v), 2) for k, v in _ps_legs.items()}
     _write_json_atomic(_DAY_START_EQUITY_FILE, _row)
     return current_equity
 

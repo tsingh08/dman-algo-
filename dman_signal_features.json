@@ -59989,7 +59989,7 @@
 "regime_score": 17,
 "mtf_ok": false,
 "regime_ok": true,
-"earnings_ok": true,
+"earnings_ok": false,
 "macro_ok": true,
 "divergence_free": true,
 "breakdown": {
@@ -60000,7 +60000,7 @@
 "Sector ETF": 0,
 "AI Theme": 0,
 "Insider": 0,
-"Earnings": 5,
+"Earnings": 0,
 "Macro": 5,
 "Earn React": 0,
 "Fibonacci": 0,
@@ -60024,8 +60024,8 @@
 "ai_score": 2,
 "ai_v": 2,
 "ai_p": 0.12,
-"seen": 36,
-"last_ts": "2026-12-29T11:53:57.205027-05:00",
+"seen": 38,
+"last_ts": "2026-12-29T12:04:12.007256-05:00",
 "entry_min": 3.51,
 "entry_max": 3.51
 },

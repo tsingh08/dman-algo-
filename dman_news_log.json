@@ -1,85 +1,5 @@
 [
   {
-    "ts": "2026-12-28T09:36:40.706685-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Strategy Buys No Bitcoin In Latest Week, Raises $300M From Share Sales, Repurchases $242.6M Of STRC Preferred",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-28T09:36:42.579760-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Investors Are Quietly Betting Against an S&amp;P 500 Ruled by Giants",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T09:36:42.584247-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "President Trump Says \u2018There Could Be More\u2019 U.S. Strikes Against Cuba",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T09:36:42.920301-05:00",
-    "symbols": [
-      "NUCL"
-    ],
-    "headline": "Eagle Nuclear Energy Signs Definitive All-Stock Deal To Acquire Noble Plains Uranium, Adds 5,965 Acres Across Wyoming\u2019s Powder River And Shirley Basins",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T09:36:43.179855-05:00",
-    "symbols": [
-      "WYFI"
-    ],
-    "headline": "Bilibili, Strive, Anthropic And Other Big Stocks Moving Lower In Monday\u2019s Pre-Market Session",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T09:36:43.329038-05:00",
-    "symbols": [
-      "VRNS"
-    ],
-    "headline": "Proofpoint Completes $6.3B Acquisition Of Varonis",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T09:36:43.469704-05:00",
-    "symbols": [
-      "COOT"
-    ],
-    "headline": "Why Cadeler Shares Are Trading Higher; Here Are 20 Stocks Moving Premarket",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T09:36:43.553387-05:00",
-    "symbols": [
-      "EVRL"
-    ],
-    "headline": "Everli Global Holdings shares are trading higher after the company joined Anthropic's Claude partner program to expand AI tools to grocery retailers.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-28T09:36:43.558100-05:00",
     "symbols": [
       "EVRL"
@@ -4998,5 +4918,85 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T09:37:57.165478-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Google Discloses December 24-25 Cyber Intrusion Into Standalone Cloud Testing Environment Hosting Gemini Models; Security Teams Blocked Attacker\u2019s Access To The Testing Environment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T09:37:57.334908-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Google Discloses December 24-25 Cyber Intrusion Into Standalone Cloud Testing Environment Hosting Gemini Models; Security Teams Blocked Attacker\u2019s Access To The Testing Environment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T09:37:57.435302-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Google Discloses December 24-25 Cyber Intrusion Into Standalone Cloud Testing Environment Hosting Gemini Models; Security Teams Blocked Attacker\u2019s Access To The Testing Environment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T09:37:57.439201-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "How Amazon.com Stacks Up Against MercadoLibre And eBay",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T09:37:58.842932-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Why Jefferies Says the Cuba Strike Is Only the First Signal for Markets",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T09:37:59.146052-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Why Jefferies Says the Cuba Strike Is Only the First Signal for Markets",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T09:37:59.149342-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Google Discloses December 24-25 Cyber Intrusion Into Standalone Cloud Testing Environment Hosting Gemini Models; Security Teams Blocked Attacker\u2019s Access To The Testing Environment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T09:37:59.256266-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Google Discloses December 24-25 Cyber Intrusion Into Standalone Cloud Testing Environment Hosting Gemini Models; Security Teams Blocked Attacker\u2019s Access To The Testing Environment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

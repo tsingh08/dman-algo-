@@ -18901,9 +18901,10 @@ class TestOperatorSleeveOutOfDailyLoss(unittest.TestCase):
     def test_premarket_sleeve_gap_is_not_taken_out_twice(self):
         # 2026-11-12 shape: prior close 2362, baseline 2185 taken with the
         # sleeve already -177 pre-market. The sleeve recovers to -55 and the
-        # ALGO then loses $80: the breaker must see -80/2185, not +8%.
+        # ALGO then loses $80: the breaker must see -80 of the 2362 prior close
+        # (operator decision 2026-12-29; it was -80/2185), not +8%.
         v = self._loss(2362.0 - 55.0 - 80.0, 2185.0, {"OCC": -55.0}, {"OCC": -177.0})
-        self.assertAlmostEqual(v, -80.0 / 2185.0 * 100, places=4)
+        self.assertAlmostEqual(v, -80.0 / 2362.0 * 100, places=4)
         self.assertLess(v, -(a.DAILY_LOSS_LIMIT * 100))
 
     def test_premarket_sleeve_gap_up_is_not_a_false_halt(self):
@@ -18915,7 +18916,20 @@ class TestOperatorSleeveOutOfDailyLoss(unittest.TestCase):
         # NVDA leg gone from the broker -> nothing subtracted for it, so its
         # realized move since the baseline reaches the breaker through equity.
         v = self._loss(2400.0, 2500.0, {"AVGO": 5.0}, {"AVGO": 5.0, "OCC": -60.0})
-        self.assertAlmostEqual(v, -100.0 / 2500.0 * 100, places=4)
+        self.assertAlmostEqual(v, -100.0 / 2555.0 * 100, places=4)      # prior close = 2500 - 5 + 60
+
+    def test_the_percentage_is_of_the_prior_close_not_the_junk_reading(self):
+        # 2026-12-28 to the dollar: 1,435.81 read at 09:25 with -690.66 of
+        # sleeve marks in it, 2,126.47 the prior close. Down $50 is -2.35%
+        # and trades on; down $64 is the 3% stop.
+        for lost, hit in ((50.0, False), (64.0, True)):
+            v = self._loss(2126.47 - lost, 1435.81, {"OCC": 0.0}, {"OCC": -690.66})
+            self.assertAlmostEqual(v, -lost / 2126.47 * 100, places=4)
+            self.assertEqual(v <= -(a.DAILY_LOSS_LIMIT * 100), hit, lost)
+
+    def test_an_absurd_snapshot_falls_back_to_the_reading(self):
+        v = self._loss(1000.0, 1000.0, {"OCC": 5000.0}, {"OCC": 5000.0})
+        self.assertAlmostEqual(v, 0.0, places=6)
 
     def test_baseline_file_keeps_the_sleeve_snapshot_and_reads_it_back(self):
         import tempfile
@@ -19000,7 +19014,7 @@ class TestPutSpreadInTheDailyBreaker(unittest.TestCase):
     def test_a_too_bad_premarket_mark_does_not_hide_a_loss(self):
         self._at(-190.0, None)                                                # baseline $153 too low
         v = self._at(-37.0, (0.37, 0.10), other=-80.0)
-        self.assertAlmostEqual(v, -80.0 / (self.PRIOR - 153.0) * 100, places=4)
+        self.assertAlmostEqual(v, -80.0 / self.PRIOR * 100, places=4)         # of the prior close
         self.assertLess(v, -(a.DAILY_LOSS_LIMIT * 100))
 
     def test_a_real_loss_on_the_spread_counts(self):
@@ -19021,7 +19035,30 @@ class TestPutSpreadInTheDailyBreaker(unittest.TestCase):
         # Bought back at 0.18: +$19 against the -$37 close, now cash in equity.
         self._write([{"status": "closed", "short_occ": self.S, "long_occ": self.L}])
         v = self._at(-18.0, None, held=False, other=-80.0)
-        self.assertAlmostEqual(v, (19.0 - 80.0) / (self.PRIOR - 153.0) * 100, places=4)
+        self.assertAlmostEqual(v, (19.0 - 80.0) / self.PRIOR * 100, places=4)
+
+    def test_a_tracked_debit_spread_gets_the_same_fair_price(self):
+        """/play and momentum spreads: long leg first, value positive. Cost
+        $130, marked at $20 by a junk quote, worth $125 at the mid."""
+        lo, sh = "ANT270108C00155000", "ANT270108C00157500"
+        cl = MagicMock()
+        cl.get_all_positions.return_value = [
+            SimpleNamespace(symbol=lo, market_value="320.0", unrealized_intraday_pl="-80"),
+            SimpleNamespace(symbol=sh, market_value="-300.0", unrealized_intraday_pl="-30")]
+        self._write([])
+        for tag in (a.PLAY_SPREAD_TAG, "Momentum Call Spread — Gap & Hold"):
+            pos = SimpleNamespace(ticker="ANT", setup=tag, legs=[lo, sh], spread_qty=1)
+            for quote, gap in (({"mid": 1.25, "open_natural": 1.20, "close_natural": 1.30}, 105.0),
+                               ({"mid": 9.0, "open_natural": 8.9, "close_natural": 9.1}, 230.0),  # held to the width
+                               (None, 110.0)):                                                    # no quote: no move
+                with patch.object(a, "PUTSPREAD_FILE", self.ps), \
+                     patch.object(a, "PositionTracker", return_value=SimpleNamespace(positions=[pos])), \
+                     patch.object(a, "_putspread_quote", return_value=quote) as q, \
+                     patch.object(a, "get_alpaca_client", return_value=cl):
+                    legs, got = _REAL_PS_VIEW()
+                self.assertEqual(set(legs), {lo, sh})
+                self.assertAlmostEqual(got, gap, places=6)
+                q.assert_called_once_with(lo, sh)
 
     def test_a_broker_error_leaves_the_old_measure(self):
         cl = MagicMock()
@@ -20171,6 +20208,271 @@ class TestPlainEnglishCommands(unittest.TestCase):
             a._handle_telegram_command("get me out of nvda")
         close.assert_not_called()
         self.assertTrue(any("Send it to run" in m for m in sent), sent)
+
+
+class TestMakeAPlay(unittest.TestCase):
+    """2026-12-29: the operator typed "Do a play for anthropic" and the bot had
+    nothing to say: plain text never reached the English layer at all."""
+
+    LEG = {"long_occ": "ANT270108C00155000", "short_occ": "ANT270108C00157500", "long_strike": 155.0,
+           "short_strike": 157.5, "net_debit": 1.30, "expiry": "2027-01-08", "dte": 10}
+
+    def setUp(self):
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.sent, self.client = [], MagicMock()
+        self.client.get_all_positions.return_value = []
+        c = [100.0 + i for i in range(26)]                    # 26 bars, like ANT on the day
+        self.df = a.pd.DataFrame({"Close": c, "High": [x + 3 for x in c], "Low": [x - 3 for x in c]})
+        for name, kw in {
+            "EARNINGS_SPREAD_PENDING_FILE": {"new": os.path.join(d.name, "p.json")},
+            "TELEGRAM_MANUAL_BUY_FILE": {"new": os.path.join(d.name, "b.json")},
+            "MOMENTUM_PENDING_FILE": {"new": os.path.join(d.name, "m.json")},
+            "send_telegram": {"side_effect": lambda m, **k: self.sent.append(m) or True},
+            "get_alpaca_client": {"return_value": self.client},
+            "_play_price": {"return_value": 125.0}, "get_live_price": {"return_value": 125.0},
+            "fetch_df": {"side_effect": lambda *a_, **k: self.df},
+            "_extract_earnings_dates_status": {"return_value": ([], True)},
+            "_fetch_alpaca_news": {"return_value": {"ANT": ["Headline <b> &amp; more"]}},
+            "get_market_regime": {"return_value": {"regime": "BULL", "score": 17, "details": {"VIX": 15}}},
+            "get_effective_account": {"return_value": 2130.0},
+            "_cash_available_for": {"return_value": (True, "")},
+            "_options_aggregate_room": {"return_value": None},
+            "PositionTracker": {"return_value": SimpleNamespace(positions=[])},
+            "_play_options_live": {"return_value": True},
+            "_find_spread_legs": {"side_effect": lambda _c, _t, _p, s, *r, **k: self.LEG if s == "CALL" else None},
+            "_entry_circuit_breakers_ok": {"return_value": (True, "")},
+            "check_macro_safe": {"return_value": (True, 0)},
+            "_ai_score_request": {"return_value": '{"pick": 0, "verdict": "take", "why": "trend", '
+                                                  '"risk": "gap", "better": ""}'},
+        }.items():
+            p = patch.object(a, name, **kw) if "new" in kw else patch.object(a, name, MagicMock(**kw))
+            p.start()
+            self.addCleanup(p.stop)
+
+    def _offer(self):
+        (e,) = a._load_earnings_pending()
+        return e
+
+    # --- reading the message -------------------------------------------------
+    def test_requests_are_read_from_plain_words(self):
+        for text, want in (
+                ("Do a play for anthropic", ["anthropic"]),
+                ("I want to make a play on tesla", ["tesla"]),
+                ("make a play for me on NVDA", ["NVDA"]), ("NVDA play?", ["NVDA"]),
+                ("play nvda", ["nvda"]), ("$ANT play", ["ANT"]),
+                ("puts on palo alto", ["palo alto", "put"]),
+                ("i want to buy calls on ANT", ["ANT", "call"]),
+                ("I want to do the debit spread option play for Spacex/netflix", ["Spacex"]),
+                ("make a play", []), ("MAKE A PLAY FOR ANTHROPIC", ["anthropic"])):
+            self.assertEqual(a._play_request(text), want, text)
+
+    def test_managing_a_position_is_never_read_as_a_play(self):
+        for text in ("close my NVDA play", "sell the calls on ANT", "why did you buy NVDA",
+                     "how did the PLTR play do", "don't buy TSLA", "cancel the ANT trade",
+                     "/play ANT", "what am i holding", "", "YES ANT"):
+            self.assertIsNone(a._play_request(text), text)
+
+    def test_the_typed_message_gets_a_priced_answer(self):
+        """End to end from Telegram's own payload."""
+        resp = MagicMock()
+        resp.json.return_value = {"result": [
+            {"update_id": 5, "message": {"chat": {"id": 42}, "text": "Do a play for anthropic"}}]}
+        with tempfile.TemporaryDirectory() as d, \
+             patch.object(a, "TELEGRAM_STATE_FILE", os.path.join(d, "s.json")), \
+             patch.object(a, "TELEGRAM_TOKEN", "t"), patch.object(a, "TELEGRAM_CHAT_ID", "42"), \
+             patch.object(a.requests, "get", return_value=resp):
+            self.assertEqual(a._process_telegram_commands(), 1)
+        (m,) = self.sent
+        self.assertIn("<b>ANT</b>", m)
+        self.assertIn("Reply <b>YES ANT</b>", m)
+        self.assertIn("&lt;b&gt; &amp; more", m)              # a headline is data, not markup
+        self.client.submit_order.assert_not_called()
+
+    def test_a_sentence_never_dispatches_on_its_first_word(self):
+        with patch.object(a, "_interpret_plain_english", return_value=("/close NVDA", "")), \
+             patch.object(a, "_tg_cmd_close") as close:
+            self.assertTrue(a._handle_plain_text("close nvda"))
+        close.assert_not_called()
+        self.assertIn("Send it to run", self.sent[0])
+
+    def test_orders_and_cancels_are_not_run_from_an_interpretation(self):
+        self.assertLessEqual({"scan", "cancel", "enter", "buy", "close"}, a.NL_CONFIRM_REQUIRED)
+        self.assertNotIn("play", a.NL_CONFIRM_REQUIRED)       # it only prices
+
+    def test_an_informal_answer_still_gets_the_yes_no_nudge(self):
+        with patch.object(a, "_interpret_plain_english", side_effect=AssertionError("not a question")):
+            for t in ("yeah", "nah not now", "ok"):
+                self.assertFalse(a._handle_plain_text(t), t)
+
+    def test_no_name_asks_which_and_the_menu_name_is_filled_in(self):
+        a._handle_plain_text("make a play")
+        self.assertIn("Which stock", self.sent[-1])
+        with patch.object(a, "_interpret_plain_english", return_value=("/play", "")), \
+             patch.object(a, "_tg_cmd_play") as play:
+            a._handle_plain_text("should I get some palantir?")
+        play.assert_called_once_with(["/play", "palantir"])
+
+    # --- which company ---------------------------------------------------------
+    def test_a_short_word_is_never_stretched_into_another_company(self):
+        """/enter ME used to become META and /enter T became TSLA."""
+        cl = MagicMock()
+        cl.get_asset.side_effect = Exception("not found")
+        with patch.object(a, "get_alpaca_client", return_value=cl), patch.object(a, "TICKER_SECTOR", {}), \
+             patch.object(a, "_log_swallowed"):
+            for t in ("ME", "T", "S", "META-X", "INTELLIA"):
+                self.assertEqual(a._resolve_ticker_alias(t), "", t)
+            self.assertEqual(a._resolve_ticker_alias("microsof"), "MSFT")
+
+    def test_a_company_name_beats_a_ticker_spelled_the_same(self):
+        rows = [{"symbol": "F", "name": "Ford Motor Company", "tradable": True},
+                {"symbol": "FORD", "name": "Forward Industries, Inc.", "tradable": True},
+                {"symbol": "FX2", "name": "Ford 2X Daily ETF", "tradable": True},
+                {"symbol": "DAL", "name": "Delta Air Lines, Inc.", "tradable": True},
+                {"symbol": "DLA", "name": "Delta Apparel, Inc.", "tradable": True}]
+        with patch.object(a, "_play_assets", []), \
+             patch.object(a, "_alpaca_client_or_raise", return_value=MagicMock(get=MagicMock(return_value=rows))), \
+             patch.object(a, "_resolve_ticker_alias", side_effect=lambda t: t.upper()):
+            self.assertEqual(a._play_symbol("ford"), ("F", ""))
+            self.assertEqual(a._play_symbol("FORD"), ("FORD", ""))
+            tk, msg = a._play_symbol("delta")
+        self.assertEqual(tk, "")                              # two companies: ask, never guess
+        self.assertIn("DAL", msg)
+        self.assertIn("DLA", msg)
+
+    # --- the choices -------------------------------------------------------------
+    def test_a_new_listing_is_priced_and_sized_inside_the_limits(self):
+        a._tg_cmd_play(["/play", "ANT"])
+        plan = self._offer()["plan"]
+        self.assertEqual(plan["shares"], 1)
+        self.assertLessEqual(plan["total_cost"], 2130 * a.MANUAL_ENTRY_EQUITY_PCT)
+        self.assertGreaterEqual(plan["stop_pct"], a.MANUAL_ENTRY_STOP_MIN_PCT)
+        self.assertLessEqual(plan["stop_pct"], a.MANUAL_ENTRY_STOP_MAX_PCT)
+        self.assertIn("155/157.5 call spread", self.sent[-1])
+        self.assertIn("put spread: no liquid pair", self.sent[-1])
+
+    def test_nothing_that_breaks_a_limit_is_offered(self):
+        pricey = {**self.LEG, "net_debit": 2.40, "short_strike": 160.0}      # $240 > 10% of $2,130
+        thin = {**self.LEG, "net_debit": 2.10}                               # risks $210 to make $40
+        for leg, why in ((pricey, "one trade may lose"), (thin, "at best")):
+            with patch.object(a, "_find_spread_legs", return_value=leg):
+                got, no = a._play_choices(self.client, "ANT", 125.0, a._play_facts("ANT", 125.0), "call")
+            self.assertEqual(got, [])
+            self.assertIn(why, no[0])
+        soon = [a._et_today() + timedelta(days=3)]
+        with patch.object(a, "_extract_earnings_dates_status", return_value=(soon, True)):
+            got, no = a._play_choices(self.client, "ANT", 125.0, a._play_facts("ANT", 125.0), "")
+        self.assertEqual(got, [])
+        self.assertTrue(any("inside the hold" in n for n in no), no)
+        with patch.object(a, "_extract_earnings_dates_status", side_effect=OSError("down")):
+            _, no = a._play_choices(self.client, "ANT", 125.0, a._play_facts("ANT", 125.0), "shares")
+        self.assertIn("can't be ruled out", no[0])            # unknown is not clear
+
+    def test_no_choice_means_no_offer(self):
+        self.client.get_all_positions.return_value = [SimpleNamespace(symbol="ANT")]
+        a._tg_cmd_play(["/play", "ANT", "shares"])
+        self.assertIn("No play fits", self.sent[-1])
+        self.assertEqual(a._load_earnings_pending(), [])
+
+    # --- the pick ----------------------------------------------------------------
+    def test_the_model_can_only_pick_from_the_list(self):
+        ch = [{"kind": "shares", "label": "x", "detail": "", "exit": "", "plan": {"total_cost": 1, "max_loss": 1}}]
+        facts = {"change_5d_pct": 1.0, "change_20d_pct": 5.0, "vs_20d_avg_pct": 2.0, "news": []}
+        for reply in (None, "", '{"pick": 7, "verdict": "take", "why": "x"}', '{"pick": true, "verdict": "take", "why": "x"}',
+                      '{"pick": 0, "verdict": "all in", "why": "x"}', '{"pick": 0, "verdict": "wait", "why": "cut o'):
+            with patch.object(a, "_ai_score_request", return_value=reply):
+                got = a._play_pick("ANT", facts, ch, "")
+            self.assertEqual(got["i"], 0)
+            self.assertIn("AI read was not available", got["why"])
+
+    def test_the_fallback_rule_does_not_chase(self):
+        def kind(k, **f):
+            ch = [{"kind": k, "label": "x", "detail": "", "exit": "", "plan": {"total_cost": 1, "max_loss": 1}}]
+            base = {"change_5d_pct": 1.0, "change_20d_pct": 5.0, "vs_20d_avg_pct": 2.0, "news": []}
+            with patch.object(a, "_ai_score_request", return_value=None):
+                return a._play_pick("ANT", {**base, **f}, ch, "")["verdict"]
+        self.assertEqual(kind("shares"), "take")
+        self.assertEqual(kind("shares", change_20d_pct=69.9), "wait")       # ANT itself that day
+        self.assertEqual(kind("shares", change_5d_pct=20.0), "wait")
+        self.assertEqual(kind("call", vs_20d_avg_pct=-3.0), "wait")
+        self.assertEqual(kind("put"), "wait")                                # puts against an uptrend
+        self.assertEqual(kind("put", vs_20d_avg_pct=-3.0), "take")
+        self.assertEqual(kind("shares", change_5d_pct=None), "wait")
+
+    # --- YES ---------------------------------------------------------------------
+    def test_yes_on_shares_uses_enter_at_the_approved_limit(self):
+        a._tg_cmd_play(["/play", "ANT", "shares"])
+        plan = self._offer()["plan"]
+        with patch.object(a, "_tg_cmd_enter") as enter:
+            self.assertTrue(a._handle_earnings_approval_reply("yes ant"))
+            self.assertFalse(a._handle_earnings_approval_reply("yes ant"))   # used once
+        (parts,), kw = enter.call_args
+        self.assertEqual(parts, ["/enter", "ANT", f"{plan['stop_pct']:g}", f"{plan['limit']:.2f}"])
+        self.assertEqual(kw["plan"]["equity"], 2130.0)
+
+    def test_yes_below_the_stop_buys_nothing(self):
+        a._tg_cmd_play(["/play", "ANT", "shares"])
+        with patch.object(a, "_tg_cmd_enter") as enter, \
+             patch.object(a, "EARNINGS_APPROVAL_MAX_PRICE_DRIFT_PCT", 50.0), \
+             patch.object(a, "get_live_price", return_value=100.0):
+            a._handle_earnings_approval_reply("YES ANT")
+        enter.assert_not_called()
+        self.assertIn("below", self.sent[-1])
+
+    def test_yes_on_a_spread_waits_for_the_market_and_keeps_the_offer(self):
+        a._tg_cmd_play(["/play", "ANT", "call"])
+        with patch.object(a, "_submit_earnings_spread", return_value=("oid", None)) as sub, \
+             patch.object(a, "_open_earnings_spread_position") as track:
+            with patch.object(a, "_play_options_live", return_value=False):
+                self.assertTrue(a._handle_earnings_approval_reply("YES ANT"))
+            sub.assert_not_called()
+            self.assertIn("9:35", self.sent[-1])
+            self.assertTrue(a._handle_earnings_approval_reply("YES ANT"))    # the same YES, later
+            sub.assert_called_once()
+            plan = sub.call_args[0][1]
+            track.assert_called_once_with(plan)
+        self.assertEqual((plan["setup_tag"], plan["net_debit"], plan["max_loss"]), (a.PLAY_SPREAD_TAG, 1.30, 130.0))
+
+    def test_yes_is_refused_when_the_tracker_has_no_room(self):
+        """A spread the tracker cannot take would fill with no exit."""
+        a._tg_cmd_play(["/play", "ANT", "call"])
+        full = [SimpleNamespace(ticker=f"T{i}", setup="x", legs=[]) for i in range(a.MAX_POSITIONS)]
+        with patch.object(a, "PositionTracker", return_value=SimpleNamespace(positions=full)), \
+             patch.object(a, "_submit_earnings_spread") as sub:
+            a._handle_earnings_approval_reply("YES ANT")
+        sub.assert_not_called()
+        self.assertIn("slots are in use", self.sent[-1])
+
+    def test_option_hours_start_after_the_opening_auction(self):
+        real = datetime(2026, 12, 29, 9, 31, tzinfo=a.ET)
+        with patch.object(a, "is_market_open", return_value=True):
+            live = _REAL_PLAY_OPTIONS_LIVE
+            self.assertFalse(live(real))
+            self.assertTrue(live(real.replace(minute=35)))
+        with patch.object(a, "is_market_open", return_value=False):
+            self.assertFalse(live(real.replace(hour=12)))
+
+    def test_the_spread_is_a_managed_kind_and_not_a_retired_one(self):
+        self.assertTrue(a._is_spread_setup(a.PLAY_SPREAD_TAG))
+        self.assertFalse(a._setup_retired(a.PLAY_SPREAD_TAG))
+
+    def test_asking_twice_leaves_one_offer_with_its_own_identity(self):
+        a._tg_cmd_play(["/play", "ANT", "shares"])
+        first = self._offer()
+        a._handle_earnings_approval_reply("NO ANT")
+        a._tg_cmd_play(["/play", "ANT", "shares"])
+        second = {**self._offer(), "offer_id": "later"}
+        _, consumed = a._load_earnings_state()
+        self.assertIn(a._earnings_offer_identity(first), consumed)
+        self.assertNotIn(a._earnings_offer_identity(second), consumed)
+
+    def test_the_duplicate_order_guard_sees_a_real_plan(self):
+        """Real plans keep contracts under call/put, so it never fired."""
+        self.client.get_all_positions.return_value = [SimpleNamespace(symbol=self.LEG["short_occ"])]
+        self.assertIn("already holding", a._spread_legs_already_live(self.client, {"call": self.LEG}))
+
+
+_REAL_PLAY_OPTIONS_LIVE = a._play_options_live
 
 
 class TestWeekendWatch(unittest.TestCase):

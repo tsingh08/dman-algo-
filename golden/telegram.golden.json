@@ -2,10 +2,12 @@
  "patch_names": [
   "PositionTracker",
   "_alpaca_client_or_raise",
+  "_answer_plain_english",
   "_close_earnings_spread",
   "_dip_basket_load",
   "_earnings_premium_verdict",
   "_enter_setup_probation",
+  "_entry_circuit_breakers_ok",
   "_et_today",
   "_extract_earnings_dates_status",
   "_fetch_massive_earnings",
@@ -13,7 +15,6 @@
   "_handle_buy_command",
   "_handle_options_command",
   "_hands_off",
-  "_interpret_plain_english",
   "_is_bzone_position",
   "_is_option_position",
   "_is_spread_setup",
@@ -21,6 +22,12 @@
   "_load_setup_probation",
   "_log_swallowed",
   "_parse_occ_symbol",
+  "_play_choices",
+  "_play_equity",
+  "_play_facts",
+  "_play_pick",
+  "_play_price",
+  "_play_symbol",
   "_position_identity",
   "_resolve_ticker_alias",
   "_save_earnings_state",
@@ -1035,10 +1042,10 @@
    "stdout": []
   },
   "mock|close": {
-   "how": "ValueError: not enough values to unpack (expected 2, got 0)",
+   "how": "returned None",
    "calls": [
     [
-     "_interpret_plain_english",
+     "_answer_plain_english",
      "('close',)",
      "[]"
     ]
@@ -1046,10 +1053,10 @@
    "stdout": []
   },
   "none|close": {
-   "how": "TypeError: cannot unpack non-iterable NoneType object",
+   "how": "returned None",
    "calls": [
     [
-     "_interpret_plain_english",
+     "_answer_plain_english",
      "('close',)",
      "[]"
     ]
@@ -1089,22 +1096,22 @@
    "stdout": []
   },
   "mock|why": {
-   "how": "ValueError: not enough values to unpack (expected 2, got 0)",
+   "how": "returned None",
    "calls": [
     [
-     "_interpret_plain_english",
-     "('why',)",
+     "send_telegram",
+     "('Usage: <code>/why TICKER</code> — e.g. <code>/why ANT</code>. For a trade idea instead: <code>/play ANT</code>.',)",
      "[]"
     ]
    ],
    "stdout": []
   },
   "none|why": {
-   "how": "TypeError: cannot unpack non-iterable NoneType object",
+   "how": "returned None",
    "calls": [
     [
-     "_interpret_plain_english",
-     "('why',)",
+     "send_telegram",
+     "('Usage: <code>/why TICKER</code> — e.g. <code>/why ANT</code>. For a trade idea instead: <code>/play ANT</code>.',)",
      "[]"
     ]
    ],
@@ -1114,8 +1121,13 @@
    "how": "returned None",
    "calls": [
     [
-     "explain_ticker",
+     "_resolve_ticker_alias",
      "('NVDA',)",
+     "[]"
+    ],
+    [
+     "explain_ticker",
+     "(<MagicMock name='_resolve_ticker_alias' id=ID>,)",
      "[]"
     ],
     [
@@ -1129,6 +1141,11 @@
   "none|why NVDA": {
    "how": "returned None",
    "calls": [
+    [
+     "_resolve_ticker_alias",
+     "('NVDA',)",
+     "[]"
+    ],
     [
      "explain_ticker",
      "('NVDA',)",
@@ -1328,10 +1345,10 @@
    "stdout": []
   },
   "mock|nonsense": {
-   "how": "ValueError: not enough values to unpack (expected 2, got 0)",
+   "how": "returned None",
    "calls": [
     [
-     "_interpret_plain_english",
+     "_answer_plain_english",
      "('nonsense',)",
      "[]"
     ]
@@ -1339,10 +1356,10 @@
    "stdout": []
   },
   "none|nonsense": {
-   "how": "TypeError: cannot unpack non-iterable NoneType object",
+   "how": "returned None",
    "calls": [
     [
-     "_interpret_plain_english",
+     "_answer_plain_english",
      "('nonsense',)",
      "[]"
     ]

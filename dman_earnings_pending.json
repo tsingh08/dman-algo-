@@ -1,27 +1,6 @@
 {
-  "pending": [
-    {
-      "ticker": "ANT",
-      "status": "awaiting_approval",
-      "source": "play",
-      "label": "play",
-      "offer_id": "2026-12-29T07:21:14-05:00",
-      "plan": {
-        "ticker": "ANT",
-        "current_price": 154.8778,
-        "earn_date": "2026-12-29",
-        "shares": 1,
-        "limit": 155.34,
-        "stop": 139.81,
-        "stop_pct": 10.0,
-        "total_cost": 155.34,
-        "max_loss": 15.53
-      },
-      "earn_date": "2026-12-29",
-      "timing": "",
-      "snapshot_price": 154.8778,
-      "expires_at": "2026-12-29T11:21:14.899980-05:00"
-    }
-  ],
-  "consumed": {}
+  "pending": [],
+  "consumed": {
+    "ANT_2026-12-29_2026-12-29T07:21:14-05:00": 1798561277.318261
+  }
 }

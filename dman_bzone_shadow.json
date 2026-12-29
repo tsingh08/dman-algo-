@@ -3818,5 +3818,135 @@
 "extension_pct": 10.9,
 "fresh_base": false,
 "weak_band": false
+},
+{
+"ticker": "RPD",
+"date": "2026-12-29",
+"close": 22.76,
+"base_days": 1,
+"above_low_pct": 350.7,
+"extension_pct": 21.4,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "SGHT",
+"date": "2026-12-29",
+"close": 15.48,
+"base_days": 0,
+"above_low_pct": 348.7,
+"extension_pct": 16.7,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "TENB",
+"date": "2026-12-29",
+"close": 59.51,
+"base_days": 13,
+"above_low_pct": 271.0,
+"extension_pct": 10.2,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "PANW",
+"date": "2026-12-29",
+"close": 507.71,
+"base_days": 5,
+"above_low_pct": 258.4,
+"extension_pct": 10.9,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "RBRK",
+"date": "2026-12-29",
+"close": 149.42,
+"base_days": 0,
+"above_low_pct": 241.1,
+"extension_pct": 25.1,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "TLS",
+"date": "2026-12-29",
+"close": 12.55,
+"base_days": 0,
+"above_low_pct": 223.5,
+"extension_pct": 21.7,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "FTNT",
+"date": "2026-12-29",
+"close": 208.01,
+"base_days": 1,
+"above_low_pct": 176.5,
+"extension_pct": 17.7,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "DHT",
+"date": "2026-12-29",
+"close": 25.42,
+"base_days": 52,
+"above_low_pct": 165.3,
+"extension_pct": 14.3,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "CMBT",
+"date": "2026-12-29",
+"close": 21.71,
+"base_days": 0,
+"above_low_pct": 156.8,
+"extension_pct": 14.5,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "GTN",
+"date": "2026-12-29",
+"close": 8.43,
+"base_days": 3,
+"above_low_pct": 142.1,
+"extension_pct": 16.9,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "ASC",
+"date": "2026-12-29",
+"close": 21.33,
+"base_days": 43,
+"above_low_pct": 123.4,
+"extension_pct": 14.3,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "NTSK",
+"date": "2026-12-29",
+"close": 41.49,
+"base_days": 5,
+"above_low_pct": 436.7,
+"extension_pct": 17.2,
+"fresh_base": false,
+"weak_band": true
+},
+{
+"ticker": "S",
+"date": "2026-12-29",
+"close": 36.58,
+"base_days": 13,
+"above_low_pct": 206.4,
+"extension_pct": 16.3,
+"fresh_base": false,
+"weak_band": true
 }
 ]

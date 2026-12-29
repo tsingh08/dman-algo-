@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-28T13:13:41.180755-05:00",
-    "symbols": [
-      "MRNA"
-    ],
-    "headline": "Gold Down Over 1%; US Wholesale Inventories Increase 0.2% In November",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T13:13:41.402360-05:00",
-    "symbols": [
-      "ABBV"
-    ],
-    "headline": "CNBC Halftime Report Final Trades: Visa, AbbVie, Dollar Tree, Lockheed Martin",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T13:13:42.760773-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "Amazon Stock Dips: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T13:13:45.462190-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "CNBC Halftime Report Final Trades: Visa, AbbVie, Dollar Tree, Lockheed Martin",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-28T13:13:46.600814-05:00",
     "symbols": [
       "V"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T13:39:26.710374-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "SentinelOne Stock Hits 52-Week High \u2014 What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T13:39:30.965102-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "SentinelOne Stock Hits 52-Week High \u2014 What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T13:39:31.979521-05:00",
+    "symbols": [
+      "FTNT"
+    ],
+    "headline": "SentinelOne Stock Hits 52-Week High \u2014 What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T13:39:34.829084-05:00",
+    "symbols": [
+      "ORCL"
+    ],
+    "headline": "Oracle Stock Is Falling Tuesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
   }
 ]

@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-28T13:17:42.869483-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Congresswoman Bought and Sold Millions in Stocks Since 2019 and She\u2019s Only Just Now Sharing What She Traded",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-28T13:17:43.125772-05:00",
     "symbols": [
       "META"
@@ -4995,6 +4985,16 @@
       "ORCL"
     ],
     "headline": "Oracle Stock Is Falling Tuesday: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-29T14:00:47.250260-05:00",
+    "symbols": [
+      "BIDU"
+    ],
+    "headline": "Baidu Stock Hits New 52-Week Low As U.S. Chip Curbs Loom, First-Ever Dividend Nears",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "negative"

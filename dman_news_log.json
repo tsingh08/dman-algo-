@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-29T13:11:45.653816-05:00",
-    "symbols": [
-      "ABUS"
-    ],
-    "headline": "Moderna Stock Surges: What&#39;s Happening?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-29T13:18:08.723058-05:00",
-    "symbols": [
-      "NBIS"
-    ],
-    "headline": "What&#39;s Going on With Nebius Stock Tuesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-29T13:18:09.294410-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nvidia and Google Could Consume 75% of AI Memory. This Chipmaker Is Already Sold Out",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-29T13:18:09.812654-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Nvidia and Google Could Consume 75% of AI Memory. This Chipmaker Is Already Sold Out",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-29T13:18:10.708027-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Palantir Stock Nears 52-Week High: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-29T13:18:11.470074-05:00",
     "symbols": [
       "MU"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T13:17:16.741248-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Meta Stock Slips for 3rd Straight Day: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T13:17:17.872604-05:00",
+    "symbols": [
+      "RIOT"
+    ],
+    "headline": "What&#39;s Going On With Riot Platforms Stock on Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T13:17:21.332130-05:00",
+    "symbols": [
+      "JBLU"
+    ],
+    "headline": "American Airlines Stock Rises as Oil Prices Decline, Lifts Airline Sector Rebound",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T13:17:22.765932-05:00",
+    "symbols": [
+      "FFR"
+    ],
+    "headline": "FF EAI Robotics Ecosystem Inc. Advances K-12 Physical AI Education in El Segundo",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T13:17:23.501216-05:00",
+    "symbols": [
+      "AVPT"
+    ],
+    "headline": "AvePoint Stock Hits All-Time High As Cybersecurity Rally Gains Momentum: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

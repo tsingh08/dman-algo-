@@ -1,35 +1,5 @@
 [
   {
-    "ts": "2026-12-29T12:34:48.013929-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "Fortinet Stock Hits Another 52-Week High \u2014 What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-29T12:34:48.354373-05:00",
-    "symbols": [
-      "LUNR"
-    ],
-    "headline": "SpaceX Wants to Build Starlink on the Moon. This Small-Cap Is Already Building Lunar Internet",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-29T12:38:01.990125-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Wants to Build Starlink on the Moon. This Small-Cap Is Already Building Lunar Internet",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-29T12:38:02.400783-05:00",
     "symbols": [
       "MSFT"
@@ -4998,5 +4968,35 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T12:02:40.179621-05:00",
+    "symbols": [
+      "SBS"
+    ],
+    "headline": "S\u00e3o Paulo Government Establishes Task Force to Monitor Water Supply During New Year's Eve",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T12:02:40.182713-05:00",
+    "symbols": [
+      "SBS"
+    ],
+    "headline": "Sabesp Addresses Pipeline Leak Affecting Water Supply in S\u00e3o Paulo Metropolitan Region",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T12:03:40.023738-05:00",
+    "symbols": [
+      "STLA"
+    ],
+    "headline": "Stellantis to Sell 49% Stake in Battery Manufacturing JV to Samsung SDI",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

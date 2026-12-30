@@ -1,23 +1,5 @@
 [
  {
-  "ts": "2026-10-06T15:16:04.487700-04:00",
-  "ticker": "VSDM",
-  "price": 74.35,
-  "rvol": 2.21,
-  "drift_pct": 0.04,
-  "range_ratio": 0.31,
-  "near_high": 0.973
- },
- {
-  "ts": "2026-10-06T15:55:21.825840-04:00",
-  "ticker": "IWX",
-  "price": 110.84,
-  "rvol": 2.19,
-  "drift_pct": 1.2,
-  "range_ratio": 0.48,
-  "near_high": 0.974
- },
- {
   "ts": "2026-10-06T15:55:21.825857-04:00",
   "ticker": "WBD",
   "price": 30.95,
@@ -4498,5 +4480,23 @@
   "drift_pct": 0.37,
   "range_ratio": 0.55,
   "near_high": 0.97
+ },
+ {
+  "ts": "2026-12-30T09:38:15.415512-05:00",
+  "ticker": "SABA",
+  "price": 7.705,
+  "rvol": 2.87,
+  "drift_pct": 0.06,
+  "range_ratio": 0.34,
+  "near_high": 0.98
+ },
+ {
+  "ts": "2026-12-30T09:38:15.415534-05:00",
+  "ticker": "SOMN",
+  "price": 48.26,
+  "rvol": 1.55,
+  "drift_pct": 0.75,
+  "range_ratio": 0.31,
+  "near_high": 0.974
  }
 ]

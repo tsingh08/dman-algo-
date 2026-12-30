@@ -2430,5 +2430,21 @@
     "shares": 190.0,
     "pnl_usd": -14.99,
     "spy_pct": -2.014
+  },
+  {
+    "ticker": "APVO",
+    "date": "2026-12-30",
+    "bias": "LONG",
+    "setup": "DMan Call (adopted)",
+    "entry": 1.26,
+    "exit": 1.28,
+    "outcome": "WIN",
+    "pnl_pct": 1.84,
+    "score": 0,
+    "is_live": true,
+    "entry_date": "2026-12-29",
+    "shares": 164.0,
+    "pnl_usd": 3.79,
+    "spy_pct": -0.184
   }
 ]

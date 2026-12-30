@@ -203,5 +203,16 @@
   "stop": 244.35,
   "score": 100,
   "status": "open"
+ },
+ {
+  "ticker": "RBRK",
+  "setup": "Gap & Hold",
+  "bias": "LONG",
+  "entry_date": "2026-12-30",
+  "alert_ts": "2026-12-30T10:32:14.545889-05:00",
+  "entry": 165.1,
+  "stop": 153.34,
+  "score": 100,
+  "status": "open"
  }
 ]

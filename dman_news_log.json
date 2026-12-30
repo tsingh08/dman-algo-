@@ -1,75 +1,5 @@
 [
   {
-    "ts": "2026-12-29T11:23:11.814754-05:00",
-    "symbols": [
-      "LI"
-    ],
-    "headline": "Li Auto Proposes Granting CEO Li Xiang 103.1M Share Options Tied To Market Cap Targets Of HK$200B-HK$1T; CEO To Surrender 108.6M Award Shares",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-29T11:23:12.018574-05:00",
-    "symbols": [
-      "IPX"
-    ],
-    "headline": "IperionX Announces Citigroup Ceases to be a Substantial Shareholder",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-29T11:23:12.061172-05:00",
-    "symbols": [
-      "USAR"
-    ],
-    "headline": "Shares of rare earth element and critical minerals-related companies are trading higher amid multiple catalysts including the approaching Pentagon ban on rare earth magnets sourced from China, Russia, Iran, or North Korea set to enter force from January 1, the U.S. attack on Cuba that may underscore the need for supply-chain optionality, and rising December prices on rare earth oxides and alloys.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-29T11:33:22.271317-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Elon Musk Confirms Grok 4.8 Testing at Tesla and SpaceX as AI Agent Push Gathers Steam",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-29T11:33:22.513786-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "Amodei, Altman, Zuckerberg, Pichai, Musk To Testify At Feb. 9 House AI Hearing, Incoming Chair Pallone Says: Axios",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-29T11:33:22.572062-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Amodei, Altman, Zuckerberg, Pichai, Musk To Testify At Feb. 9 House AI Hearing, Incoming Chair Pallone Says: Axios",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-29T11:33:22.674647-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Elon Musk Confirms Grok 4.8 Testing at Tesla and SpaceX as AI Agent Push Gathers Steam",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-29T11:33:23.242434-05:00",
     "symbols": [
       "MRNA"
@@ -4998,5 +4928,75 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T10:53:19.512728-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX shares are trading lower following reports that the company\u2019s engineers covertly used Anthropic\u2019s Claude AI models to help train its Grok chatbot, prompting Anthropic to cut off access.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T10:53:20.227525-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Rep. Dwight Evans Sells NVIDIA Stake, Selling Up To $15,000",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T10:53:27.635941-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Putin, Trump Agree To Hold New Round Of Ukraine Talks In UAE In January, Kremlin Aide Ushakov Says - Axios",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T10:53:29.295224-05:00",
+    "symbols": [
+      "JBLU"
+    ],
+    "headline": "Shares of airline companies are trading higher. Weakening energy prices after API and EIA data showed material U.S. crude and distillate builds are providing a tailwind for the sector, as well as relief buying from the lack of further U.S. aerial attacks on Cuba, which had disrupted lucrative Caribbean and Latin America routes.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T10:53:33.087951-05:00",
+    "symbols": [
+      "AIDX"
+    ],
+    "headline": "20/20 Biolabs Receives Over $1M In Q4 2026 Customer Orders, Up From $400K A Year Earlier, Expects Revenue Recognition In H1 2027",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T10:53:34.167668-05:00",
+    "symbols": [
+      "SAIL"
+    ],
+    "headline": "Shares of cybersecurity-related companies are trading higher amid multiple catalysts that include continued fallout from Google's Gemini testing cyber intrusion that resulted in code theft, Bill Ackman's assertion that the world has a massive cybersecurity problem, Palantir' CISO starting a cybersecurity tip of the day in response to requests, and ongoing strength in Asian cybersecurity stocks overnight that help continue this week's rally.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T10:53:34.171119-05:00",
+    "symbols": [
+      "SAIL"
+    ],
+    "headline": "Reported Earlier, Bill Ackman Says On Social Media That &#39;To State The Obvious, We Have A Massive Global Cyber Security Problem&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

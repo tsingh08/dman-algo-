@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-12-28T15:02:40.154841-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "Farah & Farah Renews New Year's Eve Safe Ride Home Program Featuring Uber Vouchers",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T15:02:40.160411-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft CEO Satya Nadella Calls for Shift in AI Industry Focus",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T15:02:40.270804-05:00",
-    "symbols": [
-      "KLAC"
-    ],
-    "headline": "KLA Corporation Impacted by New US Export Restrictions on AI Chips to China",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T15:02:40.277249-05:00",
-    "symbols": [
-      "GS"
-    ],
-    "headline": "The Goldman Sachs Group, Inc. Reduces Stake in TPG RE Finance Trust, Inc.",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-28T15:02:52.114793-05:00",
-    "symbols": [
-      "TE"
-    ],
-    "headline": "What&#39;s Going On With T1 Energy Stock Monday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T15:02:52.250028-05:00",
-    "symbols": [
-      "FLX"
-    ],
-    "headline": "China SXT Pharmaceuticals Rockets 90% On 49,054x Normal Volume; CID Holdco Drops 55%",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-28T15:13:07.259347-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Microsoft Stock Dips Amid SpaceX Spending Forecast: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T15:13:07.553521-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Nvidia&#39;s CUDA Moat Ended for AI Inference in 2026, SemiAnalysis Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T15:13:07.656690-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Microsoft Stock Dips Amid SpaceX Spending Forecast: What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-28T15:13:07.785769-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Nvidia&#39;s CUDA Moat Ended for AI Inference in 2026, SemiAnalysis Says",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-28T15:13:07.937075-05:00",
     "symbols": [
       "AMD"
@@ -4998,5 +4898,105 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T17:32:40.130725-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Surf Air Mobility to Acquire Tuvoli, Expanding SurfOS Capabilities Powered by Palantir",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T17:33:40.058436-05:00",
+    "symbols": [
+      "STUB"
+    ],
+    "headline": "Class Action Lawsuit Filed Against StubHub Holdings, Inc.",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T17:33:40.141746-05:00",
+    "symbols": [
+      "GT"
+    ],
+    "headline": "Goodyear Showcases Eagle F1 Tires and Frankie Muniz at the 91st Cotton Bowl Classic",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T17:33:40.204057-05:00",
+    "symbols": [
+      "ABUS"
+    ],
+    "headline": "Federal Circuit Rules in Favor of Moderna in Patent Appeal Against Arbutus Biopharma",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T17:33:40.292780-05:00",
+    "symbols": [
+      "UA"
+    ],
+    "headline": "Under Armour Shares Rise After Fairfax Financial Increases Stake",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T19:02:40.115795-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Lockheed Martin Awarded $69.8 Million US Army Contract for AH-64 Apache Support",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T19:03:40.111160-05:00",
+    "symbols": [
+      "RTX"
+    ],
+    "headline": "RTX's Raytheon Awarded Contract Worth Up to $137.4 Million",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-29T20:02:40.151723-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Yorkville Ives Reiterates Outperform Rating on Apple",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-29T20:02:40.240327-05:00",
+    "symbols": [
+      "ABNB"
+    ],
+    "headline": "Airbnb Officer Brian Chesky Proposes Sale of Common Stock",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-29T20:03:40.132506-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "JPMorgan Chase Reduces Stake in Elsight",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

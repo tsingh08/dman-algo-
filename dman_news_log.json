@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-29T15:13:25.151150-05:00",
-    "symbols": [
-      "PANW"
-    ],
-    "headline": "This Cybersecurity ETF Has More Than Doubled Its Best Year Ever: Ed Yardeni Calls AI a &#39;Protection Racket&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-29T15:13:25.868735-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "This Cybersecurity ETF Has More Than Doubled Its Best Year Ever: Ed Yardeni Calls AI a &#39;Protection Racket&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-29T15:45:34.517878-05:00",
     "symbols": [
       "YSG"
@@ -4998,5 +4978,25 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:03:40.014560-05:00",
+    "symbols": [
+      "RIOT"
+    ],
+    "headline": "Trial Scheduled in GMO Internet Group Lawsuit Against Whinstone",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T14:03:40.073655-05:00",
+    "symbols": [
+      "MSTR"
+    ],
+    "headline": "Strategy Inc. CEO Acknowledges Over-Leverage in Bitcoin Treasury Strategy",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

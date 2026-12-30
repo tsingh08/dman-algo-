@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-29T09:25:27.207507-05:00",
-    "symbols": [
-      "MITT"
-    ],
-    "headline": "Insider Purchases Shares of TPG Mortgage Investment Trust, Inc.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-29T09:25:27.292131-05:00",
-    "symbols": [
-      "UTI"
-    ],
-    "headline": "Universal Technical Institute shares are trading higher after a Form 4 filing indicated that shareholder Coliseum Capital Management bought 950,613 shares at an average price of $26.56 per share in late December.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-29T09:25:27.295034-05:00",
-    "symbols": [
-      "UTI"
-    ],
-    "headline": "Reported December 28, Universal Technical Institute Holder Coliseum Capital Management Purchases 950,613 Shares At Average Price Of $26.56 Per Share For Total Of ~$25.2M.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-29T09:25:27.298154-05:00",
-    "symbols": [
-      "UTI"
-    ],
-    "headline": "Top 3 Consumer Stocks That May Keep You Up At Night In December",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-29T09:25:27.340052-05:00",
-    "symbols": [
-      "LZM"
-    ],
-    "headline": "Lifezone Metals Plans to Exit Tanzania Nickel Project in $831 Million Deal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-29T09:25:27.342923-05:00",
     "symbols": [
       "LZM"
@@ -4998,5 +4948,55 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T09:32:40.004328-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Oracle Secures Financing for OpenAI AI Chips",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T09:32:40.179933-05:00",
+    "symbols": [
+      "OXY"
+    ],
+    "headline": "Occidental Petroleum Announces New Algeria Deal",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T09:32:40.183838-05:00",
+    "symbols": [
+      "RIOT"
+    ],
+    "headline": "Riot Platforms, Inc. Extends Maturity of $573 Million Financing Facility",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T09:33:40.020847-05:00",
+    "symbols": [
+      "NRG"
+    ],
+    "headline": "NRG Energy Announces Power Purchase Agreement and Development of 1.2 GW Natural Gas Plant in Texas",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T09:33:40.105642-05:00",
+    "symbols": [
+      "IEP"
+    ],
+    "headline": "Icahn Enterprises L.P. Announces Early Tender Results and Settlement for Senior Notes",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

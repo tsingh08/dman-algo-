@@ -61,7 +61,7 @@
   "order_id": "1621b819-03ef-4193-ae71-958b2a18ce1b",
   "submitted": "2026-12-29",
   "entry_date": "2026-12-29",
-  "status": "open",
+  "status": "closed",
   "limit": "1.27",
   "note": "DMan auto 20% stop",
   "setup": "DMan Call",
@@ -75,6 +75,9 @@
   "tight_trail_pct": 3.0,
   "post": "$APVO post RS float 500K \ud83e\udee3 if they want can run huge from here 1.20-1.25 right now .. good time to drop some news this w",
   "fill_px": 1.258,
-  "trail_stop": 1.33
+  "trail_stop": 1.33,
+  "exit_reason": "stopped out in session 1",
+  "closed_on": "2026-12-30",
+  "pnl_pct": 1.84
  }
 ]

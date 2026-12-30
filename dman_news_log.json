@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-29T14:45:11.703345-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "EXCLUSIVE: Market Aficionado Jay Woods Makes His 2027 Magnificent Seven Stock Picks, Including the One to \u2018Avoid Volatility\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-29T14:45:11.893288-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "EXCLUSIVE: Market Aficionado Jay Woods Makes His 2027 Magnificent Seven Stock Picks, Including the One to \u2018Avoid Volatility\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-29T14:45:12.114815-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "EXCLUSIVE: Market Aficionado Jay Woods Makes His 2027 Magnificent Seven Stock Picks, Including the One to \u2018Avoid Volatility\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-29T15:02:40.003268-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple Announces New Year's Promotion in Japan Featuring Limited-Edition AirTags",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-29T15:02:40.014924-05:00",
-    "symbols": [
-      "QCOM"
-    ],
-    "headline": "Qualcomm Faces New Export Restrictions Under Export Controls Modernization Act of 2026",
-    "source": "fiscal.ai",
-    "tag": "macro",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-29T15:02:40.154581-05:00",
-    "symbols": [
-      "APP"
-    ],
-    "headline": "Criteo Shareholders Approve Redomiciliation to the United States",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-29T15:02:58.306314-05:00",
     "symbols": [
       "CSAI"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T13:37:55.378986-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "From AI Darling to ETF Liability? Nvidia\u2019s 2027 Outlook Raises a Red Flag",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T13:37:55.431100-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "From AI Darling to ETF Liability? Nvidia\u2019s 2027 Outlook Raises a Red Flag",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T13:37:56.008454-05:00",
+    "symbols": [
+      "AVGO"
+    ],
+    "headline": "From AI Darling to ETF Liability? Nvidia\u2019s 2027 Outlook Raises a Red Flag",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T13:37:56.094765-05:00",
+    "symbols": [
+      "MU"
+    ],
+    "headline": "From AI Darling to ETF Liability? Nvidia\u2019s 2027 Outlook Raises a Red Flag",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-30T13:37:56.842454-05:00",
+    "symbols": [
+      "RKLB"
+    ],
+    "headline": "Who Bought What, Who Went Bust? A Look Back at 2026&#39;s Biggest Deals and Bankruptcies",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T13:37:58.361378-05:00",
+    "symbols": [
+      "V"
+    ],
+    "headline": "Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

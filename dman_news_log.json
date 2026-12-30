@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-29T12:38:02.400783-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "Fortinet Stock Hits Another 52-Week High \u2014 What&#39;s Going On?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-29T12:38:02.608209-05:00",
     "symbols": [
       "NVDA"
@@ -4998,5 +4988,15 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T12:08:06.685226-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "CrowdStrike Stock Nears 52-Week High: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

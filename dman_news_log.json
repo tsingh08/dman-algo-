@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-29T12:55:17.262312-05:00",
-    "symbols": [
-      "MU"
-    ],
-    "headline": "Alphabet Slips on Gemini Hack, Cyber Stocks Rally: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-29T12:55:17.476127-05:00",
     "symbols": [
       "MRNA"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T12:40:11.126972-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "Elon Musk Says &#39;SpaceX is trending to carry a majority of the Internet traffic long-term and that\u2019s assuming everyone else continues to grow significantly. &#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

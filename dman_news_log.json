@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-29T15:45:34.517878-05:00",
-    "symbols": [
-      "YSG"
-    ],
-    "headline": "Yatsen Holding Limited Files Form 4 SEC Filing",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-29T16:03:30.706853-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX and Anthropic Are Cramer\u2019s Latest Bets: 4 ETFs to Ride the AI and Space Boom",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-29T16:03:31.325933-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Anthony Pompliano Calls Peter Schiff a &#39;Scared Little Boy&#39; Over Bitcoin Spat",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-29T16:03:32.467961-05:00",
-    "symbols": [
-      "LLY"
-    ],
-    "headline": "Anthony Pompliano Calls Peter Schiff a &#39;Scared Little Boy&#39; Over Bitcoin Spat",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-29T16:03:32.616474-05:00",
-    "symbols": [
-      "RKLB"
-    ],
-    "headline": "SpaceX and Anthropic Are Cramer\u2019s Latest Bets: 4 ETFs to Ride the AI and Space Boom",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-29T16:03:33.075526-05:00",
     "symbols": [
       "MSTR"
@@ -4998,5 +4948,55 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T14:12:54.209239-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Netskope Analyst Raises Fiscal 2028 Estimates After Record ARR Growth",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:12:54.746615-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Netskope Analyst Raises Fiscal 2028 Estimates After Record ARR Growth",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T14:12:57.781934-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "FOMC Minutes: Officials Don&#39;t See Financial Conditions As Restrictive Overall",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:12:57.785533-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "FOMC Minutes: Many Officials Worried Elevated Inflation Could Become Entrenched",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:12:57.789028-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Fed Minutes: Officials Said Labor Market Close To Maximum Employment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

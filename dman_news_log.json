@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-30T09:25:40.902467-05:00",
-    "symbols": [
-      "AVGO"
-    ],
-    "headline": "What&#39;s Going On With Nvidia Stock on Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-30T09:25:40.905424-05:00",
     "symbols": [
       "AVGO"
@@ -4998,5 +4988,15 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T15:52:45.413835-05:00",
+    "symbols": [
+      "SMCI"
+    ],
+    "headline": "EXCLUSIVE: Michael Burry Says the AI Bubble Has Burst, but This Cloud CEO Says Demand Is \u2018Insatiable\u2019",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

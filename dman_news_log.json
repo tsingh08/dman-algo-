@@ -1,65 +1,5 @@
 [
   {
-    "ts": "2026-12-30T09:25:38.948974-05:00",
-    "symbols": [
-      "MSFT"
-    ],
-    "headline": "This Is Not Going to End Well\u2019: Bill Ackman Calls for \u2018DEFCON 1\u2019 Response to \u2018Massive\u2019 AI Cybersecurity Threat, Urges Security Execs to Unite Against Hackers",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.118088-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Samsung Makes as Much Money as Nvidia: Its Stock Just Had Its Worst Quarter Since 2000",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.120830-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "What&#39;s Going On With Nvidia Stock on Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.123525-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "What&#39;s Going on With Broadcom Stock on Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.126128-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "EXCLUSIVE: Michael Burry Says the AI Bubble Has Burst, but This Cloud CEO Says Demand Is \u2018Insatiable\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.128687-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "What&#39;s Going on With AMD Stock on Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-30T09:25:39.341894-05:00",
     "symbols": [
       "AMD"
@@ -4998,5 +4938,65 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T15:02:39.992775-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Quantum X Labs Validates Encryption Technology via Amazon Braket",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T15:02:40.000561-05:00",
+    "symbols": [
+      "TSLA"
+    ],
+    "headline": "Tesla Reports Near-Sellout of Megapack Energy Storage for 2027",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T15:02:40.008068-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "New Details Emerge Regarding Meta's 'Project Vellum' AI Training Initiative",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T15:02:40.019440-05:00",
+    "symbols": [
+      "UBER"
+    ],
+    "headline": "Darden Restaurants Expands Food Delivery Partnership with Uber",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T15:02:40.026129-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX Engineers Cut Off from Anthropic AI Tools After Unauthorized Use",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T15:02:45.874489-05:00",
+    "symbols": [
+      "FLL"
+    ],
+    "headline": "Dragonfly Energy Soars 177%, Lixiang Education Hldg Sinks 69% In Wednesday&#39;s Biggest Moves",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

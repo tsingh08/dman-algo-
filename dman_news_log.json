@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-29T15:03:40.005313-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "SpaceX Files for FCC Approval of Lunarlink Satellite Network",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-29T15:13:24.995212-05:00",
-    "symbols": [
-      "CRWD"
-    ],
-    "headline": "This Cybersecurity ETF Has More Than Doubled Its Best Year Ever: Ed Yardeni Calls AI a &#39;Protection Racket&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-29T15:13:25.151150-05:00",
     "symbols": [
       "PANW"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T14:02:40.004500-05:00",
+    "symbols": [
+      "GS"
+    ],
+    "headline": "Goldman Sachs Acts as Exclusive Financial Advisor for Sharon AI Financing",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:02:40.049502-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "ExxonMobil Executive Comments on Papua LNG Project Strategy",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

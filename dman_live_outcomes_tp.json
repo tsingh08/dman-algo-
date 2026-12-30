@@ -181,5 +181,27 @@
   "exit_reason": "STOP",
   "pnl_pct": -5.55,
   "hold_sessions": 2
+ },
+ {
+  "ticker": "S",
+  "setup": "Gap & Hold",
+  "bias": "LONG",
+  "entry_date": "2026-12-30",
+  "alert_ts": "2026-12-30T10:10:45.628267-05:00",
+  "entry": 39.51,
+  "stop": 37.1,
+  "score": 100,
+  "status": "open"
+ },
+ {
+  "ticker": "OKTA",
+  "setup": "Gap & Hold",
+  "bias": "LONG",
+  "entry_date": "2026-12-30",
+  "alert_ts": "2026-12-30T10:10:45.754227-05:00",
+  "entry": 257.21,
+  "stop": 244.35,
+  "score": 100,
+  "status": "open"
  }
 ]

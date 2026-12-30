@@ -1,145 +1,5 @@
 [
   {
-    "ts": "2026-12-29T17:33:40.204057-05:00",
-    "symbols": [
-      "ABUS"
-    ],
-    "headline": "Federal Circuit Rules in Favor of Moderna in Patent Appeal Against Arbutus Biopharma",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-29T17:33:40.292780-05:00",
-    "symbols": [
-      "UA"
-    ],
-    "headline": "Under Armour Shares Rise After Fairfax Financial Increases Stake",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-29T19:02:40.115795-05:00",
-    "symbols": [
-      "LMT"
-    ],
-    "headline": "Lockheed Martin Awarded $69.8 Million US Army Contract for AH-64 Apache Support",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-29T19:03:40.111160-05:00",
-    "symbols": [
-      "RTX"
-    ],
-    "headline": "RTX's Raytheon Awarded Contract Worth Up to $137.4 Million",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-29T20:02:40.151723-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Yorkville Ives Reiterates Outperform Rating on Apple",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-29T20:02:40.240327-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "Airbnb Officer Brian Chesky Proposes Sale of Common Stock",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-29T20:03:40.132506-05:00",
-    "symbols": [
-      "JPM"
-    ],
-    "headline": "JPMorgan Chase Reduces Stake in Elsight",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:38.619785-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Russia Reportedly Threatened Elon Musk&#39;s Starlink Satellites. Weeks Later, Ukrainian Drones Lost Their Signal",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:38.622644-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Elon Musk Said Humans Would Be on Mars by 2026 \u2014 SpaceX Is Ending the Year With a Very Different Milestone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:38.625367-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "&#39;Unbelievably Cool&#39;: Sequoia Partner Hails Elon Musk&#39;s Lunarlink Plans as SpaceX Eyes 605 Satellites to Bring Internet and GPS to the Moon",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:38.627971-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "\u2018Hate Elon Musk\u2019: Longtime Tesla Bear Turned Bullish on EV Giant, but Continues to Dislike TSLA CEO, Calls Him a \u2018Totally Defective Human\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:38.630540-05:00",
-    "symbols": [
-      "SPCX"
-    ],
-    "headline": "Why Does Elon Musk Pay Just 0.002% in Social Security Taxes? Sen. Patty Murray Slams World\u2019s Richest Person, Says It\u2019s \u2018Not a Fair System\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:38.758037-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Reported Earlier, Apple set to pay Samsung 30% more for DRAM",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:38.760751-05:00",
-    "symbols": [
-      "AAPL"
-    ],
-    "headline": "Apple\u2019s iPhone Duo Lead Times Plunge as Gene Munster Says Supply-Demand Nearing &#39;Equilibrium,&#39; Predicts 20 Million FY27 Sales, Beating Estimates",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-30T09:25:38.763392-05:00",
     "symbols": [
       "AAPL"
@@ -4995,6 +4855,146 @@
       "SPY"
     ],
     "headline": "Fed Minutes: Almost All Officials Said Further Rate Hikes Likely Appropriate",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:43:52.100550-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Palantir Touches Record High as Defense and Cybersecurity Stocks Defy Market Sell-Off",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:43:52.401326-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Datadog Stock Climbs: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T14:43:52.405967-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Palantir Touches Record High as Defense and Cybersecurity Stocks Defy Market Sell-Off",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T14:43:53.480375-05:00",
+    "symbols": [
+      "CRWD"
+    ],
+    "headline": "Palantir Touches Record High as Defense and Cybersecurity Stocks Defy Market Sell-Off",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:43:53.536432-05:00",
+    "symbols": [
+      "PANW"
+    ],
+    "headline": "Palantir Touches Record High as Defense and Cybersecurity Stocks Defy Market Sell-Off",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T14:43:53.641963-05:00",
+    "symbols": [
+      "DDOG"
+    ],
+    "headline": "Datadog Stock Climbs: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:43:54.154668-05:00",
+    "symbols": [
+      "ZS"
+    ],
+    "headline": "Palantir Touches Record High as Defense and Cybersecurity Stocks Defy Market Sell-Off",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T14:43:55.053496-05:00",
+    "symbols": [
+      "LMT"
+    ],
+    "headline": "Palantir Touches Record High as Defense and Cybersecurity Stocks Defy Market Sell-Off",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:43:55.111833-05:00",
+    "symbols": [
+      "RTX"
+    ],
+    "headline": "Palantir Touches Record High as Defense and Cybersecurity Stocks Defy Market Sell-Off",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T14:43:56.019251-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Wall Street Sinks 1%, Santa Rally Vanishes as Fed Minutes Strike Hawkish Tone",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:43:56.023383-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Palantir Touches Record High as Defense and Cybersecurity Stocks Defy Market Sell-Off",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:43:56.073455-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Wall Street Sinks 1%, Santa Rally Vanishes as Fed Minutes Strike Hawkish Tone",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T14:43:56.077154-05:00",
+    "symbols": [
+      "QQQ"
+    ],
+    "headline": "Palantir Touches Record High as Defense and Cybersecurity Stocks Defy Market Sell-Off",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T14:43:58.776175-05:00",
+    "symbols": [
+      "S"
+    ],
+    "headline": "Datadog Stock Climbs: What&#39;s Going On?",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

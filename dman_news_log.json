@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-12-29T16:03:33.075526-05:00",
-    "symbols": [
-      "MSTR"
-    ],
-    "headline": "Anthony Pompliano Calls Peter Schiff a &#39;Scared Little Boy&#39; Over Bitcoin Spat",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-29T16:03:34.648358-05:00",
-    "symbols": [
-      "SPY"
-    ],
-    "headline": "Anthony Pompliano Calls Peter Schiff a &#39;Scared Little Boy&#39; Over Bitcoin Spat",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-29T17:32:40.130725-05:00",
-    "symbols": [
-      "PLTR"
-    ],
-    "headline": "Surf Air Mobility to Acquire Tuvoli, Expanding SurfOS Capabilities Powered by Palantir",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-29T17:33:40.058436-05:00",
-    "symbols": [
-      "STUB"
-    ],
-    "headline": "Class Action Lawsuit Filed Against StubHub Holdings, Inc.",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-29T17:33:40.141746-05:00",
-    "symbols": [
-      "GT"
-    ],
-    "headline": "Goodyear Showcases Eagle F1 Tires and Frankie Muniz at the 91st Cotton Bowl Classic",
-    "source": "fiscal.ai",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-29T17:33:40.204057-05:00",
     "symbols": [
       "ABUS"
@@ -4995,6 +4945,56 @@
       "SPY"
     ],
     "headline": "Fed Minutes: Officials Said Labor Market Close To Maximum Employment",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:23:14.406393-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "Fastly Stock Rallies Amid Google AI Code Theft, Cybersecurity Concerns",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:23:14.823394-05:00",
+    "symbols": [
+      "PLTR"
+    ],
+    "headline": "Fastly Stock Rallies Amid Google AI Code Theft, Cybersecurity Concerns",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T14:23:18.233896-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Fed Minutes: A Couple Of Officials Saw Merit In Half-Point Hike",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:23:18.238393-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Fed Minutes: Most Officials Said Progress On Lowering Inflation Had Stalled",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T14:23:18.241763-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Fed Minutes: Almost All Officials Said Further Rate Hikes Likely Appropriate",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"

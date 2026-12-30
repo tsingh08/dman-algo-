@@ -214,5 +214,16 @@
   "stop": 153.34,
   "score": 100,
   "status": "open"
+ },
+ {
+  "ticker": "AVPT",
+  "setup": "Gap & Hold",
+  "bias": "LONG",
+  "entry_date": "2026-12-30",
+  "alert_ts": "2026-12-30T15:20:52.491481-05:00",
+  "entry": 21.95,
+  "stop": 20.76,
+  "score": 100,
+  "status": "open"
  }
 ]

@@ -1,165 +1,5 @@
 [
   {
-    "ts": "2026-12-30T09:25:39.663411-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Why Is Cloudflare Stock Gaining Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.668599-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "What&#39;s Going on With AMD Stock on Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.672086-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Wall Street&#39;s Most Accurate Analysts Give Their Take On 3 Tech Stocks Delivering High-Dividend Yields",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.856777-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "What&#39;s Going On With Nvidia Stock on Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.859441-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Reported Earlier, &#39;AI models are teaching themselves to drive real cars&#39; - Axios",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.862051-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Reported December 29, &#39;Oracle Borrowing Up To $16 Billion to Buy OpenAI\u2019s Jalape\u00f1o Chips&#39; - The Information",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.864696-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "Tesla, Palantir, SpaceX Among Top Stock Picks for 2027: Shay Boloor, Tom Nash Reveal What They\u2019re Avoiding",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.867460-05:00",
-    "symbols": [
-      "AMZN"
-    ],
-    "headline": "\u2018I Don\u2019t Need to Care About Nvidia\u2019: Dan Niles Says He\u2019s Avoiding Jensen Huang\u2019s Chip Giant \u2014 Reveals What He\u2019d Buy Instead",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:40.077729-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Elon Musk Reposts &#39;Tesla is replacing one of the oldest machines on the power grid, and now it can decide how fast SI data centers get built&#39; On X",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:40.080591-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "XPeng Takes Different Approach From Tesla, CEO Sees Humanoid Robots Surpassing Its EVs in Profitability Within 4 Years",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:40.083622-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla Extends China Model 3, Model Y Discounts And Zero-Interest Financing Through Jan. 31 Amid Six-Month Sales Decline",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:40.086558-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Tesla&#39;s Shanghai Gigafactory Produces Record Over 1M Vehicles In 2026, First Time Annual Output Surpasses 1M Mark",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:40.089204-05:00",
-    "symbols": [
-      "TSLA"
-    ],
-    "headline": "Elon Musk Said Humans Would Be on Mars by 2026 \u2014 SpaceX Is Ending the Year With a Very Different Milestone",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:40.243603-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "This Is Not Going to End Well\u2019: Bill Ackman Calls for \u2018DEFCON 1\u2019 Response to \u2018Massive\u2019 AI Cybersecurity Threat, Urges Security Execs to Unite Against Hackers",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-30T09:25:40.246310-05:00",
-    "symbols": [
-      "CRM"
-    ],
-    "headline": "Tesla, Palantir, SpaceX Among Top Stock Picks for 2027: Shay Boloor, Tom Nash Reveal What They\u2019re Avoiding",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-30T09:25:40.421365-05:00",
-    "symbols": [
-      "SNOW"
-    ],
-    "headline": "Reported Earlier, Bill Ackman Says On Social Media That &#39;To State The Obvious, We Have A Massive Global Cyber Security Problem&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-30T09:25:40.596463-05:00",
     "symbols": [
       "PLTR"
@@ -4995,6 +4835,166 @@
       "AMZN"
     ],
     "headline": "EXCLUSIVE: Clix Gives Back, Third Annual Clixmas Gifts $848,635 to 1,670 Fans \u2013 &#39;No One on the Internet Is Doing This&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T15:33:10.358243-05:00",
+    "symbols": [
+      "OKTA"
+    ],
+    "headline": "Datadog Stock Climbs: What&#39;s Going On?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T15:33:10.659266-05:00",
+    "symbols": [
+      "AEM"
+    ],
+    "headline": "CNBC Halftime Report Final Trades: IonQ, Agnico Eagle Mines, Berkshire Heathaway",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T15:33:10.806859-05:00",
+    "symbols": [
+      "SES"
+    ],
+    "headline": "Dragonfly Energy Soars 177%, Lixiang Education Hldg Sinks 69% In Wednesday&#39;s Biggest Moves",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-30T15:33:10.904975-05:00",
+    "symbols": [
+      "ABEO"
+    ],
+    "headline": "Abeona Therapeutics 7.5% Holder Daniel Kaufman Recommends Adding New Directors, Disagrees With Timing Of ABO-801 Acquisition - SEC Filing",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T15:33:10.996459-05:00",
+    "symbols": [
+      "FSLY"
+    ],
+    "headline": "Fastly Stock Rallies Amid Google AI Code Theft, Cybersecurity Concerns",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T15:33:11.047232-05:00",
+    "symbols": [
+      "KMTS"
+    ],
+    "headline": "Kestra Medical Technologies to Present at the J.P. Morgan 2027 Healthcare Conference",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-30T15:33:11.096945-05:00",
+    "symbols": [
+      "WLK"
+    ],
+    "headline": "Mizuho Maintains Neutral on Westlake, Lowers Price Target to $64",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T15:33:11.151834-05:00",
+    "symbols": [
+      "SAIL"
+    ],
+    "headline": "SailPoint Stock Surges Amid Bill Ackman&#39;s Stark Cybersecurity Warning",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T15:33:11.156615-05:00",
+    "symbols": [
+      "SAIL"
+    ],
+    "headline": "Enter the Year of Cybersecurity: The Sector\u2019s Most Valuable Stocks, Ranked",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T15:33:11.161103-05:00",
+    "symbols": [
+      "SAIL"
+    ],
+    "headline": "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T15:33:11.264215-05:00",
+    "symbols": [
+      "MPT"
+    ],
+    "headline": "Medical Properties Trust Declares Quarterly Dividend",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T15:33:11.312663-05:00",
+    "symbols": [
+      "COGT"
+    ],
+    "headline": "FDA Extends Review of Cogent Biosciences' Bezuclastinib New Drug Application",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T15:33:11.362848-05:00",
+    "symbols": [
+      "GEN"
+    ],
+    "headline": "Enter the Year of Cybersecurity: The Sector\u2019s Most Valuable Stocks, Ranked",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T15:33:11.367536-05:00",
+    "symbols": [
+      "GEN"
+    ],
+    "headline": "Shares of cybersecurity-related companies are trading higher amid multiple catalysts that include continued fallout from Google's Gemini testing cyber intrusion that resulted in code theft, Bill Ackman's assertion that the world has a massive cybersecurity problem, Palantir' CISO starting a cybersecurity tip of the day in response to requests, and ongoing strength in Asian cybersecurity stocks overnight that help continue this week's rally.",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T15:33:11.442938-05:00",
+    "symbols": [
+      "BETR"
+    ],
+    "headline": "Better Home & Finance Holding Company Releases Week 12 of Better 2.0 Weekly Scorecard",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T15:33:11.627296-05:00",
+    "symbols": [
+      "IAG"
+    ],
+    "headline": "iA Financial Corporation Inc. Announces Redemption of $300 Million in Subordinated Debentures",
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "neutral"

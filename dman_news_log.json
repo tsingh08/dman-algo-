@@ -1,25 +1,5 @@
 [
   {
-    "ts": "2026-12-29T12:55:16.646405-05:00",
-    "symbols": [
-      "NVDA"
-    ],
-    "headline": "Alphabet Slips on Gemini Hack, Cyber Stocks Rally: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-29T12:55:16.806197-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "Alphabet Slips on Gemini Hack, Cyber Stocks Rally: Stock Market Today",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-29T12:55:17.262312-05:00",
     "symbols": [
       "MU"
@@ -4998,5 +4978,25 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T12:29:35.905682-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "Delta Shares Rise as Falling Oil Prices Lift Airline Stocks",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T12:29:37.295824-05:00",
+    "symbols": [
+      "FRMI"
+    ],
+    "headline": "Fermi Secures AI Data Center Customer for Texas Campus",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": null
   }
 ]

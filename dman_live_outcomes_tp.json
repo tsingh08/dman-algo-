@@ -191,7 +191,9 @@
   "entry": 39.51,
   "stop": 37.1,
   "score": 100,
-  "status": "open"
+  "status": "closed",
+  "exit_reason": "NO_FILL",
+  "pnl_pct": null
  },
  {
   "ticker": "OKTA",
@@ -213,7 +215,9 @@
   "entry": 165.1,
   "stop": 153.34,
   "score": 100,
-  "status": "open"
+  "status": "closed",
+  "exit_reason": "NO_FILL",
+  "pnl_pct": null
  },
  {
   "ticker": "AVPT",

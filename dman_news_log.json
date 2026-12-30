@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-30T09:25:41.429933-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "SK Hynix To Spend $6.9 Billion on ASML Equipment as AI Chip Demand Surges",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:41.432564-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "From SanDisk\u2019s 192% Surge to SK Hynix\u2019s 30% Slump: The Winners and Losers of 2026&#39;s AI Chip Boom",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:41.435163-05:00",
-    "symbols": [
-      "SKHY"
-    ],
-    "headline": "SK Hynix To Acquire DUV Scanners From ASML For $6.9B Over Two Years, Regulatory Filing Shows",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:41.713299-05:00",
-    "symbols": [
-      "MRVL"
-    ],
-    "headline": "What&#39;s Going on With Broadcom Stock on Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-30T09:25:41.917692-05:00",
     "symbols": [
       "RIOT"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T16:02:40.204737-05:00",
+    "symbols": [
+      "SPOT"
+    ],
+    "headline": "Spotify Expands Two-Factor Authentication Features",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T16:02:40.209664-05:00",
+    "symbols": [
+      "SBS"
+    ],
+    "headline": "Court Orders Sabesp to Normalize Water Supply in Taubat\u00e9",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T16:03:06.274060-05:00",
+    "symbols": [
+      "COIN"
+    ],
+    "headline": "Bitcoin at &#39;Rare&#39; Support as Star Trader Eyes $200,000 Next Cycle",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T16:03:10.561683-05:00",
+    "symbols": [
+      "SPY"
+    ],
+    "headline": "&#39;Trump convenes Iran meeting as he considers fresh strikes&#39; -Axios Report",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-30T09:25:39.481682-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "\u2018Why Are Some of Them Building Bunkers?\u2019: Bernie Sanders Wants Elon Musk, Sam Altman and Other Big Tech CEOs to Testify Before Senate",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.484336-05:00",
-    "symbols": [
-      "META"
-    ],
-    "headline": "\u2018Totally Dumb and Wrong\u2019: Meta AI Chief Alexandr Wang Apologizes Over Leaked Remarks on AI Replacing Humans, Future of Capitalism",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.657980-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "What&#39;s Going On With Nvidia Stock on Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:39.660723-05:00",
-    "symbols": [
-      "GOOGL"
-    ],
-    "headline": "What&#39;s Going on With Broadcom Stock on Wednesday?",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-30T09:25:39.663411-05:00",
     "symbols": [
       "GOOGL"
@@ -4998,5 +4958,45 @@
     "source": "scan-prefetch",
     "tag": "watchlist",
     "sentiment": null
+  },
+  {
+    "ts": "2026-12-30T15:19:10.509284-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "What&#39;s Going on With AMD Stock on Wednesday?",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T15:19:10.514743-05:00",
+    "symbols": [
+      "AMD"
+    ],
+    "headline": "From SanDisk\u2019s 192% Surge to SK Hynix\u2019s 30% Slump: The Winners and Losers of 2026&#39;s AI Chip Boom",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T15:19:10.966499-05:00",
+    "symbols": [
+      "GOOGL"
+    ],
+    "headline": "EXCLUSIVE: Clix Gives Back, Third Annual Clixmas Gifts $848,635 to 1,670 Fans \u2013 &#39;No One on the Internet Is Doing This&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-30T15:19:11.183554-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "EXCLUSIVE: Clix Gives Back, Third Annual Clixmas Gifts $848,635 to 1,670 Fans \u2013 &#39;No One on the Internet Is Doing This&#39;",
+    "source": "scan-prefetch",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

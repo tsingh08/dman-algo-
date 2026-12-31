@@ -1,45 +1,5 @@
 [
   {
-    "ts": "2026-12-30T09:25:44.221260-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "Reported Earlier, &#39;AI models are teaching themselves to drive real cars&#39; - Axios",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:44.223962-05:00",
-    "symbols": [
-      "UBER"
-    ],
-    "headline": "\u2018Hate Elon Musk\u2019: Longtime Tesla Bear Turned Bullish on EV Giant, but Continues to Dislike TSLA CEO, Calls Him a \u2018Totally Defective Human\u2019",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:44.384476-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading higher amid multiple catalysts that include continued fallout from Google's Gemini testing cyber intrusion that resulted in code theft, Bill Ackman's assertion that the world has a massive cybersecurity problem, Palantir' CISO starting a cybersecurity tip of the day in response to requests, and ongoing strength in Asian cybersecurity stocks overnight that help continue this week's rally.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:44.387155-05:00",
-    "symbols": [
-      "FTNT"
-    ],
-    "headline": "Reported Earlier, Bill Ackman Says On Social Media That &#39;To State The Obvious, We Have A Massive Global Cyber Security Problem&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-30T09:25:44.499709-05:00",
     "symbols": [
       "ZS"
@@ -4998,5 +4958,45 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-31T14:02:40.302599-05:00",
+    "symbols": [
+      "META"
+    ],
+    "headline": "Federal Judge Denies Meta's Bid to Block California Child Safety Law",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-31T14:02:40.678147-05:00",
+    "symbols": [
+      "AMZN"
+    ],
+    "headline": "Amazon Schedules Next Project Kuiper Mission for January 7",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-31T14:03:40.363603-05:00",
+    "symbols": [
+      "NET"
+    ],
+    "headline": "Cloudflare REACT Incident Response Unit Reports 3,000% Increase in December Security Breaches",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-31T14:03:40.643546-05:00",
+    "symbols": [
+      "DDOG"
+    ],
+    "headline": "Hackers Breach Datadog System and Access Partner Data",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

@@ -268,5 +268,15 @@
   "body": "$DUO are you guys not watching this yet ? Another post RS at bottomed right now 3.48",
   "auto_date": "2026-12-29",
   "auto": "skipped: spread 3.6% > 2.0% (bid 3.50 / ask 3.63); the stop and trail would execute well past their prices"
+ },
+ {
+  "ticker": "APVO",
+  "posted": "2026-12-31T14:47:17+00:00",
+  "ref_price": 3.19,
+  "target_pct": 15.0,
+  "stop_pct": 20.0,
+  "body": "$APVO Remeber who gave this at low bottomed 150% now",
+  "auto_date": "2026-12-31",
+  "auto": "skipped: spread 2.2% > 2.0% (bid 3.12 / ask 3.19); the stop and trail would execute well past their prices"
  }
 ]

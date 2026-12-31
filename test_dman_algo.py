@@ -37501,3 +37501,64 @@ class TestDriftIgnoresPreRevivalRecordForRevivedSetups(unittest.TestCase):
             drift = tracker.setup_performance_drift()
         self.assertEqual(len(drift), 1)
         self.assertEqual(drift[0]["setup"], "Morning Runner")
+
+
+class TestDailyHaltLatchRecordsWhy(unittest.TestCase):
+    """2026-12-31: the breaker latched at 09:25 ET reading -72.94% on a day
+    with zero recorded closes -- clearly a junk pre-market option-mark
+    artifact, but the latch file held only {"date", "pct"}, so which term
+    (equity, baseline, sleeve correction) produced the number could not be
+    reconstructed afterwards. The latch now persists get_todays_loss()'s
+    components and the latch timestamp; readers still only look at "date"."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        p = patch.object(a, "DAILY_HALT_FILE", os.path.join(self.tmp, "halt.json"))
+        p.start(); self.addCleanup(p.stop)
+
+    def test_the_equity_measure_components_reach_the_latch_file(self):
+        a._live_equity_cache["equity"] = 0.0
+        a._live_equity_cache["ts"] = 0.0
+        with patch.object(a, "_period_pnl_total", return_value=0.0), \
+             patch.object(a, "_live_equity_no_fallback", return_value=1873.0), \
+             patch.object(a, "_operator_sleeve_intraday_by_symbol",
+                          return_value={"X270101C00100000": 0.0}), \
+             patch.object(a, "_putspread_breaker_view", return_value=({}, 0.0)), \
+             patch.object(a, "_get_day_start_equity", return_value=4942.44), \
+             patch.object(a, "_day_start_sleeve",
+                          return_value={"X270101C00100000": -1946.62}), \
+             patch.object(a, "_day_start_putspread", return_value={}):
+            self.assertTrue(_REAL_DAILY_LOSS_LIMIT_HIT())
+        with open(a.DAILY_HALT_FILE) as f:
+            row = json.load(f)
+        d = row["detail"]
+        self.assertEqual(d["equity"], 1873.0)
+        self.assertEqual(d["base"], 4942.44)
+        self.assertEqual(d["sleeve_adj"], 1946.62)   # the term that misfired
+        self.assertEqual(d["recorded"], 0.0)
+        self.assertIn("ts", row)
+        # The stored parts reproduce the stored pct (the 2026-12-31 numbers).
+        self.assertAlmostEqual(
+            (d["equity"] + d["ps_gap"] - d["sleeve_adj"] - d["base"] + d["ps_base"])
+            / d["pct_base"] * 100, row["pct"], places=1)
+
+    def test_recorded_only_fallback_still_latches_with_what_it_knows(self):
+        with patch.object(a, "_period_pnl_total", return_value=-99.0), \
+             patch.object(a, "_live_equity_no_fallback", return_value=None):
+            self.assertTrue(_REAL_DAILY_LOSS_LIMIT_HIT())
+        with open(a.DAILY_HALT_FILE) as f:
+            row = json.load(f)
+        self.assertEqual(row["pct"], -99.0)
+        self.assertEqual(row["detail"], {"recorded": -99.0})
+        self.assertNotIn("equity", row["detail"])
+
+    def test_readers_of_the_latch_only_need_date(self):
+        # The latch check itself must keep working on a file that carries the
+        # new keys -- and on an old-format file without them.
+        for payload in ({"date": str(a._et_today()), "pct": -3.2,
+                         "ts": "x", "detail": {"recorded": -3.2}},
+                        {"date": str(a._et_today()), "pct": -3.2}):
+            with open(a.DAILY_HALT_FILE, "w") as f:
+                json.dump(payload, f)
+            with patch.object(a, "get_todays_loss", return_value=0.0):
+                self.assertTrue(_REAL_DAILY_LOSS_LIMIT_HIT())

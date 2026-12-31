@@ -23741,6 +23741,8 @@ def get_todays_loss() -> float:
     drawdown is real risk whether or not it has been crystallised.
     """
     _recorded = _period_pnl_total(DAILY_PNL_FILE, datetime.now(ET).date().isoformat())
+    _todays_loss_detail.clear()
+    _todays_loss_detail["recorded"] = round(_recorded, 4)
     try:
         _eq = _live_equity_no_fallback()
         if _eq and _eq > 0:
@@ -23781,10 +23783,26 @@ def get_todays_loss() -> float:
                 # $2,126.47, the prior close to the cent, and still includes
                 # an overnight deposit (operator decision 2026-12-29).
                 _pct_base = _base - sum(_at_base.values()) - _ps_base
+                _todays_loss_detail.update({
+                    "equity": round(_eq, 2), "base": round(_base, 2),
+                    "sleeve_adj": round(_adj, 2),
+                    "sleeve_at_base": round(sum(_at_base.values()), 2),
+                    "ps_gap": round(_ps_gap, 2), "ps_base": round(_ps_base, 2),
+                    "move": round(_move, 2),
+                    "pct_base": round(_pct_base if _pct_base > 0 else _base, 2)})
                 return min(_recorded, _move / (_pct_base if _pct_base > 0 else _base) * 100.0)
     except Exception:
         pass
     return _recorded
+
+
+# The components behind get_todays_loss()'s most recent answer, so the halt
+# latch can persist WHY it tripped. 2026-12-31 the breaker latched at 09:25 ET
+# reading -72.94% on a day with zero recorded closes -- a junk pre-market
+# option-mark artifact, but with only {"date", "pct"} in the latch file the
+# faulty term (equity? baseline? sleeve correction?) was unrecoverable.
+# Diagnostic only: never read it to make a trading decision.
+_todays_loss_detail: dict = {}
 
 
 def record_daily_pnl(pnl_pct: float, key: Optional[str] = None) -> None:
@@ -34657,8 +34675,14 @@ def _daily_loss_limit_hit() -> bool:
     if get_todays_loss() > -(DAILY_LOSS_LIMIT * 100):
         return False
     try:
-        _write_json_atomic(DAILY_HALT_FILE, {"date": _today,
-                                             "pct": round(get_todays_loss(), 2)}, indent=1)
+        # "detail" and "ts" are get_todays_loss()'s components and the latch
+        # moment, kept so a surprising pct (2026-12-31: -72.94% pre-open) can
+        # be attributed afterwards. Readers only ever look at "date".
+        _row = {"date": _today, "pct": round(get_todays_loss(), 2),
+                "ts": datetime.now(ET).isoformat()}
+        if _todays_loss_detail:
+            _row["detail"] = dict(_todays_loss_detail)
+        _write_json_atomic(DAILY_HALT_FILE, _row, indent=1)
     except Exception as exc:
         _log_swallowed("daily halt latch", exc)
     return True

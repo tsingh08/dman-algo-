@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-30T09:25:43.937937-05:00",
-    "symbols": [
-      "COIN"
-    ],
-    "headline": "Reported Earlier, CFTC Chair Michael Selig Says Agency Will Appeal Ruling Blocking Stock Perpetual Futures On Coinbase, Kalshi And Bitnomial",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
     "ts": "2026-12-30T09:25:44.064810-05:00",
     "symbols": [
       "MSTR"
@@ -4997,6 +4987,16 @@
     "headline": "SEALSQ Announces Advances in Common Criteria Security Certification Programs",
     "source": "fiscal.ai",
     "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-31T12:03:40.043528-05:00",
+    "symbols": [
+      "SBS"
+    ],
+    "headline": "SABESP Reports Record Sanitation Investments and Social Tariff Expansion",
+    "source": "fiscal.ai",
+    "tag": "macro",
     "sentiment": null
   }
 ]

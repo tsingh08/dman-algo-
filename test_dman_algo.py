@@ -104,6 +104,15 @@ def _today_bar_ts() -> str:
 
 
 
+def _own_rules_file(tc) -> None:
+    """A request staged by one test must not be waiting for a YES in the next."""
+    d = tempfile.mkdtemp()
+    tc.addCleanup(shutil.rmtree, d, True)
+    p = patch.object(a, "POSITION_RULES_FILE", os.path.join(d, "rules.json"))
+    p.start()
+    tc.addCleanup(p.stop)
+
+
 _flags_isolation = None
 _wl_isolation = None
 _journal_isolation = None
@@ -6422,6 +6431,7 @@ class TestHasPendingReplyPrompt(unittest.TestCase):
     unrecognized reply deserves a "didn't understand" nudge."""
 
     def setUp(self):
+        _own_rules_file(self)
         self._buy_tmp = tempfile.NamedTemporaryFile(suffix=".json", delete=False)
         self._buy_tmp.close()
         os.unlink(self._buy_tmp.name)   # start absent -- "nothing pending" is the default
@@ -20164,6 +20174,7 @@ class TestPlainEnglishCommands(unittest.TestCase):
         return r
 
     def setUp(self):
+        _own_rules_file(self)
         k = patch.object(a, "ANTHROPIC_API_KEY", "test-key")
         k.start(); self.addCleanup(k.stop)
 
@@ -20679,6 +20690,7 @@ class TestAskAnything(unittest.TestCase):
     the reply is text, it can neither trade nor claim a price it was not given."""
 
     def setUp(self):
+        _own_rules_file(self)
         self.sent, self.posts = [], []
         a._chat_history.clear()
         self.addCleanup(a._chat_history.clear)
@@ -20908,6 +20920,7 @@ class TestMakeAPlay(unittest.TestCase):
            "short_strike": 157.5, "net_debit": 1.30, "expiry": "2027-01-08", "dte": 10}
 
     def setUp(self):
+        _own_rules_file(self)
         d = tempfile.TemporaryDirectory()
         self.addCleanup(d.cleanup)
         self.sent, self.client = [], MagicMock()

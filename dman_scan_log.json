@@ -1,23 +1,5 @@
 [
   {
-    "ts": "2026-12-29T12:34:55.271194-05:00",
-    "regime": "BULL",
-    "regime_score": 14,
-    "vix": 15.8,
-    "min_score": 85,
-    "universe": "daemon-curated+smallcap+movers",
-    "tickers_total": 314,
-    "signals": 0,
-    "signal_tickers": [],
-    "signal_scores": [],
-    "rejected_no_signal": 312,
-    "rejected_hard_gate": 2,
-    "rejected_low_score": 0,
-    "budget_hit": false,
-    "news_breadth_pct": 74.5,
-    "news_breadth_total": 351
-  },
-  {
     "ts": "2026-12-29T12:39:20.419683-05:00",
     "regime": "BULL",
     "regime_score": 14,
@@ -1969,6 +1951,15 @@
   },
   {
     "ts": "2026-12-31T14:33:10.627838-05:00",
+    "halted": true,
+    "halt_reason": "daily_loss_limit",
+    "min_score": 85,
+    "tickers_total": 322,
+    "signals": 0,
+    "signal_tickers": []
+  },
+  {
+    "ts": "2026-12-31T14:43:13.175061-05:00",
     "halted": true,
     "halt_reason": "daily_loss_limit",
     "min_score": 85,

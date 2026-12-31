@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-30T09:25:43.695038-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading higher amid multiple catalysts that include continued fallout from Google's Gemini testing cyber intrusion that resulted in code theft, Bill Ackman's assertion that the world has a massive cybersecurity problem, Palantir' CISO starting a cybersecurity tip of the day in response to requests, and ongoing strength in Asian cybersecurity stocks overnight that help continue this week's rally.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-30T09:25:43.697661-05:00",
     "symbols": [
       "NET"
@@ -4998,5 +4988,15 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-31T09:32:40.334360-05:00",
+    "symbols": [
+      "XOM"
+    ],
+    "headline": "ExxonMobil Shares Rise Premarket Amid Reports of Potential U.S. Strikes Against Iran",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

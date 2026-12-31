@@ -6,5 +6,25 @@
   "date": "2026-12-30",
   "equity": 2116.52,
   "created": "2026-12-30T16:00:00-05:00"
+ },
+ {
+  "id": "alert-261231053449703135",
+  "kind": "alert",
+  "status": "open",
+  "ticker": "MU",
+  "created": "2026-12-31T05:34:49-05:00",
+  "when": "above",
+  "level": 750.0,
+  "on": "stock"
+ },
+ {
+  "id": "alert-261231053449749143",
+  "kind": "alert",
+  "status": "open",
+  "ticker": "MU",
+  "created": "2026-12-31T05:34:49-05:00",
+  "when": "below",
+  "level": 665.0,
+  "on": "stock"
  }
 ]

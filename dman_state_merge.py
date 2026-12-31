@@ -46,6 +46,8 @@ KEYED_ROW_FILES = {
     "dman_put_spreads.json": ("order_id",),
     # Both writers enroll and score alerts here (2026-12-19); "closed" wins.
     "dman_live_outcomes_tp.json": ("ticker", "entry_date"),
+    # The owner's exits and alerts (2026-12-31); a finished one stays finished.
+    "dman_position_rules.json": ("id",),
 }
 _STATUS_RANK = {"pending": 0, "open": 1, "expired": 2, "closed": 2}
 

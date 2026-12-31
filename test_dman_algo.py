@@ -53,6 +53,7 @@ import inspect
 import json
 import os
 import re
+import shutil
 import sys
 import tempfile
 import time
@@ -76,6 +77,8 @@ os.environ["SEC_EDGAR_USER_AGENT"] = "DManAlgo tests test@example.com"   # reque
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import dman_algo as a  # noqa: E402
+
+_REAL_NL_CONTEXT = a._nl_context      # setUpModule stubs it
 
 
 def _last_session_dt() -> datetime:
@@ -197,7 +200,7 @@ def setUpModule():
     # suite rewrote 40 lines of the live dataset.
     for _const in ("LAST_ALERTS_FILE", "_ALERT_DEDUP_FILE", "_DAY_START_EQUITY_FILE",
                    "DIP_CANDIDATES_FILE", "_OPTIONS_FEED_STATE_FILE",
-                   "SIGNAL_FEATURES_FILE"):
+                   "SIGNAL_FEATURES_FILE", "POSITION_RULES_FILE"):
         _tmp = os.path.join(tempfile.gettempdir(),
                             f"dman_test_isolation{_const.lower()}.json")
         try:
@@ -216,6 +219,11 @@ def setUpModule():
         os.remove(_tp_tmp)
     except OSError:
         pass
+    # What is held right now is a live broker read; the interpreter's tests are
+    # about the message. TestPositionBook covers the real function.
+    _p = patch.object(a, "_nl_context", lambda: "")
+    _p.start()
+    _state_write_isolation.append(_p)
     # The PDT budget mechanics (swing mode, options-only, PDT-zero shares)
     # still run below PDT_RETIRED_MIN_EQUITY or with /flags pdtretired off, so
     # the suite pins them with the rule in force; TestPdtRuleRetired checks
@@ -6082,7 +6090,7 @@ class TestMonitorOptionPositionTrailingExit(unittest.TestCase):
         # REST fetch so real Greeks values are used, not crash, and not
         # silently read as zero.
         pos = self._pos(target1=999.0, atr=0.62,
-                        setup="Options Call SMCI270101C00034000 ($34C exp 2027-01-01)")
+                        setup="Options Call SMCI300118C00034000 ($34C exp 2030-01-18)")
         stream_snap = {"bid": 1.03, "ask": 1.07, "mid": 1.05}
         rest_snap = self._snap(1.05, delta=0.58, theta=-0.09, iv=0.35)
         with patch.object(a, "_get_option_snapshot", return_value=rest_snap) as mock_rest:
@@ -18130,7 +18138,7 @@ class TestAccountPnlTelegramOptionsPositionDisplay(unittest.TestCase):
             a.send_account_pnl_telegram()
         msg = mock_tg.call_args_list[0][0][0]
         self.assertIn("CELZ", msg)
-        self.assertIn("100sh", msg)
+        self.assertIn("100 at $10.00", msg)          # shares, priced as shares
 
     def test_mixed_equity_and_options_positions_both_display_correctly(self):
         acct = MagicMock()
@@ -20207,10 +20215,435 @@ class TestPlainEnglishCommands(unittest.TestCase):
         sent = []
         with patch.object(a, "_interpret_plain_english", return_value=("/close NVDA", "exit nvda")), \
              patch.object(a, "send_telegram", side_effect=lambda m, **k: sent.append(m)), \
+             patch.object(a, "_position_book", return_value=[]), \
              patch.object(a, "_tg_cmd_close") as close:
             a._handle_telegram_command("get me out of nvda")
         close.assert_not_called()
-        self.assertTrue(any("Send it to run" in m for m in sent), sent)
+        self.assertTrue(any("Reply <b>YES</b>" in m for m in sent), sent)
+
+
+class _Broker:
+    """Positions and orders that behave: an order rests until fill() is called."""
+
+    def __init__(self, positions):
+        self.positions, self.orders, self.n = positions, [], 0
+        self.clock = lambda: datetime.now(a.ET)
+
+    def get_all_positions(self):
+        return list(self.positions)
+
+    def get_orders(self, filter=None):
+        _open = "open" in str(filter.status).lower()
+        return [o for o in self.orders if not _open or o.status in ("new", "accepted")]
+
+    def submit_order(self, req):
+        self.n += 1
+        o = SimpleNamespace(id=f"o{self.n}", client_order_id=req.client_order_id, status="new", req=req,
+                            symbol=getattr(req, "symbol", None), legs=getattr(req, "legs", None),
+                            limit_price=getattr(req, "limit_price", None), filled_qty="0", filled_avg_price=None,
+                            submitted_at=self.clock())
+        self.orders.append(o)
+        return o
+
+    def cancel_order_by_id(self, oid):
+        next(o for o in self.orders if o.id == oid).status = "canceled"
+
+    def fill(self, price, gone=True):
+        o = self.orders[-1]
+        o.status, o.filled_avg_price, o.filled_qty = "filled", str(price), str(o.req.qty)
+        if gone:
+            legs = {o.symbol} | {l.symbol for l in (o.legs or [])}
+            self.positions = [p for p in self.positions if p.symbol not in legs]
+
+
+def _bpos(sym, qty, avg, now, intraday=0.0):
+    mult = 100 if len(sym) > 8 else 1
+    return SimpleNamespace(symbol=sym, qty=str(qty), avg_entry_price=str(avg), current_price=str(now),
+                           market_value=str(qty * now * mult), unrealized_intraday_pl=str(intraday),
+                           unrealized_pl="0", cost_basis="0")
+
+
+class _BookCase(unittest.TestCase):
+    AV, AVS = "AVGO270115C00410000", "AVGO270115C00415000"
+    SP, SPS = "SPY270129P00721000", "SPY270129P00723000"
+
+    def setUp(self):
+        d = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, d, True)
+        self.sent = []
+        self.now = datetime(2026, 12, 31, 10, 0, tzinfo=a.ET)
+        self.q = {self.AV: (9.0, 9.2), self.AVS: (7.0, 7.1), self.SPS: (8.0, 8.1), self.SP: (7.5, 7.6)}
+        self.px = {"AVGO": 393.0, "SPY": 729.0, "NVDA": 136.0}
+        self.flags = {f"CORE_HOLD_{s}": True for s in ("AVGO", "META", self.AV, self.AVS)}
+        self.b = _Broker([_bpos("AVGO", 0.4673, 316.77, 393.0, 2.0), _bpos("META", 0.2297, 637.7, 702.0),
+                          _bpos(self.AV, 1, 9.05, 9.1, 30.0), _bpos(self.AVS, -1, 7.2, 7.05, -10.0),
+                          _bpos(self.SPS, -1, 5.81, 8.05), _bpos(self.SP, 1, 5.44, 7.55)])
+        self.b.clock = lambda: self.now
+        a._watch_hits.clear()
+        for name, val in (
+                ("POSITION_RULES_FILE", os.path.join(d, "r.json")), ("FLAGS_FILE", os.path.join(d, "f.json")),
+                ("PUTSPREAD_FILE", os.path.join(d, "p.json")), ("LAST_ALERTS_FILE", os.path.join(d, "l.json")),
+                ("_ALERT_DEDUP_FILE", os.path.join(d, "x.json")),
+                ("TELEGRAM_MANUAL_BUY_FILE", os.path.join(d, "m.json")),
+                ("PositionTracker", lambda: SimpleNamespace(positions=[])),
+                ("_alpaca_client_or_raise", lambda: self.b), ("get_alpaca_client", lambda: self.b),
+                ("_option_quotes", lambda syms: {s: {"bid": self.q[s][0], "ask": self.q[s][1],
+                                                     "mid": sum(self.q[s]) / 2} for s in syms if s in self.q}),
+                ("_stock_prices", lambda syms: {s: self.px[s] for s in syms if s in self.px}),
+                ("_load_earnings_pending", lambda: []), ("_load_momentum_pending", lambda: []),
+                ("is_market_open", lambda: True), ("_et_today", lambda: date(2026, 12, 31)),
+                ("send_telegram", lambda m, **k: self.sent.append(m) or True)):
+            p = patch.object(a, name, val)
+            p.start()
+            self.addCleanup(p.stop)
+        with open(a.FLAGS_FILE, "w") as f:
+            json.dump(self.flags, f)
+        with open(a.PUTSPREAD_FILE, "w") as f:
+            json.dump([{"order_id": "x", "status": "open", "short_occ": self.SPS, "long_occ": self.SP,
+                        "short_k": 723.0, "long_k": 721.0, "qty": 1, "credit": 0.37, "expiry": "2027-01-29"}], f)
+
+    def watch(self, n=1):
+        for _ in range(n):
+            out = a.run_position_watch(now=self.now)
+        return out
+
+    def say(self, cmd):
+        self.sent.clear()
+        a._handle_telegram_command(cmd)
+        return "\n".join(self.sent)
+
+    def yes(self, t="YES"):
+        self.sent.clear()
+        got = a._handle_position_reply(t)
+        return got, "\n".join(self.sent)
+
+
+class TestPositionBook(_BookCase):
+    """2026-12-31: /positions said "No tracked positions" with ten on the
+    account. The book reads the broker, so nothing held can be missing."""
+
+    def test_everything_held_is_listed_with_legs_paired(self):
+        by = {r["key"]: r for r in a._position_book()}
+        self.assertEqual(len(by), 4)
+        av = by["AVGO|2027-01-15|C|410|415"]
+        self.assertAlmostEqual(av["cost"], 1.85)
+        self.assertAlmostEqual(av["value"], 2.05)
+        self.assertAlmostEqual(av["natural"], 1.90)            # what buyers pay right now
+        self.assertAlmostEqual(a._book_pnl(av)[0], 20.0)
+        self.assertEqual((av["owner"], av["core"]), ("you", True))
+        spy = by["SPY|2027-01-29|P|721|723"]
+        self.assertEqual(spy["owner"], "sleeve")
+        self.assertAlmostEqual(a._book_pnl(spy)[0], -13.0)     # sold at 0.37, costs 0.50 to buy back
+        self.assertIn("$723/$721 put spread", a._book_name(spy))
+        self.assertIn("can lose $163", a._book_line(spy))
+        out = self.say("/positions")
+        for w in ("You hold 4 positions", "AVGO $410/$415 call spread", "META shares", "SPY $723/$721"):
+            self.assertIn(w, out)
+
+    def test_two_spreads_on_one_expiry_and_a_lone_leg_are_kept_apart(self):
+        c = "AVGO270115C00%s000"
+        self.b.positions = [_bpos(c % k, q, 5, 5) for k, q in (("400", 1), ("405", -1), ("410", 3), ("415", -2))]
+        got = {(r["kind"], r["k"], r["qty"]) for r in a._position_book(priced=False)}
+        self.assertEqual(got, {("spread", (400.0, 405.0), 1.0), ("spread", (410.0, 415.0), 2.0),
+                               ("option", (410.0,), 1.0)})
+
+    def test_a_missing_or_wide_quote_is_said_not_guessed(self):
+        self.q.pop(self.AVS)
+        r = next(x for x in a._position_book() if x["kind"] == "spread" and x["ticker"] == "AVGO")
+        self.assertIsNone(r["value"])
+        self.assertIn("no live quote", a._book_line(r))
+        self.q[self.AVS] = (4.0, 9.0)
+        r = next(x for x in a._position_book() if x["kind"] == "spread" and x["ticker"] == "AVGO")
+        self.assertFalse(r["ok"])
+        self.assertIn("rough, wide quotes", a._book_line(r))
+
+    def test_the_interpreter_is_told_names_and_never_amounts(self):
+        with patch.object(a, "_position_book", return_value=a._position_book()):
+            ctx = _REAL_NL_CONTEXT()
+        self.assertIn("AVGO 410/415 spread", ctx)
+        self.assertNotIn("$", ctx)
+
+
+class TestOwnerExits(_BookCase):
+    """Nothing is sold that the owner did not ask for and confirm with YES."""
+
+    def rows(self, kind="exit"):
+        return [r for r in a._rules_load() if r["kind"] == kind]
+
+    def test_shares_and_a_spread_on_one_stock_are_never_guessed_between(self):
+        out = self.say("/close AVGO")
+        self.assertIn("more than one", out)
+        self.assertIn("AVGO shares", out)
+        self.assertIn("AVGO 410/415 spread", out)
+        self.assertEqual(self.rows(), [])
+        self.assertIn("You hold: META shares", self.say("/close META spread"))
+
+    def test_close_waits_for_yes_then_sells_the_spread_and_reports(self):
+        self.assertIn("Close AVGO $410/$415 call spread", self.say("/close broadcom spread"))
+        self.watch(3)
+        self.assertEqual(self.b.orders, [])                    # not without a YES
+        self.assertTrue(self.yes()[0])
+        self.watch()
+        (o,) = self.b.orders
+        self.assertEqual(o.req.limit_price, -2.05)             # money in = negative limit
+        self.assertEqual([(l.symbol, l.side.value, l.position_intent.value) for l in o.req.legs],
+                         [(self.AV, "sell", "sell_to_close"), (self.AVS, "buy", "buy_to_close")])
+        self.watch(3)
+        self.assertEqual(len(self.b.orders), 1)                # one working order, not one a minute
+        self.b.fill(-2.05)
+        self.sent.clear()
+        self.watch()
+        self.assertIn("Closed AVGO $410/$415 call spread", self.sent[0])
+        self.assertIn("+$20.00", self.sent[0])
+        self.assertFalse(a._is_core_hold(self.AV))             # no longer held, no longer flagged
+        self.assertTrue(a._is_core_hold("AVGO"))
+        self.watch(2)
+        self.assertEqual(len(self.b.orders), 1)
+
+    def test_a_fill_the_position_list_has_not_caught_up_with_is_not_sold_twice(self):
+        self.say("/close AVGO spread"); self.yes(); self.watch()
+        self.b.fill(-2.05, gone=False)
+        self.watch(3)
+        self.assertEqual(len(self.b.orders), 1)
+        self.assertTrue(a._is_core_hold(self.AV))              # still listed: the orphan adopter must not see it
+        self.b.positions = [p for p in self.b.positions if p.symbol not in (self.AV, self.AVS)]
+        self.watch()
+        self.assertFalse(a._is_core_hold(self.AV))
+        self.assertIn("Closed AVGO", self.sent[-1])
+
+    def test_an_unfilled_sell_comes_down_but_never_below_the_floor(self):
+        self.say("/close AVGO spread"); self.yes(); self.watch()
+        self.now += timedelta(minutes=5)
+        self.watch(2)
+        self.assertEqual([o.status for o in self.b.orders], ["canceled", "new"])
+        self.assertEqual(self.b.orders[-1].req.limit_price, -2.0)
+        pos = {"kind": "spread", "value": 2.0, "natural": 0.2}
+        self.assertEqual(a._owner_exit_price({"when": "now"}, pos, 50), 1.5)
+        self.assertEqual(a._owner_exit_price({"when": "above", "on": "value", "level": 1.95}, pos, 50), 1.95)
+
+    def test_a_target_needs_two_checks_and_a_real_quote(self):
+        self.assertIn("+$165", self.say("/exitat AVGO spread above 3.50"))
+        self.yes()
+        self.watch(3)
+        self.assertEqual(self.b.orders, [])
+        self.q[self.AV] = (10.6, 10.8)                         # worth 3.65
+        self.watch()
+        self.assertEqual(self.b.orders, [])
+        self.watch()
+        self.assertEqual(self.b.orders[0].req.limit_price, -3.65)
+        self.q[self.AV] = (9.0, 9.2)
+        self.b.orders[-1].submitted_at = self.now - timedelta(minutes=5)
+        self.watch(2)
+        self.assertEqual(self.b.orders[-1].req.limit_price, -3.5)   # never under the asked price
+
+    def test_a_wide_quote_cannot_trigger_a_stop(self):
+        self.say("/exitat AVGO spread below 50%"); self.yes()
+        self.q[self.AV], self.q[self.AVS] = (4.0, 9.0), (6.0, 6.2)
+        self.watch(4)
+        self.assertEqual(self.b.orders, [])
+
+    def test_a_stock_price_can_trigger_a_spread_and_quotes_wait_for_945(self):
+        self.assertIn("AVGO is at $380.00 or less", self.say("/exitat AVGO spread below 380"))
+        self.yes()
+        self.px["AVGO"] = 379.0
+        self.now = self.now.replace(hour=9, minute=35)
+        self.watch(3)
+        self.assertEqual(self.b.orders, [])
+        self.now = self.now.replace(hour=9, minute=46)
+        self.watch(2)
+        self.assertEqual(len(self.b.orders), 1)
+
+    def test_prices_can_be_typed_as_percent_or_dollars(self):
+        r = {"kind": "spread", "cost": 1.85, "mult": 100, "qty": 1, "width": 5.0}
+        for tok, when, want in (("+50%", "above", (2.78, "value")), ("50%", "below", (0.93, "value")),
+                                ("+$100", "above", (2.85, "value")), ("-$80", "below", (1.05, "value")),
+                                ("3.50", "above", (3.5, "value")), ("380", "below", (380.0, "stock"))):
+            got = a._rule_level(tok, when, r, 393.0)
+            self.assertAlmostEqual(got[0], want[0], delta=0.011, msg=tok)
+            self.assertEqual((got[1], got[2]), (want[1], ""), tok)
+        self.assertIn("between $0 and $5", a._rule_level("9", "above", r, 393.0)[2])
+
+    def test_shares_sell_at_market_and_the_breaker_keeps_leaving_them_out(self):
+        self.say("/close AVGO shares"); self.yes(); self.watch()
+        self.assertEqual((self.b.orders[0].symbol, float(self.b.orders[0].req.qty)), ("AVGO", 0.4673))
+        self.b.fill(390.0)
+        self.watch()
+        # prior close value = 0.4673 * 393 - 2.00; sold for 0.4673 * 390
+        self.assertAlmostEqual(a._owner_closed_today()["AVGO"], 0.4673 * 390 - (0.4673 * 393 - 2.0), places=1)
+        self.assertIn("AVGO", a._operator_sleeve_intraday_by_symbol())
+
+    def test_the_put_spread_goes_through_its_own_ledger(self):
+        self.assertIn("buy it back", self.say("/close SPY"))
+        self.assertIn("buying back", self.yes()[1])
+        self.assertTrue(a._putspread_load()[0]["owner_close"])
+        self.watch(2)
+        self.assertEqual(self.b.orders, [])                    # the sleeve places it, once
+        self.assertIn("already runs the exit", self.say("/exitat SPY spread below 50%"))
+
+    def test_an_order_placed_by_hand_is_left_alone(self):
+        self.say("/close AVGO spread"); self.yes()
+        self.b.orders.append(SimpleNamespace(id="h", client_order_id="app", status="new", symbol=None, filled_qty="0",
+                                             legs=[SimpleNamespace(symbol=self.AV)]))
+        self.watch(3)
+        self.assertEqual(len(self.b.orders), 1)
+        self.assertEqual(sum("another order working" in m for m in self.sent), 1)
+
+    def test_removing_a_rule_stops_it(self):
+        self.say("/exitat AVGO spread above 3.50"); self.yes()
+        self.say("/alert NVDA below 130")
+        self.assertIn("2. tell you when NVDA", self.say("/rules"))
+        self.assertIn("Removed", self.say("/rules off 1"))
+        self.q[self.AV] = (10.6, 10.8)
+        self.watch(3)
+        self.assertEqual(self.b.orders, [])
+
+    def test_a_target_and_a_stop_can_stand_together_and_the_first_wins(self):
+        for t in ("above 3.50", "below 1.00", "above 4"):      # the second target replaces the first
+            self.say(f"/exitat AVGO spread {t}"); self.yes()
+        self.assertEqual(sorted(r["level"] for r in self.rows() if r["status"] == "open"), [1.0, 4.0])
+        self.b.positions = [p for p in self.b.positions if p.symbol not in (self.AV, self.AVS)]
+        self.watch()
+        self.assertEqual([r for r in self.rows() if r["status"] == "open"], [])
+
+
+class TestYesMeansTheLastThingAsked(_BookCase):
+
+    def test_no_and_late_and_repeated_answers_do_nothing(self):
+        self.say("/close META"); self.yes("no")
+        self.assertFalse(self.yes()[0])                        # consumed
+        self.say("/close META")
+        rows = a._rules_load()
+        rows[-1]["expires"] = (datetime.now(a.ET) - timedelta(minutes=1)).isoformat(timespec="seconds")
+        a._rules_save(rows)
+        self.assertIn("I did nothing", self.yes()[1])
+        self.watch(2)
+        self.assertEqual(self.b.orders, [])
+
+    def test_a_trade_offer_waiting_too_makes_a_bare_yes_ambiguous(self):
+        offer = {"ticker": "AMD", "status": "awaiting_approval",
+                 "expires_at": (datetime.now(a.ET) + timedelta(hours=1)).isoformat()}
+        self.say("/close META")
+        with patch.object(a, "_load_earnings_pending", lambda: [offer]):
+            self.assertIn("Two things are waiting", self.yes()[1])
+            self.assertFalse(self.yes("YES AMD")[0])           # that one is the trade offer's
+            self.assertIn("On it", self.yes("yes do it")[1])
+
+    def test_a_command_read_from_english_runs_on_yes(self):
+        with patch.object(a, "_interpret_plain_english", return_value=("/halt", "")), \
+             patch.object(a, "_tg_cmd_halt") as halt:
+            a._handle_plain_text("stop trading for today")
+            halt.assert_not_called()
+            self.yes()
+            halt.assert_called_once()
+
+    def test_part_of_a_position_is_refused_not_rounded_up_to_all(self):
+        for t in ("sell half my meta", "sell 50% of my meta", "trim my meta", "sell one of my avgo spreads"):
+            self.sent.clear()
+            with patch.object(a, "_interpret_plain_english", return_value=("/close META shares", "")):
+                a._handle_plain_text(t)
+            self.assertIn("only close a whole position", self.sent[0], t)
+        self.assertEqual(a._rules_load(), [])
+
+    def test_getting_out_of_a_call_spread_is_not_a_request_to_buy_one(self):
+        for t in ("get me out of my avgo call spread", "tell me when my avgo calls hit 3", "take profit on the tsm calls"):
+            self.assertIsNone(a._play_request(t), t)
+        self.assertEqual(a._play_request("buy calls on amd"), ["amd", "call"])
+
+    def test_a_yes_with_nothing_waiting_is_answered(self):
+        resp = MagicMock()
+        resp.json.return_value = {"result": [{"update_id": 1, "message": {"chat": {"id": 42}, "text": "YES"}}]}
+        with tempfile.TemporaryDirectory() as d, \
+             patch.object(a, "TELEGRAM_STATE_FILE", os.path.join(d, "s.json")), \
+             patch.object(a, "TELEGRAM_TOKEN", "t"), patch.object(a, "TELEGRAM_CHAT_ID", "42"), \
+             patch.object(a.requests, "get", return_value=resp):
+            a._process_telegram_commands()
+        self.assertIn("Nothing is waiting", self.sent[0])
+
+
+class TestJobsThatCannotSaveLeaveMessagesAlone(unittest.TestCase):
+    """2026-12-31: the watchdog ran a message, threw its reading position away
+    with the runner, and the daemon then ran the same message again."""
+
+    def _run(self, *texts):
+        resp, ran = MagicMock(), []
+        resp.json.return_value = {"result": [
+            {"update_id": i, "message": {"chat": {"id": 42}, "text": t}} for i, t in enumerate(texts, 1)]}
+        with tempfile.TemporaryDirectory() as d, \
+             patch.object(a, "TELEGRAM_STATE_FILE", os.path.join(d, "s.json")), \
+             patch.object(a, "TELEGRAM_TOKEN", "t"), patch.object(a, "TELEGRAM_CHAT_ID", "42"), \
+             patch.object(a, "_handle_telegram_command", side_effect=ran.append), \
+             patch.object(a.requests, "get", return_value=resp):
+            a._process_telegram_commands(only_restart=True)
+            return ran, os.path.exists(a.TELEGRAM_STATE_FILE)
+
+    def test_only_a_restart_is_taken(self):
+        self.assertEqual(self._run("/close META", "/halt"), ([], False))
+        self.assertEqual(self._run("/restart"), (["/restart"], True))
+
+    def test_the_jobs_that_trade_still_read_everything(self):
+        self.assertEqual(a.TELEGRAM_LEAVE_MODES & {"scan", "premarket", "orb", "momentum-watch", "pnl"}, set())
+
+
+class TestPositionWatchMessages(_BookCase):
+
+    def test_alerts_fire_once_and_find_their_direction(self):
+        self.assertIn("$3.00 or more", self.say("/alert AVGO spread at 3"))
+        self.assertIn("NVDA is at $130.00 or less", self.say("/alert nvidia at 130"))
+        self.px["NVDA"] = 129.5
+        self.sent.clear()
+        self.watch(4)
+        self.assertEqual(sum("NVDA" in m and "down to $129.50" in m for m in self.sent), 1)
+
+    def test_a_big_move_is_told_once_and_a_first_look_is_silent(self):
+        self.watch(3)
+        self.assertEqual(self.sent, [])
+        self.q[self.AV] = (10.0, 10.2)                         # 3.05 against 1.85 paid: +65%
+        self.watch(5)
+        self.assertEqual(len(self.sent), 1)
+        self.assertIn("AVGO $410/$415 call spread", self.sent[0])
+        self.assertEqual(self.b.orders, [])                    # it tells, it never sells
+
+    def test_the_sold_put_spread_warns_when_spy_falls_past_the_strike(self):
+        self.watch(1)
+        self.px["SPY"] = 721.5
+        self.watch(3)
+        self.assertEqual(sum("past your sold strike" in m for m in self.sent), 1)
+
+    def test_nothing_runs_when_closed_or_switched_off(self):
+        self.say("/close AVGO spread"); self.yes()
+        with patch.object(a, "is_market_open", lambda: False):
+            self.watch(2)
+        a.set_flag("ENABLE_POSITION_WATCH", False)
+        self.watch(2)
+        self.assertEqual(self.b.orders, [])
+
+    def test_the_rules_file_is_carried_by_every_writer(self):
+        import dman_daemon
+        self.assertIn("dman_position_rules.json", dman_daemon.STATE_FILES)
+        root = os.path.dirname(os.path.abspath(__file__))
+        with open(os.path.join(root, ".github", "workflows", "dman_scanner.yml"), encoding="utf-8") as f:
+            self.assertIn("dman_position_rules.json", f.read())
+
+
+class TestEodHeadlineAtLivePrices(_BookCase):
+    """2026-12-30: "Day P&L -24.32%" on a day the account was flat."""
+
+    def test_headline_uses_live_option_prices_once_there_is_a_prior_close(self):
+        self.b.get_account = lambda: SimpleNamespace(equity="1585.07", cash="509.76", last_equity="2094.32",
+                                                     buying_power="2973")
+        a._fair_close_save(2110.0, date(2026, 12, 30))
+        with patch("alpaca.trading.client.TradingClient", return_value=self.b), \
+             patch.object(a, "ALPACA_API_KEY", "k"), patch.object(a, "ALPACA_SECRET_KEY", "s"), \
+             patch.object(a, "_option_marks_vs_mids", return_value=(0.0, 531.0)), \
+             patch.object(a, "_net_transfers_today", return_value=0.0), \
+             patch.object(a, "_get_day_start_equity", return_value=1272.0), \
+             patch.object(a, "WinRateTracker", side_effect=RuntimeError("not under test")):
+            a.send_account_pnl_telegram("EOD")
+        self.assertIn("$2,116.07", self.sent[0])
+        self.assertIn("(+0.29%)", self.sent[0])
+        self.assertIn("Alpaca shows $1,585.07 (-24.3%)", self.sent[0])
+        self.assertIn("AVGO $410/$415 call spread", self.sent[0])
+        self.assertAlmostEqual(a._fair_close_before(date(2027, 1, 4)), 2116.07)   # Thursday, over the holiday
 
 
 class TestNoPrivateContactInTheRepo(unittest.TestCase):
@@ -20294,12 +20727,14 @@ class TestAskAnything(unittest.TestCase):
 
     def test_a_trading_command_is_echoed_not_chatted_or_run(self):
         with patch.object(a, "_interpret_plain_english", return_value=("/close NVDA", "")), \
+             patch.object(a, "_position_book", return_value=[]), \
              patch.object(a, "_tg_cmd_close") as close:
             a._handle_plain_text("close my nvda")
         close.assert_not_called()
-        self.assertIn("Send it to run", self.sent[0])
+        self.assertIn("Reply <b>YES</b>", self.sent[0])
         self.assertEqual(self.posts, [])
-        with patch.object(a, "_interpret_plain_english", return_value=("/close", "")):
+        with patch.object(a, "_interpret_plain_english", return_value=("/close", "")), \
+             patch.object(a, "_position_book", return_value=[]):
             a._handle_plain_text("sell my meta")
         self.assertIn("<code>/close META</code>", self.sent[1])
 
@@ -20437,8 +20872,8 @@ class TestChatFacts(unittest.TestCase):
              patch.object(a, "PositionTracker", return_value=SimpleNamespace(positions=[SimpleNamespace(ticker="F")])):
             lines = a._chat_account().split("\n")
         self.assertIn("$2,132.00", lines[1])
-        self.assertIn("/close does not work", lines[2])
-        self.assertIn("/close works", lines[3])
+        self.assertIn("never sells it by itself", lines[2])
+        self.assertIn("bot-managed", lines[3])
         self.assertIn("open P&L $+15.00", lines[4])              # the quote mid, not Alpaca's mark
         self.assertIn("closes this itself", lines[4])
         self.assertIn("Dec 28 10:00 spread 1 option spread at -0.37", lines[5])
@@ -20546,10 +20981,11 @@ class TestMakeAPlay(unittest.TestCase):
 
     def test_a_sentence_never_dispatches_on_its_first_word(self):
         with patch.object(a, "_interpret_plain_english", return_value=("/close NVDA", "")), \
+             patch.object(a, "_position_book", return_value=[]), \
              patch.object(a, "_tg_cmd_close") as close:
             self.assertTrue(a._handle_plain_text("close nvda"))
         close.assert_not_called()
-        self.assertIn("Send it to run", self.sent[0])
+        self.assertIn("Reply <b>YES</b>", self.sent[0])
 
     def test_orders_and_cancels_are_not_run_from_an_interpretation(self):
         self.assertLessEqual({"scan", "cancel", "enter", "buy", "close"}, a.NL_CONFIRM_REQUIRED)
@@ -24088,7 +24524,7 @@ class TestGuardLoopChecksAreIsolated(unittest.TestCase):
 
     def test_each_announcement_sits_inside_its_except(self):
         """An unindented call would run every tick with an unbound `exc`."""
-        for line in self._src().splitlines():
+        for line in self._guard_body().splitlines():
             if "_guard_failure(" in line and "def " not in line:
                 self.assertGreaterEqual(len(line) - len(line.lstrip()), 20, line)
 
@@ -33244,7 +33680,7 @@ class TestSyncConflictKeepsBothSides(unittest.TestCase):
         self.assertEqual(set(sm.KEYED_ROW_FILES),
                          {a.DIP_BASKET_FILE, a.DMAN_PLAY_LOG_FILE, a.PUTSPREAD_FILE,
                           # literal: the suite points the constant at a temp file
-                          "dman_live_outcomes_tp.json"})
+                          "dman_live_outcomes_tp.json", "dman_position_rules.json"})
 
     def test_basket_rows_appended_on_both_sides_are_both_kept(self):
         # 2026-12-10: two appends at the list end overlap as lines, and the

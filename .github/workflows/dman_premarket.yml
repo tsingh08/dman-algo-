@@ -258,7 +258,7 @@ jobs:
         if: always()
         uses: ./.github/actions/persist-state
         with:
-          files: dman_universe_cache.json dman_briefing_marker.json dman_premarket_marker.json
+          files: dman_universe_cache.json dman_briefing_marker.json dman_premarket_marker.json dman_telegram_state.json dman_position_rules.json
           commit_message: 'chore: pre-built scan universe for the 9:45 gate [skip ci]'
 
       # This job PUSHES now (see the persist step above) and had no failure

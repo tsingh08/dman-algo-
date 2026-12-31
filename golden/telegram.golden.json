@@ -3,12 +3,18 @@
   "PositionTracker",
   "_alpaca_client_or_raise",
   "_answer_plain_english",
+  "_book_match",
+  "_book_name",
+  "_book_pnl",
+  "_book_ref",
+  "_book_text",
   "_close_earnings_spread",
   "_dip_basket_load",
   "_earnings_premium_verdict",
   "_enter_setup_probation",
   "_entry_circuit_breakers_ok",
   "_et_today",
+  "_exit_row_fields",
   "_extract_earnings_dates_status",
   "_fetch_massive_earnings",
   "_float_strict",
@@ -21,6 +27,7 @@
   "_load_earnings_state",
   "_load_setup_probation",
   "_log_swallowed",
+  "_owner_exit_cancel_orders",
   "_parse_occ_symbol",
   "_play_choices",
   "_play_equity",
@@ -28,8 +35,15 @@
   "_play_pick",
   "_play_price",
   "_play_symbol",
+  "_position_book",
   "_position_identity",
   "_resolve_ticker_alias",
+  "_rule_level",
+  "_rule_side",
+  "_rule_text",
+  "_rule_words",
+  "_rules_load",
+  "_rules_save",
   "_save_earnings_state",
   "_save_setup_probation",
   "_setup_forward_record",
@@ -40,6 +54,9 @@
   "_setup_revival_status",
   "_setup_revive_flag_name",
   "_setup_revived",
+  "_stage_owner_close",
+  "_stage_row",
+  "_stock_prices",
   "_submit_options_close",
   "_tg_chat",
   "_trigger_workflow_restart",
@@ -137,6 +154,11 @@
     [
      "flag",
      "('ENABLE_DMAN_AUTO', True)",
+     "[]"
+    ],
+    [
+     "flag",
+     "('ENABLE_POSITION_WATCH', True)",
      "[]"
     ],
     [
@@ -268,6 +290,11 @@
     [
      "flag",
      "('ENABLE_DMAN_AUTO', True)",
+     "[]"
+    ],
+    [
+     "flag",
+     "('ENABLE_POSITION_WATCH', True)",
      "[]"
     ],
     [
@@ -700,14 +727,19 @@
      "[]"
     ],
     [
-     "_float_strict",
-     "(<MagicMock name='_alpaca_client_or_raise.get_account().equity' id=ID>,)",
+     "_play_equity",
+     "(<MagicMock name='_alpaca_client_or_raise' id=ID>,)",
      "[]"
     ],
     [
      "PositionTracker",
      "()",
      "[]"
+    ],
+    [
+     "_position_book",
+     "()",
+     "[('priced', False)]"
     ],
     [
      "get_todays_loss",
@@ -721,7 +753,7 @@
     ],
     [
      "send_telegram",
-     "('📊 <b>DMan status</b> — 🛑 HALTED  |  🟡 PROBATION ×0.50\\nAlpaca unreachable\\nTracked positions: 0\\nToday P&L: +123.45%  Month: -2.50%',)",
+     "('📊 <b>DMan status</b> — 🛑 HALTED  |  🟡 PROBATION ×0.50\\nAlpaca unreachable\\nPositions: 0 held, 0 of them run by the bot (/positions)\\nToday P&L: +123.45%  Mont",
      "[]"
     ]
    ],
@@ -756,6 +788,16 @@
      "[]"
     ],
     [
+     "_position_book",
+     "()",
+     "[('priced', False)]"
+    ],
+    [
+     "_log_swallowed",
+     "('status positions', TypeError(\"object of type 'NoneType' has no len()\"))",
+     "[]"
+    ],
+    [
      "get_todays_loss",
      "()",
      "[]"
@@ -782,13 +824,33 @@
      "[]"
     ],
     [
+     "_position_book",
+     "()",
+     "[]"
+    ],
+    [
+     "_book_text",
+     "(<MagicMock name='_position_book' id=ID>,)",
+     "[]"
+    ],
+    [
+     "_rules_load",
+     "()",
+     "[]"
+    ],
+    [
+     "send_telegram",
+     "(<MagicMock name='_book_text.__radd__()' id=ID>,)",
+     "[]"
+    ],
+    [
      "_alpaca_client_or_raise",
      "()",
      "[]"
     ],
     [
      "send_telegram",
-     "('📋 <b>Open positions</b>\\n',)",
+     "(\"🤖 <b>The bot's exits</b>\\n\",)",
      "[]"
     ]
    ],
@@ -799,6 +861,11 @@
    "calls": [
     [
      "PositionTracker",
+     "()",
+     "[]"
+    ],
+    [
+     "_position_book",
      "()",
      "[]"
     ],
@@ -1088,13 +1155,18 @@
    "how": "returned None",
    "calls": [
     [
+     "_stage_owner_close",
+     "(['NVDA'],)",
+     "[]"
+    ],
+    [
      "PositionTracker",
      "()",
      "[]"
     ],
     [
      "send_telegram",
-     "('❓ /close: no tracked position for NVDA',)",
+     "(\"❓ /close: no tracked position for <MagicMock name='_stage_owner_close' id=ID>\",)",
      "[]"
     ]
    ],
@@ -1104,13 +1176,8 @@
    "how": "returned None",
    "calls": [
     [
-     "PositionTracker",
-     "()",
-     "[]"
-    ],
-    [
-     "send_telegram",
-     "('❓ /close: no tracked position for NVDA',)",
+     "_stage_owner_close",
+     "(['NVDA'],)",
      "[]"
     ]
    ],
@@ -1292,14 +1359,19 @@
      "[]"
     ],
     [
-     "_float_strict",
-     "(<MagicMock name='_alpaca_client_or_raise.get_account().equity' id=ID>,)",
+     "_play_equity",
+     "(<MagicMock name='_alpaca_client_or_raise' id=ID>,)",
      "[]"
     ],
     [
      "PositionTracker",
      "()",
      "[]"
+    ],
+    [
+     "_position_book",
+     "()",
+     "[('priced', False)]"
     ],
     [
      "get_todays_loss",
@@ -1313,7 +1385,7 @@
     ],
     [
      "send_telegram",
-     "('📊 <b>DMan status</b> — 🛑 HALTED  |  🟡 PROBATION ×0.50\\nAlpaca unreachable\\nTracked positions: 0\\nToday P&L: +123.45%  Month: -2.50%',)",
+     "('📊 <b>DMan status</b> — 🛑 HALTED  |  🟡 PROBATION ×0.50\\nAlpaca unreachable\\nPositions: 0 held, 0 of them run by the bot (/positions)\\nToday P&L: +123.45%  Mont",
      "[]"
     ]
    ],
@@ -1345,6 +1417,16 @@
     [
      "PositionTracker",
      "()",
+     "[]"
+    ],
+    [
+     "_position_book",
+     "()",
+     "[('priced', False)]"
+    ],
+    [
+     "_log_swallowed",
+     "('status positions', TypeError(\"object of type 'NoneType' has no len()\"))",
      "[]"
     ],
     [

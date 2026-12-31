@@ -92,6 +92,7 @@ GUARD_EVERY_S   = 10        # options stop/target enforcement cadence — tighte
                             # it doesn't multiply REST calls or rate-limit risk on the
                             # happy path (stream connected). SYNC_EVERY_S (git/fill sync)
                             # is unaffected — that stays on its own separate cadence.
+POSITION_WATCH_S = 60       # price alerts, owner exits, big-move messages
 SYNC_EVERY_S    = 300       # fill sync + git state sync cadence
 SCAN_INTERVAL_S = 600       # curated-universe signal scan cadence (10 min) —
                             # a full-scan takes a few minutes itself (large-cap
@@ -187,6 +188,9 @@ STATE_FILES = [
     # Alerts scored on the in-force +take-profit exit -- the kill switch's
     # input from 2026-12-19. Written by run_pro_scanner on both writers.
     "dman_live_outcomes_tp.json",
+    # The owner's exits, alerts and requests waiting for a YES (2026-12-31).
+    # Lost, a take-profit or stop the owner set would silently stop existing.
+    "dman_position_rules.json",
 ]
 
 EARNINGS_LOOP_TRIGGER_HHMM = 1445   # 2:45 PM ET — ~45 min buffer before the 4 PM close
@@ -1051,6 +1055,23 @@ def sync_loop() -> None:
         except Exception as exc:
             log(f"sync loop error: {exc}")
             time.sleep(SYNC_EVERY_S)
+
+
+def position_watch_loop() -> None:
+    """Every holding, once a minute while the market is open: the owner's price
+    alerts and confirmed exits, and a message when something moves a lot. Its
+    own thread, so slow quotes here never hold up the stop checks."""
+    log(f"Position watch started (every {POSITION_WATCH_S}s during market hours)")
+    while True:
+        try:
+            _w = algo.run_position_watch()
+            if any(_w[k] for k in ("fired", "submitted", "closed", "alerts")):
+                log(f"position watch: {_w}")
+                git_sync()                # an exit under way must survive a session handover
+        except Exception as exc:
+            log(f"position watch error: {exc}")
+            _guard_failure("position watch", exc)
+        time.sleep(POSITION_WATCH_S)
 
 
 def scan_loop() -> None:
@@ -2527,6 +2548,7 @@ def main() -> None:
         threading.Thread(target=scan_loop,     daemon=True, name="scan"),
         threading.Thread(target=earnings_loop, daemon=True, name="earnings"),
         threading.Thread(target=dman_call_loop, daemon=True, name="dman-calls"),
+        threading.Thread(target=position_watch_loop, daemon=True, name="position-watch"),
     ]
     if ENABLE_REALTIME_EQUITY_STREAM:
         threads.append(threading.Thread(target=market_data_stream_loop,

@@ -26,5 +26,95 @@
   "when": "below",
   "level": 665.0,
   "on": "stock"
+ },
+ {
+  "id": "mark-AVGO|2027-01-15|C|410|415-261231",
+  "kind": "mark",
+  "status": "open",
+  "key": "AVGO|2027-01-15|C|410|415",
+  "created": "2026-12-31T09:45:28-05:00",
+  "up": 0,
+  "down": 0,
+  "edge": 0
+ },
+ {
+  "id": "mark-GOOGL|2027-02-19|C|305|310-261231",
+  "kind": "mark",
+  "status": "open",
+  "key": "GOOGL|2027-02-19|C|305|310",
+  "created": "2026-12-31T09:45:28-05:00",
+  "up": 0,
+  "down": 0,
+  "edge": 0
+ },
+ {
+  "id": "mark-NVDA|2027-06-17|C|160|170-261231",
+  "kind": "mark",
+  "status": "open",
+  "key": "NVDA|2027-06-17|C|160|170",
+  "created": "2026-12-31T09:45:28-05:00",
+  "up": 0,
+  "down": 0,
+  "edge": 0
+ },
+ {
+  "id": "mark-SPY|2027-01-29|P|721|723-261231",
+  "kind": "mark",
+  "status": "open",
+  "key": "SPY|2027-01-29|P|721|723",
+  "created": "2026-12-31T09:45:28-05:00",
+  "up": 0,
+  "down": 0,
+  "edge": 0
+ },
+ {
+  "id": "mark-TSM|2027-01-15|C|360|365-261231",
+  "kind": "mark",
+  "status": "open",
+  "key": "TSM|2027-01-15|C|360|365",
+  "created": "2026-12-31T09:45:28-05:00",
+  "up": 0,
+  "down": 0,
+  "edge": 0
+ },
+ {
+  "id": "mark-AVGO|shares-261231",
+  "kind": "mark",
+  "status": "open",
+  "key": "AVGO|shares",
+  "created": "2026-12-31T09:45:28-05:00",
+  "up": 1,
+  "down": 0,
+  "edge": 0
+ },
+ {
+  "id": "mark-GOOGL|shares-261231",
+  "kind": "mark",
+  "status": "open",
+  "key": "GOOGL|shares",
+  "created": "2026-12-31T09:45:28-05:00",
+  "up": 0,
+  "down": 0,
+  "edge": 0
+ },
+ {
+  "id": "mark-META|shares-261231",
+  "kind": "mark",
+  "status": "open",
+  "key": "META|shares",
+  "created": "2026-12-31T09:45:28-05:00",
+  "up": 0,
+  "down": 0,
+  "edge": 0
+ },
+ {
+  "id": "mark-TSM|shares-261231",
+  "kind": "mark",
+  "status": "open",
+  "key": "TSM|shares",
+  "created": "2026-12-31T09:45:28-05:00",
+  "up": 0,
+  "down": 1,
+  "edge": 0
  }
 ]

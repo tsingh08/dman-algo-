@@ -3948,5 +3948,155 @@
 "extension_pct": 16.3,
 "fresh_base": false,
 "weak_band": true
+},
+{
+"ticker": "BB",
+"date": "2026-12-30",
+"close": 14.46,
+"base_days": 126,
+"above_low_pct": 359.0,
+"extension_pct": 24.8,
+"fresh_base": true,
+"weak_band": false
+},
+{
+"ticker": "RPD",
+"date": "2026-12-30",
+"close": 23.9,
+"base_days": 0,
+"above_low_pct": 373.3,
+"extension_pct": 25.6,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "OKTA",
+"date": "2026-12-30",
+"close": 254.05,
+"base_days": 55,
+"above_low_pct": 303.7,
+"extension_pct": 17.0,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "TENB",
+"date": "2026-12-30",
+"close": 62.28,
+"base_days": 0,
+"above_low_pct": 288.3,
+"extension_pct": 14.2,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "RBRK",
+"date": "2026-12-30",
+"close": 164.62,
+"base_days": 0,
+"above_low_pct": 275.8,
+"extension_pct": 36.0,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "PANW",
+"date": "2026-12-30",
+"close": 522.92,
+"base_days": 0,
+"above_low_pct": 269.1,
+"extension_pct": 12.9,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "OSPN",
+"date": "2026-12-30",
+"close": 29.04,
+"base_days": 40,
+"above_low_pct": 193.2,
+"extension_pct": 14.1,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "FTNT",
+"date": "2026-12-30",
+"close": 214.82,
+"base_days": 0,
+"above_low_pct": 185.6,
+"extension_pct": 19.4,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "SAIL",
+"date": "2026-12-30",
+"close": 29.48,
+"base_days": 5,
+"above_low_pct": 181.0,
+"extension_pct": 14.2,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "CVLT",
+"date": "2026-12-30",
+"close": 198.36,
+"base_days": 0,
+"above_low_pct": 163.8,
+"extension_pct": 13.2,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "NET",
+"date": "2026-12-30",
+"close": 417.01,
+"base_days": 5,
+"above_low_pct": 160.3,
+"extension_pct": 14.8,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "CMBT",
+"date": "2026-12-30",
+"close": 21.82,
+"base_days": 0,
+"above_low_pct": 158.1,
+"extension_pct": 13.9,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "AVPT",
+"date": "2026-12-30",
+"close": 22.04,
+"base_days": 6,
+"above_low_pct": 145.2,
+"extension_pct": 19.0,
+"fresh_base": false,
+"weak_band": false
+},
+{
+"ticker": "NTSK",
+"date": "2026-12-30",
+"close": 44.88,
+"base_days": 0,
+"above_low_pct": 480.6,
+"extension_pct": 24.5,
+"fresh_base": false,
+"weak_band": true
+},
+{
+"ticker": "S",
+"date": "2026-12-30",
+"close": 39.41,
+"base_days": 0,
+"above_low_pct": 230.1,
+"extension_pct": 23.2,
+"fresh_base": false,
+"weak_band": true
 }
 ]

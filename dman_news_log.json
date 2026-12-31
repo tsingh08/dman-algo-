@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-12-30T09:25:43.697661-05:00",
-    "symbols": [
-      "NET"
-    ],
-    "headline": "Reported Earlier, Bill Ackman Says On Social Media That &#39;To State The Obvious, We Have A Massive Global Cyber Security Problem&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
     "ts": "2026-12-30T09:25:43.828763-05:00",
     "symbols": [
       "DDOG"
@@ -4998,5 +4988,15 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-31T11:02:40.351822-05:00",
+    "symbols": [
+      "JPM"
+    ],
+    "headline": "J.P. Morgan Asset Management Announces Final December 2026 Distributions for JPMorgan ETFs",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
   }
 ]

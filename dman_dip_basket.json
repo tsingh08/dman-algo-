@@ -79,5 +79,25 @@
   "exit_reason": "stopped out in session 1",
   "closed_on": "2026-12-30",
   "pnl_pct": 1.84
+ },
+ {
+  "ticker": "WOK",
+  "order_id": "5f4ff1b0-eb63-440a-9f2c-049898c3ec94",
+  "submitted": "2026-12-31",
+  "entry_date": "2026-12-31",
+  "status": "open",
+  "limit": "1.06",
+  "note": "DMan auto 20% stop",
+  "setup": "DMan Call",
+  "hold_sessions": 1,
+  "exit_hhmm": 1550,
+  "expire_hhmm": 1550,
+  "stop_pct": 0.2,
+  "trail_pct": 5.0,
+  "trail_arm_pct": 5.0,
+  "tight_at_pct": 15.0,
+  "tight_trail_pct": 3.0,
+  "post": "$WOK watching the name again here low $1S if she breaks 1.20 im slapping her ..  $WNW $CPOP still bullish volume all day",
+  "fill_px": 1.0499
  }
 ]

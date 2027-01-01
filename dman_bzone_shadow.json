@@ -4098,5 +4098,15 @@
 "extension_pct": 23.2,
 "fresh_base": false,
 "weak_band": true
+},
+{
+"ticker": "RBRK",
+"date": "2026-12-31",
+"close": 167.97,
+"base_days": 0,
+"above_low_pct": 283.4,
+"extension_pct": 35.2,
+"fresh_base": false,
+"weak_band": false
 }
 ]

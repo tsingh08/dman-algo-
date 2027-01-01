@@ -1,105 +1,5 @@
 [
   {
-    "ts": "2026-12-30T09:25:44.502394-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "Shares of cybersecurity-related companies are trading higher amid multiple catalysts that include continued fallout from Google's Gemini testing cyber intrusion that resulted in code theft, Bill Ackman's assertion that the world has a massive cybersecurity problem, Palantir' CISO starting a cybersecurity tip of the day in response to requests, and ongoing strength in Asian cybersecurity stocks overnight that help continue this week's rally.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-30T09:25:44.504988-05:00",
-    "symbols": [
-      "ZS"
-    ],
-    "headline": "Reported Earlier, Bill Ackman Says On Social Media That &#39;To State The Obvious, We Have A Massive Global Cyber Security Problem&#39;",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-30T09:25:44.657414-05:00",
-    "symbols": [
-      "ABNB"
-    ],
-    "headline": "\u2018Everyone Wants Self-Driving FSD\u2019: Ron Baron Sees Tesla Generating $100,000 a Year Per Robotaxi as Elon Musk Bets Big on Driverless Rides",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "positive"
-  },
-  {
-    "ts": "2026-12-30T09:25:44.779562-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "&#39;China Issues New Rules to Curb Food Delivery Subsidy Competition&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:44.782341-05:00",
-    "symbols": [
-      "BABA"
-    ],
-    "headline": "From SanDisk\u2019s 192% Surge to SK Hynix\u2019s 30% Slump: The Winners and Losers of 2026&#39;s AI Chip Boom",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:44.921448-05:00",
-    "symbols": [
-      "BIDU"
-    ],
-    "headline": "Reported Earlier, &#39;AI models are teaching themselves to drive real cars&#39; - Axios",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-30T09:25:45.079704-05:00",
-    "symbols": [
-      "PDD"
-    ],
-    "headline": "PDD Holdings Co-CEO Jiazhen Zhao Sells Shares Worth $5.3 Million",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "negative"
-  },
-  {
-    "ts": "2026-12-30T09:25:45.182901-05:00",
-    "symbols": [
-      "JD"
-    ],
-    "headline": "&#39;China Issues New Rules to Curb Food Delivery Subsidy Competition&#39; - Bloomberg",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": "neutral"
-  },
-  {
-    "ts": "2026-12-30T09:25:45.303072-05:00",
-    "symbols": [
-      "NRG"
-    ],
-    "headline": "NRG Energy shares are trading higher after the company announced a 15-year agreement to develop, own and operate 1.2 GW of natural gas power generation to power a data center, with and expected investment of $3.2 billion.",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
-    "ts": "2026-12-30T09:25:45.305706-05:00",
-    "symbols": [
-      "NRG"
-    ],
-    "headline": "NRG Signs 15-Year Power Deal To Supply 1 GW Data Center Load, Plans $3.2B Investment In 1.2 GW Texas Gas Plant",
-    "source": "scan-prefetch",
-    "tag": "watchlist",
-    "sentiment": null
-  },
-  {
     "ts": "2026-12-30T09:25:45.466973-05:00",
     "symbols": [
       "LMT"
@@ -4998,5 +4898,105 @@
     "source": "fiscal.ai",
     "tag": "watchlist",
     "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-31T17:32:40.344192-05:00",
+    "symbols": [
+      "AAPL"
+    ],
+    "headline": "Apple Reportedly Agrees to Higher DRAM Costs Amid AI Infrastructure Competition",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-31T17:32:40.349061-05:00",
+    "symbols": [
+      "SPCX"
+    ],
+    "headline": "SpaceX CEO Elon Musk Confirms Temporary Suspension of Anthropic Model Access",
+    "source": "fiscal.ai",
+    "tag": "macro",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-31T17:33:40.317902-05:00",
+    "symbols": [
+      "SNDK"
+    ],
+    "headline": "Sandisk Corporation Schedules Fiscal Second Quarter 2027 Earnings Conference Call",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
+  },
+  {
+    "ts": "2026-12-31T17:33:40.559004-05:00",
+    "symbols": [
+      "BULL"
+    ],
+    "headline": "Webull Recognized as Most Popular Investment Platform in 2026 TrustFinance Awards",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-31T17:33:40.878250-05:00",
+    "symbols": [
+      "NVDA"
+    ],
+    "headline": "Nvidia-Backed Starcloud Receives FCC Approval for Orbital Data Centers",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "negative"
+  },
+  {
+    "ts": "2026-12-31T17:33:41.125425-05:00",
+    "symbols": [
+      "OI"
+    ],
+    "headline": "Bronstein, Gewirtz & Grossman, LLC Announces Investigation into O-I Glass, Inc.",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-31T18:03:40.319075-05:00",
+    "symbols": [
+      "NRG"
+    ],
+    "headline": "Wall Street Analysts Update Ratings and Price Targets for NRG Energy",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": null
+  },
+  {
+    "ts": "2026-12-31T19:03:40.337420-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "Microsoft AI Chief Outlines 2027 Technology Predictions",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-31T19:03:40.342499-05:00",
+    "symbols": [
+      "MSFT"
+    ],
+    "headline": "NexusTek Achieves Microsoft Secure AI Productivity Specialization",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "neutral"
+  },
+  {
+    "ts": "2026-12-31T20:03:40.306490-05:00",
+    "symbols": [
+      "PONY"
+    ],
+    "headline": "Pony AI Inc. Issues Shares Following RSU Vesting and Option Exercise",
+    "source": "fiscal.ai",
+    "tag": "watchlist",
+    "sentiment": "positive"
   }
 ]

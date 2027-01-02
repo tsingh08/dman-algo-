@@ -125,8 +125,9 @@ tools/ for numbers):
   (low_short_ratio) n=9584 -0.10% vs SPY t -0.99; largest 5d-vs-60d DROP
   (short_covering_drop) -0.30% t -2.80; largest RISE (short_ratio_spike,
   sign flipped after seeing the drop) -0.27% t -2.31. Both extremes lose:
-  the change in short ratio just selects volatile names. Untried: short
-  ratio as a FILTER on another signal, or the level on hard-to-borrow names.
+  the change in short ratio just selects volatile names. The FILTER use was
+  tried 2027-01-02 (quiet_short_dip below) and also died; still untried: the
+  level on hard-to-borrow names (needs borrow-fee data the desk lacks).
 * Group rotation "demand" model (28 sector/theme ETFs, 12-1 + 3m momentum +
   volume surge + vs SMA200, top 3 monthly, operator session 2026-12-22):
   holdout 2023-26 -0.33%/mo vs SPY, IC -0.01; momentum alone -0.12%/mo. Dead.
@@ -143,6 +144,20 @@ tools/ for numbers):
 * Down-gap absorbed intraday on deep-liquidity names (open gap <= -3%,
   close > open, ADV >= $100M, hold 3, desk 2026-12-19): train n=4844 mean
   -0.19% vs SPY, t -1.01, all years negative.
+* Short ratio as a FILTER on 1-week reversal (quiet_short_dip, desk
+  2027-01-02): bottom 5% of 5-day return on $5+/$25M+ names AND 5d mean short
+  ratio <= pre-dip 60d mean, hold 5. Train n=25017 mean -0.16% vs SPY,
+  t -1.04, 2023/2024 negative. The filter added only +0.13% over the
+  unfiltered reversal (-0.29%), and tightening it points at the already-dead
+  short_covering_drop extreme. Fourth and final form of FINRA short ratio
+  tried on this universe; the source carries no usable cross-sectional signal
+  at $25M+.
+* 52-week-high proximity (George-Hwang, high_52wk_proximity, desk
+  2027-01-02): top decile of close/252d-high on $5+/$10M+ names, formed first
+  session of each month, hold 20. Train (2023-24 only, 252d burn-in) n=2268
+  mean -0.63% vs SPY, t -1.33, halves -1.43/+0.15. Run 1 had a LOOKAHEAD
+  (forward-peeking month-end marker), fixed in run 2; numbers are the clean
+  run. Anchoring drift does not survive this universe/period.
 
 ## Live bot: questions already settled -- do not re-propose
 
@@ -186,9 +201,11 @@ decided; re-opening one needs NEW evidence, not the same idea again.
 
 Cross-sectional effects the repo has NOT tested on this universe: industry/sector momentum,
 low-volatility / betting-against-beta, liquidity shocks (volume spikes
-without price moves), 52-week-high proximity (George-Hwang), idiosyncratic
-volatility, max-daily-return (lottery) avoidance, gap fills on liquid large
-caps, post-index-shock reversal by beta bucket. Published anomalies decay
+without price moves), idiosyncratic volatility, max-daily-return (lottery)
+avoidance, gap fills on liquid large caps, post-index-shock reversal by beta
+bucket. (Note: low-vol/BAB and lottery-avoidance are alphas after beta
+adjustment; this harness scores raw mean vs SPY, so they likely fail
+mechanically in bull years — design around that before spending runs.) Published anomalies decay
 after publication (McLean-Pontiff ~ -30..-50%), so expect most to fail.
 
 Files: `registry.json` (frozen rules), `results.json` (verdicts, written by

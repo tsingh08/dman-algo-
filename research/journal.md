@@ -3,6 +3,62 @@
 Newest week first. One entry per Saturday run: what the live bot did, which
 idea was tested and why, its train result, and what to try next.
 
+## 2027-01-02 — desk week 3: short-ratio filter and 52wk-high proximity both dead; nothing registered
+
+**Live week (Dec 26 – Jan 2):** ONE real trade closed — APVO, "DMan Call
+(adopted)", entered 2026-12-29, exited 2026-12-30, +1.84%, **+$3.79**. That
+closes December at roughly **-$11.69 realized** (GOVX -$0.49, ABTS -$14.99,
+APVO +$3.79); January has no closes yet. Open risk: one position, WOK 171 sh
+@ $1.0499 (~$180, "DMan Call (adopted)", entered 12-31, stop $0.85 ≈ -$34 to
+stop). Core holds per flags (operator's, not questioned): GOOGL, META, TSM,
+AVGO shares plus NVDA Jun-27 160/170, AMD Jul-27 610/620, AVGO Jan-27
+410/415, GOOGL Feb-27 305/310, TSM Jan-27 360/365 call spreads (the last
+three are new this week). Flags also show SETUP_REVIVED_GAP_HOLD (operator
+/revive). Alert outcomes (paper, NOT trades): more LFC stop-outs (IMCC
+-19.99, and late-Dec tail) plus G&H UUUU -5.51 / OKTA -5.0; KMX scratches.
+One commit in 8 days: "fix: DMan auto-buys stop when the daily loss limit is
+hit". flat_put_skew forward shows 0/60 trades as of 12-31 — expected, not
+broken: first entries formed Mon 12-28 close, hold 5, nothing has closed and
+been scored yet. Nothing looks broken.
+
+**Idea 1 — quiet_short_dip** (the journal's #1 next item: short_ratio as a
+FILTER). Hypothesis: a bottom-5% 5-day decline that off-exchange short flow
+did NOT join (5d mean short ratio <= pre-dip 60d mean) is uninformed selling
+and reverts; informed shorts' absence is the signal. $5+/$25M+, hold 5.
+Train run 1, verbatim: "n=25017 days=704 mean -0.16% vs SPY, median -0.57%,
+beats SPY 46%, t -1.04, halves +0.20/-0.50, years {'2022': 0.33, '2023':
+-0.17, '2024': -0.53}". DEAD in one run. The filter moved the unfiltered
+reversal only +0.13% (-0.29% → -0.16%), and making it stricter walks toward
+short_covering_drop, already dead at t -2.80. Not tuned. This was the fourth
+and last sensible form of the FINRA short ratio (low level, drop, rise,
+filter): the source has no usable cross-sectional signal at $25M+. README'd.
+
+**Idea 2 — high_52wk_proximity** (George-Hwang anchoring, top of the
+price-only backlog). Top decile of close/252d-high, $5+/$10M+, monthly
+formation, hold 20; only 2023-24 trainable (252d burn-in). Run 1 tripped the
+LOOKAHEAD check — my month-end marker peeked at the next session — fixed to
+a backward-looking month-start marker. Clean run 2, verbatim: "n=2268
+days=22 mean -0.63% vs SPY, median -1.24%, beats SPY 43%, t -1.33, halves
+-1.43/+0.15, years {'2023': -1.43, '2024': 0.15}". DEAD. Consistent with the
+momentum graveyard here and McLean-Pontiff decay. Not tuned (2 runs total,
+one being the lookahead fix). README'd.
+
+**Decision: nothing registered** — the normal outcome. Both deaths are
+clean and informative; no third idea forced (the remaining backlog items
+need design work, see below). flat_put_skew's forward clock runs; first
+scored trades should appear next week.
+
+**Next worth trying:** (1) gap fills on liquid LARGE caps (distinct from the
+dead down-gap-absorbed small/mid test — restrict to $1B+/day names where the
+opening auction is the known weak point); (2) insider data in its other
+published form — routine vs opportunistic SELLING as an avoid filter is
+short-side, but ins_buy_usd as a FILTER on an existing long entry is untried
+and cheap; (3) a second FORWARD_ONLY options rule once flat_put_skew has
+forward trades on the board (call-put IV spread, Cremers-Weinbaum) — don't
+spend the weekly registration before the first one shows it executes. Avoid:
+low-vol/BAB and lottery-avoidance as raw long rules — they are
+beta-adjusted alphas and this harness scores raw mean vs SPY.
+
 ## 2026-12-26 — desk week 2: insider clusters dead in train; flat_put_skew registered FORWARD_ONLY
 
 **Live week (Dec 19–26):** ZERO real trades — no is_live rows in

@@ -18498,6 +18498,143 @@ def _fake_regime():
            "details": {}}
 
 
+class TestMondayPrep20270104(unittest.TestCase):
+    """Four faults found reviewing 2026-12-31."""
+
+    # --- the junk 09:25 reading ------------------------------------------------
+    def _broker(self, last, moved):
+        cl = MagicMock()
+        cl.get_account.return_value = SimpleNamespace(last_equity=str(last))
+        cl.get_all_positions.return_value = [SimpleNamespace(unrealized_intraday_pl=str(m)) for m in moved]
+        return cl
+
+    def _first(self, equity, last, moved, transfers=0.0):
+        d = tempfile.mkdtemp()
+        with patch.object(a, "_DAY_START_EQUITY_FILE", os.path.join(d, "b.json")), \
+             patch.object(a, "get_alpaca_client", return_value=self._broker(last, moved)), \
+             patch.object(a, "_net_transfers_today", return_value=transfers), \
+             patch.object(a, "_operator_sleeve_intraday_by_symbol", return_value={"OCC": sum(moved)}), \
+             patch.object(a, "_putspread_breaker_view", return_value=({}, 0.0)), \
+             contextlib.redirect_stdout(io.StringIO()):
+            return a._get_day_start_equity(equity), a._day_start_sleeve()
+
+    def test_the_4942_reading_is_replaced_by_the_prior_close(self):
+        self.assertEqual(self._first(4942.44, 2094.32, [-1944.0, -34.0]), (2094.32, {}))
+
+    def test_the_daemon_never_writes_the_static_fallback(self):
+        # The 4,942.44 was ACCOUNT_SIZE: Alpaca was unreachable at 09:10.
+        import dman_daemon as d
+        src = inspect.getsource(d)
+        i = src.index("algo._get_day_start_equity(")
+        self.assertIn("algo._live_equity_no_fallback()", src[i - 300:i])
+        self.assertNotIn("= algo.get_effective_account()", src[i - 300:i])
+
+    def test_a_junk_low_reading_is_replaced_too(self):
+        self.assertEqual(self._first(900.0, 2094.32, [-20.0])[0], 2094.32)
+
+    def test_junk_option_marks_that_add_up_still_stand(self):
+        # 2026-12-28: $1,435.81 with -$690.66 of marks in it is consistent.
+        self.assertEqual(self._first(1435.81, 2126.47, [-690.66]), (1435.81, {"OCC": -690.66}))
+
+    def test_an_overnight_deposit_is_not_junk(self):
+        self.assertEqual(self._first(4094.32, 2094.32, [0.0], transfers=2000.0)[0], 4094.32)
+
+    def test_unreadable_transfers_keep_the_first_reading(self):
+        self.assertEqual(self._first(4942.44, 2094.32, [0.0], transfers=None)[0], 4942.44)
+
+    # --- the trail sees the minute high ----------------------------------------
+    ROW = {"ticker": "APVO", "fill_px": 1.258, "entry_date": "2026-12-29",
+           "filled_at": "2026-12-29 19:09:56.100000+00:00", "setup": a.DMAN_AUTO_SETUP,
+           "trail_pct": 5.0, "trail_arm_pct": 5.0, "tight_at_pct": 15.0, "tight_trail_pct": 3.0}
+
+    def _trail(self, bars, bid, cur=1.33, row=None):
+        o = MagicMock(); o.side = "sell"; o.stop_price = cur; o.id = "s1"
+        cl = MagicMock(); cl.get_orders.return_value = [o]
+        df = a.pd.DataFrame({"High": [1.9, 1.5]}, index=a.pd.to_datetime(["2026-12-28", "2026-12-29"]))
+        now = datetime(2026, 12, 29, 14, 56, 5, tzinfo=a.ET)
+        with patch.object(a, "datetime", wraps=datetime) as dt, \
+             patch.object(a, "fetch_df", return_value=df), \
+             patch.object(a, "_minute_bars_raw", return_value=bars), \
+             patch.object(a, "get_live_quote", return_value={"bid": bid, "ask": bid + .02, "mid": bid + .01}), \
+             patch.object(a, "_alpaca_client_or_raise", return_value=cl), \
+             contextlib.redirect_stdout(io.StringIO()):
+            dt.now.return_value = now
+            a._dip_basket_ratchet_stop(dict(row or self.ROW), {})
+        return (cl.replace_order_by_id.call_args.args[1].stop_price
+                if cl.replace_order_by_id.called else None)
+
+    @staticmethod
+    def _bar(h, m, high):
+        return (datetime(2026, 12, 29, h, m, tzinfo=a.ET), high, high, high, high)
+
+    def test_a_spike_between_polls_moves_the_stop(self):
+        self.assertAlmostEqual(self._trail([self._bar(14, 54, 1.50)], bid=1.47), 1.46)   # 3% under 1.50
+
+    def test_a_stop_over_the_market_rests_just_under_the_bid(self):
+        self.assertAlmostEqual(self._trail([self._bar(14, 54, 1.50)], bid=1.40), 1.39)
+
+    def test_a_high_before_or_in_the_fill_minute_does_not_count(self):
+        self.assertIsNone(self._trail([self._bar(14, 8, 1.90), self._bar(14, 9, 1.90)], bid=1.25))
+
+    def test_an_unfinished_minute_does_not_count(self):
+        self.assertIsNone(self._trail([self._bar(14, 56, 1.90)], bid=1.25))
+
+    def test_no_fill_time_or_no_bars_falls_back_to_the_bid(self):
+        r = dict(self.ROW); r.pop("filled_at")
+        self.assertIsNone(self._trail([self._bar(14, 54, 1.50)], bid=1.25, row=r))
+        self.assertIsNone(self._trail(None, bid=1.25))
+
+    # --- spendable cash --------------------------------------------------------
+    def _enter(self, bp):
+        cl = MagicMock()
+        cl.get_account.return_value = SimpleNamespace(
+            equity="1850", cash="330.52", non_marginable_buying_power=bp)
+        cl.get_all_positions.return_value = []; cl.get_orders.return_value = []
+        cl.submit_order.return_value = SimpleNamespace(id="o1")
+        tg = MagicMock()
+        with patch.object(a, "get_alpaca_client", return_value=cl), patch.object(a, "send_telegram", tg), \
+             patch.object(a, "is_halted", return_value=False), \
+             patch.object(a, "check_macro_safe", return_value=(True, 0)), \
+             patch.object(a, "get_sizing_equity", return_value=1850.0), \
+             patch.object(a, "_resolve_ticker_alias", side_effect=lambda t: t), \
+             patch.object(a, "_extract_earnings_dates_status", return_value=([], True)), \
+             patch.object(a, "_dip_basket_load", return_value=[]), \
+             patch.object(a, "_write_json_atomic"), contextlib.redirect_stdout(io.StringIO()):
+            r = a._tg_cmd_enter(["/enter", "ZBAO", "20", "2.53"],
+                                plan={"last_px": 2.48, "equity_pct": 0.10, "stop_band": (20, 20)})
+        return r, cl, tg
+
+    def test_collateral_is_not_cash_to_spend(self):
+        r, cl, tg = self._enter("130.52")
+        self.assertIsNone(r); cl.submit_order.assert_not_called()
+        self.assertIn("130.52 cash free to spend", tg.call_args.args[0])
+
+    def test_enough_buying_power_still_buys(self):
+        r, cl, _tg = self._enter("330.52")
+        self.assertEqual(r, "submitted"); cl.submit_order.assert_called_once()
+
+    # --- the radar reaches the last close --------------------------------------
+    def test_monday_radar_reaches_thursday_when_friday_was_a_holiday(self):
+        h = a._dman_radar_hours(datetime(2027, 1, 4, 8, 20, tzinfo=a.ET))
+        self.assertGreaterEqual(h, 89)
+        self.assertEqual(a._dman_radar_hours(datetime(2027, 1, 6, 8, 20, tzinfo=a.ET)), 48)
+
+    def test_radar_pages_back_until_the_cutoff(self):
+        now = datetime.now(a.ET)
+        def _m(i, hrs, tk):
+            return {"id": i, "created_at": (now - timedelta(hours=hrs)).isoformat(),
+                    "body": f"${tk} watch this one", "symbols": [{"symbol": tk}]}
+        pages = [[_m(30, 1, "AAA"), _m(29, 20, "BBB")], [_m(28, 40, "OCG"), _m(27, 99, "OLD")]]
+        def _get(*_a, **k):
+            r = MagicMock(status_code=200)
+            r.json.return_value = {"messages": pages[1 if (k.get("params") or {}).get("max") else 0]}
+            return r
+        with patch.object(a.requests, "get", side_effect=_get) as g:
+            out = a._fetch_dman_stocktwits_calls(hours_back=89)
+        self.assertEqual([r[0] for r in out], ["AAA", "BBB", "OCG"])
+        self.assertEqual(g.call_count, 2)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
 
@@ -34774,7 +34911,7 @@ class TestSizingEquityIsFairValue(unittest.TestCase):
             self.assertNotIn("get_sizing_equity", inspect.getsource(fn), fn.__name__)
         with open(os.path.join(os.path.dirname(os.path.abspath(a.__file__)), "dman_daemon.py"),
                   encoding="utf-8") as f:
-            self.assertIn("_eq_now = algo.get_effective_account()", f.read())
+            self.assertIn("_eq_now = algo._live_equity_no_fallback()", f.read())
 
     def test_every_sizing_path_uses_it(self):
         src = inspect.getsource(a)
@@ -36118,7 +36255,7 @@ class TestDmanAutoBasketExit(unittest.TestCase):
         cl.replace_order_by_id.assert_not_called()
 
     def test_a_high_after_the_entry_day_still_counts(self):
-        cl = self._ratchet(4.10, highs=(4.1, 4.40),
+        cl = self._ratchet(4.30, highs=(4.1, 4.40),
                            dates=("2026-12-10", "2026-12-11"))   # next session +10%
         self.assertAlmostEqual(cl.replace_order_by_id.call_args.args[1].stop_price, 4.18)
 

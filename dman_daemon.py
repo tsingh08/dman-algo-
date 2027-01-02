@@ -2522,8 +2522,11 @@ def main() -> None:
     # already no-ops if today's baseline is already set, so this is safe
     # to call from every session without double-snapshotting the day.
     try:
-        _eq_now = algo.get_effective_account()
-        if _eq_now > 0:
+        # Never get_effective_account() here: unreachable, it returns the
+        # static ACCOUNT_SIZE secret. 2026-12-31 that became the baseline and
+        # halted the day at -72.94%. No reading -> the next caller sets it.
+        _eq_now = algo._live_equity_no_fallback()
+        if _eq_now:
             algo._get_day_start_equity(_eq_now)
     except Exception as _eq_exc:
         log(f"day-start equity snapshot failed (non-fatal): {_eq_exc}")

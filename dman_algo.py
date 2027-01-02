@@ -6068,7 +6068,14 @@ def _tg_cmd_enter(parts: list, *, plan: Optional[dict] = None) -> Optional[str]:
         _working = {o.symbol.upper() for o in _client.get_orders() if o.symbol}
         # The read stays: a broker that cannot be reached refuses the order.
         _equity = get_sizing_equity(_float_strict(_client.get_account().equity))
-        _cash = _float_strict(_client.get_account().cash)
+        _acct = _client.get_account()
+        _cash = _float_strict(_acct.cash)
+        # Cash the SPY put spread holds as collateral is not spendable: ZBAO
+        # 2026-12-31 passed the check on $330.52 cash and the broker refused
+        # the $184.69 order ($130.52 of buying power).
+        _bp = getattr(_acct, "non_marginable_buying_power", None)
+        if isinstance(_bp, (str, int, float)):
+            _cash = min(_cash, _float_strict(_bp))
         # /play sized the offer on equity at quote mids; a stale option mark
         # must not make the same share "too expensive" by the time of the YES.
         if _p.get("equity"):
@@ -6142,7 +6149,7 @@ def _tg_cmd_enter(parts: list, *, plan: Optional[dict] = None) -> Optional[str]:
     _cost, _risk = _limit * _qty, (_limit - _stop) * _qty
     if _cost > _cash:
         send_telegram(f"\u26d4 {_L} {_tk} refused — ${_cost:,.2f} needed, "
-                      f"${_cash:,.2f} cash.")
+                      f"${_cash:,.2f} cash free to spend.")
         return
     if _risk > _equity * MAX_TRADE_LOSS_PCT:
         send_telegram(f"\u26d4 {_L} {_tk} refused — ${_risk:,.2f} at risk is over "
@@ -11301,6 +11308,23 @@ def _get_stocktwits_sentiment(ticker: str) -> tuple[float, int]:
         return 0.0, 0
 
 
+DMAN_RADAR_MAX_PAGES = 6      # StockTwits serves 30 posts a page; he writes up to ~90 a day
+
+
+def _dman_radar_hours(now: Optional[datetime] = None) -> int:
+    """Hours back to the last session's close, never under 48.
+
+    His calls for Monday are written after Friday's close. A flat 48 h at
+    08:20 ET on Monday starts on Saturday morning: for 2027-01-04 that loses
+    every OCG post from Thursday night and New Year's Day."""
+    _n = now or datetime.now(ET)
+    _d = _n.date() - timedelta(days=1)
+    while _d.weekday() >= 5 or _d in _MARKET_HOLIDAYS:
+        _d -= timedelta(days=1)
+    _close = datetime(_d.year, _d.month, _d.day, 16, 0, tzinfo=ET)
+    return max(48, int((_n - _close).total_seconds() // 3600) + 1)
+
+
 def _fetch_dman_stocktwits_calls(hours_back: int = 48) -> list[tuple[str, str, str]]:
     """Fetch @professorDman1's recent StockTwits posts and extract ticker mentions.
     Returns list of (ticker, message_excerpt, timestamp_str).
@@ -11315,8 +11339,25 @@ def _fetch_dman_stocktwits_calls(hours_back: int = 48) -> list[tuple[str, str, s
         )
         if resp.status_code != 200:
             return results
-        messages = resp.json().get("messages", [])
+        messages = list(resp.json().get("messages", []))
         cutoff = datetime.now(ET) - timedelta(hours=hours_back)
+        _page = messages
+        for _ in range(DMAN_RADAR_MAX_PAGES - 1):
+            _last = _page[-1] if _page else {}
+            if (not isinstance(_last.get("id"), int) or datetime.fromisoformat(
+                    str(_last.get("created_at", "")).replace("Z", "+00:00")) < cutoff):
+                break
+            _more = requests.get(
+                "https://api.stocktwits.com/api/2/streams/user/professorDman1.json",
+                params={"max": _last["id"]}, timeout=8,
+                headers={"User-Agent": "Mozilla/5.0"})
+            if _more.status_code != 200:
+                break
+            _page = [m for m in _more.json().get("messages", [])
+                     if isinstance(m.get("id"), int) and m["id"] < _last["id"]]
+            if not _page:
+                break
+            messages += _page
         for msg in messages:
             try:
                 ts = datetime.fromisoformat(
@@ -13505,8 +13546,12 @@ def run_premarket_early_scan() -> None:
         lines.append("📰 <b>BREAKING</b>\n" + "\n".join(_news_lines))
 
     # Dman Radar — merge X/Twitter (primary) + StockTwits (fallback)
-    _dman_tw = _fetch_dman_twitter_calls(hours_back=48)
-    _dman_st = _fetch_dman_stocktwits_calls(hours_back=48)
+    _radar_h = _dman_radar_hours(now_et)
+    _dman_tw = _fetch_dman_twitter_calls(hours_back=_radar_h)
+    _dman_st = _fetch_dman_stocktwits_calls(hours_back=_radar_h)
+    # Names he wrote a sentence about first; bare cashtag lists say nothing.
+    _dman_st.sort(key=lambda r: len([w for w in _CASHTAG_RE.sub(" ", r[1]).split()
+                                     if any(ch.isalnum() for ch in w)]) < 3)
     # ticker → (body, ts_str, source_label); Twitter overwrites StockTwits on duplicates
     _radar: dict[str, tuple[str, str, str]] = {}
     for _sym, _body, _ts in _dman_st:
@@ -13521,7 +13566,7 @@ def run_premarket_early_scan() -> None:
             _gap_tag = "  🔥 <b>GAPPING NOW</b>" if _sym in _mover_set else ""
             _radar_lines.append(f"  • <b>${_sym}</b>  [{_src}]{_gap_tag}  [{_ts}]  \"{_body[:100]}\"")
         _offline_note = "  <i>(𝕏 offline — StockTwits only)</i>" if not _dman_tw else ""
-        lines.append(f"\n👁 <b>DMAN RADAR</b> (@professorDman1 last 48h){_offline_note}\n" + "\n".join(_radar_lines))
+        lines.append(f"\n👁 <b>DMAN RADAR</b> (@professorDman1 last {_radar_h}h){_offline_note}\n" + "\n".join(_radar_lines))
 
     lines.append("<i>Tier A=8-K filed | B=strong catalyst | C=PR | D=avoid</i>")
     lines.append("<i>Entry: Aggressive=pre-mkt VWAP | Moderate=9:30 first candle | Conservative=9:45 hold</i>")
@@ -29728,6 +29773,34 @@ def run_pending_exits(notify: bool = True) -> dict:
     return out
 
 
+def _high_since_fill(row: dict) -> float:
+    """Highest traded price in the session's finished 1-min bars after the
+    row's fill, 0.0 when unknown.
+
+    2026-12-29 APVO (filled 1.258) traded 1.50 at 14:54 ET, between two
+    2-minute polls that saw bids of 1.37 and 1.38. The peak on file stayed
+    1.40, so the stop rested at 1.33 instead of 1.45 and the trade made +1.8%.
+    Replayed on 225 calls that pass the play rule, minute highs beat polled
+    prices by +0.9 to +1.3% a trade (t 2.6-3.8, both halves, up to a 2-minute
+    delay). Bars up to and including the fill minute are left out: a high from
+    before the fill is the ABTS 12-10 bug."""
+    try:
+        _now = datetime.now(ET)
+        _from = datetime.combine(_now.date(), datetime.min.time(), tzinfo=ET)
+        if str(row.get("entry_date") or "") >= _now.date().isoformat():
+            if not row.get("filled_at"):
+                return 0.0
+            _fa = datetime.fromisoformat(str(row["filled_at"]))
+            _from = (_fa if _fa.tzinfo else _fa.replace(tzinfo=ET)).astimezone(ET)
+            _from = _from.replace(second=0, microsecond=0) + timedelta(minutes=1)
+        _bars = _minute_bars_raw(str(row.get("ticker") or ""), _now.date(), _now)
+        return max((_h for _t, _o, _h, _l, _c in _bars or []
+                    if _from <= _t and _t + timedelta(minutes=1) <= _now), default=0.0)
+    except Exception as exc:
+        _log_swallowed("high since fill", exc)
+        return 0.0
+
+
 def _dip_basket_ratchet_stop(row: dict, out: dict) -> None:
     """Raise a filled row's resting stop to DIP_BASKET_TRAIL_PCT under its peak.
 
@@ -29771,6 +29844,7 @@ def _dip_basket_ratchet_stop(row: dict, out: dict) -> None:
             # a 2-minute trail actually has to answer to. The BID, not the
             # mid: a long is worth what it can be sold for, and a wide
             # market's mid can print +5% that nobody would pay.
+            _lv = 0.0
             try:
                 _q = get_live_quote(_tk)
                 _lv = float(_q["bid"]) if _q and _q.get("bid") else 0.0
@@ -29778,12 +29852,17 @@ def _dip_basket_ratchet_stop(row: dict, out: dict) -> None:
                     _peak = max(_peak, _lv)
             except Exception as _exc:
                 _log_swallowed("basket live peak", _exc)
+            _peak = max(_peak, _high_since_fill(row))
             if _peak < _entry * (1 + float(_arm) / 100.0):
                 return          # not armed: the initial stop is the only floor
             _tat, _tt = row.get("tight_at_pct"), row.get("tight_trail_pct")
             if _tat is not None and _tt and _peak >= _entry * (1 + float(_tat) / 100.0):
                 _trail = float(_tt)
         _want = round(_peak * (1 - _trail / 100.0), 2)
+        if _arm is not None and 0 < _lv <= _want:
+            # Already back through the trail: the broker refuses a sell stop
+            # at or over the market, so rest it a cent under the bid.
+            _want = round(_lv - 0.01, 2)
         if _want <= 0:
             return
         from alpaca.trading.requests import GetOrdersRequest, ReplaceOrderRequest
@@ -30053,6 +30132,7 @@ def _run_dip_basket_manage_locked(notify: bool = True) -> dict:
                     _r["status"], _r["entry_date"] = "open", _filled
                     _st = "open"
                     _r["fill_px"] = float(getattr(_o, "filled_avg_price", 0) or 0)
+                    _r["filled_at"] = str(getattr(_o, "filled_at", "") or "")
                     _dip_basket_reprice_stop(_r, out)
                 else:
                     _sub = _r.get("submitted", "")
@@ -36632,6 +36712,44 @@ def _day_start_snapshot(key: str) -> dict:
     return {}
 
 
+DAY_START_MAX_GAP_PCT = 15.0     # first reading vs the prior close, open positions' moves taken out
+
+
+def _junk_first_reading(current_equity: float) -> Optional[float]:
+    """The prior close (+ today's transfers) when the day's first equity
+    reading cannot be right, else None.
+
+    2026-12-31: Alpaca did not answer at daemon start (09:10), so the static
+    ACCOUNT_SIZE secret ($4,942.44; real equity ~$2,378) was written as the
+    baseline, the day read -72.94% and the daily stop latched until the next
+    day with nothing lost. The daemon no longer passes that fallback in; this
+    is the second line of defence, for any other reading that cannot be right.
+
+    Equity now, less what the open positions moved today, IS the prior close
+    plus transfers. When it misses by more than DAY_START_MAX_GAP_PCT the
+    reading is broken. Anything unknown (no client, no last_equity, transfers
+    unreadable) -> None, i.e. the first reading stands as before."""
+    try:
+        _c = get_alpaca_client()
+        if _c is None:
+            return None
+        _last = _equity_payload_float(getattr(_c.get_account(), "last_equity", 0) or 0)
+        _pos = _c.get_all_positions()
+        if _last <= 0 or not isinstance(_pos, (list, tuple)):
+            return None
+        _in = _net_transfers_today(_c)
+        if _in is None or _last + _in <= 0:
+            return None
+        _prior = _last + _in
+        _moved = sum(float(getattr(_p, "unrealized_intraday_pl", 0) or 0) for _p in _pos)
+        if abs(current_equity - _moved - _prior) <= _prior * DAY_START_MAX_GAP_PCT / 100.0:
+            return None
+        return round(_prior, 2)
+    except Exception as exc:
+        _log_swallowed("day-start reading check", exc)
+        return None
+
+
 def _get_day_start_equity(current_equity: float, sleeve: Optional[dict] = None) -> float:
     """
     Alpaca's own last_equity field is the prior TRADING DAY's closing
@@ -36664,6 +36782,16 @@ def _get_day_start_equity(current_equity: float, sleeve: Optional[dict] = None) 
     # startup call (no sleeve argument) wrote the 09:2x baseline every day,
     # so the snapshot never existed and the breaker took the sleeve's
     # pre-market move out twice again -- faa46a74 was dead on arrival.
+    _prior = _junk_first_reading(current_equity)
+    if _prior is not None:
+        # Measured from the prior close there is nothing to back out, so no
+        # sleeve or put-spread snapshot: get_todays_loss() then takes out the
+        # sleeve's whole day, which is what it moved since that close.
+        print(f"  day-start equity: ignored a ${current_equity:,.2f} reading, "
+              f"using the prior close ${_prior:,.2f}")
+        _write_json_atomic(_DAY_START_EQUITY_FILE, {
+            "date": today_str, "equity": _prior, "rejected": current_equity})
+        return _prior
     if sleeve is None:
         sleeve = _operator_sleeve_intraday_by_symbol()
     _row = {"date": today_str, "equity": current_equity}

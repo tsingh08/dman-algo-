@@ -10000,8 +10000,10 @@ DMAN_PLAY_LOG_FILE   = "dman_play_log.json"
 # MAX_POSITIONS, cash, already held/working, earnings in the hold, per-trade
 # risk ceiling), plus: only the play rule's calls, only posted today, only
 # 09:35-15:30, not after the price ran DMAN_AUTO_CHASE_MAX_PCT past the post,
-# at least one PDT day trade left (a same-day stop-out spends one), and the
-# realised record must not be at the setup kill switch's -40% hard bar.
+# at least one PDT day trade left (a same-day stop-out spends one), the daily
+# loss limit not hit (2027-01-02: /enter only knows the manual /halt, so WOK
+# was bought on 2026-12-31 with the day's stop latched), and the realised
+# record must not be at the setup kill switch's -40% hard bar.
 ENABLE_DMAN_AUTO          = True
 DMAN_AUTO_SETUP           = "DMan Call"
 DMAN_AUTO_ORDER_PREFIX    = "auto-dman-"
@@ -10283,6 +10285,7 @@ def _dman_auto_enter(now: Optional[datetime] = None) -> list[str]:
                    and r.get("auto") == "submitted" and r.get("auto_date") == _today)
     _n, _cum = _dman_auto_record()
     _killed = _n >= SETUP_KILL_HARD_MIN_TRADES and _cum <= SETUP_KILL_CUM_HARD_PCT
+    _stopped = _daily_loss_limit_hit()
     try:
         _pdt_left = int(_get_pdt_status().get("remaining", 0) or 0)
     except Exception as _exc:
@@ -10298,6 +10301,8 @@ def _dman_auto_enter(now: Optional[datetime] = None) -> list[str]:
         if _killed:
             _why = (f"auto paused: {_n} closed DMan trades at {_cum:+.1f}% cumulative "
                     f"(bar {SETUP_KILL_CUM_HARD_PCT:.0f}%)")
+        elif _stopped:
+            _why = "daily loss limit hit: no new automatic buys today (/enter still works)"
         elif any(str(x.get("ticker", "")).upper() == _tk and x.get("auto_date") == _today
                  and x is not r for x in _log if isinstance(x, dict)):
             _why = "already handled today"

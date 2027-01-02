@@ -35936,7 +35936,7 @@ class TestDmanAutoExec(unittest.TestCase):
         return r
 
     def _run(self, rows, live=4.05, pdt=3, enter="submitted", basket=None, now=None,
-             macro=(True, 5), spread_pct=0.5):
+             macro=(True, 5), spread_pct=0.5, stopped=False):
         io.open(self.log, "w", encoding="utf-8").write(json.dumps(rows))
         if basket is not None:
             io.open(self.basket, "w", encoding="utf-8").write(json.dumps(basket))
@@ -35953,6 +35953,7 @@ class TestDmanAutoExec(unittest.TestCase):
              patch.object(a, "get_live_price", side_effect=AssertionError(
                  "DMan auto needs a real two-sided quote, not a fallback price")), \
              patch.object(a, "_tg_cmd_enter", return_value=enter) as ent, \
+             patch.object(a, "_daily_loss_limit_hit", return_value=stopped), \
              patch.object(a, "check_macro_safe", return_value=macro), \
              patch.object(a, "send_telegram") as tg, \
              contextlib.redirect_stdout(io.StringIO()):
@@ -35982,6 +35983,14 @@ class TestDmanAutoExec(unittest.TestCase):
         self.assertEqual(row["setup"], a.DMAN_AUTO_SETUP)
         self.assertEqual((row["hold_sessions"], row["exit_hhmm"]), (1, 1550))
         self.assertEqual(row["trail_arm_pct"], 5.0)
+
+    def test_the_daily_loss_limit_stops_automatic_buys(self):
+        # 2026-12-31 WOK was bought with the day's stop latched.
+        done, log, ent, tg = self._run([self._row()], stopped=True)
+        self.assertEqual(done, [])
+        ent.assert_not_called()
+        self.assertIn("daily loss limit", log[0]["auto"])
+        self.assertIn("daily loss limit", tg.call_args.args[0])
 
     def test_a_call_that_already_ran_is_not_chased(self):
         done, log, ent, tg = self._run([self._row(ref=4.0)], live=4.30)

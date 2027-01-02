@@ -168,6 +168,14 @@ decided; re-opening one needs NEW evidence, not the same idea again.
 * AI/LLM scoring of signals: no better than chance as an entry filter; the
   veto stays SHADOW. Any case for giving it authority must use the tradable
   WATCHLIST subset, not the headline split (alert-only names dominate it).
+* DMan calls (2027-01-02, 225 play-rule calls, minute bars): holding longer for
+  the runner loses in every form tried (20-25% trails for 3-5 nights, half
+  positions, no trail), and so does re-buying a breakout on days 2-4. Recent
+  dilution filings (424B, S-1/F-1, S-3/F-3; 7/30 days) do not separate losers.
+  What helped was trailing off 1-minute highs, shipped.
+* Pre-market gap fade ("biggest gap of 40 awake names, 10 minutes, 10x"):
+  zero before costs over 211 days and 6,596 trades (2027-01-02). The account
+  cannot short or use margin either.
 * Operator decisions (do not re-ask): idle cash stays cash (no SPY parking);
   DMan auto-exec stays ON with real money (no shadow mode); option buys are
   spreads only; CORE_HOLD positions are the operator's and are never stopped
